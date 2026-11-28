@@ -38,6 +38,7 @@ Las canciones son melodías tradicionales: canto la melodía mientras acompaño,
 **Compás:** 3/4 (vals) · **Patrón:** 1, 2 o 3
 
 ```
+@ 3/4 · 90
 | C | C | F | C |
 | C | C | G | G |
 | C | C | F | C |

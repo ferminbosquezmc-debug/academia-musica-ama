@@ -21,10 +21,17 @@ const CAMBIOS = [
   ['![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)', '![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)\n\n![Cinco formas de tocar FA](guitarra/img/G_formas_fa.svg)']];
 const esc = s => JSON.stringify(s).slice(1, -1);
 for (const [a, b] of CAMBIOS) { if (t.includes(esc(b))) continue; rep(esc(a), esc(b)); }
+
 if (process.argv.includes('--repo')) { let a2 = c2, a11 = c11; for (const [a, b] of CAMBIOS.slice(0, 3)) a2 = a2.replace(a, b); a11 = a11.replace(CAMBIOS[3][0], CAMBIOS[3][1]); /* orig/ = clases tal como estaban antes del rediseño */
   fs.writeFileSync(path.join(NV, 'clase-2.md'), a2); fs.writeFileSync(path.join(NV, 'clase-11.md'), a11);
   const f18 = path.join(R, 'guitarra', 'nivel-2', 'clase-18.md'), m18 = fs.readFileSync(f18, 'utf8'); if (!m18.includes('G14_arpegio')) fs.writeFileSync(f18, m18.replace(CAMBIOS[4][0], CAMBIOS[4][1]));
   const f21 = path.join(R, 'guitarra', 'nivel-2', 'clase-21.md'), m21 = fs.readFileSync(f21, 'utf8'); if (!m21.includes('G_formas_fa')) fs.writeFileSync(f21, m21.replace(CAMBIOS[5][0], CAMBIOS[5][1])); }
+/* 1b) Cifrados: secciones nuevas dentro de las clases de guitarra y piano (contenido en cifrados.js). Se insertan en la página y, con --repo, en los .md. */
+for (const x of require('./cifrados.js').INS) {
+  const [a, b] = x.reemplaza || [x.tras, x.tras + '\n\n' + x.texto];
+  if (!t.includes(esc(b))) rep(esc(a), esc(b));
+  if (process.argv.includes('--repo')) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n'); m = m.replace(/\r\n/g, '\n');
+    if (!m.includes(b)) { if (!m.includes(a)) throw new Error('No encuentro el ancla en ' + f + ': ' + a.slice(0, 60)); m = m.replace(a, b); fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); } } }
 
 /* 2) Lector de Markdown y clase de las láminas nuevas */
 if (!t.includes('DZNEW.has(src)')) rep(`'<img class="gimg" src="'+src+'"`,`'<img class="gimg'+(typeof DZNEW!=='undefined'&&DZNEW.has(src)?' gnew':'')+'" src="'+src+'"`, 2);
@@ -41,7 +48,7 @@ Object.assign(TX, { 'guitarra/img/N1_que_es_acorde.svg': ['Qué es un acorde', '
   'guitarra/img/G_formas_fa.svg': ['Cinco formas de tocar FA', 'Las cinco suenan FA – LA – DO en distintos lugares del mástil. Empieza por la 3 (pequeño) y la 2; la 1 es la cejilla completa. El número dorado de la izquierda es el traste donde empieza.'],
   'guitarra/img/G13_rasgueo.svg': ['El rasgueo', 'La mano rasguea sobre la boca moviendo la muñeca: ↓ hacia el suelo, ↑ hacia el techo.'] });
 const NUEVAS = Object.keys(TX);
-let mod = fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8').replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
+let mod = (fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'cifrado.js'), 'utf8')).replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
 /* Si la página ya trae el rediseño (versión publicada), se reemplaza el bloque viejo por el nuevo; si no, se inserta antes de perfil(). */
 const MARCA = mod.slice(0, 40), ya = t.indexOf(MARCA);
 if (ya >= 0) { const fin = t.indexOf('\nfunction perfil(){', ya); if (fin < 0) throw new Error('No encuentro el final del bloque'); t = t.slice(0, ya) + mod + t.slice(fin); }

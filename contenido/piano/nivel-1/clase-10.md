@@ -29,6 +29,16 @@ Se forman igual que C: **tecla sí, tecla no**.
 
 ![Tríadas C, F y G](piano/img/P1_triadas_CFG.svg)
 
+### 📖 Sigo una canción con cifrado
+- En las canciones, el **acorde** se escribe **encima de la letra**, justo sobre la sílaba donde cambia.
+- El acorde **dura hasta que aparece otro**. En estas canciones cada acorde dura **un compás**.
+- Miro **un acorde por delante**: así la mano llega a tiempo al cambio.
+- Si no sé la melodía, otra persona canta y yo acompaño.
+
+![Cómo se lee el cifrado sobre la letra](guitarra/img/AMA_cifrado_letra.svg)
+
+Con el botón **▶ Tocar y seguir**, el acorde que suena se ilumina en dorado y arriba dice cuál sigue.
+
 ### 🎹 Practico
 - ☐ **Cazador de semitonos:** encuentro todos los MI–FA y SI–DO del teclado.
 - ☐ **T o S:** escucho dos teclas blancas vecinas y digo «tono» o «semitono» mirando el teclado.
@@ -38,6 +48,21 @@ Se forman igual que C: **tecla sí, tecla no**.
 
 ### 🎵 Interpreto · Taller práctico #3
 C, F y G con la mano derecha: primero cada uno solo y después en secuencia **C – F – G – C**, en redondas, con el metrónomo a 60 BPM y **sin detenerme en los cambios**.
+
+### 🎵 Canción con cifrado · «Tres acordes» (canción AMA)
+**Acordes:** C, F y G · **Patrón:** 1 (bloque) · 1 compás por acorde
+
+```
+@ 4/4 · 70
+C                   F
+Do, fa y sol, tres acordes van,
+G                        C
+juntos en el piano mi canción tendrán.
+C                       F
+Cuando cambia la letra, cambio yo también,
+G                        C
+miro hacia adelante y lo hago bien.
+```
 
 ### ✏️ Escribe T (tono) o S (semitono)
 DO ___ RE ___ MI ___ FA ___ SOL ___ LA ___ SI ___ DO

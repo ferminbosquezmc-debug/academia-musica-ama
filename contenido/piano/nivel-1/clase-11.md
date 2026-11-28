@@ -55,6 +55,21 @@ La mano tiene cinco dedos y la escala tiene siete notas más la octava. Por eso 
 ### 🎵 Interpreto
 Elijo dos canciones de la clase 12 y las acompaño con el patrón 1 o el 2 mientras otra persona canta o toca la melodía.
 
+### 🎵 Canción con cifrado · «El vals» (canción AMA)
+**Compás:** 3/4 · **Acordes:** C, F y G · **Patrón:** 3 (vals) · 1 compás por acorde
+
+```
+@ 3/4 · 96
+C                   F
+Uno, dos y tres, el vals va a empezar,
+G                 C
+bajo y acorde, me pongo a tocar.
+C                F
+Gira la canción, suave como el mar,
+G                  C
+uno, dos y tres, y vuelvo a empezar.
+```
+
 ### ✏️ Escribo
 1. Fórmula de la escala mayor: ___ – ___ – ___ – ___ – ___ – ___ – ___
 2. En la escala de Do (mano derecha), después de MI el pulgar pasa a la nota ______.

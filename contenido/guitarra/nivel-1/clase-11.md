@@ -28,6 +28,21 @@
 - ☐ Rasgueo 2 (↓↑ ↓↑ ↓↑ ↓↑) con Em | Em | Am | Am.
 - ☐ Escala de Do subiendo. ☐ Escala de Do bajando.
 
+### 🎵 Canción con cifrado · «Gracias por el día» (canción AMA)
+**Acordes:** D, A y E · **Rasgueo:** ↓ ↓ ↓ ↓ o ↓↑ ↓↑ ↓↑ ↓↑ · 1 compás por acorde
+
+```
+@ 4/4 · 72
+D                       A
+Doy gracias por el día, gracias por el sol,
+E                         A
+gracias por la música que vive en mi interior.
+D                       A
+Re mayor y La mayor me ayudan a cantar,
+E                      A
+con Mi mayor termino y vuelvo a comenzar.
+```
+
 ### ✏️ Lee la tablatura
 ¿Qué cuerda y qué traste? Escribe la nota.
 
