@@ -3,6 +3,14 @@
    · Botones flotantes: el 💬 sale de la pantalla mientras el piloto está detenido (sigue en Perfil → Mis comentarios);
      el ⬅ flotante solo aparece donde la pantalla no tiene su propio «⬅ Volver» arriba; el ? queda más pequeño
      y la página deja espacio abajo para que no tape el último botón. */
+/* Subtítulo corto de la clase: «Guitarra · Nivel 1 · Clase 1» (antes: «Guitarra I · Mes 1 · Clase 1 · Nivel 1 · Semana 1») */
+function sCorto(s) { const m = String(s || ''), car = (m.match(/^(\S+)/) || [])[1] || '', niv = (m.match(/Nivel \d/) || [])[0], cl = (m.match(/Clase \d+/) || [])[0];
+  return niv || cl ? [car, niv, cl].filter(Boolean).join(' · ') : m; }
+/* Biblioteca: temas generales + los de mi carrera (en modo revisión, todo) */
+function rcVerRecurso(cat) { if (typeof atRev === 'function' && atRev()) return true;
+  if (['Teoría', 'Entrenamiento auditivo', 'Historia'].includes(cat)) return true;
+  const c = typeof myCarr === 'function' ? myCarr() : null; if (c && INSN[c] === cat) return true;
+  return (S.esp === 'n4' && cat === 'Ministerial') || (S.esp === 'at' && /Audio/.test(cat)); }
 (function () {
   const css = document.createElement('style');
   css.textContent = '.go3 button.opt{display:block;min-height:0}'
@@ -14,7 +22,10 @@
   let t = null;
   const revisa = () => { t = null;
     const hay = [...document.querySelectorAll('main button, main a')].some(e => /^⬅\s*Volver/.test(e.textContent.trim()) && e.offsetParent !== null);
-    document.body.classList.toggle('rc-volver', hay); };
+    document.body.classList.toggle('rc-volver', hay);
+    /* VibraVoice (tutor de canto) solo en Práctica de canto */
+    const vv = [...document.querySelectorAll('#v-practica > .card')].find(c => /VibraVoice/.test(c.textContent));
+    if (vv) vv.style.display = (typeof myCarr === 'function' && myCarr() === 'canto') || (typeof atRev === 'function' && atRev()) ? '' : 'none'; };
   const pronto = () => { if (!t) t = setTimeout(revisa, 120); };
   new MutationObserver(pronto).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['hidden', 'class'] });
   revisa();

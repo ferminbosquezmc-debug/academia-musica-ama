@@ -39,7 +39,21 @@ for (const x of require('./cifrados.js').INS) {
 const RC = [
   ["L=(S.ls[K]=S.ls[K]||{});L.step=L.step||0;", "L=(S.ls[K]=S.ls[K]||{});L.step=L.step||(D.ver?0:1);"],
   [`'<button class="chip" data-st="'+i+'" aria-pressed="'+(i===L.step)+'"'`, `'<button class="chip" data-st="'+i+'"'+(i===0&&!D.ver?' hidden':'')+' aria-pressed="'+(i===L.step)+'"'`],
-  [`'<div class="prog3">Paso '+(L.step+1)+' de 5</div>'`, `'<div class="prog3">Paso '+(D.ver?L.step+1:L.step)+' de '+(D.ver?5:4)+'</div>'`]];
+  [`'<div class="prog3">Paso '+(L.step+1)+' de 5</div>'`, `'<div class="prog3">Paso '+(D.ver?L.step+1:L.step)+' de '+(D.ver?5:4)+'</div>'`],
+  /* 5 · «Empezar mi primera clase» abre la clase 1 (antes dejaba al estudiante en Inicio) */
+  ["toast('Listo: tu carrera es '+INSN[k]);home();window.scrollTo(0,0)}", "toast('Listo: tu carrera es '+INSN[k]);home();{const fn=document.getElementById('fin');if(fn)fn.click();else window.scrollTo(0,0)}}"],
+  /* 6 · «Clase anterior / siguiente» solo en el último paso (Entregar) */
+  ["{const pv=lecPrev(K),nv=lecNext(K);if(pv||nv)b+=", "{const pv=lecPrev(K),nv=lecNext(K);if((pv||nv)&&L.step===4)b+="],
+  /* 7 · El avance cuenta solo las clases de la carrera (las mismas que abren el nivel siguiente); siempre «clase» */
+  ["function cnt(l){let t=0,d=0;LEV[l].s.forEach((_,si)=>{const x=subj(l,si);if(!x||isAT(l,si))return;x[1].forEach((_,i)=>{const k=lk(l,si,i);if(LD[k]){t++;if(S.done[k])d++}})});return{t,d,p:t?Math.round(d/t*100):0}}",
+   "function cnt(l){const ks=lvKeys(l),t=ks.length,d=ks.filter(k=>S.done[k]).length;return{t,d,p:t?Math.round(d/t*100):0}}"],
+  ["'Tu siguiente lección'", "'Tu siguiente clase'"], ["'▶ Abrir la lección'", "'▶ Abrir la clase'"], ["' lecciones completadas'", "' clases terminadas'"],
+  ["Prueba de la lección", "Prueba de la clase"], ["'Primera lección'", "'Primera clase'"], ["'Tres lecciones'", "'Tres clases'"], ["terminar lección", "terminar la clase"],
+  ["Completaste las lecciones disponibles", "Completaste las clases disponibles"], ["toast('Lección completada')", "toast('Clase completada')"],
+  [`margin:6px 0 12px">'+x[0]+': '+x[1][i]+'</p>`, `margin:6px 0 12px">'+x[1][i]+'</p>`],
+  ["$('#lec-s').textContent=D.s;", "$('#lec-s').textContent=sCorto(D.s);"], ["$('#lec-s').textContent=LD[S.cur].s;", "$('#lec-s').textContent=sCorto(LD[S.cur].s);"],
+  /* 8 · La Biblioteca muestra lo general y lo de mi carrera */
+  ["const r=RES.map((x,i)=>[x,i]).filter(([x])=>(x[0]+x[1]).toLowerCase().includes(q));", "const r=RES.map((x,i)=>[x,i]).filter(([x])=>rcVerRecurso(x[1])&&(x[0]+x[1]).toLowerCase().includes(q));"]];
 for (const [a, b] of RC) if (!t.includes(b)) rep(a, b);
 for (const [g, cred] of [['gOld', 'gCred'], ['gOldK', 'g23Cred']]) {
   const a = `leer:()=>gCards(pick('leer'))+att.map(${g}).join('')+${cred}(c),`, i = t.indexOf(a); if (i < 0) continue;
