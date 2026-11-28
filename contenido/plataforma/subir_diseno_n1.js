@@ -27,12 +27,12 @@ if (process.argv.includes('--repo')) { let a2 = c2, a11 = c11; for (const [a, b]
   const f21 = path.join(R, 'guitarra', 'nivel-2', 'clase-21.md'), m21 = fs.readFileSync(f21, 'utf8'); if (!m21.includes('G_formas_fa')) fs.writeFileSync(f21, m21.replace(CAMBIOS[5][0], CAMBIOS[5][1])); }
 
 /* 2) Lector de Markdown y clase de las láminas nuevas */
-rep(`'<img class="gimg" src="'+src+'"`, `'<img class="gimg'+(typeof DZNEW!=='undefined'&&DZNEW.has(src)?' gnew':'')+'" src="'+src+'"`, 2);
-rep("  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}", "  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}\n  if(m=s.match(/^\\[\\[(partes|postura|manos|tipos)-foto\\]\\]$/)){h+=typeof dzFoto==='function'?dzFoto(m[1]):'';i++;continue}");
+if (!t.includes('DZNEW.has(src)')) rep(`'<img class="gimg" src="'+src+'"`,`'<img class="gimg'+(typeof DZNEW!=='undefined'&&DZNEW.has(src)?' gnew':'')+'" src="'+src+'"`, 2);
+if (!t.includes('dzFoto(m[1])')) rep("  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}","  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}\n  if(m=s.match(/^\\[\\[(partes|postura|manos|tipos)-foto\\]\\]$/)){h+=typeof dzFoto==='function'?dzFoto(m[1]):'';i++;continue}");
 
 /* 3) Textos debajo de cada lámina, tomados de la muestra */
 const TX = {}, th = fs.readFileSync(path.join(MU, 'tecnicas.html'), 'utf8');
-for (const f of th.split('<figure>').slice(1)) { const imgs = [...f.matchAll(/img_(tec|piano|bateria|bajo)\/(\w+)\.svg/g)].map(m => (m[1] === 'tec' ? 'guitarra' : m[1]) + '/img/' + m[2]), b = (f.match(/<b>([^<]+)<\/b>/) || [])[1], d = (f.match(/<\/b><span>(.*?)<\/span><\/figcaption>/) || [])[1];
+for (const f of th.split('<figure>').slice(1)) { const imgs = [...f.matchAll(/img_(tec|piano|bateria|bajo|canto)\/(\w+)\.svg/g)].map(m => (m[1] === 'tec' ? 'guitarra' : m[1]) + '/img/' + m[2]), b = (f.match(/<b>([^<]+)<\/b>/) || [])[1], d = (f.match(/<\/b><span>(.*?)<\/span><\/figcaption>/) || [])[1];
   imgs.forEach((n, i) => TX[n + '.svg'] = i ? [] : [b, d.replace(/<[^>]+>/g, '').replace(/ «Qué es un acorde».*$/, '')]); }
 Object.assign(TX, { 'guitarra/img/N1_que_es_acorde.svg': ['Qué es un acorde', 'Un acorde = varias notas que suenan al mismo tiempo. En Em: dedo 2 en la 5.ª cuerda y dedo 3 en la 4.ª, los dos en el traste 2.'],
   'guitarra/img/N1_cualidades_sonido.svg': ['Las cuatro cualidades del sonido', 'Altura (agudo o grave), duración (largo o corto), intensidad (fuerte o suave) y timbre (quién suena).'],
@@ -42,7 +42,10 @@ Object.assign(TX, { 'guitarra/img/N1_que_es_acorde.svg': ['Qué es un acorde', '
   'guitarra/img/G13_rasgueo.svg': ['El rasgueo', 'La mano rasguea sobre la boca moviendo la muñeca: ↓ hacia el suelo, ↑ hacia el techo.'] });
 const NUEVAS = Object.keys(TX);
 let mod = fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8').replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
-rep('function perfil(){', mod + '\nfunction perfil(){');
+/* Si la página ya trae el rediseño (versión publicada), se reemplaza el bloque viejo por el nuevo; si no, se inserta antes de perfil(). */
+const MARCA = mod.slice(0, 40), ya = t.indexOf(MARCA);
+if (ya >= 0) { const fin = t.indexOf('\nfunction perfil(){', ya); if (fin < 0) throw new Error('No encuentro el final del bloque'); t = t.slice(0, ya) + mod + t.slice(fin); }
+else rep('function perfil(){', mod + '\nfunction perfil(){');
 fs.writeFileSync(OUT, t);
 
 /* 4) Archivos para publicar en guitarra/img/ */
@@ -50,7 +53,8 @@ const PUB = path.join(R, 'plataforma', 'guitarra_img'); fs.mkdirSync(PUB, { recu
 for (const f of fs.readdirSync(path.join(MU, 'img_tec'))) fs.copyFileSync(path.join(MU, 'img_tec', f), path.join(PUB, f));
 const PBA = path.join(R, 'plataforma', 'bateria_img'); fs.mkdirSync(PBA, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_bateria'))) fs.copyFileSync(path.join(MU, 'img_bateria', f), path.join(PBA, f));
 const PBJ = path.join(R, 'plataforma', 'bajo_img'); fs.mkdirSync(PBJ, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_bajo'))) fs.copyFileSync(path.join(MU, 'img_bajo', f), path.join(PBJ, f));
-const PPI = path.join(R, 'plataforma', 'piano_img'); fs.mkdirSync(PPI, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_piano'))) fs.copyFileSync(path.join(MU, 'img_piano', f), path.join(PPI, f));
+const PCA = path.join(R, 'plataforma', 'canto_img'); fs.mkdirSync(PCA, { recursive: true }); if (fs.existsSync(path.join(MU, 'img_canto'))) for (const f of fs.readdirSync(path.join(MU, 'img_canto'))) fs.copyFileSync(path.join(MU, 'img_canto', f), path.join(PCA, f));
+const PPI =path.join(R, 'plataforma', 'piano_img'); fs.mkdirSync(PPI, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_piano'))) fs.copyFileSync(path.join(MU, 'img_piano', f), path.join(PPI, f));
 fs.copyFileSync(path.join(MU, 'img_ia', 'G12_acorde_lamina.svg'), path.join(PUB, 'N1_que_es_acorde.svg'));
 fs.copyFileSync(path.join(MU, 'img_ia', 'G08_cuerdas_lamina.svg'), path.join(PUB, 'N1_cuerdas.svg'));   /* G-08 girada: diapasón vertical como las demás láminas */
 const envolver = (jpg, out, w, h, label) => { const b = fs.readFileSync(path.join(MU, 'img_ia', jpg)).toString('base64');
