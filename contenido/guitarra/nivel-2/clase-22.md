@@ -42,6 +42,23 @@ Melodía de James Lord Pierpont (1857, dominio público). Acompaño el coro en S
 | C    | G    | D7   | G    |
 ```
 
+### 🎵 Canción con cifrado · «Canto de la tarde» (canción AMA)
+**Tonalidad:** La mayor · **Acordes:** A, D y E7 (I – IV – V7) · **Rasgueo:** balada · 1 compás por acorde
+
+```
+@ 4/4 · 72
+A                   D
+Cae la tarde, suave sobre el mar,
+E7                 A
+la séptima me pide regresar.
+A                  D
+La, Re y Mi siete, tres para cantar,
+E7                      A
+con uno, cuatro y cinco vuelvo a mi lugar.
+```
+
+El **7** junto a la letra (E7) dice que es un acorde de **séptima**: suena con ganas de volver al I.
+
 ### ✏️ Escribo
 - En Re mayor: I = ______ · IV = ______ · V7 = ______
 - ¿A qué acorde «quiere ir» el G7? ______ ¿Y el E7? ______

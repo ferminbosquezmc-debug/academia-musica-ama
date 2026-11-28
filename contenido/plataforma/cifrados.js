@@ -5,7 +5,7 @@
 const alinear = (txt, meta) => '```\n' + (meta ? '@ ' + meta + '\n' : '') + txt.trim().split('\n').map(l => {
   let ac = '', le = ''; const re = /\[([^\]]+)\]/g; let m, i = 0;
   while ((m = re.exec(l))) { le += l.slice(i, m.index); i = m.index + m[0].length; if (ac.length > le.length) le += ' '.repeat(ac.length - le.length + 1); ac += ' '.repeat(le.length - ac.length) + m[1]; }
-  le += l.slice(i); return ac + '\n' + le; }).join('\n') + '\n```';
+  le += l.slice(i); return ac ? ac + '\n' + le : le; }).join('\n') + '\n```';
 
 const EXPLICA = (inst) => `### 📖 Sigo una canción con cifrado
 - En las canciones, el **acorde** se escribe **encima de la letra**, justo sobre la sílaba donde cambia.
@@ -16,6 +16,16 @@ const EXPLICA = (inst) => `### 📖 Sigo una canción con cifrado
 ![Cómo se lee el cifrado sobre la letra](guitarra/img/AMA_cifrado_letra.svg)
 
 Con el botón **▶ Tocar y seguir**, el acorde que suena se ilumina en dorado y arriba dice cuál sigue.`;
+
+const COMPASES = `### 📖 El cifrado por compases
+- Las barras **|** separan los compases. Cada compás dura **4 tiempos** (en un vals, 3).
+- Si el compás tiene **un acorde**, dura todo el compás; si tiene **dos**, cada uno dura la mitad.
+- **‖:** y **:‖** son signos de **repetición**: lo que está entre ellos se toca **dos veces**.
+- Antes de tocar reviso: qué acordes hay, el compás y dónde se repite.
+
+![El cifrado por compases](guitarra/img/AMA_cifrado_compases.svg)
+
+En el cifrado de la plataforma, **|:** y **:|** se ven como **‖:** y **:‖**, y el botón **▶ Tocar y seguir** hace la repetición.`;
 
 const INS = [
   { inst: 'guitarra', nivel: 1, clase: 10, tras: 'En Am y A **no toco la 6.ª cuerda**.', texto: EXPLICA('guitarra') },
@@ -50,6 +60,70 @@ ${alinear(`[C]Uno, dos y tres, el [F]vals va a empezar,
 [G]uno, dos y tres, y [C]vuelvo a empezar.`, '3/4 · 96')}` },
   /* Clase 12 de piano: «Sublime gracia» es en 3/4 (el reproductor lo necesita saber) */
   { inst: 'piano', nivel: 1, clase: 12, reemplaza: ['**Compás:** 3/4 (vals) · **Patrón:** 1, 2 o 3\n\n```\n', '**Compás:** 3/4 (vals) · **Patrón:** 1, 2 o 3\n\n```\n@ 3/4 · 90\n'] },
+
+  /* ===== NIVEL 2: cifrado por compases con repeticiones (clase 16), acordes nuevos sobre la letra (22) y canción completa (24) ===== */
+  { inst: 'guitarra', nivel: 2, clase: 16, tras: 'Así el «1» del compás siguiente llega a tiempo.', texto: COMPASES },
+  { inst: 'guitarra', nivel: 2, clase: 16, tras: 'En el último compás: D en los pulsos 1 y 2, G en los pulsos 3 y 4.', texto: `### 🎵 Canción con cifrado · «Ronda en Sol» (canción AMA)
+**Acordes:** G, Em, C y D · **Rasgueo:** ↓ ↓ ↓ ↓ · la primera línea se toca **dos veces**
+
+\`\`\`
+@ 4/4 · 76
+|: G | Em | C | D :|
+| G | Em | C D | G |
+\`\`\`
+
+En «C D» cada acorde dura **2 tiempos**: C en el 1 y el 2, D en el 3 y el 4.` },
+  { inst: 'guitarra', nivel: 2, clase: 22, tras: '| C    | G    | D7   | G    |\n```', texto: `### 🎵 Canción con cifrado · «Canto de la tarde» (canción AMA)
+**Tonalidad:** La mayor · **Acordes:** A, D y E7 (I – IV – V7) · **Rasgueo:** balada · 1 compás por acorde
+
+${alinear(`[A]Cae la tarde, suave [D]sobre el mar,
+[E7]la séptima me pide [A]regresar.
+[A]La, Re y Mi siete, [D]tres para cantar,
+[E7]con uno, cuatro y cinco [A]vuelvo a mi lugar.`, '4/4 · 72')}
+
+El **7** junto a la letra (E7) dice que es un acorde de **séptima**: suena con ganas de volver al I.` },
+  { inst: 'guitarra', nivel: 2, clase: 24, tras: '4. **Patrón** de rasgueo o arpegio para cada parte.', texto: `### 🎵 Canción con cifrado · «Mi primera banda» (canción AMA)
+**Tonalidad:** Sol mayor · **Acordes:** G, C, D y Em · **Forma:** estrofa y coro · 1 compás por acorde
+
+${alinear(`Estrofa
+[G]Llego al ensayo con mi gui[C]tarra,
+[D]sigo el cifrado y el ritmo me a[G]garra.
+[G]Miro adelante y cambio a [Em]tiempo,
+[C]suena la banda, [D]suena el momento.
+Coro
+[G]Toco, toco, [C]toco con el corazón,
+[D]juntos somos una [G]canción.`, '4/4 · 80')}` },
+  { inst: 'piano', nivel: 2, clase: 16, tras: '![Acordes vecinos en la mano izquierda](piano/img/P2_acordes_vecinos_mi.svg)', texto: COMPASES },
+  { inst: 'piano', nivel: 2, clase: 16, tras: '![Paso a paso](piano/img/P2_paso_a_paso.svg)', texto: `### 🎵 Canción con cifrado · «Vecinos» (canción AMA)
+**Acordes:** C, F/C y G/B (acordes vecinos) · **Patrón:** una redonda por compás · la primera línea se toca **dos veces**
+
+\`\`\`
+@ 4/4 · 72
+|: C | F/C | G/B | C :|
+| F/C | C | G/B C | C |
+\`\`\`
+
+En «G/B C» cada acorde dura **2 tiempos**. La barra se lee «con»: **G/B** es SOL con SI en el bajo.` },
+  { inst: 'piano', nivel: 2, clase: 22, tras: 'dos corcheas. Dedos: DO 1, RE 2, MI 3, FA 4, SOL 5.)*\n\n![Cascabeles](piano/img/P2_cascabeles.svg)', texto: `### 🎵 Canción con cifrado · «Cuatro acordes» (canción AMA)
+**Acordes:** C, G, Am y F (I – V – vi – IV) · **Mano derecha:** acordes vecinos · 1 compás por acorde
+
+${alinear(`[C]Cuatro acordes [G]van en mi canción,
+[Am]uno, cinco, seis y [F]cuatro al corazón.
+[C]Con los vecinos [G]casi no me muevo,
+[Am]la mano se queda y el [F]sonido es nuevo.`, '4/4 · 76')}
+
+En el cifrado se escribe **C G Am F**; yo los toco con los acordes vecinos de la mano derecha (C, G/B, Am/C, F/C).` },
+  { inst: 'piano', nivel: 2, clase: 24, tras: 'La última línea repite la primera.*', texto: `### 🎵 Canción con cifrado · «Mi primera banda» (canción AMA)
+**Tonalidad:** Do mayor · **Acordes:** C, F, G y Am · **Forma:** estrofa y coro · 1 compás por acorde
+
+${alinear(`Estrofa
+[C]Llego al ensayo y me siento al pi[F]ano,
+[G]sigo el cifrado con una y otra [C]mano.
+[C]Miro adelante y cambio a [Am]tiempo,
+[F]suena la banda, [G]suena el momento.
+Coro
+[C]Toco, toco, [F]toco con el corazón,
+[G]juntos somos una [C]canción.`, '4/4 · 80')}` },
 ];
 module.exports = { INS, alinear };
 if (require.main === module) INS.filter(x => x.texto).forEach(x => console.log('\n---', x.inst, x.clase, '\n' + x.texto));

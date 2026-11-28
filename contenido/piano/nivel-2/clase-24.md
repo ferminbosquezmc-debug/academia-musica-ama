@@ -28,6 +28,27 @@ Dedos:  4   4   3  3  | 2  2  1    | 4   4   3  3  | 2  2  1
 ```
 *La mano derecha se coloca en **posición de RE** (1 en RE … 5 en LA). Para tocar DO, el pulgar **se estira una tecla a la izquierda** (¹). La última línea repite la primera.*
 
+### 🎵 Canción con cifrado · «Mi primera banda» (canción AMA)
+**Tonalidad:** Do mayor · **Acordes:** C, F, G y Am · **Forma:** estrofa y coro · 1 compás por acorde
+
+```
+@ 4/4 · 80
+Estrofa
+C                                F
+Llego al ensayo y me siento al piano,
+G                              C
+sigo el cifrado con una y otra mano.
+C                        Am
+Miro adelante y cambio a tiempo,
+F               G
+suena la banda, suena el momento.
+Coro
+C           F
+Toco, toco, toco con el corazón,
+G                C
+juntos somos una canción.
+```
+
 ### 🎹 Mis acordes del Nivel 2
 ![Acordes del Nivel 2](piano/img/P2_acordes_nivel2.svg)
 

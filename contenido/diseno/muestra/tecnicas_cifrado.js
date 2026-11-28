@@ -22,3 +22,21 @@ y = 700; b += caja(30, y, W - 60, 230) + txt(W / 2, y + 50, 'Las letras de los a
   b += txt(x, y + 110, l, { serif: 1, size: 40, w: 700 }) + chip(x, y + 150, n, 86, 40); });
 b += txt(W / 2, y + 208, 'm = menor: Am es LA menor · sin m es mayor: A es LA mayor', { size: 24, w: 600, fill: C.MUTE });
 fs.writeFileSync(path.join(OUT, 'AMA_cifrado_letra.svg'), svg(y + 250, 'Cómo se lee el cifrado sobre la letra', b)); console.log('ok');
+
+/* Lámina «El cifrado por compases» (Nivel 2, clase 16): barras, dos acordes en un compás y repetición */
+(() => { const NC = { G: '#2AA7E8', E: '#FFD21F', C: '#E5312B', D: '#F57C00' };
+  let b = txt(W / 2, 60, 'El cifrado por compases', { serif: 1, size: 48, w: 700 }) + txt(W / 2, 102, 'Las barras separan los compases · ‖: :‖ = se repite', { size: 25, w: 600, fill: C.MUTE });
+  const x0 = 90, bw = 205, fila = (y, bars, rep) => { let r = '';
+    bars.forEach((bar, i) => { const x = x0 + i * bw; r += `<line x1="${x}" y1="${y - 40}" x2="${x}" y2="${y + 80}" stroke="${C.IV}" stroke-width="4"/>`;
+      bar.forEach((c, j) => { const cx = x + (j + .5) * bw / bar.length; r += txt(cx, y + 12, c, { serif: 1, size: 44, w: 700, fill: C.GOLD });
+        const n = 4 / bar.length; for (let k = 0; k < n; k++) { const dx = x + (j * n + k + .5) * bw / 4; r += `<circle cx="${f1(dx)}" cy="${y + 58}" r="9" fill="${NC[c[0]]}"/>`; } }); });
+    const xe = x0 + bars.length * bw; r += `<line x1="${xe}" y1="${y - 40}" x2="${xe}" y2="${y + 80}" stroke="${C.IV}" stroke-width="4"/>`;
+    if (rep) { r += `<rect x="${x0 - 2}" y="${y - 40}" width="9" height="120" fill="${C.GOLD}"/><circle cx="${x0 + 22}" cy="${y}" r="6" fill="${C.GOLD}"/><circle cx="${x0 + 22}" cy="${y + 34}" r="6" fill="${C.GOLD}"/>`
+      + `<rect x="${xe - 7}" y="${y - 40}" width="9" height="120" fill="${C.GOLD}"/><circle cx="${xe - 22}" cy="${y}" r="6" fill="${C.GOLD}"/><circle cx="${xe - 22}" cy="${y + 34}" r="6" fill="${C.GOLD}"/>`
+      + `<path d="M${xe - 10} ${y + 100} C ${xe - 60} ${y + 150}, ${x0 + 60} ${y + 150}, ${x0 + 10} ${y + 104}" fill="none" stroke="${C.GOLD}" stroke-width="4" stroke-dasharray="8 6"/><path d="M${x0 + 2} ${y + 94} l 4 18 l 14 -10 z" fill="${C.GOLD}"/>` + txt(W / 2, y + 172, 'vuelvo al principio una vez', { size: 24, w: 700, fill: C.GOLD }); }
+    return r; };
+  b += caja(30, 140, W - 60, 500) + fila(230, [['G'], ['Em'], ['C'], ['D']], true) + fila(520, [['G'], ['Em'], ['C', 'D'], ['G']], false);
+  b += txt(x0 + 2.5 * bw, 626, 'C y D: 2 tiempos cada uno', { size: 22, w: 600, fill: C.MUTE });
+  let y = 700; [['1', 'Cada compás dura 4 tiempos (en un vals, 3): los puntos son los tiempos.'], ['2', 'Un acorde llena el compás; dos acordes se reparten los tiempos.'], ['3', 'Entre ‖: y :‖ se toca dos veces.']].forEach(([n, t], k) => {
+    const yy = y + k * 80; b += `<circle cx="70" cy="${yy}" r="26" fill="${C.GOLD}"/>` + txt(70, yy + 10, n, { size: 28, w: 700, fill: GOLDTX }) + txt(116, yy + 10, t, { a: 'start', size: 25, w: 600 }); });
+  fs.writeFileSync(path.join(OUT, 'AMA_cifrado_compases.svg'), svg(y + 240, 'El cifrado por compases', b)); console.log('ok compases'); })();

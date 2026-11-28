@@ -22,6 +22,27 @@ Una **hoja de acordes** (o «cifrado») tiene la letra o las partes de la canci�
 3. **Forma**: ¿cuántas veces se repite la estrofa y el coro? ¿Cómo termina?
 4. **Patrón** de rasgueo o arpegio para cada parte.
 
+### 🎵 Canción con cifrado · «Mi primera banda» (canción AMA)
+**Tonalidad:** Sol mayor · **Acordes:** G, C, D y Em · **Forma:** estrofa y coro · 1 compás por acorde
+
+```
+@ 4/4 · 80
+Estrofa
+G                         C
+Llego al ensayo con mi guitarra,
+D                              G
+sigo el cifrado y el ritmo me agarra.
+G                        Em
+Miro adelante y cambio a tiempo,
+C               D
+suena la banda, suena el momento.
+Coro
+G           C
+Toco, toco, toco con el corazón,
+D                G
+juntos somos una canción.
+```
+
 ### 🎵 Interpreto · Mi repertorio del Nivel 2
 Elijo **tres** canciones y las toco completas, sin detenerme:
 

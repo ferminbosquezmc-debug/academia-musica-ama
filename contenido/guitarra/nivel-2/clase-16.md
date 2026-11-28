@@ -21,6 +21,16 @@ Cambiar de acorde sin detener el pulso es la habilidad más importante de este m
 3. **Mira antes:** mira el traste del acorde siguiente un pulso antes de cambiar.
 4. **Cambia en el pulso 4:** en el último pulso del compás rasguea las cuerdas al aire mientras los dedos viajan. Así el «1» del compás siguiente llega a tiempo.
 
+### 📖 El cifrado por compases
+- Las barras **|** separan los compases. Cada compás dura **4 tiempos** (en un vals, 3).
+- Si el compás tiene **un acorde**, dura todo el compás; si tiene **dos**, cada uno dura la mitad.
+- **‖:** y **:‖** son signos de **repetición**: lo que está entre ellos se toca **dos veces**.
+- Antes de tocar reviso: qué acordes hay, el compás y dónde se repite.
+
+![El cifrado por compases](guitarra/img/AMA_cifrado_compases.svg)
+
+En el cifrado de la plataforma, **|:** y **:|** se ven como **‖:** y **:‖**, y el botón **▶ Tocar y seguir** hace la repetición.
+
 ### 🎵 Interpreto · Acompaño el «Himno de la alegría»
 Un rasgueo hacia abajo en cada pulso (4 por compás). Canto la melodía de la clase 15 mientras rasgueo, o la canta un compañero.
 
@@ -31,6 +41,17 @@ Frase 2   | G    | D    | G    | D  G |
 ```
 
 En el último compás: D en los pulsos 1 y 2, G en los pulsos 3 y 4.
+
+### 🎵 Canción con cifrado · «Ronda en Sol» (canción AMA)
+**Acordes:** G, Em, C y D · **Rasgueo:** ↓ ↓ ↓ ↓ · la primera línea se toca **dos veces**
+
+```
+@ 4/4 · 76
+|: G | Em | C | D :|
+| G | Em | C D | G |
+```
+
+En «C D» cada acorde dura **2 tiempos**: C en el 1 y el 2, D en el 3 y el 4.
 
 ### 🎸 Practico
 - ☐ **Un minuto por pareja:** C ↔ Am, G ↔ D, Em ↔ C, D ↔ Em. Cuento cuántos cambios limpios hago en un minuto y lo anoto.

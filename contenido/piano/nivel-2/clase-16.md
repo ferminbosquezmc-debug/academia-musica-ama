@@ -19,6 +19,16 @@ En el Nivel 1 la mano saltaba de un acorde a otro. Hay un camino más corto: **m
 
 ![Acordes vecinos en la mano izquierda](piano/img/P2_acordes_vecinos_mi.svg)
 
+### 📖 El cifrado por compases
+- Las barras **|** separan los compases. Cada compás dura **4 tiempos** (en un vals, 3).
+- Si el compás tiene **un acorde**, dura todo el compás; si tiene **dos**, cada uno dura la mitad.
+- **‖:** y **:‖** son signos de **repetición**: lo que está entre ellos se toca **dos veces**.
+- Antes de tocar reviso: qué acordes hay, el compás y dónde se repite.
+
+![El cifrado por compases](guitarra/img/AMA_cifrado_compases.svg)
+
+En el cifrado de la plataforma, **|:** y **:|** se ven como **‖:** y **:‖**, y el botón **▶ Tocar y seguir** hace la repetición.
+
 ### 🎵 «Paso a paso» (composición AMA)
 **Mano derecha** en posición de DO · **mano izquierda** con los acordes vecinos, una redonda por compás.
 
@@ -33,6 +43,17 @@ Dedos:     5   3   1   3 |  4   4   1   |  5     2    |  1
 ```
 
 ![Paso a paso](piano/img/P2_paso_a_paso.svg)
+
+### 🎵 Canción con cifrado · «Vecinos» (canción AMA)
+**Acordes:** C, F/C y G/B (acordes vecinos) · **Patrón:** una redonda por compás · la primera línea se toca **dos veces**
+
+```
+@ 4/4 · 72
+|: C | F/C | G/B | C :|
+| F/C | C | G/B C | C |
+```
+
+En «G/B C» cada acorde dura **2 tiempos**. La barra se lee «con»: **G/B** es SOL con SI en el bajo.
 
 ### 🎹 Practico
 - ☐ **Acordes vecinos:** C → F/C → C → G/B → C con la mano izquierda, 4 tiempos cada uno, mirando qué dedos se mueven.

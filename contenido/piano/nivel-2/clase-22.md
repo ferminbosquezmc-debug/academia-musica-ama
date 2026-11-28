@@ -46,6 +46,23 @@ MD:     FA  FA  FA  FA | FA  MI  MI MIMI| SOL SOL FA   RE    | DO─────
 
 ![Cascabeles](piano/img/P2_cascabeles.svg)
 
+### 🎵 Canción con cifrado · «Cuatro acordes» (canción AMA)
+**Acordes:** C, G, Am y F (I – V – vi – IV) · **Mano derecha:** acordes vecinos · 1 compás por acorde
+
+```
+@ 4/4 · 76
+C              G
+Cuatro acordes van en mi canción,
+Am                 F
+uno, cinco, seis y cuatro al corazón.
+C               G
+Con los vecinos casi no me muevo,
+Am                    F
+la mano se queda y el sonido es nuevo.
+```
+
+En el cifrado se escribe **C G Am F**; yo los toco con los acordes vecinos de la mano derecha (C, G/B, Am/C, F/C).
+
 ### 🎹 Practico
 - ☐ **I – IV – V – I en Do** con los acordes vecinos de la mano derecha y el bajo en la izquierda.
 - ☐ **I – IV – V – I en Sol:** G (SOL-SI-RE) – C (SOL-DO-MI) – D (FA♯-LA-RE) – G. ¡Busca la forma más cercana!
