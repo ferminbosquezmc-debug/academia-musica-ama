@@ -27,6 +27,33 @@
 
 ![Cuatro manos y el piano en la banda](piano/img/P3_tocamos_juntos.svg)
 
+### 🎵 Canción con cifrado · «Juntos» (canción AMA) · para acompañar a un cantante
+**Tonalidad:** Do mayor · **Forma:** introducción, estrofa y coro · estrofa suave (*p*), coro más fuerte (*mf*)
+
+```
+@ 4/4 · 76
+Intro
+| C | G | Am | F |
+Estrofa
+C                    G
+Cuando canto con mis amigos,
+Am                   F
+la canción se hace camino,
+C                  G
+tú me das la nota, yo el compás,
+Am             F
+juntos sonamos mucho más.
+Coro
+F               G
+Y la música nos une
+C              Am
+como el río al mar,
+F                  G7
+cada acorde es un abrazo
+F             C
+para volver a cantar.
+```
+
 ### 🎹 Practico
 - ☐ **Cuatro manos «Paso a paso»:** primo = la melodía una octava arriba; secondo = acordes vecinos con el patrón 1. Luego cambiamos de lugar.
 - ☐ **Dar el tono y contar:** practico empezar «Sublime gracia» con 4 compases de introducción en vals.

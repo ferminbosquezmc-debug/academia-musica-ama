@@ -40,3 +40,21 @@ fs.writeFileSync(path.join(OUT, 'AMA_cifrado_letra.svg'), svg(y + 250, 'Cómo se
   let y = 700; [['1', 'Cada compás dura 4 tiempos (en un vals, 3): los puntos son los tiempos.'], ['2', 'Un acorde llena el compás; dos acordes se reparten los tiempos.'], ['3', 'Entre ‖: y :‖ se toca dos veces.']].forEach(([n, t], k) => {
     const yy = y + k * 80; b += `<circle cx="70" cy="${yy}" r="26" fill="${C.GOLD}"/>` + txt(70, yy + 10, n, { size: 28, w: 700, fill: GOLDTX }) + txt(116, yy + 10, t, { a: 'start', size: 25, w: 600 }); });
   fs.writeFileSync(path.join(OUT, 'AMA_cifrado_compases.svg'), svg(y + 240, 'El cifrado por compases', b)); console.log('ok compases'); })();
+
+/* Lámina «Cómo se lee un acorde del cifrado» (Nivel 3, clase 28) + transportar por grados (clase 31) */
+(() => { let b = txt(W / 2, 60, 'Cómo se lee un acorde', { serif: 1, size: 48, w: 700 }) + txt(W / 2, 102, 'La letra es la raíz; lo que sigue dice cómo suena', { size: 25, w: 600, fill: C.MUTE });
+  const fila = (y, partes, lectura) => { let x = 80, r = caja(30, y - 62, W - 60, 128);
+    partes.forEach(([t, col, nota]) => { const w = Math.max(t.length * 30 + 14, 110); r += `<rect x="${x}" y="${y - 44}" width="${w}" height="62" rx="12" fill="${col}"/>` + txt(x + w / 2, y + 2, t, { serif: 1, size: 46, w: 700, fill: col === C.GOLD ? GOLDTX : '#fff' });
+      r += txt(x + w / 2, y + 48, nota, { size: 20, w: 700, fill: C.MUTE }); x += w + 14; });
+    return r + txt(W - 60, y + 10, lectura, { a: 'end', size: 27, w: 600 }); };
+  const RAIZ = C.GOLD, MOD = '#2F6FD8', BAJO = '#8E3BB8';
+  b += fila(200, [['G', RAIZ, 'raíz']], 'SOL mayor');
+  b += fila(340, [['A', RAIZ, 'raíz'], ['m', MOD, 'menor']], 'LA menor');
+  b += fila(480, [['G', RAIZ, 'raíz'], ['7', MOD, 'séptima']], 'SOL siete');
+  b += fila(620, [['C', RAIZ, 'raíz'], ['/E', BAJO, 'bajo']], 'C con bajo en MI');
+  let y = 730; b += txt(30, y, 'Transportar: los grados no cambian', { a: 'start', size: 30, w: 700, fill: C.GOLD });
+  const T = [['', 'I', 'IV', 'V7'], ['Do', 'C', 'F', 'G7'], ['Sol', 'G', 'C', 'D7'], ['La', 'A', 'D', 'E7']];
+  T.forEach((r, i) => r.forEach((c, j) => { const x = 110 + j * 230, yy = y + 60 + i * 62;
+    if (i === 0 || j === 0) b += txt(x, yy, c, { size: 26, w: 700, fill: C.MUTE }); else b += txt(x, yy, c, { serif: 1, size: 38, w: 700 }); }));
+  b += txt(W / 2, y + 330, 'En guitarra, el capo en el traste 2 lleva las formas de Sol a La.', { size: 24, w: 600, fill: C.MUTE });
+  fs.writeFileSync(path.join(OUT, 'AMA_cifrado_avanzado.svg'), svg(y + 360, 'Cómo se lee un acorde del cifrado', b)); console.log('ok avanzado'); })();

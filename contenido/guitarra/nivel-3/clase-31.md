@@ -40,6 +40,37 @@ El **capotraste** (capo) es una pinza que hace una **cejilla fija**. Con él pue
 
 Cada traste sube **un semitono**. El nombre del acorde que suena = la forma que tocas + los trastes del capo.
 
+### 🎵 Canción con cifrado · «Mi canción viaja» (canción AMA)
+La misma canción en dos tonalidades: **los grados no cambian** (I – IV – V7 – I), cambian las letras.
+
+**En Sol** · G, C y D7
+```
+@ 4/4 · 76
+G                   C
+Mi canción se va de viaje,
+D7                  G
+cambia de tono y de paisaje.
+G                C
+Los grados no se mueven,
+D7               G
+sube la voz y se entiende.
+```
+
+**En La** · A, D y E7 (un tono más aguda)
+```
+@ 4/4 · 76
+A                   D
+Mi canción se va de viaje,
+E7                  A
+cambia de tono y de paisaje.
+A                D
+Los grados no se mueven,
+E7               A
+sube la voz y se entiende.
+```
+
+**Con capo en el traste 2** toco las formas de Sol y suena en La.
+
 ### 👀 Observo · La escala mayor móvil
 ![Escala mayor móvil](guitarra/img/G3_escala_movil.svg)
 

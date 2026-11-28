@@ -40,7 +40,7 @@ function cfNotas(c) {
   const m = c.match(/^([A-G])([#♯b♭]?)(.*)$/); const r = CFN[m[1]] + cfAlt(m[2]); let q = m[3], bajo = r; const sl = q.indexOf('/');
   if (sl >= 0) { const b = q.slice(sl + 1).match(/^([A-G])([#♯b♭]?)/); if (b) bajo = CFN[b[1]] + cfAlt(b[2]); q = q.slice(0, sl); }
   const men = /^m(?!aj)/.test(q), dis = /dim|°/.test(q), iv = [0, men || dis ? 3 : 4, dis ? 6 : 7]; if (/maj7/.test(q)) iv.push(11); else if (/7/.test(q)) iv.push(10);
-  return { bajo: 40 + ((bajo % 12) + 12) % 12, tonos: iv.map(x => 55 + ((r + x - 7) % 12 + 12) % 12) };
+  return { bajo: 36 + ((bajo % 12) + 12) % 12, tonos: iv.map(x => 55 + ((r + x - 7) % 12 + 12) % 12) };
 }
 const cfHz = n => 440 * Math.pow(2, (n - 69) / 12);
 function cfTono(dest, t, f, dur, g, tipo) { const o = cfAC.createOscillator(), v = cfAC.createGain(); o.type = tipo || 'triangle'; o.frequency.value = f;

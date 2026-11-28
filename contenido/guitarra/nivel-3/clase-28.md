@@ -25,6 +25,14 @@ Un acorde no siempre tiene su nota base abajo. Según **qué nota suena más gra
 
 La barra (C/E) se lee «C con bajo en MI». ¿Recuerdas los «acordes vecinos» del piano? Son inversiones.
 
+### 📖 Séptimas y barras en el cifrado
+- Un **7** después de la letra es un acorde de **séptima**: **G7** se lee «SOL siete». Suena con ganas de volver al I.
+- La **barra** dice qué nota va en el **bajo**: **C/E** se lee «C con bajo en MI» (una inversión).
+- Si todavía no puedo tocar ese bajo, toco solo el acorde (C): la canción igual funciona.
+- Otros que voy a encontrar: **Am7** (menor con séptima), **Cmaj7** (séptima mayor) y **Dsus4** (con la 4.ª en lugar de la 3.ª).
+
+![Cómo se lee un acorde del cifrado](guitarra/img/AMA_cifrado_avanzado.svg)
+
 ### 👀 Observo · Séptimas móviles y tríadas en tres cuerdas
 ![Séptimas móviles con cejilla](guitarra/img/G3_septimas_cejilla.svg)
 
@@ -32,6 +40,23 @@ La barra (C/E) se lee «C con bajo en MI». ¿Recuerdas los «acordes vecinos» 
 
 - Las **séptimas con cejilla** son las formas de E7 y A7 con la cejilla detrás: se mueven por todo el mástil como las de la clase 21.
 - Las **tríadas en las cuerdas 1, 2 y 3** suenan claras y brillantes: son ideales cuando ya hay otra guitarra o un teclado tocando los acordes completos.
+
+### 🎵 Canción con cifrado · «Camino al hogar» (canción AMA)
+**Tonalidad:** Sol mayor · **Acordes:** G, G/B, C y D7 · 1 compás por acorde
+
+```
+@ 4/4 · 72
+G             G/B
+Vuelvo a casa paso a paso,
+C            D7
+con la tarde en mi brazo,
+G            G/B
+canto suave, sin apuro,
+C             D7       G
+la séptima me lleva al puerto seguro.
+```
+
+**G/B:** el acorde de G con **SI** en el bajo (cuerda 5, traste 2). Así el bajo sube SOL – SI – DO como una escalera.
 
 ### 🎸 Practico
 - ☐ **A7 con cejilla** en el traste 5 y **B7** en el traste 2. Reviso cuerda por cuerda.

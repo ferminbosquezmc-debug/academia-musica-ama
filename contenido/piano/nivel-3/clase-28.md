@@ -27,6 +27,14 @@ El mismo acorde con **otra nota en el bajo**:
 
 **¡Sorpresa!** Los acordes vecinos del Nivel 2 eran inversiones: **G/B** es la 1.ª inversión de G y **F/C** es la 2.ª inversión de F.
 
+### 📖 Séptimas y barras en el cifrado
+- Un **7** después de la letra es un acorde de **séptima**: **G7** se lee «SOL siete». Suena con ganas de volver al I.
+- La **barra** dice qué nota va en el **bajo**: **C/E** se lee «C con bajo en MI» (una inversión).
+- Si todavía no puedo tocar ese bajo, toco solo el acorde (C): la canción igual funciona.
+- Otros que voy a encontrar: **Am7** (menor con séptima), **Cmaj7** (séptima mayor) y **Dsus4** (con la 4.ª en lugar de la 3.ª).
+
+![Cómo se lee un acorde del cifrado](guitarra/img/AMA_cifrado_avanzado.svg)
+
 ![Inversiones y G7](piano/img/P3_inversiones_g7.svg)
 
 ### 👀 Observo · G7 vecino
@@ -38,6 +46,23 @@ Desde C (DO-MI-SOL, dedos 1-3-5), la mano derecha solo mueve dos dedos:
 | G7/B | SI – FA – SOL | 1 – 4 – 5 |
 
 *(Al G7 vecino le falta el RE: no hace falta, porque la tensión está en SI y FA.)*
+
+### 🎵 Canción con cifrado · «Camino al hogar» (canción AMA)
+**Tonalidad:** Do mayor · **Acordes:** C, C/E, F y G7 · 1 compás por acorde
+
+```
+@ 4/4 · 72
+C             C/E
+Vuelvo a casa paso a paso,
+F            G7
+con la tarde en mi brazo,
+C            C/E
+canto suave, sin apuro,
+F             G7       C
+la séptima me lleva al puerto seguro.
+```
+
+**C/E:** el acorde de C con **MI** en el bajo (mano izquierda). Así el bajo sube DO – MI – FA como una escalera.
 
 ### 🎹 Practico
 - ☐ **Escalera de inversiones:** C en fundamental, 1.ª y 2.ª inversión, subiendo y bajando por el teclado.

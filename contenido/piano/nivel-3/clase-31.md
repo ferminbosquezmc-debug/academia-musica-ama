@@ -38,6 +38,35 @@ Tocar en **otra tonalidad** conservando los **grados**:
 ### 🎵 Interpreto · El «Himno» viajero
 Toco el «Himno de la alegría» con las dos manos (melodía + I y V7 vecinos) en **Do**, luego en **Sol** y luego en **Fa**. Al final, saco una tonalidad sorpresa de unos papelitos (Re, Mi, La).
 
+### 🎵 Canción con cifrado · «Mi canción viaja» (canción AMA)
+La misma canción en dos tonalidades: **los grados no cambian** (I – IV – V7 – I), cambian las letras.
+
+**En Do** · C, F y G7
+```
+@ 4/4 · 76
+C                   F
+Mi canción se va de viaje,
+G7                  C
+cambia de tono y de paisaje.
+C                F
+Los grados no se mueven,
+G7               C
+sube la voz y se entiende.
+```
+
+**En Sol** · G, C y D7 (una quinta más aguda)
+```
+@ 4/4 · 76
+G                   C
+Mi canción se va de viaje,
+D7                  G
+cambia de tono y de paisaje.
+G                C
+Los grados no se mueven,
+D7               G
+sube la voz y se entiende.
+```
+
 ### ✏️ Escribo
 1. Armoniza en Do: la nota importante es LA → acorde ______; es SI → acorde ______.
 2. Transporta C – Am – F – G7 – C a Sol mayor: ______ – ______ – ______ – ______ – ______
