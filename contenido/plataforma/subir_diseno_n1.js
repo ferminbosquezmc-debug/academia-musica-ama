@@ -33,6 +33,19 @@ for (const x of require('./cifrados.js').INS) {
   if (process.argv.includes('--repo')) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n'); m = m.replace(/\r\n/g, '\n');
     if (!m.includes(b)) { if (!m.includes(a)) throw new Error('No encuentro el ancla en ' + f + ': ' + a.slice(0, 60)); m = m.replace(a, b); fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); } } }
 
+/* 1c) Recorrido como estudiante nuevo (2026-11-28):
+   · Si la clase no tiene video, empieza en «Leer» y el botón «Ver» (vacío) no se muestra: «Paso X de 4».
+   · La práctica interactiva de las lecciones viejas de guitarra pasa de «Leer» a «Practicar». */
+const RC = [
+  ["L=(S.ls[K]=S.ls[K]||{});L.step=L.step||0;", "L=(S.ls[K]=S.ls[K]||{});L.step=L.step||(D.ver?0:1);"],
+  [`'<button class="chip" data-st="'+i+'" aria-pressed="'+(i===L.step)+'"'`, `'<button class="chip" data-st="'+i+'"'+(i===0&&!D.ver?' hidden':'')+' aria-pressed="'+(i===L.step)+'"'`],
+  [`'<div class="prog3">Paso '+(L.step+1)+' de 5</div>'`, `'<div class="prog3">Paso '+(D.ver?L.step+1:L.step)+' de '+(D.ver?5:4)+'</div>'`]];
+for (const [a, b] of RC) if (!t.includes(b)) rep(a, b);
+for (const [g, cred] of [['gOld', 'gCred'], ['gOldK', 'g23Cred']]) {
+  const a = `leer:()=>gCards(pick('leer'))+att.map(${g}).join('')+${cred}(c),`, i = t.indexOf(a); if (i < 0) continue;
+  const p = "p:()=>gCards(pick('p'))+", j = t.indexOf(p, i); if (j < 0 || j - i > 200) throw new Error('No encuentro la práctica de ' + g);
+  t = t.slice(0, i) + `leer:()=>gCards(pick('leer'))+${cred}(c),` + t.slice(i + a.length, j) + p + `att.map(${g}).join('')+` + t.slice(j + p.length); }
+
 /* 2) Lector de Markdown y clase de las láminas nuevas */
 if (!t.includes('DZNEW.has(src)')) rep(`'<img class="gimg" src="'+src+'"`,`'<img class="gimg'+(typeof DZNEW!=='undefined'&&DZNEW.has(src)?' gnew':'')+'" src="'+src+'"`, 2);
 if (!t.includes('dzFoto(m[1])')) rep("  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}","  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}\n  if(m=s.match(/^\\[\\[(partes|postura|manos|tipos)-foto\\]\\]$/)){h+=typeof dzFoto==='function'?dzFoto(m[1]):'';i++;continue}");
@@ -48,7 +61,7 @@ Object.assign(TX, { 'guitarra/img/N1_que_es_acorde.svg': ['Qué es un acorde', '
   'guitarra/img/G_formas_fa.svg': ['Cinco formas de tocar FA', 'Las cinco suenan FA – LA – DO en distintos lugares del mástil. Empieza por la 3 (pequeño) y la 2; la 1 es la cejilla completa. El número dorado de la izquierda es el traste donde empieza.'],
   'guitarra/img/G13_rasgueo.svg': ['El rasgueo', 'La mano rasguea sobre la boca moviendo la muñeca: ↓ hacia el suelo, ↑ hacia el techo.'] });
 const NUEVAS = Object.keys(TX);
-let mod = (fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'cifrado.js'), 'utf8')).replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
+let mod = (fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'cifrado.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'recorrido.js'), 'utf8')).replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
 /* Si la página ya trae el rediseño (versión publicada), se reemplaza el bloque viejo por el nuevo; si no, se inserta antes de perfil(). */
 const MARCA = mod.slice(0, 40), ya = t.indexOf(MARCA);
 if (ya >= 0) { const fin = t.indexOf('\nfunction perfil(){', ya); if (fin < 0) throw new Error('No encuentro el final del bloque'); t = t.slice(0, ya) + mod + t.slice(fin); }
