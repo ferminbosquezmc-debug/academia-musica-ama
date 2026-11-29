@@ -62,6 +62,13 @@ const RC = [
   /* 8 · La Biblioteca muestra lo general y lo de mi carrera */
   ["const r=RES.map((x,i)=>[x,i]).filter(([x])=>(x[0]+x[1]).toLowerCase().includes(q));", "const r=RES.map((x,i)=>[x,i]).filter(([x])=>rcVerRecurso(x[1])&&(x[0]+x[1]).toLowerCase().includes(q));"]];
 for (const [a, b] of RC) if (!t.includes(b)) rep(a, b);
+/* Auditoría 2026-11-28 (A7): el premio «Acorde de Re» de guitarra decía Re–Fa–La (Re menor). Re mayor es Re–Fa♯–La.
+   El ♯ conserva el color de su nota natural (regla del director) y suena un semitono más arriba. */
+for (const [a, b, n] of [
+  ["['Re','Fa','La']],[21,'Ritmo de balada'", "['Re','Fa♯','La']],[21,'Ritmo de balada'", 2],
+  [`fill="'+NCOL[x]+'"/>').join('')`, `fill="'+NCOL[x.replace('♯','')]+'"/>').join('')`, 2],
+  ["fs=r[3].map(x=>(JG_N.find(n=>n.name===x)||{}).f)", "fs=r[3].map(x=>{const g=(JG_N.find(n=>n.name===x.replace('♯',''))||{}).f;return g&&x.includes('♯')?g*1.0595:g})", 1]])
+  if (!t.includes(b)) rep(a, b, n);
 for (const [g, cred] of [['gOld', 'gCred'], ['gOldK', 'g23Cred']]) {
   const a = `leer:()=>gCards(pick('leer'))+att.map(${g}).join('')+${cred}(c),`, i = t.indexOf(a); if (i < 0) continue;
   const p = "p:()=>gCards(pick('p'))+", j = t.indexOf(p, i); if (j < 0 || j - i > 200) throw new Error('No encuentro la práctica de ' + g);

@@ -24,8 +24,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      # Solo la página pública: el contenido, los scripts y los borradores no se publican (auditoría 2026-11-28, M1)
+      - name: Preparar la página pública
+        run: |
+          mkdir _sitio
+          cp index.html afinador.html _sitio/
+          cp -r img _sitio/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _sitio
       - id: deployment
         uses: actions/deploy-pages@v4

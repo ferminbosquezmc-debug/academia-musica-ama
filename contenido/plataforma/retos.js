@@ -2,7 +2,7 @@
    · La racha abre premios de la carrera del estudiante: acordes para guitarra y piano, ritmos para batería.
    · Cada lunes hay 3 retos: la clase de la semana, los minutos de práctica y un reto musical que rota. */
 const JG_RWS={
- guitarra:[[3,'Acorde de Sol','Tu primer acorde completo',['Sol','Si','Re']],[7,'Ritmo de merengue','Rasgueo básico en 2 tiempos',['Do','Mi','Sol']],[14,'Acorde de Re','Para tocar más alabanzas',['Re','Fa','La']],[21,'Ritmo de balada','Patrón de 4 tiempos para adoración',['La','Do','Mi']],[30,'Insignia Arpa Dorada','Las 7 cuerdas encendidas',NORD]],
+ guitarra:[[3,'Acorde de Sol','Tu primer acorde completo',['Sol','Si','Re']],[7,'Ritmo de merengue','Rasgueo básico en 2 tiempos',['Do','Mi','Sol']],[14,'Acorde de Re','Para tocar más alabanzas',['Re','Fa♯','La']],[21,'Ritmo de balada','Patrón de 4 tiempos para adoración',['La','Do','Mi']],[30,'Insignia Arpa Dorada','Las 7 cuerdas encendidas',NORD]],
  piano:[[3,'Acorde de Do mayor','Do, Mi y Sol con los dedos 1, 3 y 5',['Do','Mi','Sol']],[7,'Acorde de Fa mayor','Fa, La y Do: el cuarto grado de Do',['Fa','La','Do']],[14,'Acorde de Sol mayor','Sol, Si y Re: el quinto grado de Do',['Sol','Si','Re']],[21,'Acorde de La menor','Tu primer acorde menor: La, Do y Mi',['La','Do','Mi']],[30,'Insignia Arpa Dorada','Las 7 cuerdas encendidas',NORD]],
  bajo:[[3,'Raíz y quinta','El patrón más usado del bajo',['Do','Sol']],[7,'Línea de vals','Raíz en el 1 y quinta en el 3',['Do','Sol','Do']],[14,'Arpegio mayor','Raíz, tercera y quinta',['Do','Mi','Sol']],[21,'Arpegio menor','La, Do y Mi: el color oscuro',['La','Do','Mi']],[30,'Insignia Arpa Dorada','Las 7 cuerdas encendidas',NORD]],
  canto:[[3,'Tres notas para calentar','Do, Re y Mi con «lu»',['Do','Re','Mi']],[7,'Arpegio para la voz','Do, Mi y Sol en legato',['Do','Mi','Sol']],[14,'Acorde a tres voces','Fa, La y Do para armonizar',['Fa','La','Do']],[21,'La dominante','Sol, Si y Re: la voz que pide volver a casa',['Sol','Si','Re']],[30,'Insignia Arpa Dorada','Las 7 cuerdas encendidas',NORD]],
@@ -14,12 +14,12 @@ function jgRacha(){const e=$('#jg-racha');if(!e)return;rtRender();const R=jgRW()
  +'<div class="row" style="justify-content:space-between;margin-top:12px;gap:8px"><b>Próxima recompensa de '+esc(CARN[car])+'</b><small class="mute">'+(nx?n+' / '+nx[0]+' días':'¡Todas abiertas!')+'</small></div>'
  +'<div class="bar"><b style="width:'+(nx?Math.round((n-lo)/(nx[0]-lo)*100):100)+'%"></b></div>'
  +'<div class="jg-rw">'+R.map((r,i)=>{const op=n>=r[0],many=r[3].length>3;
-  const ic=op?r[3].map((x,j)=>'<circle cx="'+(many?6+j*4.7:10+j*10)+'" cy="'+(many?(j%2?24:16):20)+'" r="'+(many?3.4:4.5)+'" fill="'+NCOL[x]+'"/>').join(''):'<rect x="13" y="18" width="14" height="12" rx="2" fill="#a79f8e"/><path d="M15 18v-4a5 5 0 0 1 10 0v4" stroke="#a79f8e" stroke-width="2.5" fill="none"/>';
+  const ic=op?r[3].map((x,j)=>'<circle cx="'+(many?6+j*4.7:10+j*10)+'" cy="'+(many?(j%2?24:16):20)+'" r="'+(many?3.4:4.5)+'" fill="'+NCOL[x.replace('♯','')]+'"/>').join(''):'<rect x="13" y="18" width="14" height="12" rx="2" fill="#a79f8e"/><path d="M15 18v-4a5 5 0 0 1 10 0v4" stroke="#a79f8e" stroke-width="2.5" fill="none"/>';
   return '<div class="jg-r'+(op?' op':'')+'"><span class="ic"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">'+ic+'</svg></span><span class="tx"><b>'+r[1]+'</b><small>'+r[2]+'</small></span>'
    +(op&&(r[4]||r[3].length<=3)?'<button class="btn ghost m4mini" data-rw="'+i+'" aria-label="Escuchar '+esc(r[1])+'">▶</button>':'<span class="st">'+(op?'Abierta':r[0]+' días')+'</span>')+'</div>'}).join('')+'</div><div id="jg-rwp"></div>'}
 function rwPlay(i){const r=jgRW()[i];if(!r||streak()<r[0])return;
  if(r[4]&&typeof DRP!=='undefined'){const p=$('#jg-rwp');p.innerHTML='<div style="margin-top:12px">'+DRP.player(r[4])+'</div>';DRP.mount(p);p.scrollIntoView({block:'nearest',behavior:'smooth'});return}
- const cc=cmCar(),tb=cc==='guitarra'||cc==='bajo'?'guitarra':cc==='canto'?'canto':'piano',fs=r[3].map(x=>(JG_N.find(n=>n.name===x)||{}).f).filter(Boolean).map(f=>cc==='bajo'?f/4:f);
+ const cc=cmCar(),tb=cc==='guitarra'||cc==='bajo'?'guitarra':cc==='canto'?'canto':'piano',fs=r[3].map(x=>{const g=(JG_N.find(n=>n.name===x.replace('♯',''))||{}).f;return g&&x.includes('♯')?g*1.0595:g}).filter(Boolean).map(f=>cc==='bajo'?f/4:f);
  fs.forEach((f,j)=>setTimeout(()=>jgPlay(f,tb,.6),j*320));setTimeout(()=>fs.forEach(f=>jgPlay(f,tb,1.4)),fs.length*320+200)}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-rw]');if(b)rwPlay(+b.dataset.rw)});
 
