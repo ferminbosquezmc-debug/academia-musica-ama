@@ -14,6 +14,8 @@ Cada palabra tiene una **sílaba fuerte**: can-**CIÓN**, co-ra-**ZÓN**, **MÚ*
 - La sílaba fuerte de la palabra debe caer, si es posible, en un **tiempo fuerte** de la música.
 - Si una sílaba débil cae en un tiempo fuerte, la canto **más suave** para que la palabra se entienda.
 
+![Las palabras y la música: acento y fraseo](canto/img/C2_fraseo.svg)
+
 ### 📖 El fraseo
 **Frasear** es cantar la melodía como si **habláramos**: con sentido, sin cortar las ideas.
 1. Marco las frases y las respiraciones (’) antes de cantar.

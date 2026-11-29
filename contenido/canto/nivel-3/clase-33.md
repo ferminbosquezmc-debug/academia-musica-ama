@@ -12,6 +12,8 @@ Desde ahora leo **como los cantantes de un coro**: sin colores y sin ayuda.
 3. Marco las respiraciones (’), las dinámicas y las articulaciones.
 4. Canto la primera nota en mi cabeza antes de empezar.
 
+![Las articulaciones: ligadura, caída y elevación, staccato](piano/img/P3_articulacion.svg)
+
 ### 📖 Analizo la letra
 Antes de cantar, leo la letra **como un poema**:
 - **¿Qué dice?** El mensaje en una frase.

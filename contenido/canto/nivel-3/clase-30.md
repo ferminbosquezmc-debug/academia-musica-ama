@@ -10,6 +10,8 @@
 - **Síncopa:** una nota que empieza en la parte débil y **se alarga** sobre la fuerte. Hace que la melodía se sienta «adelantada».
 - La música popular está llena de síncopas: el cantante las marca con la **consonante a tiempo** y la vocal larga.
 
+![Contratiempo y síncopa](canto/img/C3_sincopa.svg)
+
 ### 📖 Cuatro estilos y su sello
 | Estilo | Rasgos de la voz | Cuidado |
 |---|---|---|

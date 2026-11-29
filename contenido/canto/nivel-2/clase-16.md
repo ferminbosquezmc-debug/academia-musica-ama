@@ -12,6 +12,8 @@
 4. **Los interludios:** cuando el acompañamiento toca solo entre partes, cuento los compases y no me desconcentro.
 
 ### 📖 La tonalidad cómoda
+![Mi extensión: la canción debe caber en ella](canto/img/C1_extension.svg)
+
 - Cada canción tiene notas graves y agudas. Si la canción me queda muy aguda o muy grave, **no la fuerzo**: pido que la toquen en **otra tonalidad**.
 - Una tonalidad es cómoda cuando la nota **más aguda** y la **más grave** de la canción caben en mi extensión cómoda (clase 11).
 

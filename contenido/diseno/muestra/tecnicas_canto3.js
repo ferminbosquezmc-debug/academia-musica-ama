@@ -40,3 +40,17 @@ const nota = (y, t, o = {}) => txt(o.x || W / 2, y, t, { a: o.a || 'middle', siz
   b += nota(770, 'Antes: caliento, tomo agua y respiro.', { fill: C.IV }) + nota(806, 'Después: enfrío la voz, saludo y agradezco.', { fill: C.IV });
   out('C3_recital', 840, 'Programa del recital final de canto', b); })();
 console.log('ok', fs.readdirSync(OUT).filter(f => f.startsWith('C3_')).length, 'láminas C3');
+
+/* 30 · Contratiempo y síncopa en la rejilla «1 y 2 y 3 y 4 y» (2026-11-29) */
+(() => { const K2 = { azul: '#2F6FD8', rojo: '#E5312B', verde: '#2E9E4F' };
+  let b = txt(W / 2, 58, 'Contratiempo y síncopa', { serif: 1, size: 44, w: 700 }) + txt(W / 2, 100, 'Dónde empieza cada nota dentro del pulso', { size: 25, w: 600, fill: C.MUTE }); let y = 150;
+  const cnt = ['1', 'y', '2', 'y', '3', 'y', '4', 'y'], X = k => 262 + k * 88, cw = 88;
+  cnt.forEach((c, k) => { b += txt(X(k) + cw / 2, y, c, { size: c === 'y' ? 24 : 30, w: 700, fill: c === 'y' ? C.MUTE : C.GOLD }); });
+  const filas = [['A tiempo', 'empieza en el número', K2.verde, [[0, 2], [2, 2], [4, 2], [6, 2]]], ['Contratiempo', 'empieza en la «y»', K2.azul, [[1, 1], [3, 1], [5, 1], [7, 1]]], ['Síncopa', 'en la «y» y se alarga', K2.rojo, [[0, 1], [1, 3], [4, 1], [5, 3]]]];
+  filas.forEach(([t, d, col, notas], i) => { const yy = y + 30 + i * 130;
+    b += `<rect x="30" y="${yy}" width="${W - 60}" height="112" rx="16" fill="${C.PANEL}" stroke="#2c241a" stroke-width="2"/>` + txt(48, yy + 48, t, { a: 'start', size: 25, w: 700, fill: col }) + txt(48, yy + 80, d, { a: 'start', size: 16, w: 600, fill: C.MUTE });
+    for (let k = 0; k < 8; k++) b += `<rect x="${X(k) + 2}" y="${yy + 22}" width="${cw - 4}" height="68" rx="8" fill="none" stroke="${k % 2 ? '#2c241a' : '#4a3d29'}" stroke-width="2"/>`;
+    notas.forEach(([a, n]) => { b += `<rect x="${X(a) + 8}" y="${yy + 34}" width="${n * cw - 16}" height="44" rx="12" fill="${col}"/>`; }); });
+  y += 30 + 3 * 130 + 20; b += txt(W / 2, y, 'En la síncopa, la nota «adelantada» se queda sonando sobre el tiempo fuerte.', { size: 23, w: 600, fill: C.IV });
+  b += txt(W / 2, y + 36, 'Canto la consonante justo a tiempo y alargo la vocal.', { size: 23, w: 600, fill: C.GOLD });
+  out('C3_sincopa', y + 64, 'Contratiempo y síncopa en el canto', b); })();
