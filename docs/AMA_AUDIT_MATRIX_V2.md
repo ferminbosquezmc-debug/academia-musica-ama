@@ -1,0 +1,63 @@
+# Matriz Maestra de Correcciones AMA · V2
+
+Actualizada: 2026-11-29 · plataforma v171
+
+**Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
+
+- la Auditoría integral AMA del 2026-11-28 (hallazgos A, M y B): https://claude.ai/artifact/Q4vYh7A2yiebQZXWyYoo9F
+- el diagnóstico de Guitarra Nivel 1 del 2026-11-29 (hallazgos G1): https://claude.ai/artifact/KS7DGsbxa3t6juukVWfNfw
+
+Si el director tiene otra matriz, se integra aquí y se marca qué observaciones no correspondían a los archivos reales.
+
+**Cómo se usa.** Ninguna fila es infalible: antes de corregir, se verifica contra el archivo real. Cada cambio de estado se anota en la bitácora de `AMA_EXECUTION_PLAN.md`.
+
+Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) · **Decisión del director** (no se ejecuta sin su respuesta).
+
+## 1. Auditoría integral 2026-11-28
+
+| # | Prioridad | Hallazgo | Estado | Evidencia o siguiente paso |
+| --- | --- | --- | --- | --- |
+| A1 | Alto | La plataforma no estaba en el repositorio | Resuelto | `contenido/plataforma/publicada/plataforma.html`, se actualiza en cada versión (f3236d1) |
+| A2 | Alto | Guardar y entregar exige cuenta de claude.ai e invitación | Decisión del director | Elegir el alojamiento definitivo antes de inscripciones masivas (fase 3) |
+| A3 | Alto | Plataforma monolítica armada con parches | Pendiente | Separar datos, estilos y código (fase 3). Mitigación: módulos `*.js` con scripts `subir_*.js` repetibles |
+| A4 | Alto | El paso «Ver» no tiene videos | En curso | 12 guiones de Guitarra N1 listos (https://claude.ai/artifact/44L5yheoKrQvdcGK4yNWXw); carpetas de producción en `videos/` (sin commit); clase 9 en prueba |
+| A5 | Alto | «Música e IA» anunciada y no dictada | Resuelto | Escondida en `index.html` hasta tenerla (f3236d1) |
+| A6 | Alto | Docentes de relleno en la página pública | Resuelto | Sección escondida en comentarios hasta tener el equipo (f3236d1) |
+| A7 | Alto | Premio «Acorde de Re» con Re–Fa–La | Resuelto | Re–Fa♯–La en `retos.js` (v162) |
+| M1 | Medio | GitHub Pages publicaba todo el repositorio | Resuelto | `publicar.yml` solo sube `index.html`, `afinador.html` e `img/` |
+| M2 | Medio | Láminas con foto muy pesadas (440–780 KB) | Mejorado | v165 las bajó a 120–210 KB. Quedan G13_rasgueo, G14_arpegio, N1_cuerdas y N1_que_es_acorde entre 180 y 210 KB |
+| M3 | Medio | Canto más corto y 9 clases N2–N3 sin imagen | En curso | v170 sumó láminas a las clases 16, 17, 30 y 33. Las clases 24, 34 y 35 quedan con texto a propósito |
+| M4 | Medio | El oído sin lugar fijo | Resuelto | «Entreno mi oído» en el paso Practicar de las 180 clases (v164) |
+| M5 | Medio | Calendario de evaluaciones desigual | Resuelto | `evaluaciones.js` (v163) |
+| M6 | Medio | Documento de competencias desactualizado | Resuelto | `MARCO_COMPETENCIAS.md` se genera desde la plataforma (v163) |
+| M7 | Medio | Imágenes publicadas sin fuente en el repo | Resuelto | Guardadas en `contenido/plataforma/publicada/<carrera>/img/` |
+| M8 | Medio | Sin prueba real con cuenta de estudiante | Pendiente | Prueba en teléfono real con cuenta de estudiante, cuando termine la carga de clases (sin estudiantes de prueba antes) |
+| B1 | Bajo | El botón «?» tapa la última tarjeta a 375 px | Pendiente | Reservar espacio bajo la última tarjeta |
+| B2 | Bajo | Guitarra y bajo comparten ícono | Pendiente | Íconos propios por instrumento |
+| B3 | Bajo | Dos tonos de negro y de dorado | Pendiente | Unificar en las variables de `AMA_VISUAL_STANDARD.md` |
+| B4 | Bajo | La inscripción no deja registro | Pendiente | Aviso de privacidad y registro (fase 3) |
+| B5 | Bajo | Código del piloto (opiniones) oculto | Pendiente | Reactivar o quitar `#opi-fab{display:none!important}` en `recorrido.js` al cerrar el piloto |
+
+## 2. Guitarra Nivel 1 · diagnóstico 2026-11-29
+
+| # | Clase | Hallazgo | Clasificación | Estado |
+| --- | --- | --- | --- | --- |
+| G1-01 | 1 | Solo lectura en Observar; el estudiante no oye las notas | TRANSFORMAR → explorador de notas | Resuelto (v171) |
+| G1-02 | 1 | Sin apertura que despierte el interés | CREAR → Descubrir con sonido | Resuelto (v171) |
+| G1-03 | 1 | La consolidación no exige logro demostrado | CREAR → misión (8/10 grados y 5/5 ¿Qué suena?) | Resuelto (v171) |
+| G1-04 | Todas | Sin control de tamaño de letra | CREAR → A / A+ / A++ en Mi perfil | Resuelto (v171) |
+| G1-05 | 3, 4, 6, 7 | Cuerdas y notas como láminas fijas (N1_cuerdas, N1_cuerda1, N1_cuerda2, N1_cuerdas_1y2) | TRANSFORMAR → mástil interactivo reutilizable con el bajo | Pendiente · orden propuesta G1-MASTIL |
+| G1-06 | 9, 10, 11 | Acordes como láminas fijas | TRANSFORMAR → diagrama que suena (acorde y nota por nota) | Pendiente |
+| G1-07 | 5, 6, 7 | Ritmos sin sonido sincronizado | TRANSFORMAR → ritmo con metrónomo | Pendiente |
+| G1-08 | 3 a 11 | Ningún interactivo dentro de la clase | MEJORAR → llevar instrumento virtual, metrónomo y partitura al paso donde se usan | Pendiente |
+| G1-09 | 3 a 11 | 340–560 palabras frente a 940–1.116 de las clases 1 y 2 | MEJORAR → solo donde falte explicación | Pendiente |
+| G1-10 | 1 | El afinador en la clase 1 | Descartado | La afinación no se enseña en el Nivel 1; complicaba la clase |
+
+## 3. Recursos de Guitarra Nivel 1 clasificados
+
+- **CONSERVAR:** la estructura de la clase; las 4 fotos con números (clase 2); el Juego de los grados; ¿Qué suena?; Entreno mi oído; Canción con cifrado; las láminas de acordes N1 (Em, E, Am, A, D); los 12 guiones de video.
+- **MEJORAR:** las láminas con foto de 180–210 KB; la extensión de las clases 3 a 11 donde falte explicación.
+- **TRANSFORMAR:** las láminas de cuerdas, acordes y ritmo (G1-05 a G1-07).
+- **SUSTITUIR:** ninguno.
+- **RETIRAR:** ninguno.
+- **CREAR:** el mástil interactivo; una misión por clase.
