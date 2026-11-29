@@ -17,8 +17,14 @@ function rcVerRecurso(cat) { if (typeof atRev === 'function' && atRev()) return 
     + '#opi-fab{display:none!important}'
     + '#help-fab{width:44px;height:44px;font-size:22px;right:10px}'
     + 'body.rc-volver #back-fab{display:none!important}'
-    + 'main{padding-bottom:110px}';
+    + 'main{padding-bottom:110px}'
+    /* La barra «Escuchar la clase» queda en su lugar (no tapa el texto al bajar); la casilla ☐ tiene más área para tocar */
+    + '#r4-bar{position:static!important}'
+    + '.gbx{display:inline-block;padding:6px;margin:-6px -2px -6px -6px;cursor:pointer}li:has(> .gbx){cursor:pointer}';
   document.head.appendChild(css);
+  /* Tocar la frase de una tarea con ☐ también la marca */
+  document.addEventListener('click', e => { if (e.target.closest('.gbx,a,button,input,textarea,select,label,summary')) return;
+    const li = e.target.closest('li'); if (!li) return; const bx = li.querySelectorAll('.gbx'); if (bx.length === 1) bx[0].click(); });
   let t = null;
   const revisa = () => { t = null;
     const hay = [...document.querySelectorAll('main button, main a')].some(e => /^⬅\s*Volver/.test(e.textContent.trim()) && e.offsetParent !== null);

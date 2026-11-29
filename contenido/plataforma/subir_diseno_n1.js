@@ -52,6 +52,13 @@ const RC = [
   ["Completaste las lecciones disponibles", "Completaste las clases disponibles"], ["toast('Lección completada')", "toast('Clase completada')"],
   [`margin:6px 0 12px">'+x[0]+': '+x[1][i]+'</p>`, `margin:6px 0 12px">'+x[1][i]+'</p>`],
   ["$('#lec-s').textContent=D.s;", "$('#lec-s').textContent=sCorto(D.s);"], ["$('#lec-s').textContent=LD[S.cur].s;", "$('#lec-s').textContent=sCorto(LD[S.cur].s);"],
+  /* Detalles menores: Arpi se presenta; textos de cuenta en palabras sencillas */
+  ["<b data-nn>Arpi:</b>", "<b data-nn>Arpi, tu guía:</b>"],
+  ["Para guardar tu avance en tu cuenta, abre la plataforma con tu cuenta de claude.ai y pide a la academia acceso de Colaborador. Mientras tanto, tu avance sigue guardado en este teléfono o computadora.", "Tu avance está guardado en este teléfono o computadora. Si quieres verlo también en otro dispositivo, pide ayuda a la academia."],
+  ["No se pudo guardar la entrega. Revisa tu acceso de Colaborador.", "No se pudo guardar la entrega. Pide ayuda a la academia."],
+  ["Para enviar comentarios abre la plataforma con tu cuenta de claude.ai (acceso de Colaborador).", "Para enviar comentarios, pide a la academia que active tu cuenta."],
+  ["No se pudo enviar. Revisa tu conexión y tu acceso de Colaborador, e inténtalo otra vez.", "No se pudo enviar. Revisa tu conexión e inténtalo otra vez; si sigue igual, pide ayuda a la academia."],
+  ["El portafolio necesita tu cuenta. Abre la plataforma con tu cuenta de claude.ai y pide a la academia acceso de Colaborador.", "Para usar el portafolio, pide a la academia que active tu cuenta."],
   /* 8 · La Biblioteca muestra lo general y lo de mi carrera */
   ["const r=RES.map((x,i)=>[x,i]).filter(([x])=>(x[0]+x[1]).toLowerCase().includes(q));", "const r=RES.map((x,i)=>[x,i]).filter(([x])=>rcVerRecurso(x[1])&&(x[0]+x[1]).toLowerCase().includes(q));"]];
 for (const [a, b] of RC) if (!t.includes(b)) rep(a, b);
