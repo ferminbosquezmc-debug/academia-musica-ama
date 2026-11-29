@@ -18,7 +18,7 @@ En el Nivel 1 aprendiste a respirar, afinar y cantar tus primeras canciones. En 
 | ♮ | becuadro | la nota vuelve a ser natural |
 
 - **Enarmónicas:** dos nombres para el mismo sonido: DO♯ = RE♭, FA♯ = SOL♭.
-- En la plataforma, las notas alteradas se pintan de **negro**, como las teclas negras del piano.
+- **Los colores AMA con ♯ y ♭:** en las **escalas** y melodías, la nota alterada va **en negro**, como las teclas negras del piano. En los **acordes**, conserva el **color de su nota natural** y lleva el **♯ o ♭ al lado** (FA♯ = verde con ♯).
 
 ![Sostenido, bemol y becuadro en el pentagrama](piano/img/P2_alteraciones.svg)
 

@@ -16,7 +16,7 @@
 
 - FA♯ está en el traste 2 de la cuerda MI (FA está en el 1).
 - SI♭ está en el traste 1 de la cuerda LA (SI está en el 2).
-- En la plataforma, las notas alteradas se pintan de **negro**, como las teclas negras del piano.
+- **Los colores AMA con ♯ y ♭:** en las **escalas** y melodías, la nota alterada va **en negro**, como las teclas negras del piano. En los **acordes**, conserva el **color de su nota natural** y lleva el **♯ o ♭ al lado** (FA♯ = verde con ♯).
 
 ### 📖 La escala mayor móvil
 En el Nivel 1 tocaste la escala de Do con cuerdas al aire. Ahora aprendes una **forma sin cuerdas al aire**, que se puede **mover** a cualquier traste:

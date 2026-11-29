@@ -16,7 +16,7 @@
 
 - Se escribe **delante de la nota**, a su misma altura, y vale **hasta el final del compás**.
 - **Enarmonía:** el mismo sonido con dos nombres. En la 1.ª cuerda, el traste 2 es **FA♯** y también **SOL♭**.
-- En los dibujos AMA, las notas con ♯ o ♭ van **en negro**, como las teclas negras del piano.
+- **Los colores AMA con ♯ y ♭:** en las **escalas** y melodías, la nota alterada va **en negro**, como las teclas negras del piano. En los **acordes**, conserva el **color de su nota natural** y lleva el **♯ o ♭ al lado** (FA♯ = verde con ♯).
 
 ### 👀 Observo · Un traste = un semitono
 En la guitarra todo es más fácil de ver: **cada traste sube medio tono**. Dos trastes son un **tono**.
