@@ -2,6 +2,15 @@
 
 Actualizado: 2026-11-29. Base: Prompt Maestro §8–§10 y la muestra de diseño aprobada (https://claude.ai/artifact/GVzLMqKAZURQGmST6e4Teh, fuentes en `contenido/diseno/muestra/`).
 
+Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las reglas propias de cada carrera están en `CLAUDE.md` §5 y no se repiten aquí.
+
+## 0. Identidad institucional (no cambiar sin autorización)
+
+- **Nombre:** Academia de Música ARPA (AMA) · ARP Music Academy.
+- **Logotipo:** `img/logo.jpg` (arpa dorada sobre negro). No se redibuja, no se recolorea y no se deforma.
+- **Lema:** «Aprende, practica, disfruta y vive la música».
+- **Mascota:** Arpi.
+
 ## 1. Paleta institucional
 
 | Uso | Color | Variable en la plataforma |
@@ -16,6 +25,10 @@ Actualizado: 2026-11-29. Base: Prompt Maestro §8–§10 y la muestra de diseño
 | Resaltado de guiones y video | `#E5312B` | — |
 
 Regla: usar siempre las variables CSS en código nuevo, nunca colores sueltos (hallazgo B3).
+
+**Nivel 4 · Formación Ministerial:** identidad propia de vino y oro, con `--wine` (`#8F2F45`), `--wine2` (`#D97A8C`) y `--wineb` (`#4A1A26`), junto al dorado institucional.
+
+**Audio Técnica:** usa la paleta institucional y su vista propia («cabina»).
 
 ## 2. Código cromático musical
 
@@ -35,6 +48,8 @@ Herramienta pedagógica institucional, no una propiedad física de las notas.
 - **Sostenidos y bemoles:** en escalas van en negro; en acordes, la nota conserva el color de su natural con el ♯ o ♭ al lado (v161).
 - **Batería:** el color es por extremidad (D rojo, I azul, PD verde, PI morado).
 - **Cifrado:** M mayúscula = mayor, m minúscula = menor, solo en la clase donde se presentan (`acordes_cm.js`).
+- **Retiro del color:** Nivel 1 con color completo; Nivel 2 con fragmentos sin color; Nivel 3 hasta la partitura convencional. El calendario de cada carrera está en su `MAPA.md`.
+- **Carreras sin altura de nota** (batería), o asignaturas sin notas (Audio Técnica, Nivel 4): no usan el código por nota. Si necesitan colores, se definen en su ficha de `CLAUDE.md` §5, siempre con texto o forma además del color.
 
 ## 3. Tipografía
 
@@ -53,6 +68,7 @@ Herramienta pedagógica institucional, no una propiedad física de las notas.
 ## 5. Anatomía instrumental (no negociable)
 
 - Guitarra: 6 cuerdas y 6 clavijas. Las cuerdas se cuentan de la 1.ª (MI aguda) a la 6.ª (MI grave).
+- Piano: grupos de 2 y 3 teclas negras; el DO central es la tecla blanca a la izquierda del grupo de 2 negras.
 - Bajo principal: 5 cuerdas y 5 clavijas (SI, MI, LA, RE, SOL). El bajo de 4 se explica como variante.
 - Marcadores del diapasón en los trastes 3, 5, 7, 9, 12 (doble), 15, 17, 19 y 21.
 - Toda lámina que muestre manos o mástil se revisa contra una foto real antes de publicarse.
@@ -63,6 +79,7 @@ Herramienta pedagógica institucional, no una propiedad física de las notas.
 - Sin desplazamiento horizontal a 375 px; el botón «Volver» siempre visible.
 - Respetar `prefers-reduced-motion`.
 - Inicio mínimo y lenguaje sencillo: «clase», no «lección».
+- Diseño apropiado para todas las edades: atractivo y cálido, sin infantilizar. Los textos grandes y los contrastes altos ayudan también a los adultos mayores.
 
 ## 7. Video · AMA Digital Music Classroom
 

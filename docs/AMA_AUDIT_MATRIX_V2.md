@@ -9,6 +9,8 @@ Actualizada: 2026-11-29 · plataforma v171
 
 Si el director tiene otra matriz, se integra aquí y se marca qué observaciones no correspondían a los archivos reales.
 
+**Alcance:** toda la academia. Las filas de una carrera o asignatura se agregan aquí con su prefijo (G = guitarra, P = piano, J = bajo, B = batería, C = canto, AT = Audio Técnica, IA = Música e IA, N4 = Formación Ministerial). Para una carrera nueva se usa el prefijo que defina su ficha. Las auditorías se hacen con `/ama-auditar`.
+
 **Cómo se usa.** Ninguna fila es infalible: antes de corregir, se verifica contra el archivo real. Cada cambio de estado se anota en la bitácora de `AMA_EXECUTION_PLAN.md`.
 
 Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) · **Decisión del director** (no se ejecuta sin su respuesta).
@@ -53,7 +55,16 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-09 | 3 a 11 | 340–560 palabras frente a 940–1.116 de las clases 1 y 2 | MEJORAR → solo donde falte explicación | Pendiente |
 | G1-10 | 1 | El afinador en la clase 1 | Descartado | La afinación no se enseña en el Nivel 1; complicaba la clase |
 
-## 3. Recursos de Guitarra Nivel 1 clasificados
+## 3. Sistema institucional
+
+| # | Hallazgo | Estado | Evidencia |
+| --- | --- | --- | --- |
+| INST-01 | `CLAUDE.md` no tenía reglas propias de piano, batería, canto, Audio Técnica, Música e IA ni del Nivel 4 | Resuelto (falta la aprobación) | `CLAUDE.md` §5, fichas 5.1 a 5.8 |
+| INST-02 | No había Skills permanentes del proyecto | Resuelto (falta la aprobación) | `.claude/skills/ama-auditar`, `ama-crear`, `ama-actualizar` y `ama-validar` |
+| INST-03 | No había un mecanismo para que las carreras nuevas adopten los estándares | Resuelto (falta la aprobación) | `CLAUDE.md` §0 (herencia automática) y §6 (ficha de carrera nueva) |
+| INST-04 | No había una regla para respaldar los originales sustituidos o retirados | Resuelto (falta la aprobación) | `CLAUDE.md` §3: `contenido/respaldo/<fecha>_<motivo>/`, nunca se borra |
+
+## 4. Recursos de Guitarra Nivel 1 clasificados
 
 - **CONSERVAR:** la estructura de la clase; las 4 fotos con números (clase 2); el Juego de los grados; ¿Qué suena?; Entreno mi oído; Canción con cifrado; las láminas de acordes N1 (Em, E, Am, A, D); los 12 guiones de video.
 - **MEJORAR:** las láminas con foto de 180–210 KB; la extensión de las clases 3 a 11 donde falte explicación.

@@ -2,7 +2,7 @@
 
 Actualizado: 2026-11-29 · plataforma v171
 
-Base: Prompt Maestro §13 y §16. Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
+Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
 ## 1. Orden de trabajo
 
@@ -14,6 +14,21 @@ Base: Prompt Maestro §13 y §16. Se trabaja con órdenes por curso, nivel y cla
 En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4), por carrera y nivel.
 
 ## 2. Órdenes
+
+### SMI-01 · Sistema Maestro Institucional (Desarrollada y probada; falta la aprobación del director)
+
+- **Objetivo:** que las instrucciones institucionales valgan para todas las carreras, asignaturas y niveles, presentes y futuros.
+- **Archivos:**
+  - `CLAUDE.md`, completo;
+  - `.claude/skills/ama-auditar`, `ama-crear`, `ama-actualizar` y `ama-validar`;
+  - actualizados sin duplicar: `AMA_VISUAL_STANDARD.md`, `AMA_QUALITY_CONTROL.md`, `AMA_AUDIT_MATRIX_V2.md` y este plan. `AMA_MASTER_PROMPT.md` no cambia: es el texto del director.
+- **Incluye:**
+  - fichas de guitarra, piano, bajo, batería, canto, Audio Técnica, Música e IA y Nivel 4 (solo con el contenido del director y citas RVR1960);
+  - principios de educación interactiva, inclusiva, entretenida, accesible y apropiada para cada edad;
+  - evolución de recursos con respaldo en `contenido/respaldo/`;
+  - herencia automática para carreras nuevas;
+  - identidad institucional sin cambios.
+- **No toca:** clases, plataforma publicada, página pública ni `main`.
 
 ### G1-C01-PILOTO · Guitarra N1 · Clase 1 (Desarrollada y probada; falta la aprobación del director)
 
@@ -67,6 +82,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-11-29 | Modificación | SMI-01: `CLAUDE.md` completo para toda la academia, 4 Skills en `.claude/skills/` y documentos actualizados. Todo en la rama `claude/piano-classes-content-review-3b2362`, sin unir a `main` |
+| 2026-11-29 | Decisión | El director autorizó completar el Sistema Maestro Institucional antes de unir la rama a `main`; pidió no tocar las clases ni la plataforma, no unir ramas y no borrar archivos |
+| 2026-11-29 | Verificación | La unión de la rama con `main` no tiene conflictos (prueba en seco). La carpeta principal local está 153 commits atrás de GitHub y no se actualizó |
 | 2026-11-29 | Decisión | El director pidió crear `CLAUDE.md` y los cinco documentos AMA (esta carpeta `docs/`) |
 | 2026-11-29 | Modificación | v171 publicada: G1-C01-PILOTO (commit 098692c) |
 | 2026-11-29 | Incidencia | Los marcadores puestos en «🏠 Mi tarea» no se mostraban: la plataforma solo toma las líneas de lista de esa sección. Se movieron a «✅ ¿Lo logré?» |
@@ -79,5 +97,6 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación de la v171 después de probarla en su teléfono.
+- La aprobación de SMI-01 y la autorización para unir la rama a `main`.
 - La autorización de G1-MASTIL.
 - El alojamiento definitivo con cuentas de estudiante (A2).
