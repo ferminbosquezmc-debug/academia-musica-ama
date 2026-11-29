@@ -27,7 +27,8 @@ header p{max-width:62ch;margin-top:12px;color:var(--mute)}
 .gtr{display:block;width:100%;height:auto;max-height:78vh;margin:0 auto}
 .gtr .mk{cursor:pointer;outline:none}.gtr .mk circle{transition:transform .15s;transform-box:fill-box;transform-origin:center}
 .gtr .mk:hover circle,.gtr .mk.on circle,.gtr .mk:focus-visible circle{transform:scale(1.18);fill:var(--gold2)}
-.gtr .hl{opacity:0;transition:opacity .2s;stroke:var(--gold2);stroke-width:4;fill:none;filter:url(#fGlow);pointer-events:none}.gtr .hl.on{opacity:1}
+.gtr .mk.on circle{fill:#E5312B}.gtr .mk.on text{fill:#fff}
+.gtr .hl{opacity:0;transition:opacity .2s;stroke:#E5312B;stroke-width:4;fill:none;filter:url(#fGlow);pointer-events:none}.gtr .hl.on{opacity:1}
 .info{min-height:64px;background:var(--card2);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
 .info b{font:600 20px var(--disp);color:var(--gold2)}
 /* Visor de diapositivas */
@@ -132,7 +133,7 @@ button:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 <section>
  <h2>1 · La lámina de las partes</h2>
  <div class="comp uno">
-  <figure><span class="badge nueva">Nueva</span><div class="lam">{{NUEVA}}</div><div class="info" id="info-comp" aria-live="polite"><span class="mute">Toca un número del dibujo.</span></div><figcaption><b>Lo que cambia</b><ul><li>Imagen hecha con ChatGPT a partir del prompt G-02: guitarra clásica con madera, brillo y roseta de colores.</li><li>Fondo oscuro que se integra a la plataforma.</li><li>Interactiva: al tocar un número se ilumina la parte y aparece su nombre en letra grande.</li></ul></figcaption></figure>
+  <figure><div class="lam">{{NUEVA}}</div><div class="info" id="info-comp" aria-live="polite"><span class="mute">Toca un número del dibujo.</span></div><figcaption><b>Cómo es</b><ul><li>Imagen hecha con ChatGPT a partir del prompt G-02: guitarra clásica con madera, brillo y roseta de colores.</li><li>Fondo oscuro que se integra a la plataforma.</li><li>Interactiva: al tocar un número la parte se resalta en rojo y aparece su nombre en letra grande.</li></ul></figcaption></figure>
  </div>
 </section>
 

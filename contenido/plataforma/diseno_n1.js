@@ -17,7 +17,8 @@ var DZNEW=new Set(/*DZNEW*/);
 .dzpnav{display:flex;gap:8px}.dzpnav .btn{flex:1;min-width:0;margin:0}.dzpnav .btn.ghost{flex:0 0 56px}
 .dzgtr .mk,.dzpost .pm{cursor:pointer;outline:none}.dzgtr .mk circle,.dzpost .pm circle{transition:transform .15s;transform-box:fill-box;transform-origin:center}
 .dzgtr .mk.on circle,.dzgtr .mk:focus-visible circle,.dzpost .pm.on circle,.dzpost .pm:focus-visible circle{transform:scale(1.22);fill:var(--gold2)}
-.dzgtr .hl{opacity:0;transition:opacity .2s;stroke:var(--gold2);fill:none;pointer-events:none}.dzgtr .hl.on{opacity:1}
+.dzgtr .mk.on circle{fill:#E5312B}.dzgtr .mk.on text{fill:#fff}
+.dzgtr .hl{opacity:0;transition:opacity .2s;stroke:#E5312B;fill:none;pointer-events:none}.dzgtr .hl.on{opacity:1}
 .dzmanos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:10px}
 .dzmanos figure{margin:0;background:#1c160f;border:1px solid var(--line);border-radius:16px;padding:10px;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
 .dzmanos svg{width:min(220px,100%);height:auto}.dzmanos span{color:var(--mute);font-size:15px}

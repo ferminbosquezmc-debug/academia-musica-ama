@@ -201,7 +201,11 @@ ${alinear(enTono('Sol'), '4/4 · 76')}` },
 ${alinear(BANDA('C', 'G', 'Am', 'F', 'G7'), '4/4 · 76')}` },
   /* ===== Láminas nuevas dentro de las clases ===== */
   /* G-15 (clase 21): Fa mayor con cejilla en el formato del director, con colores AMA, antes de los diagramas de F y Bm */
-  { inst: 'guitarra', nivel: 2, clase: 21, reemplaza: ['![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)', '![Fa mayor con cejilla](guitarra/img/G15_cejilla_F.svg)\n\n![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)'] },
+  /* Sostenido, bemol y becuadro en el pentagrama (lámina de piano P2_alteraciones) también en guitarra, bajo y batería (pedido del director, 2026-11-28) */
+  { inst: 'guitarra', nivel: 2, clase: 13, reemplaza: ['| ♮ | becuadro | anula el ♯ o el ♭ | vuelve a la nota natural |\n', '| ♮ | becuadro | anula el ♯ o el ♭ | vuelve a la nota natural |\n\n![Sostenido, bemol y becuadro en el pentagrama](piano/img/P2_alteraciones.svg)\n'] },
+  { inst: 'bajo', nivel: 2, clase: 16, reemplaza: ['| ♮ | becuadro | la nota vuelve a ser natural | vuelve a su traste |\n', '| ♮ | becuadro | la nota vuelve a ser natural | vuelve a su traste |\n\n![Sostenido, bemol y becuadro en el pentagrama](piano/img/P2_alteraciones.svg)\n'] },
+  { inst: 'bateria', nivel: 2, clase: 16, reemplaza: ['| ♮ | becuadro | la nota vuelve a ser natural |\n\nCuando el guitarrista dice', '| ♮ | becuadro | la nota vuelve a ser natural |\n\n![Sostenido, bemol y becuadro en el pentagrama](piano/img/P2_alteraciones.svg)\n\nCuando el guitarrista dice'] },
+  { inst: 'guitarra', nivel: 2, clase: 21, reemplaza:['![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)', '![Fa mayor con cejilla](guitarra/img/G15_cejilla_F.svg)\n\n![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)'] },
 ];
 module.exports = { INS, alinear };
 if (require.main === module) INS.filter(x => x.texto).forEach(x => console.log('\n---', x.inst, x.clase, '\n' + x.texto));

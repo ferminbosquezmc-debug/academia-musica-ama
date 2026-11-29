@@ -12,6 +12,8 @@
 | ♭ | bemol | baja un semitono | **un traste más abajo** (hacia el clavijero) |
 | ♮ | becuadro | anula el ♯ o el ♭ | vuelve a la nota natural |
 
+![Sostenido, bemol y becuadro en el pentagrama](piano/img/P2_alteraciones.svg)
+
 - Se escribe **delante de la nota**, a su misma altura, y vale **hasta el final del compás**.
 - **Enarmonía:** el mismo sonido con dos nombres. En la 1.ª cuerda, el traste 2 es **FA♯** y también **SOL♭**.
 - En los dibujos AMA, las notas con ♯ o ♭ van **en negro**, como las teclas negras del piano.

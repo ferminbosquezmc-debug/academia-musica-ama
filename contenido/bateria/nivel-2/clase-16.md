@@ -14,6 +14,8 @@ Aunque la batería no toca notas con nombre, el baterista **lee las mismas canci
 | ♭ | bemol | baja la nota medio tono |
 | ♮ | becuadro | la nota vuelve a ser natural |
 
+![Sostenido, bemol y becuadro en el pentagrama](piano/img/P2_alteraciones.svg)
+
 Cuando el guitarrista dice «estamos en FA♯ menor», ya sabes de qué habla. Y los **toms** también se afinan más agudos o más graves (lo verás en la clase 20).
 
 ### 📖 Redobles en semicorcheas

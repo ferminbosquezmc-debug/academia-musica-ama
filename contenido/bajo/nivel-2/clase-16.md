@@ -12,6 +12,8 @@
 | ♭ | bemol | baja la nota medio tono | **un traste** hacia la pala |
 | ♮ | becuadro | la nota vuelve a ser natural | vuelve a su traste |
 
+![Sostenido, bemol y becuadro en el pentagrama](piano/img/P2_alteraciones.svg)
+
 - FA♯ está en el traste 2 de la cuerda MI (FA está en el 1).
 - SI♭ está en el traste 1 de la cuerda LA (SI está en el 2).
 - En la plataforma, las notas alteradas se pintan de **negro**, como las teclas negras del piano.
