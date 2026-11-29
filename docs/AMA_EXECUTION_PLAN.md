@@ -82,6 +82,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-11-29 | Decisión | El director autorizó unir a `main` el Sistema Maestro Institucional, después de verificar la coherencia, los conflictos y las pruebas. Pidió no actualizar todavía la carpeta local, no tocar la plataforma y no borrar archivos |
 | 2026-11-29 | Modificación | SMI-01: `CLAUDE.md` completo para toda la academia, 4 Skills en `.claude/skills/` y documentos actualizados. Todo en la rama `claude/piano-classes-content-review-3b2362`, sin unir a `main` |
 | 2026-11-29 | Decisión | El director autorizó completar el Sistema Maestro Institucional antes de unir la rama a `main`; pidió no tocar las clases ni la plataforma, no unir ramas y no borrar archivos |
 | 2026-11-29 | Verificación | La unión de la rama con `main` no tiene conflictos (prueba en seco). La carpeta principal local está 153 commits atrás de GitHub y no se actualizó |
@@ -97,6 +98,6 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación de la v171 después de probarla en su teléfono.
-- La aprobación de SMI-01 y la autorización para unir la rama a `main`.
+- Actualizar la carpeta principal de la computadora del director, que está atrás de GitHub, cuando él lo autorice.
 - La autorización de G1-MASTIL.
 - El alojamiento definitivo con cuentas de estudiante (A2).
