@@ -24,6 +24,8 @@ Hacer **cejilla** es pisar **varias cuerdas a la vez con el dedo 1**, estirado s
 - Las demás notas las pisan los dedos 2, 3 y 4, con la misma forma de un acorde que ya conoces.
 
 ### 👀 Observo · Dos formas de cejilla
+![Fa mayor con cejilla](guitarra/img/G15_cejilla_F.svg)
+
 ![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)
 
 ![Cinco formas de tocar FA](guitarra/img/G_formas_fa.svg)

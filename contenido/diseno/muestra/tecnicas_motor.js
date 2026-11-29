@@ -17,6 +17,8 @@ const pent = (x1, x2, top, s, w = 3) => [0, 1, 2, 3, 4].map(i => `<line x1="${x1
 function cabeza(x, y, s, color, hueca) { const rx = s * .64, ry = s * .45;
   return `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${f1(rx)}" ry="${f1(ry)}" transform="rotate(-20 ${f1(x)} ${f1(y)})" fill="${color}" stroke="${C.IV}" stroke-width="2.5"/>` + (hueca ? `<ellipse cx="${f1(x)}" cy="${f1(y)}" rx="${f1(rx * .55)}" ry="${f1(ry * .42)}" transform="rotate(-38 ${f1(x)} ${f1(y)})" fill="${C.BG}"/>` : ''); }
 const chip = (x, y, n, w = 84, h = 42, fijo) => { const [c, t] = NOTA[n]; w = fijo ? w : n.length > 3 ? w + 22 : n.length > 2 ? w + 10 : w; const fs0 = fijo && n.length > 2 ? h * .48 : h * .62; return `<rect x="${f1(x - w / 2)}" y="${f1(y - h / 2)}" width="${w}" height="${h}" rx="${h / 2}" fill="${c}" stroke="${C.IV}" stroke-width="2"/><text x="${f1(x)}" y="${f1(y + h * .25)}" text-anchor="middle" ${F} font-size="${f1(fs0)}" font-weight="700" fill="${t}">${n}</text>`; };
+/* En los acordes, una nota con sostenido conserva el color de su nota natural y lleva el ♯ junto al nombre (pedido del director, 2026-11-28) */
+const chipAcorde = (x, y, n, w, h) => { const nat = n.replace(/[♯♭]/, ''); if (nat === n) return chip(x, y, n, w, h, 1); const [c0, t0] = NOTA[nat], ww = Math.max(w, h * 2.05); return `<rect x="${f1(x - ww / 2)}" y="${f1(y - h / 2)}" width="${f1(ww)}" height="${h}" rx="${h / 2}" fill="${c0}" stroke="${C.IV}" stroke-width="2"/><text x="${f1(x)}" y="${f1(y + h * .25)}" text-anchor="middle" ${F} font-size="${f1(h * .58)}" font-weight="700" fill="${t0}">${n}</text>`; };
 const txt = (x, y, t, o = {}) => `<text x="${f1(x)}" y="${f1(y)}" text-anchor="${o.a || 'middle'}" ${o.serif ? S : F} font-size="${o.size || 30}" font-weight="${o.w || 600}" fill="${o.fill || C.IV}"${o.ls ? ` letter-spacing="${o.ls}"` : ''}>${t}</text>`;
 const svg = (h, label, body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${Math.ceil(h)}" viewBox="0 0 ${W} ${Math.ceil(h)}" role="img" aria-label="${label}"><title>${label}</title><rect width="${W}" height="${Math.ceil(h)}" rx="26" fill="${C.BG}"/>${body}</svg>`;
 const compas = (x, yTop, yBot, s, num, den) => txt(x, yTop + 2 * s - 3, num, { serif: 1, size: f1(2.4 * s), w: 700 }) + txt(x, yBot - 3, den, { serif: 1, size: f1(2.4 * s), w: 700 });
@@ -102,7 +104,7 @@ function acorde(x0, y0, w, nom, sub, tr, de, ch, ceja, base) {
     else if (t === 0) b += `<circle cx="${f1(x)}" cy="${f1(top - 46 * k)}" r="${f1(17 * k)}" fill="none" stroke="${C.IV}" stroke-width="5"/>`;
     else if (!(ceja && t === ceja[0] && i >= ceja[1] && i <= ceja[2] && de[i] === 1)) { const y = top + (t - .5) * fh; b += `<circle cx="${f1(x)}" cy="${f1(y)}" r="${f1(32 * k)}" fill="${C.GOLD}" stroke="#1b1206" stroke-width="4"/>` + txt(x, y + 13 * k, de[i], { size: f1(38 * k), w: 700, fill: '#1b1206' }); }
     b += txt(x, yb + 44 * k, 6 - i, { size: f1(26 * k), w: 600, fill: C.MUTE });
-    if (ch && ch[i]) b += chip(x, yb + 96 * k, ch[i], f1(Math.min(58 * k, gw / 5 - 4)), f1(38 * k), 1); }
+    if (ch && ch[i]) b += chipAcorde(x, yb + 96 * k, ch[i], f1(Math.min(58 * k, gw / 5 - 4)), f1(38 * k)); }
   return { b, h: top + NF * fh + (ch ? 130 : 70) * k - y0 };
 }
 module.exports = { acorde, C, NOTA, F, S, W, clave, pent, cabeza, chip, txt, svg, compas, partitura, ritmo, silNegra, silCorchea, f1 };
