@@ -92,6 +92,8 @@ for (const [g, cred] of [['gOld', 'gCred'], ['gOldK', 'g23Cred']]) {
 /* 2) Lector de Markdown y clase de las láminas nuevas */
 if (!t.includes('DZNEW.has(src)')) rep(`'<img class="gimg" src="'+src+'"`,`'<img class="gimg'+(typeof DZNEW!=='undefined'&&DZNEW.has(src)?' gnew':'')+'" src="'+src+'"`, 2);
 if (!t.includes('dzFoto(m[1])')) rep("  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}","  if(s==='[[que-suena]]'){h+=qsCard();i++;continue}\n  if(m=s.match(/^\\[\\[(partes|postura|manos|tipos)-foto\\]\\]$/)){h+=typeof dzFoto==='function'?dzFoto(m[1]):'';i++;continue}");
+/* 2026-11-29: el bajo usa la misma ficha interactiva que la guitarra ([[bajo-foto]] en la clase 2 de bajo) */
+if (!t.includes('|bajo)-foto')) rep('(partes|postura|manos|tipos)-foto', '(partes|postura|manos|tipos|bajo)-foto');
 
 /* 3) Textos debajo de cada lámina, tomados de la muestra */
 const TX = {}, th = fs.readFileSync(path.join(MU, 'tecnicas.html'), 'utf8');
@@ -120,9 +122,9 @@ const PCA = path.join(R, 'plataforma', 'canto_img'); fs.mkdirSync(PCA, { recursi
 const PPI =path.join(R, 'plataforma', 'piano_img'); fs.mkdirSync(PPI, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_piano'))) fs.copyFileSync(path.join(MU, 'img_piano', f), path.join(PPI, f));
 fs.copyFileSync(path.join(MU, 'img_ia', 'G12_acorde_lamina.svg'), path.join(PUB, 'N1_que_es_acorde.svg'));
 fs.copyFileSync(path.join(MU, 'img_ia', 'G08_cuerdas_lamina.svg'), path.join(PUB, 'N1_cuerdas.svg'));   /* G-08 girada: diapasón vertical como las demás láminas */
-const envolver = (jpg, out, w, h, label) => { const b = fs.readFileSync(path.join(MU, 'img_ia', jpg)).toString('base64');
-  fs.writeFileSync(path.join(PUB, out), `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}"><title>${label}</title><image width="${w}" height="${h}" href="data:image/jpeg;base64,${b}" xlink:href="data:image/jpeg;base64,${b}"/></svg>`); };
-const tam = f => { const b = fs.readFileSync(path.join(MU, 'img_ia', f)); let i = 2; while (i < b.length) { const m = b[i + 1], L = b.readUInt16BE(i + 2); if (m >= 0xC0 && m <= 0xC2) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; i += 2 + L; } };
+const envolver = (jpg, out, w, h, label) => { const b = fs.readFileSync(path.join(MU, 'img_ia', 'web', jpg)).toString('base64');
+  fs.writeFileSync(path.join(PUB, out), `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}"><title>${label}</title><image width="${w}" height="${h}" href="data:image/jpeg;base64,${b}"/></svg>`); };
+const tam = f => { const b = fs.readFileSync(path.join(MU, 'img_ia', 'web', f)); let i = 2; while (i < b.length) { const m = b[i + 1], L = b.readUInt16BE(i + 2); if (m >= 0xC0 && m <= 0xC2) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; i += 2 + L; } };
 [['G07_cualidades.jpg', 'N1_cualidades_sonido.svg', 'Cualidades del sonido'], ['G13_rasgueo.jpg', 'G13_rasgueo.svg', 'Mano rasgueando las cuerdas'], ['G14_arpegio.jpg', 'G14_arpegio.svg', 'Mano derecha tocando un arpegio']].forEach(([j, o, l]) => { const [w, h] = tam(j); envolver(j, o, w, h, l); });
 for (const j of ['G02_partes_guitarra', 'G03_postura', 'G04_mano_izquierda', 'G05_mano_derecha', 'G09_clasica', 'G10_acustica', 'G11_electrica']) fs.copyFileSync(path.join(MU, 'img_ia', j + '.jpg'), path.join(PUB, j + '.jpg'));
 console.log('ok', OUT, (t.length / 1024).toFixed(0) + ' KB ·', fs.readdirSync(PUB).length, 'archivos en guitarra_img ·', NUEVAS.length, 'láminas con texto');

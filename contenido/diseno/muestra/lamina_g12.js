@@ -1,7 +1,7 @@
 /* Lámina G-12 «Qué es un acorde»: la foto de ChatGPT (acorde en general) + el diagrama exacto de Mi menor (Em).
    Uso: node lamina_g12.js  → img_ia/G12_acorde_lamina.svg (la foto va dentro, así el archivo funciona solo) */
 const fs = require('fs'), path = require('path');
-const D = __dirname, foto = fs.readFileSync(path.join(D, 'img_ia', 'G12_acorde.jpg')).toString('base64');
+const D = __dirname, foto = fs.readFileSync(path.join(D, 'img_ia', 'web', 'G12_acorde.jpg')).toString('base64');
 const W = 1600, H = 900, PX = 960;               /* foto a la izquierda (0–960), panel a la derecha */
 const NC = { Mi: '#FFD21F', Si: '#8E3BB8', Sol: '#2AA7E8' }, TX = { Mi: '#1A1A1A', Si: '#fff', Sol: '#1A1A1A' };
 /* Em: cuerdas 6→1 = 0 2 2 0 0 0 · dedo 2 en la 5.ª, dedo 3 en la 4.ª */
@@ -25,7 +25,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.
 <defs><linearGradient id="fade" x1="0" x2="1"><stop offset=".78" stop-color="#0b0907" stop-opacity="0"/><stop offset="1" stop-color="#0b0907"/></linearGradient>
 <clipPath id="cf"><rect width="${PX}" height="${H}"/></clipPath></defs>
 <rect width="${W}" height="${H}" fill="#0b0907"/>
-<image clip-path="url(#cf)" x="${PX / 2 - 675}" y="0" width="1350" height="900" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,${foto}" xlink:href="data:image/jpeg;base64,${foto}"/>
+<image clip-path="url(#cf)" x="${PX / 2 - 675}" y="0" width="1350" height="900" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,${foto}"/>
 <rect width="${PX}" height="${H}" fill="url(#fade)"/>
 <text x="48" y="${H - 54}" ${T} font-size="46" font-weight="600" fill="#fbf7ef">Un acorde = varias notas a la vez</text>
 <text x="48" y="${H - 20}" ${F} font-size="22" fill="#e9dcc8">Las cuerdas suenan juntas y forman un solo sonido.</text>

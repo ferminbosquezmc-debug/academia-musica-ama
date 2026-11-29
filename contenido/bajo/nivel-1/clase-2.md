@@ -6,7 +6,7 @@
 ---
 
 ### 📖 Aprendo · Las 10 partes del bajo
-![Las partes del bajo eléctrico](bajo/img/J1_partes.svg)
+[[bajo-foto]]
 
 | N.º | Parte | Qué hace |
 |---|---|---|

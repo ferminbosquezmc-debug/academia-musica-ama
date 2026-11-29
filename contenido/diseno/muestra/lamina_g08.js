@@ -2,7 +2,7 @@
    (cejuela arriba, cuerdas de arriba abajo, 6.ª a la izquierda y 1.ª a la derecha) + número y nota de cada cuerda.
    Uso: node lamina_g08.js  → img_ia/G08_cuerdas_lamina.svg (la foto va dentro, así el archivo funciona solo) */
 const fs = require('fs'), path = require('path');
-const D = __dirname, foto = fs.readFileSync(path.join(D, 'img_ia', 'G08_seis_cuerdas.jpg')).toString('base64');
+const D = __dirname, foto = fs.readFileSync(path.join(D, 'img_ia', 'web', 'G08_seis_cuerdas.jpg')).toString('base64');
 const FW = 1672, FH = 941;                        /* foto original: cuerdas horizontales, cejuela a la izquierda */
 const W = 1000, TOP = 120, S = 1.2, OX = -122;    /* girada 90° a la derecha y ampliada */
 const CROP = 1010, PH = Math.round(CROP * S), BOT = 250, H = TOP + PH + BOT;
@@ -24,7 +24,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.
 <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset=".8" stop-color="#0b0907" stop-opacity="0"/><stop offset="1" stop-color="#0b0907"/></linearGradient></defs>
 <rect width="${W}" height="${H}" fill="#0b0907"/>
 <text x="${W / 2}" y="78" text-anchor="middle" ${T} font-size="60" font-weight="700" fill="#fbf7ef">Las seis cuerdas</text>
-<g clip-path="url(#cf)"><image transform="translate(${OX},${TOP}) scale(${S}) translate(${FH},0) rotate(90)" width="${FW}" height="${FH}" href="data:image/jpeg;base64,${foto}" xlink:href="data:image/jpeg;base64,${foto}"/></g>
+<g clip-path="url(#cf)"><image transform="translate(${OX},${TOP}) scale(${S}) translate(${FH},0) rotate(90)" width="${FW}" height="${FH}" href="data:image/jpeg;base64,${foto}"/></g>
 <rect y="${TOP}" width="${W}" height="${PH}" fill="url(#fade)"/>
 ${d}
 <text x="${X[0] - 40}" y="${yB + 200}" ${F} font-size="24" fill="#b3aa98">← gruesa y grave</text>
