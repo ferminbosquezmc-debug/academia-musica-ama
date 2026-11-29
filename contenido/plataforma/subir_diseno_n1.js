@@ -47,7 +47,7 @@ const RC = [
   /* 7 · El avance cuenta solo las clases de la carrera (las mismas que abren el nivel siguiente); siempre «clase» */
   ["function cnt(l){let t=0,d=0;LEV[l].s.forEach((_,si)=>{const x=subj(l,si);if(!x||isAT(l,si))return;x[1].forEach((_,i)=>{const k=lk(l,si,i);if(LD[k]){t++;if(S.done[k])d++}})});return{t,d,p:t?Math.round(d/t*100):0}}",
    "function cnt(l){const ks=lvKeys(l),t=ks.length,d=ks.filter(k=>S.done[k]).length;return{t,d,p:t?Math.round(d/t*100):0}}"],
-  ["'Tu siguiente lección'", "'Tu siguiente clase'"], ["'▶ Abrir la lección'", "'▶ Abrir la clase'"], ["' lecciones completadas'", "' clases terminadas'"],
+  ["'Tu siguiente lección'", "'Tu siguiente clase'"], ["'▶ Abrir la lección'", "'▶ Abrir la clase'"], ["Continuar la lección'", "Continuar la clase'"], ["' lecciones completadas'", "' clases terminadas'"],
   ["Prueba de la lección", "Prueba de la clase"], ["'Primera lección'", "'Primera clase'"], ["'Tres lecciones'", "'Tres clases'"], ["terminar lección", "terminar la clase"],
   ["Completaste las lecciones disponibles", "Completaste las clases disponibles"], ["toast('Lección completada')", "toast('Clase completada')"],
   [`margin:6px 0 12px">'+x[0]+': '+x[1][i]+'</p>`, `margin:6px 0 12px">'+x[1][i]+'</p>`],
