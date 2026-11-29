@@ -8,6 +8,8 @@
 ### 📖 Repaso · Mi equipo
 ![El camino del sonido del bajo](bajo/img/J3_equipo.svg)
 
+![Afinar el bajo con el traste 5](bajo/img/J3_afinar_mastil.svg)
+
 1. **Bajo:** cuerdas en buen estado, afinado, volumen del bajo arriba.
 2. **Cable:** sin nudos, bien conectado; llevo uno de repuesto.
 3. **Afinador:** afino antes de empezar y entre canciones si hace falta.

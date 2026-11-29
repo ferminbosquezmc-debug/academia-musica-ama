@@ -16,6 +16,8 @@ Un **chart** es la hoja de la canción: no siempre escribe cada nota, pero sí e
 
 ![Un chart de bajo en clave de fa](bajo/img/J3_chart.svg)
 
+![Raíz, quinta y octava en el mástil](bajo/img/J3_chart_mastil.svg)
+
 | Signo | Qué hago |
 |---|---|
 | **Secciones** (Intro, Estrofa, Coro) | sé en qué parte estoy |

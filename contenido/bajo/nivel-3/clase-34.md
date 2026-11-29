@@ -17,6 +17,8 @@
 ### 👀 Observo · Los 5 patrones en todo el mástil
 ![Los cinco patrones de la escala mayor en el mástil](bajo/img/J3_patrones.svg)
 
+![Los cinco patrones de SOL mayor en todo el mástil](bajo/img/J3_patrones_mastil.svg)
+
 | Patrón | En SOL mayor | Raíz |
 |---|---|---|
 | 1 | trastes 2–5 | cuerda MI, dedo 2 |

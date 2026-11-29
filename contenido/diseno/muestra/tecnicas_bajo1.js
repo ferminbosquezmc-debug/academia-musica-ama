@@ -14,7 +14,10 @@ const caja = (x, y, w, h, o = {}) => `<rect x="${f1(x)}" y="${f1(y)}" width="${f
 const CUERDA = { 1: 'SOL', 2: 'RE', 3: 'LA', 4: 'MI', 5: 'SI' };
 
 /* Diapasón del bajo: notas = [[cuerda 1-5, traste, nombre, dedo, texto debajo]] · solo = cuerdas visibles */
-function mastil({ y0 = 60, trastes = 4, desde = 1, notas = [], marcas = [], x0 = 200, fw = 190, sg = 76, solo = [1, 2, 3, 4, 5], resalta, apagadas = [] }) {
+/* 2026-11-29: el diapasón se dibuja sobre el mástil REAL de la foto del bajo (tecnicas_bajo_foto.js), con la misma interfaz. */
+function mastil(o) { return require('./tecnicas_bajo_foto.js').mastilReal(o); }
+/* Versión anterior (cuadrícula), por si se necesita */
+function mastilDibujado({ y0 = 60, trastes = 4, desde = 1, notas = [], marcas = [], x0 = 200, fw = 190, sg = 76, solo = [1, 2, 3, 4, 5], resalta, apagadas = [] }) {
   let b = ''; const n = solo.length, cy = c => y0 + solo.indexOf(c) * sg, nx = t => t === 0 ? x0 - 62 : x0 + (t - desde + .5) * fw, alto = (n - 1) * sg;
   b += `<rect x="${x0}" y="${y0 - 30}" width="${trastes * fw + 8}" height="${alto + 60}" rx="8" fill="#2a1d12" opacity=".8"/>` + (desde === 1 ? `<rect x="${x0 - 14}" y="${y0 - 34}" width="16" height="${alto + 68}" rx="4" fill="#f4ecd8"/>` : `<line x1="${x0}" y1="${y0 - 30}" x2="${x0}" y2="${y0 + alto + 30}" stroke="#a7a9ad" stroke-width="6"/>`);
   for (let k = 1; k <= trastes; k++) { const f = desde + k - 1, xm = x0 + (k - .5) * fw;

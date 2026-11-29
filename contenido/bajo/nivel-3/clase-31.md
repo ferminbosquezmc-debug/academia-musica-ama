@@ -20,6 +20,8 @@ Un traste cambia la clase del intervalo:
 
 ![Transformar intervalos en el mástil](bajo/img/J3_transforma.svg)
 
+![Transportar: la misma forma dos trastes más arriba](bajo/img/J3_transporte_mastil.svg)
+
 > Así pasas de un arpegio mayor a uno menor (3M → 3m) o de una tríada mayor a una disminuida (3M → 3m y 5J → 5dim).
 
 ### 📖 Tocar con púa

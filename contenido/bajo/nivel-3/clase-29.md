@@ -15,6 +15,8 @@ El **slap** es una técnica de mano derecha que hace sonar el bajo **percusivo y
 
 ![Técnica de slap: pulgar y pop](bajo/img/J3_slap.svg)
 
+![Dónde van el pulgar y el pop en el mástil](bajo/img/J3_slap_mastil.svg)
+
 | Símbolo | Técnica | Cómo |
 |---|---|---|
 | **T** | golpe del pulgar | el hueso del pulgar golpea la cuerda grave al final del mástil y **rebota** |

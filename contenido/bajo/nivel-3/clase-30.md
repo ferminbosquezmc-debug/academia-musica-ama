@@ -21,6 +21,8 @@ Una **cadencia** es el final de una frase. Cuando la dominante vuelve a la tóni
 
 ![Groove de funk con slap](bajo/img/J3_funk.svg)
 
+![Dónde van el pulgar y el pop en el mástil](bajo/img/J3_slap_mastil.svg)
+
 ### 🎸 Practico
 - ☐ **Funciones:** toco C – F – G7 – C con raíces y digo en voz alta «casa – lejos – tensión – casa».
 - ☐ **Groove por partes:** primero solo los T, luego T y P, al final con las x.

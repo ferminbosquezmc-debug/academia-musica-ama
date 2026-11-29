@@ -20,6 +20,8 @@
 3. En la estrofa toco **simple**; en el coro puedo agregar movimiento.
 4. El cambio de acorde siempre llega **en el 1**.
 
+![Las raíces de mis canciones en el mástil](bajo/img/J2_raices_mastil.svg)
+
 ### 🎵 Canción 1 · «Sublime gracia» en 12/8 (melodía tradicional)
 **Herramienta:** raíz – quinta – octava en tresillos.
 

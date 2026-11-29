@@ -28,6 +28,8 @@ Cuando una nota queda **más arriba o más abajo** del pentagrama, se escribe so
 ### 👀 Observo · Las cuerdas al aire en el pentagrama
 ![Las cuerdas del bajo en el pentagrama y las líneas adicionales](bajo/img/J2_cuerdas.svg)
 
+![Las cinco cuerdas al aire en el mástil](bajo/img/J2_cuerdas_mastil.svg)
+
 | Cuerda | Nota | Dónde se escribe |
 |---|---|---|
 | 5.ª | SI | debajo de la 2.ª línea adicional |

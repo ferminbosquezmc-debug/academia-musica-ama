@@ -8,6 +8,8 @@
 ### 📖 Repaso · El programa de mi concierto
 ![Programa de la presentación final de bajo](bajo/img/J3_final.svg)
 
+![Los cinco patrones de SOL mayor en todo el mástil](bajo/img/J3_patrones_mastil.svg)
+
 1. **Escalas:** los 5 patrones de la escala mayor encadenados y la pentatónica menor.
 2. **Tres estilos:** elijo tres entre balada, rock, cumbia, reggae y funk. 8 compases de cada uno con un relleno al final.
 3. **Canción con banda:** leo el chart, sigo las señales del director y acompaño la voz.

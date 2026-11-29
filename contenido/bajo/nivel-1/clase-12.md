@@ -26,6 +26,8 @@ Las canciones son melodías tradicionales o canciones AMA: la pista de la plataf
 
 ![Raíces de «Cuando los santos marchan»](bajo/img/J1_santos.svg)
 
+![Raíces al aire A, D y E en el mástil](bajo/img/J1_raices_mastil.svg)
+
 ```
 | C | C | C | C |
 | C | C | G | G |

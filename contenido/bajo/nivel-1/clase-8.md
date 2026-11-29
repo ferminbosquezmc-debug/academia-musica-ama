@@ -15,6 +15,8 @@
 ### 👀 Observo · «Himno de la alegría» en el bajo
 ![Himno de la alegría en el bajo](bajo/img/J1_himno.svg)
 
+![Las notas del himno en el mástil](bajo/img/J1_himno_mastil.svg)
+
 | Nota | Dónde la toco |
 |---|---|
 | **DO** | cuerda LA · traste 3 · dedo 3 |

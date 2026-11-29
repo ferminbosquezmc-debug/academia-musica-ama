@@ -25,6 +25,8 @@ El bajista y el baterista son un **equipo**: juntos forman la **base rítmica**.
 
 ![El bajo toca con el bombo](bajo/img/J1_bombo.svg)
 
+![Las cuerdas al aire para el pulso, en el bajo](bajo/img/J1_pulso_mastil.svg)
+
 - Si el bombo toca en los 4 tiempos, el bajo toca **negras**.
 - Si el bombo toca en el 1 y el 3, el bajo puede tocar **blancas**: suena en el 1 y **deja sonar** la nota hasta el 3.
 
