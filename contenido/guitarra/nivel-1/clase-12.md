@@ -1,4 +1,4 @@
-# Guitarra · Nivel 1 · Clase 12: Mis primeras canciones
+# Guitarra · Nivel 1 · Clase 12: Mis primeras canciones · Evaluación final del Nivel 1
 
 - **Mes:** 3 · MIS PRIMEROS ACORDES
 - **Objetivo:** Integrar todo lo aprendido en el Nivel 1 tocando canciones completas con acordes y una melodía, y realizar la evaluación final del nivel.
@@ -37,6 +37,13 @@ con tres acordes ya tengo una canción.
 
 ### 🎸 Mis acordes del Nivel 1
 ![Acordes del Nivel 1](guitarra/img/N1_acordes.svg)
+
+### ⭐ Evaluación final del Nivel 1
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Los acordes del Nivel 1, uno por uno, con todas las cuerdas sonando limpias.
+2. Cambios de acorde a tiempo, con el rasgueo básico.
+3. Una canción completa con acordes: «Dos amigos» o «Camino de la mañana».
+4. El «Himno de la alegría» como melodía.
 
 ### ⭐ Lo que ya sé hacer (autoevaluación)
 Marca: 😀 lo hago bien · 🙂 casi · 😐 necesito practicar

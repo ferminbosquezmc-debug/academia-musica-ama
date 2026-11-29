@@ -1,4 +1,4 @@
-# Piano · Nivel 2 · Clase 16: Acompaño una canción
+# Piano · Nivel 2 · Clase 16: Acompaño una canción · Evaluación del mes 4
 
 - **Mes:** 4 · DESARROLLO DE ACORDES
 - **Objetivo:** Acompañar una melodía de la mano derecha con acordes vecinos en la mano izquierda (C, F/C y G/B), cambiando sin saltos y sin perder el pulso.
@@ -66,6 +66,13 @@ En «G/B C» cada acorde dura **2 tiempos**. La barra se lee «con»: **G/B** es
 1. ¿Qué dedos de la mano izquierda se mueven de C a F/C? ______
 2. ¿Qué significa «G/B»? ______________________________
 3. Mi tempo con las dos manos: ______ BPM
+
+### ⭐ Evaluación del mes 4
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Las teclas negras con su nombre en sostenido y en bemol.
+2. Notas en clave de fa con la mano izquierda.
+3. La escala de Sol mayor con la digitación correcta.
+4. «Paso a paso» con los acordes vecinos.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: «Paso a paso» con las dos manos.

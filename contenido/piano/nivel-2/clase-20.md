@@ -1,4 +1,4 @@
-# Piano · Nivel 2 · Clase 20: Leo y toco
+# Piano · Nivel 2 · Clase 20: Leo y toco · Evaluación del mes 5
 
 - **Mes:** 5 · RITMO, ESCALAS Y LECTURA
 - **Objetivo:** Construir tríadas mayores, menores y disminuidas, formar los acordes de cada grado de Do mayor y leer a primera vista una melodía sin color.
@@ -45,6 +45,13 @@ Leo una melodía nueva **sin color** y con las dos claves: primero digo el nombr
 
 ### ✏️ Construye las tríadas
 FM = ______ – ______ – ______ · Dm = ______ – ______ – ______ · GM = ______ – ______ – ______ · Cm = ______ – ______ – ______
+
+### ⭐ Evaluación del mes 5
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Un patrón rítmico de acompañamiento a tempo estable.
+2. Arpegios de Do, Fa y Sol con las dos manos.
+3. Las escalas de Do y Sol mayor.
+4. Las tríadas de Do mayor y una lectura sorpresa sin color.
 
 ### ⭐ Autoevaluación del mes 5
 | Puedo… | 😀 | 🙂 | 😐 |

@@ -1,4 +1,4 @@
-# Piano · Nivel 1 · Clase 4: El teclado y el pentagrama
+# Piano · Nivel 1 · Clase 4: El teclado y el pentagrama · Evaluación del mes 1
 
 - **Mes:** 1 · CONOCIENDO LA MÚSICA Y EL PIANO
 - **Objetivo:** Conocer el pentagrama y la clave de sol, encontrar el DO central, colocar las dos manos en posición de DO y leer y tocar DO-RE-MI con la mano derecha.
@@ -65,6 +65,13 @@ Después, DO-RE-MI-RE-DO con la **mano izquierda** (dedos 5-4-3-4-5).
 3. Dedos de la mano derecha en posición de DO: DO ___ · RE ___ · MI ___ · FA ___ · SOL ___
 4. ☐ Hice el Taller práctico #1 sin detenerme.
 5. ¿Qué fue lo más difícil del primer mes? ______________________________
+
+### ⭐ Evaluación del mes 1
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Las 7 notas con su cifrado, su grado y su color.
+2. Las partes del piano, la postura y los números de los dedos.
+3. Los grupos de teclas negras y el DO central en el teclado.
+4. La posición de DO con la mano derecha, leída en el pentagrama.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: Taller práctico #1.

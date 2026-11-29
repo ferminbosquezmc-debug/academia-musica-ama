@@ -1,4 +1,4 @@
-# Batería · Nivel 1 · Clase 12: Mis primeras canciones
+# Batería · Nivel 1 · Clase 12: Mis primeras canciones · Evaluación final del Nivel 1
 
 - **Mes:** 3 · MIS PRIMERAS CANCIONES
 - **Objetivo:** Repasar la nomenclatura de la batería, leer el mapa de una canción, acompañar dos canciones completas con ritmo, rellenos y final, y presentar el taller práctico #4 y el taller final del nivel.
@@ -78,6 +78,12 @@ Frase 4  | C | G | C | C |   golpe final en el compás 16
 - ☐ Los ritmos básicos #1, #2, #3 y #4, pasando de uno a otro sin parar.
 - ☐ Los ritmos de práctica adicional: marcha, vals y balada.
 - ☐ Dos canciones completas con relleno cada 4 compases y golpe final.
+
+### ⭐ Evaluación final del Nivel 1
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Los ritmos del Nivel 1 a tempo estable, con las cuatro extremidades.
+2. El redoble abierto y el recorrido por los toms.
+3. Una canción completa leyendo su mapa: «Estrellita», «Cuando los santos marchan» o «Sublime gracia».
 
 ### ⭐ Lo que ya sé hacer (autoevaluación)
 Marca: 😀 lo hago bien · 🙂 casi · 😐 necesito practicar

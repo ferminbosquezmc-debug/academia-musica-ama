@@ -1,4 +1,4 @@
-# Batería · Nivel 1 · Clase 8: Mi primer ritmo
+# Batería · Nivel 1 · Clase 8: Mi primer ritmo · Evaluación del mes 2
 
 - **Mes:** 2 · PRIMEROS RITMOS
 - **Objetivo:** Armar por capas el Ritmo básico #2 (rock en corcheas), acompañar completo el «Himno de la alegría» (Beethoven) y presentar el taller práctico #2.
@@ -48,6 +48,13 @@ La pista de la plataforma toca la melodía. Yo acompaño con el ritmo de rock a 
 
 ### 🎵 Interpreto · Taller práctico #2
 Toco el «Himno de la alegría» completo, de memoria, con el ritmo de rock, los crash y el golpe final.
+
+### ⭐ Evaluación del mes 2
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Figuras y silencios, contando en voz alta.
+2. Los compases de 2/4, 3/4 y 4/4.
+3. Corcheas con golpe sencillo, D I D I, parejas.
+4. El ritmo básico de rock en corcheas con el «Himno de la alegría».
 
 ### 🏠 Mi tarea
 - ☐ 15 minutos al día: el ritmo por capas y el «Himno» con la pista.

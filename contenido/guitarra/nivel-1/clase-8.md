@@ -1,4 +1,4 @@
-# Guitarra · Nivel 1 · Clase 8: Mi primera melodía
+# Guitarra · Nivel 1 · Clase 8: Mi primera melodía · Evaluación del mes 2
 
 - **Mes:** 2 · PRIMERAS NOTAS Y RITMOS
 - **Objetivo:** Coordinar las dos manos y tocar completa la melodía del «Himno de la alegría» (Beethoven) en la 1.ª y la 2.ª cuerda.
@@ -18,6 +18,13 @@
 - ☐ Compases del «Himno» uno por uno (3 veces cada uno).
 - ☐ Frase 1 completa. ☐ Frase 2 completa.
 - ☐ ¡El «Himno» entero! Mi tempo: ______ BPM
+
+### ⭐ Evaluación del mes 2
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. El pulso con negras, blancas y redondas, contando en voz alta.
+2. Un ejercicio con silencios y otro con corcheas.
+3. Las notas de las cuerdas 1.ª y 2.ª, leídas en el pentagrama.
+4. El «Himno de la alegría» completo, sin parar.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos diarios con el «Himno».

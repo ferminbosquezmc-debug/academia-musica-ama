@@ -1,4 +1,4 @@
-# Piano · Nivel 1 · Clase 12: Mis primeras canciones
+# Piano · Nivel 1 · Clase 12: Mis primeras canciones · Evaluación final del Nivel 1
 
 - **Mes:** 3 · MIS PRIMEROS ACORDES
 - **Objetivo:** Integrar todo lo aprendido en el Nivel 1 leyendo un cifrado y acompañando dos canciones con C, F y G, y presentar el taller final del nivel.
@@ -55,6 +55,12 @@ Las canciones son melodías tradicionales: canto la melodía mientras acompaño,
 - ☐ Tríadas C, F y G.
 - ☐ Escala de Do mayor con la mano derecha.
 - ☐ Acompañamiento de mis dos canciones.
+
+### ⭐ Evaluación final del Nivel 1
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Los acordes de Do, Fa y Sol mayor con la mano izquierda.
+2. Un acompañamiento sencillo leyendo el cifrado.
+3. Una canción completa con melodía y acordes: «Estrellita», «Cuando los santos marchan» o «Sublime gracia».
 
 ### ⭐ Lo que ya sé hacer (autoevaluación)
 Marca: 😀 lo hago bien · 🙂 casi · 😐 necesito practicar

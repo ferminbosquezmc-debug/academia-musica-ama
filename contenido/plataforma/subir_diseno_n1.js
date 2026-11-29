@@ -33,6 +33,21 @@ for (const x of require('./cifrados.js').INS) {
   if (process.argv.includes('--repo')) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n'); m = m.replace(/\r\n/g, '\n');
     if (!m.includes(b)) { if (!m.includes(a)) throw new Error('No encuentro el ancla en ' + f + ': ' + a.slice(0, 60)); m = m.replace(a, b); fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); } } }
 
+/* 1b2) Calendario de evaluaciones igual en las cinco carreras (evaluaciones.js): título + sección «⭐ Evaluación…». */
+{ const { EVAL, ANTES } = require('./evaluaciones.js'), CAR = { guitarra: 'Guitarra', piano: 'Piano', bateria: 'Batería' };
+  for (const x of EVAL) {
+    const nuevo = x.nombre + ' · ' + x.cuando, sec = esc(x.seccion);
+    /* Página: la clase empieza en su título («t» en guitarra N1, «# … Clase N: …» en las demás) y termina en el siguiente {"n" */
+    const g1 = x.inst === 'guitarra' && x.nivel === 1, T = s => g1 ? `"n":${x.clase},"t":"${s}"` : esc(`Clase ${x.clase}: ${s}\n`);
+    if (!t.includes(T(nuevo))) rep(T(x.nombre), T(nuevo));
+    const i0 = t.indexOf(T(nuevo)), i1 = (j => j < 0 ? t.length : j)(t.indexOf('{"n"', i0 + 5)), cls = t.slice(i0, i1);
+    if (!cls.includes(sec)) { const ps = ANTES.map(h => cls.indexOf(esc('\n' + h))).filter(p => p >= 0); if (!ps.length) throw new Error('Sin lugar para la evaluación en ' + x.inst + ' ' + x.clase);
+      const p = i0 + Math.min(...ps) + esc('\n').length; t = t.slice(0, p) + sec + t.slice(p); }
+    if (process.argv.includes('--repo')) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n'); m = m.replace(/\r\n/g, '\n');
+      const h0 = `# ${CAR[x.inst]} · Nivel ${x.nivel} · Clase ${x.clase}: `; if (!m.startsWith(h0 + nuevo)) { if (!m.startsWith(h0 + x.nombre + '\n')) throw new Error('Título inesperado en ' + f); m = m.replace(h0 + x.nombre + '\n', h0 + nuevo + '\n'); }
+      if (!m.includes(x.seccion)) { const ps = ANTES.map(h => m.indexOf('\n' + h)).filter(p => p >= 0); if (!ps.length) throw new Error('Sin lugar en ' + f); const p = Math.min(...ps) + 1; m = m.slice(0, p) + x.seccion + m.slice(p); }
+      fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); } } }
+
 /* 1c) Recorrido como estudiante nuevo (2026-11-28):
    · Si la clase no tiene video, empieza en «Leer» y el botón «Ver» (vacío) no se muestra: «Paso X de 4».
    · La práctica interactiva de las lecciones viejas de guitarra pasa de «Leer» a «Practicar». */

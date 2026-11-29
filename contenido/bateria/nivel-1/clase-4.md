@@ -1,4 +1,4 @@
-# Batería · Nivel 1 · Clase 4: La escritura de la batería
+# Batería · Nivel 1 · Clase 4: La escritura de la batería · Evaluación del mes 1
 
 - **Mes:** 1 · CONOCIENDO LA MÚSICA Y LA BATERÍA
 - **Objetivo:** Conocer el pentagrama y las claves, leer la nomenclatura de la batería en el pentagrama, tocar el bombo con buena técnica, leer negras en el redoblante y el bombo, y presentar el taller práctico #1.
@@ -66,6 +66,13 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega: la postura 
 - ¿Dónde se escribe el bombo? ____________ · ¿Y el redoblante? ____________
 - ¿Qué forma tiene la cabeza de un platillo? ____________
 - ¿Con qué técnica de bombo empiezo? ____________
+
+### ⭐ Evaluación del mes 1
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Las 7 notas con su cifrado y su grado.
+2. Las partes de la batería y dónde va cada una en el pentagrama.
+3. La postura, el agarre y las cuatro extremidades con su color.
+4. Una lectura de negras en redoblante y bombo.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: golpe completo (clase 3), bombo con talón abajo y la lectura de negras.

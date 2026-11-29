@@ -1,4 +1,4 @@
-# Piano · Nivel 1 · Clase 8: Mi primera melodía
+# Piano · Nivel 1 · Clase 8: Mi primera melodía · Evaluación del mes 2
 
 - **Mes:** 2 · PRIMERAS NOTAS Y RITMOS
 - **Objetivo:** Tocar completo el «Himno de la alegría» (Beethoven) con la mano derecha en posición de DO y acompañarlo con notas largas en la mano izquierda.
@@ -42,6 +42,13 @@ El «Himno de la alegría» completo con la mano derecha, con pulso estable y la
 1. ¿Qué notas usa el «Himno de la alegría»? ______________________________
 2. ☐ Toco el «Himno» con la mano derecha ☐ Con las dos manos
 3. ¿Qué sentiste al tocar tu primera melodía completa? ______________________________
+
+### ⭐ Evaluación del mes 2
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. El pulso con negras, blancas y redondas, contando en voz alta.
+2. Un ejercicio con silencios y otro con corcheas.
+3. Los compases de 2/4, 3/4 y 4/4: marco el primer tiempo.
+4. El «Himno de la alegría» completo con la mano derecha.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día con el «Himno».

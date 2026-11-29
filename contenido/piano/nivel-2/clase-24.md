@@ -1,4 +1,4 @@
-# Piano · Nivel 2 · Clase 24: Canciones completas
+# Piano · Nivel 2 · Clase 24: Canciones completas · Evaluación final del Nivel 2
 
 - **Mes:** 6 · APLICACIÓN MUSICAL
 - **Objetivo:** Integrar lo aprendido en el Nivel 2 tocando con las dos manos tres piezas completas y presentar la evaluación final del nivel.
@@ -58,6 +58,13 @@ juntos somos una canción.
 - ☐ Tríadas mayores y menores sobre los grados de Do.
 - ☐ Progresión C – G/B – Am/C – F/C con pedal.
 - ☐ Dos piezas del repertorio, con las dos manos.
+
+### ⭐ Evaluación final del Nivel 2
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Los acordes principales (I, IV y V) de la tonalidad.
+2. El pedal de resonancia bien cambiado en un acompañamiento.
+3. «Estrellita» con melodía y acordes, con dinámicas.
+4. «Mi primera banda» leyendo el cifrado.
 
 ### ⭐ Lo que ya sé hacer (autoevaluación del Nivel 2)
 Marca: 😀 lo hago bien · 🙂 casi · 😐 necesito practicar

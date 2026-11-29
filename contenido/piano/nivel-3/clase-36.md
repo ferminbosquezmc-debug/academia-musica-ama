@@ -1,4 +1,4 @@
-# Piano · Nivel 3 · Clase 36: ¡Presentación final!
+# Piano · Nivel 3 · Clase 36: ¡Presentación final! · Evaluación final del Nivel 3
 
 - **Mes:** 9 · INTERPRETACIÓN Y PRESENTACIÓN FINAL
 - **Objetivo:** Presentar en público el programa del Nivel 3 (técnica, obra, canción acompañada e improvisación) y cerrar los tres niveles del Método Integral AMA de Piano.
@@ -24,6 +24,12 @@
 
 ### 🎹 Mis acordes y escalas de los tres niveles
 ![Acordes y escalas de los tres niveles](piano/img/P3_resumen.svg)
+
+### ⭐ Evaluación final del Nivel 3
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Una pieza de mi repertorio, completa y con expresión.
+2. Una canción acompañando a otro músico o a una pista.
+3. El análisis de esa canción: tonalidad, grados y forma.
 
 ### ⭐ Lo que ya sé hacer (autoevaluación del Nivel 3)
 Marca: 😀 lo hago bien · 🙂 casi · 😐 necesito practicar

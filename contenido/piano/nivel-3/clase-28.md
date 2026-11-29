@@ -1,4 +1,4 @@
-# Piano · Nivel 3 · Clase 28: Acordes de séptima
+# Piano · Nivel 3 · Clase 28: Acordes de séptima · Evaluación del mes 7
 
 - **Mes:** 7 · TÉCNICAS INSTRUMENTALES
 - **Objetivo:** Formar el acorde de séptima de dominante y su resolución, nombrar las inversiones de un acorde y descubrir que los «acordes vecinos» del Nivel 2 eran inversiones.
@@ -74,6 +74,13 @@ la séptima me lleva al puerto seguro.
 1. Notas de D7: ______ – ______ – ______ – ______ · Resuelve a: ______
 2. ¿Qué inversión es MI – SOL – DO? ______
 3. Escribe la 2.ª inversión de F: ______ – ______ – ______
+
+### ⭐ Evaluación del mes 7
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Un acorde mayor y uno menor: digo cuál es al oírlo.
+2. Un pasaje con las dos manos juntas, legato y staccato.
+3. G7 y sus inversiones, resolviendo a Do.
+4. «Camino al hogar» con séptimas del cifrado.
 
 ### ⭐ Autoevaluación del mes 7
 | Puedo… | 😀 | 🙂 | 😐 |

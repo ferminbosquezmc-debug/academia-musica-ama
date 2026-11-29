@@ -1,4 +1,4 @@
-# Piano · Nivel 3 · Clase 32: Mi primera improvisación
+# Piano · Nivel 3 · Clase 32: Mi primera improvisación · Evaluación del mes 8
 
 - **Mes:** 8 · ARMONÍA Y ACOMPAÑAMIENTO
 - **Objetivo:** Conocer la escala pentatónica menor e improvisar con ella una melodía de 8 compases sobre un acompañamiento en La menor.
@@ -37,6 +37,13 @@ Improviso 8 compases sobre Am – F – G – Am (dos vueltas), con pregunta y r
 1. Notas de la pentatónica de La menor: ____ ____ ____ ____ ____
 2. ¿Qué dos grados de la escala menor no están? ______
 3. Mi idea favorita de hoy (notas o ritmo): ______________________________
+
+### ⭐ Evaluación del mes 8
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. La familia de acordes de una tonalidad, con sus grados.
+2. Un estilo de acompañamiento distinto en la misma canción.
+3. Una canción corta transportada a otra tonalidad.
+4. Mi solo de 8 compases con la pentatónica menor.
 
 ### ⭐ Autoevaluación del mes 8
 | Puedo… | 😀 | 🙂 | 😐 |

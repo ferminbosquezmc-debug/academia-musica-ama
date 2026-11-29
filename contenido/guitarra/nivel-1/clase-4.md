@@ -1,4 +1,4 @@
-# Guitarra · Nivel 1 · Clase 4: El pentagrama
+# Guitarra · Nivel 1 · Clase 4: El pentagrama · Evaluación del mes 1
 
 - **Mes:** 1 · CONOCIENDO LA MÚSICA Y LA GUITARRA
 - **Objetivo:** Conocer el pentagrama y la clave de sol, y tocar las primeras notas pisadas en la 1.ª cuerda: MI, FA y SOL.
@@ -35,6 +35,13 @@
 ### ✏️ Escribe
 - Notas de las líneas: ____ – ____ – ____ – ____ – ____
 - Notas de los espacios: ____ – ____ – ____ – ____
+
+### ⭐ Evaluación del mes 1
+Me grabo en video (o audio) y lo envío a mi docente con la entrega:
+1. Las 7 notas con su cifrado, su grado y su color.
+2. Las partes de la guitarra y las 6 cuerdas al aire.
+3. La postura y la posición de las dos manos.
+4. MI, FA y SOL en la 1.ª cuerda, leídas en el pentagrama.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: i-m en la 1.ª cuerda + MI-FA-SOL.
