@@ -12,6 +12,8 @@
 
 **Música** = sonidos + silencios + tiempo.
 
+[[descubre]]
+
 ### 📖 Aprendo · Las notas musicales
 Toda la música se escribe con **7 sonidos principales**, las **notas musicales**. Después de SI vuelve DO, más agudo:
 
@@ -39,6 +41,8 @@ La escala tiene **7 grados**: son los **números del 1 al 7** que indican el **l
 ![Los 7 grados y la octava en el pentagrama](guitarra/img/G1_grados.svg)
 
 El color AMA te ayuda a reconocer la nota; **lo importante es el nombre**.
+
+[[explorador]]
 
 ### 📖 Los elementos de la música
 | Elemento | Qué es | Ejemplo |
@@ -73,7 +77,13 @@ El color AMA te ayuda a reconocer la nota; **lo importante es el nombre**.
 - ☐ Repito el ejercicio «¿Qué suena?» de esta clase hasta acertar los 5 fragmentos. Mi resultado: ________
 
 ### ✅ ¿Lo logré?
+[[pregunta-sonido]]
+
 - ☐ Digo las 7 notas en orden. ☐ Conozco su cifrado. ☐ Sé que la escala tiene 7 grados y que la octava (8) es la misma nota que el 1 (grave y aguda). ☐ Distingo melodía, armonía y ritmo.
+
+[[mision]]
+
+[[avanzar]]
 
 ---
 
