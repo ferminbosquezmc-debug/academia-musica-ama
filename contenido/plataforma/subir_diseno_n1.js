@@ -104,7 +104,7 @@ Object.assign(TX, { 'guitarra/img/N1_que_es_acorde.svg': ['Qué es un acorde', '
   'guitarra/img/G_formas_fa.svg': ['Cinco formas de tocar FA', 'Las cinco suenan FA – LA – DO en distintos lugares del mástil. Empieza por la 3 (pequeño) y la 2; la 1 es la cejilla completa. El número dorado de la izquierda es el traste donde empieza.'],
   'guitarra/img/G13_rasgueo.svg': ['El rasgueo', 'La mano rasguea sobre la boca moviendo la muñeca: ↓ hacia el suelo, ↑ hacia el techo.'] });
 const NUEVAS = Object.keys(TX);
-let mod = (fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'cifrado.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'recorrido.js'), 'utf8')).replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
+let mod = (fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'cifrado.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'recorrido.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'oido.js'), 'utf8')).replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
 /* Si la página ya trae el rediseño (versión publicada), se reemplaza el bloque viejo por el nuevo; si no, se inserta antes de perfil(). */
 const MARCA = mod.slice(0, 40), ya = t.indexOf(MARCA);
 if (ya >= 0) { const fin = t.indexOf('\nfunction perfil(){', ya); if (fin < 0) throw new Error('No encuentro el final del bloque'); t = t.slice(0, ya) + mod + t.slice(fin); }
