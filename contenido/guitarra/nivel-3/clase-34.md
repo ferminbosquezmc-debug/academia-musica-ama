@@ -42,6 +42,8 @@ Elijo una canción de mi repertorio (Nivel 2 y 3) y acompaño a un compañero qu
 
 - ☐ Tonalidad y capo · ☐ Tempo · ☐ Estilo de acompañamiento · ☐ Introducción y final.
 
+![Los acordes de «Juntos»: G, D, Em y C (y Am)](guitarra/img/G2_acordes_mes4.svg)
+
 ### 🎵 Canción con cifrado · «Juntos» (canción AMA) · para acompañar a un cantante
 **Tonalidad:** Sol mayor · **Forma:** introducción, estrofa y coro · estrofa suave (*p*), coro más fuerte (*mf*)
 
