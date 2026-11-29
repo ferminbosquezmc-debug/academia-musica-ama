@@ -5,6 +5,7 @@ const { C, NOTA, W, chip, txt, svg, f1, pent } = require('./tecnicas_motor.js');
 const { claveFa } = require('./tecnicas_gran.js');
 const { mastil, tit, nota, caja, GOLDTX } = require('./tecnicas_bajo1.js');
 const { caja4, cab, bola, leyenda, G, M, CHROM } = require('./tecnicas_bajo2.js');
+const { mastilFoto } = require('./tecnicas_bajo_foto.js');
 const OUT = path.join(__dirname, 'img_bajo');
 const out = (n, h, label, b) => fs.writeFileSync(path.join(OUT, n + '.svg'), svg(h, label, b));
 const circ = (x, y, r, t, fill, tx = '#fff', size) => `<circle cx="${f1(x)}" cy="${f1(y)}" r="${r}" fill="${fill}" stroke="${C.IV}" stroke-width="3"/>` + txt(x, y + r * .36, t, { size: size || f1(r * .95), w: 700, fill: tx });
@@ -49,7 +50,8 @@ const MUTEC = '#8a7f6e', TC = { T: '#E5312B', P: '#2F6FD8', x: MUTEC };
 
 /* 28 · Octavas */
 (() => { let b = cab('El truco de las octavas', 'Dos cuerdas y dos trastes');
-  const m = mastil({ y0: 170, desde: 2, trastes: 6, fw: 128, marcas: [M(4, 3, 1, 'SOL'), M(2, 5, 8, 'SOL'), M(3, 5, 1, 'RE'), M(1, 7, 8, 'RE'), [5, 3, '8↓', G['♭3'], 'RE']] }); b += m.b;
+  /* 2026-11-29: las octavas sobre el mástil real del bajo (foto), pedido del director */
+  const m = mastilFoto({ x: 150, y: 150, w: 820, hasta: 7, notas: [M(4, 3, 1, 'SOL'), M(2, 5, 8, 'SOL'), M(3, 5, 1, 'RE'), M(1, 7, 8, 'RE'), [5, 3, '8↓', G['♭3'], 'RE']] }); b += m.b;
   let y = m.h + 10; b += leyenda(y, [[1, 'nota'], [8, 'octava arriba'], ['♭3', 'octava abajo']]).replace(/>♭3</, '>8↓<');
   b += nota(y + 50, 'Arriba: dos cuerdas más agudas, dos trastes adelante.', { size: 24, fill: C.IV }) + nota(y + 84, 'Abajo: dos cuerdas más graves, dos trastes atrás.', { size: 24, fill: C.IV });
   y += 150; b += tit(y, 'Escala mayor en una sola cuerda (cuerda LA)', { size: 30 });
