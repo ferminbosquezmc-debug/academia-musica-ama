@@ -16,6 +16,7 @@ h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(26px,4vw,34px)}
 header p{max-width:62ch;margin-top:12px;color:var(--mute)}
 .comp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:18px}
 @media (max-width:720px){.comp{grid-template-columns:minmax(0,1fr)}}
+.comp.uno{grid-template-columns:minmax(0,1fr);max-width:720px}
 .comp figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .comp figcaption{display:flex;flex-direction:column;gap:6px}.comp figcaption b{font:600 15px var(--body);letter-spacing:.04em}
 .comp .old{background:#fff;border-radius:10px;display:block;width:100%;height:auto}
@@ -129,9 +130,8 @@ button:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 </header>
 
 <section>
- <h2>1 · La lámina, antes y después</h2>
- <div class="comp">
-  <figure><span class="badge">Actual</span><img class="old" src="{{ACTUAL}}" alt="Lámina actual de las partes de la guitarra"><figcaption><b>Lo que tiene hoy</b><ul><li>Dibujo con figuras planas, sin volumen ni madera.</li><li>Hoja vertical para imprimir: en el teléfono el texto queda diminuto.</li><li>Fondo blanco que choca con la plataforma oscura.</li></ul></figcaption></figure>
+ <h2>1 · La lámina de las partes</h2>
+ <div class="comp uno">
   <figure><span class="badge nueva">Nueva</span><div class="lam">{{NUEVA}}</div><div class="info" id="info-comp" aria-live="polite"><span class="mute">Toca un número del dibujo.</span></div><figcaption><b>Lo que cambia</b><ul><li>Imagen hecha con ChatGPT a partir del prompt G-02: guitarra clásica con madera, brillo y roseta de colores.</li><li>Fondo oscuro que se integra a la plataforma.</li><li>Interactiva: al tocar un número se ilumina la parte y aparece su nombre en letra grande.</li></ul></figcaption></figure>
  </div>
 </section>
