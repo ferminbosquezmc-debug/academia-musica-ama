@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-11-30 · plataforma v172
+Actualizado: 2026-11-30 · plataforma v173
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -64,7 +64,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   4. el lector de pantalla da un aviso al empezar y uno al terminar la escala (G1-14);
   5. el video de la clase 1 sigue pendiente dentro de A4 (G1-15).
 
-### G1-MASTIL · Guitarra N1 · Clases 3, 4, 6 y 7 (Propuesta, sin autorizar)
+### G1-MASTIL · Guitarra N1 · Clases 3, 4, 6 y 7 (Clase 3 aprobada y publicada en v173, orden AMA-ML-01; clases 4, 6 y 7 sin autorizar)
 
 - **Objetivo pedagógico:** ubicar y escuchar las cuerdas al aire y las notas de la 1.ª y 2.ª cuerda tocándolas en un mástil.
 - **Idea:** un mástil interactivo reutilizable (guitarra de 6 cuerdas y bajo de 5) que suena al tocar cada nota, con nombre, letra y color.
@@ -98,6 +98,11 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-11-30 | Modificación | v173 publicada: G1-MASTIL (mástil interactivo en Guitarra N1 clase 3). Versión viva idéntica a `publicada/plataforma.html`; 20 reglas de la base conservadas; G1-16 sin corregir por decisión del director |
+| 2026-11-30 | Decisión | El director validó G1-MASTIL en su teléfono (8 de 8 pruebas, sin observaciones), lo aprobó y autorizó la v173, el commit a `main` y la incorporación oficial de AMA Music Lab |
+| 2026-11-30 | Prueba | Vista previa temporal privada de G1-MASTIL para el teléfono del director: https://claude.ai/artifact/GKaZ6hjVx4P7qVCSM3Y9HX |
+| 2026-11-30 | Modificación | AMA-ML-01 (G1-MASTIL) desarrollada y probada, sin commit ni publicación: `[[mastil]]` en Guitarra N1 clase 3 con `viFB`/`viMark` ampliados (sin opciones dibujan igual), `mastil.js` y `subir_mastil.js`. La imagen N1_cuerdas se conserva |
+| 2026-11-30 | Modificación | AMA-ML-00: seis documentos de AMA Music Lab v1.0 en `docs/` y referencia en `CLAUDE.md` §0 |
 | 2026-11-30 | Modificación | v172 publicada: G1-C01-PERFECCIONAMIENTO (`piloto.js` y `G1_grados.svg` para las 5 carreras); cambios integrados en `main` |
 | 2026-11-30 | Modificación | `CLAUDE.md` §1: regla permanente de eficiencia operativa |
 | 2026-11-30 | Decisión | El director aprobó G1-C01-PERFECCIONAMIENTO, autorizó la lámina corregida para las 5 carreras, la unión con `main` y la v172; agregó la regla de eficiencia operativa y dejó pendiente la producción del video |

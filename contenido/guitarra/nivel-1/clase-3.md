@@ -29,6 +29,8 @@ Una **octava** es la distancia entre una nota y la siguiente con el **mismo nomb
 
 ![Las seis cuerdas](guitarra/img/N1_cuerdas.svg)
 
+[[mastil]]
+
 ### 🎸 Practico
 - ☐ Toco la 6.ª cuerda y **la miro**: se ve borrosa porque vibra.
 - ☐ **Sonido y silencio:** toco la cuerda y la apago con la palma. «4 y 4»: 4 tiempos de sonido y 4 de silencio.

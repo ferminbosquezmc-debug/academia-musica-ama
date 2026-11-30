@@ -1,0 +1,13 @@
+# AMA Music Lab v1.0 — Marco maestro
+Estado: propuesta consolidada para aprobación; no implementada.
+Institución: Arp Music Academy (AMA). Base reportada: v172, main d887b6d; verificar HEAD sin auditoría global. Clase piloto validada por el usuario en móvil, audio, ejercicios y lector de pantalla; video pendiente.
+## Propósito
+Laboratorio modular para descubrir, escuchar, practicar y dominar música. Un componente configurable por clase, no copias por carrera. Guitarra primero; bajo de cinco cuerdas prioritario después; extensible a bajo de cuatro/seis, piano, batería, canto, Audio Técnica, Música e IA y teoría. No alterar Formación Ministerial ni su ficha.
+## Gobierno
+Subordinado a CLAUDE.md, AMA_MASTER_PROMPT, AMA_AUDIT_MATRIX_V2, AMA_VISUAL_STANDARD, AMA_QUALITY_CONTROL, AMA_EXECUTION_PLAN y skills ama-auditar, ama-crear, ama-actualizar, ama-validar. Resolver conflictos mediante aprobación, no sustituir reglas. Mantener metodología institucional de diez pasos, currículo y fichas vigentes. Estados propuesta/desarrollada/probada/aprobada. Secuencia de uso del laboratorio: descubrir, comprender, explorar, practicar, desafiar, demostrar, aplicar; no reemplaza los diez pasos.
+## Arquitectura lógica
+Music Engine (teoría), Audio Engine (sonido), Instrument Engine (posiciones), Visual Engine (representación), Game Engine (preguntas), Assessment Engine (evidencias), Progress Engine (historial), Accessibility Engine (interacción accesible). Son responsabilidades, no ocho servicios obligatorios. Fretboard, Interval, Scale, Chord, Game y Progress Lab consumen funciones compartidas. Reutilizar código, persistencia y estilos actuales. Sin dependencias externas nuevas salvo justificación aprobada.
+## Identidad y accesibilidad
+Negro cálido #0B0907, oro #F2A31B, marfil #FBF7EF; colores de notas exactos del estándar vigente (no copiar colores provisionales de prototipos). Colores asociados a nombre de nota, no grado; distinguir tónica por forma/texto. Contraste mínimo 4.5:1 para texto normal, foco visible, teclado, lector de pantalla, objetivos táctiles 44 px, A/A+/A++, movimiento reducido, no depender del color. Móvil 375 px y escritorio. Diagramas SVG precisos; ilustración editorial cálida, anatomía real. Video 16:9 separado del diseño web.
+## Alcance
+Generación 1: núcleo musical, mástil, audio, intervalos, escalas básicas y juegos necesarios. Generación 2: acordes, práctica, progreso y expansión. Generación 3: detección acústica y tutor IA, no autorizados ahora. La lógica inicial no requiere IA externa; infraestructura puede tener costos. No introducir bloqueos de avance nuevos sin aprobación.

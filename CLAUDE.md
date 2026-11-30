@@ -24,6 +24,7 @@ Instrucciones de trabajo para **todas** las carreras, asignaturas y niveles de l
    | [AMA_VISUAL_STANDARD.md](docs/AMA_VISUAL_STANDARD.md) | Identidad, paleta, código cromático, láminas, anatomía, video |
    | [AMA_QUALITY_CONTROL.md](docs/AMA_QUALITY_CONTROL.md) | Estados, lista por clase, pruebas antes de publicar, registro de pruebas |
    | [AMA_EXECUTION_PLAN.md](docs/AMA_EXECUTION_PLAN.md) | Órdenes, informe de entrega y **bitácora** |
+| AMA Music Lab v1.0: [MASTER](docs/AMA_MUSIC_LAB_MASTER.md), [ENGINE](docs/AMA_MUSIC_ENGINE.md), [FRETBOARD](docs/AMA_FRETBOARD_SPEC.md), [GAMES](docs/AMA_GAMES_SPEC.md), [PROGRESS](docs/AMA_LEARNING_PROGRESS.md), [PLAN](docs/AMA_IMPLEMENTATION_PLAN.md) | Laboratorio musical modular: **propuesta no implementada**, subordinada a este documento. Cada puerta del plan requiere autorización del director |
 
    Si un tema ya está en un documento, se actualiza ahí; no se crea otro documento para lo mismo.
 

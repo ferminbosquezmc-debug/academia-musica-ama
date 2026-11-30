@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-11-30 · plataforma v172
+Actualizada: 2026-11-30 · plataforma v173
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -48,7 +48,8 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-02 | 1 | Sin apertura que despierte el interés | CREAR → Descubrir con sonido | Resuelto (v171) |
 | G1-03 | 1 | La consolidación no exige logro demostrado | CREAR → misión (8/10 grados y 5/5 ¿Qué suena?) | Resuelto (v171) |
 | G1-04 | Todas | Sin control de tamaño de letra | CREAR → A / A+ / A++ en Mi perfil | Resuelto (v171) |
-| G1-05 | 3, 4, 6, 7 | Cuerdas y notas como láminas fijas (N1_cuerdas, N1_cuerda1, N1_cuerda2, N1_cuerdas_1y2) | TRANSFORMAR → mástil interactivo reutilizable con el bajo | Pendiente · orden propuesta G1-MASTIL |
+| G1-05 | 3, 4, 6, 7 | Cuerdas y notas como láminas fijas (N1_cuerdas, N1_cuerda1, N1_cuerda2, N1_cuerdas_1y2) | TRANSFORMAR → mástil interactivo reutilizable con el bajo | En curso: clase 3 aprobada y publicada (v173, AMA-ML-01); faltan 4, 6 y 7 |
+| G1-16 | Todas | La paleta compartida de la plataforma (`NCOL`, usada por `nc()`) no es la del estándar (`#FFD21F`, `#283593`…) | MEJORAR, con orden propia | Pendiente por decisión del director (no corregir todavía): el mástil de la clase 3 ya usa el estándar (`pal:'std'`); cambiar `NCOL` afecta a todas las carreras |
 | G1-06 | 9, 10, 11 | Acordes como láminas fijas | TRANSFORMAR → diagrama que suena (acorde y nota por nota) | Pendiente |
 | G1-07 | 5, 6, 7 | Ritmos sin sonido sincronizado | TRANSFORMAR → ritmo con metrónomo | Pendiente |
 | G1-08 | 3 a 11 | Ningún interactivo dentro de la clase | MEJORAR → llevar instrumento virtual, metrónomo y partitura al paso donde se usan | Pendiente |

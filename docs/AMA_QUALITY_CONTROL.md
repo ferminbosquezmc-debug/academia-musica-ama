@@ -71,6 +71,12 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | 375 px y escritorio, A y A++, teclado, foco visible, movimiento reducido y consola | Sin desplazamiento horizontal, foco de 3 px, sin movimiento, sin errores; las imágenes cargan y tienen texto alternativo | Probada |
 | 2026-11-30 | G1-C01-PERFECCIONAMIENTO | v172 | Versión viva sin cambios concurrentes antes de publicar; publicada con las 20 reglas de la base | Correcto (sin repetir pruebas: el componente no cambió desde la validación) | Probada |
 | 2026-11-30 | G1-C01-PERFECCIONAMIENTO | v172 | Sonido y lector de pantalla en el teléfono real del director | — | Pendiente |
+| 2026-11-30 | AMA-ML-01 | candidata → v173 | 36 posiciones (cuerdas 1–6, trastes 0–5), contra tabla independiente | 36/36: nota, cifrado, octava, Hz (MI2 82,41 … LA4 440,00), cuerda, traste y sonido | Probada |
+| 2026-11-30 | AMA-ML-01 | candidata → v173 | Instrumento virtual: `viFB` y `viMark` sin opciones | Salida idéntica a v172 (guitarra, bajo 4 y 5, con y sin nombres) | Probada |
+| 2026-11-30 | AMA-ML-01 | candidata → v173 | 375 px, A++, teclado y flechas, foco, lector, contraste, colores del estándar, consola | Sin desplazamiento de página (el mástil se desliza dentro de su caja); objetivos 48×44 px; contraste ≥ 4,5:1; sin errores | Probada |
+| 2026-11-30 | AMA-ML-01 | candidata → v173 | Otras clases (pasos Leer y Prueba) y `subir_mastil.js` dos veces | Iguales salvo clase 3 (piano 11 varía al azar también en v172); idempotente | Probada |
+| 2026-11-30 | AMA-ML-01 | candidata (vista previa) | Teléfono real del director | 8 de 8 pruebas satisfactorias, sin observaciones | Aprobada |
+| 2026-11-30 | AMA-ML-01 | v173 | Versión viva frente a `publicada/plataforma.html`; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | La unión con `main` no tiene conflictos (prueba en seco) y no cambia la página pública ni la plataforma | Correcto | Probada |
