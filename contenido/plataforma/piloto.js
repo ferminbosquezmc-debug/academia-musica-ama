@@ -7,16 +7,17 @@
    · [[avanzar]]    Avanzar: lo que viene en la clase 2.
    Además, en Mi perfil: tamaño de letra A / A+ / A++ para toda la plataforma (S.fz, por zoom del documento).
    Sonido generado en el teléfono con lbNote (el mismo motor del Laboratorio). Sin dependencias externas. ===== */
-const PLN = [['DO', 'C', 'rojo', '#e5312b'], ['RE', 'D', 'naranja', '#f07c1b'], ['MI', 'E', 'amarillo', '#f2c41b'], ['FA', 'F', 'verde', '#3fae4a'],
-  ['SOL', 'G', 'celeste', '#3fb6e8'], ['LA', 'A', 'índigo', '#4b4fc4'], ['SI', 'B', 'violeta', '#9b4fd1'], ['DO', 'C', 'rojo', '#e5312b']];
+/* Colores de nota: fuente única NCOL/NTXT (orden AMA-ML-05A) */
+const PLN = [['DO', 'C', 'rojo', 'Do'], ['RE', 'D', 'naranja', 'Re'], ['MI', 'E', 'amarillo', 'Mi'], ['FA', 'F', 'verde', 'Fa'],
+  ['SOL', 'G', 'celeste', 'Sol'], ['LA', 'A', 'índigo', 'La'], ['SI', 'B', 'violeta', 'Si'], ['DO', 'C', 'rojo', 'Do']].map(n => [n[0], n[1], n[2], NCOL[n[3]]]);
 const PLM = [60, 62, 64, 65, 67, 69, 71, 72]; /* MIDI: 60 = DO4 (DO central, 261,63 Hz), 72 = DO5 (523,25 Hz) */
 const plHz = m => 440 * Math.pow(2, (m - 69) / 12);
 const plSt = () => (S.pl = S.pl || {});
 let PLT = [], PLq = null, PLqr = false; /* fragmento que está sonando: no se guarda, hay que escucharlo antes de responder */
 function plCalla() { PLT.forEach(clearTimeout); PLT = []; document.querySelectorAll('.pl-g.on').forEach(b => b.classList.remove('on'));
   document.querySelectorAll('.pl-info[aria-live="off"]').forEach(i => i.setAttribute('aria-live', 'polite')); }
-/* G1-C01-PERFECCIONAMIENTO: letra del botón encendido con contraste de al menos 4,5:1 (negro; blanco sobre LA y SI) */
-const plTx = g => (g === 5 || g === 6 ? '#fff' : '#000');
+/* Letra del botón encendido: NTXT (contraste ≥ 4,5:1; orden AMA-ML-05A) */
+const plTx = g => ntx(PLN[g][3]);
 function plNota(m, t, d) { lbNote(m, t, d || .9, { vol: .26 }); }
 /* Toca una serie de grados y enciende cada botón mientras suena.
    Lector de pantalla (G1-C01-PERFECCIONAMIENTO): mientras suena la serie no se anuncia nota por nota;

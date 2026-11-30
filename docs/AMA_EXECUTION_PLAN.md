@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-11-30 · plataforma v173
+Actualizado: 2026-11-30 · plataforma v174
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -98,6 +98,13 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-11-30 | Modificación | v174 publicada: G1-16 cerrado (paleta única `NCOL`/`NTXT` y 114 láminas con los colores oficiales). Punto de restauración: v173 (`a45eb29`) |
+| 2026-11-30 | Decisión | El director validó la v174 en su teléfono (9 de 9 pruebas, 5 carreras, sin observaciones) y autorizó publicarla. Las 256 imágenes citadas y las 261 de la vista previa no son una inconsistencia: 5 fotos de guitarra se citan con nombre armado en el código |
+| 2026-11-30 | Prueba | AMA-ML-06: validación conjunta de las fases A y B (60 clases N1 de 5 carreras, 157 imágenes, mástil 36/36); regla de fuente única `NCOL`/`NTXT` en `AMA_VISUAL_STANDARD.md` §2; G1-17 registrada como propuesta futura; vista previa privada para el director |
+| 2026-11-30 | Modificación | AMA-ML-05C (G1-16): 33 láminas mixtas corregidas solo en lo que identifica notas (701 colores, 45 letras); 107 usos con otra función conservados. Inventario definitivo de las 173 en `contenido/respaldo/2026-11-30_paleta-laminas/EXCEPCIONES.md`. Sin commit ni publicación |
+| 2026-11-30 | Modificación | AMA-ML-05B (G1-16 fase B), sin commit ni publicación: 81 láminas con los colores del estándar (piano 27, guitarra 28, bajo 26); 225 letras ajustadas a contraste ≥ 4,5:1. Respaldo y excepciones en  |
+| 2026-11-30 | Incidencia | Las láminas con colores antiguos son 173, no 138 (el conteo previo solo buscó 4 tonos). 92 no se modificaron: 59 usan esos tonos para otra cosa y 33 son mixtas |
+| 2026-11-30 | Modificación | AMA-ML-05A (G1-16 fase A), sin commit ni publicación: `NCOL`/`NTXT` con los 7 colores del estándar (`subir_paleta.js`); `piloto.js` e `instrumento.js` leen esa fuente (se retira `VISTD`). Respaldo en `contenido/respaldo/2026-11-30_paleta-unica/`. No se publica hasta completar la fase B (138 láminas) |
 | 2026-11-30 | Modificación | v173 publicada: G1-MASTIL (mástil interactivo en Guitarra N1 clase 3). Versión viva idéntica a `publicada/plataforma.html`; 20 reglas de la base conservadas; G1-16 sin corregir por decisión del director |
 | 2026-11-30 | Decisión | El director validó G1-MASTIL en su teléfono (8 de 8 pruebas, sin observaciones), lo aprobó y autorizó la v173, el commit a `main` y la incorporación oficial de AMA Music Lab |
 | 2026-11-30 | Prueba | Vista previa temporal privada de G1-MASTIL para el teléfono del director: https://claude.ai/artifact/GKaZ6hjVx4P7qVCSM3Y9HX |

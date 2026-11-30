@@ -581,7 +581,7 @@ td .gblk{min-width:3.2em;width:4.2em}
 <script>
 const $=s=>document.querySelector(s);
 /* Paleta oficial del Método Integral AMA (07_ATLAS_VISUAL/sistema/ama-colores.json) */
-const NCOL={Do:'#E5312B',Re:'#F57C00',Mi:'#FFD21F',Fa:'#2E9E4F',Sol:'#2AA7E8',La:'#283593',Si:'#8E3BB8'},NTXT={'#E5312B':'#fff','#F57C00':'#1A1A1A','#FFD21F':'#1A1A1A','#2E9E4F':'#1A1A1A','#2AA7E8':'#1A1A1A','#283593':'#fff','#8E3BB8':'#fff'},NORD=['Do','Re','Mi','Fa','Sol','La','Si'],NEN={C:'Do',D:'Re',E:'Mi',F:'Fa',G:'Sol',A:'La',B:'Si'};
+const NCOL={Do:'#E5312B',Re:'#F07C1B',Mi:'#F2C41B',Fa:'#3FAE4A',Sol:'#3FB6E8',La:'#4B4FC4',Si:'#9B4FD1'},NTXT={'#E5312B':'#000','#F07C1B':'#000','#F2C41B':'#000','#3FAE4A':'#000','#3FB6E8':'#000','#4B4FC4':'#fff','#9B4FD1':'#fff'},NORD=['Do','Re','Mi','Fa','Sol','La','Si'],NEN={C:'Do',D:'Re',E:'Mi',F:'Fa',G:'Sol',A:'La',B:'Si'};
 const hx=c=>[1,3,5].map(i=>parseInt(c.substr(i,2),16));
 const mixc=(a,b)=>'#'+hx(a).map((v,i)=>Math.round((v+hx(b)[i])/2).toString(16).padStart(2,'0')).join('');
 function nc(n){const m=String(n).trim().match(/^(Do|Re|Mi|Fa|Sol|La|Si|[A-G])([♯♭#]?)$/);if(!m)return null;const b=NEN[m[1]]||m[1];return NCOL[b]} /* las alteraciones conservan el color de su nota natural */
@@ -5288,9 +5288,8 @@ function viKS(m,dur,bright){const k=m+'|'+bright;if(VIBUF[k])return VIBUF[k];con
 function viPluck(m,t0,bass,vol,tone){const c=AC();if(c.state==='suspended')c.resume();const s=c.createBufferSource(),g=c.createGain(),lp=c.createBiquadFilter();s.buffer=viKS(m,bass?2.4:2.8,!bass);lp.type='lowpass';lp.frequency.value=tone||(bass?1400:5200);g.gain.value=(bass?.75:.5)*(vol||1);s.connect(lp).connect(g).connect(c.destination);s.start(t0||c.currentTime)}
 function viPiano(m,t0){const c=AC();if(c.state==='suspended')c.resume();const t=t0||c.currentTime,f=440*Math.pow(2,(m-69)/12),g=c.createGain(),dec=Math.max(.9,3.2-(m-48)*.06);g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.3,t+.006);g.gain.exponentialRampToValueAtTime(.001,t+dec);g.connect(c.destination);
  [1,2,3,4,5].forEach((h,i)=>{const o=c.createOscillator(),a=c.createGain();o.type='sine';o.frequency.value=f*h;a.gain.value=[1,.45,.22,.12,.06][i];o.connect(a).connect(g);o.start(t);o.stop(t+dec+.05)})}
-/* Paleta del estándar institucional (AMA_VISUAL_STANDARD.md §2) para AMA Music Lab: [fondo, letra con contraste ≥ 4,5:1]. Los ♯ conservan el color de su natural. */
-const VISTD={Do:['#E5312B','#000'],Re:['#F07C1B','#000'],Mi:['#F2C41B','#000'],Fa:['#3FAE4A','#000'],Sol:['#3FB6E8','#000'],La:['#4B4FC4','#fff'],Si:['#9B4FD1','#fff']};
-const viCol=(n,std)=>{if(std){const c=VISTD[String(n).replace(/[♯#]/,'')];if(c)return c}const col=nc(n)||'#f2a31b';return [col,ntx(col)]};
+/* Colores de nota: fuente única NCOL/NTXT (AMA_VISUAL_STANDARD.md §2, orden AMA-ML-05A). Los ♯ conservan el color de su natural. */
+const viCol=n=>{const col=nc(n)||'#f2a31b';return [col,ntx(col)]};
 const viName=m=>{const i=((m%12)+12)%12;return [SN[i],CN[i]]};
 /* ---- Diapasón (guitarra y bajo) ---- */
 function viOpen(car){return car==='guitarra'?[64,59,55,50,45,40]:VIb5?[43,38,33,28,23]:[43,38,33,28]}
@@ -5303,10 +5302,10 @@ function viFB(car,o){o=o||null;const op=viOpen(car),S6=op.length,F=o&&o.F||12,x0
  for(let s=1;s<=S6;s++)v+='<line class="vi-st" data-s="'+s+'" x1="'+(x0-34)+'" x2="'+(x0+F*fw)+'" y1="'+ys(s)+'" y2="'+ys(s)+'" stroke="#d8cfbd" stroke-width="'+(car==='guitarra'?1+(s-1)*.45:2+(s-1)*.6)+'"/><text x="8" y="'+(ys(s)+4)+'" fill="#a79f8e" font-size="12">'+s+'</text>';
  for(let f=1;f<=F;f++)v+='<text x="'+cx(f)+'" y="'+(H-6)+'" fill="#a79f8e" font-size="12" text-anchor="middle">'+f+'</text>';
  for(let s=1;s<=S6;s++)for(let f=0;f<=F;f++)v+='<rect data-vf="'+s+','+f+'" x="'+(f?x0+(f-1)*fw:x0-ow)+'" y="'+(ys(s)-sy/2)+'" width="'+(f?fw:ow)+'" height="'+sy+'" fill="transparent" style="cursor:pointer"'+(ax?' tabindex="0" role="button" aria-label="Cuerda '+s+', '+(f?'traste '+f:'al aire')+'"':'')+'/>';
- if(show!=='none')for(let s=1;s<=S6;s++)for(let f=0;f<=F;f++){const m=op[s-1]+f,[n]=viName(m);if(show==='nat'&&/♯/.test(n))continue;const[col,tx]=viCol(n,std);v+='<g pointer-events="none" opacity="'+(std?'1':'.85')+'"><circle cx="'+cx(f)+'" cy="'+ys(s)+'" r="'+(std?13:11)+'" fill="'+col+'"/><text x="'+cx(f)+'" y="'+(ys(s)+3.5)+'" text-anchor="middle" font-size="'+(std?10:8.5)+'" font-weight="700" fill="'+tx+'">'+n+'</text></g>'}
+ if(show!=='none')for(let s=1;s<=S6;s++)for(let f=0;f<=F;f++){const m=op[s-1]+f,[n]=viName(m);if(show==='nat'&&/♯/.test(n))continue;const[col,tx]=viCol(n);v+='<g pointer-events="none" opacity="'+(std?'1':'.85')+'"><circle cx="'+cx(f)+'" cy="'+ys(s)+'" r="'+(std?13:11)+'" fill="'+col+'"/><text x="'+cx(f)+'" y="'+(ys(s)+3.5)+'" text-anchor="middle" font-size="'+(std?10:8.5)+'" font-weight="700" fill="'+tx+'">'+n+'</text></g>'}
  return v+'<g class="vi-mk"></g></svg>'}
 function viMark(svg,list){const g=svg.querySelector('.vi-mk');if(!g)return;const car=svg.dataset.car||VIsel,op=viOpen(car),[x0,fw,sy,y0,ow]=svg.dataset.g?svg.dataset.g.split(',').map(Number):[46,58,34,26,40],cx=f=>f?x0+(f-.5)*fw:x0-ow/2;
- g.innerHTML=list.map(([s,f,x])=>{const y=y0+(s-1)*sy;if(x)return '<text x="'+(x0-ow/2)+'" y="'+(y+5)+'" text-anchor="middle" font-size="16" font-weight="700" fill="#e0685a">✕</text>';const m=op[s-1]+f,[n,l]=viName(m),[col,tx]=viCol(n,svg.dataset.pal==='std'),lab=n+' · '+l,w=Math.max(40,lab.length*6.4+12),c=Math.max(w/2+2,cx(f));
+ g.innerHTML=list.map(([s,f,x])=>{const y=y0+(s-1)*sy;if(x)return '<text x="'+(x0-ow/2)+'" y="'+(y+5)+'" text-anchor="middle" font-size="16" font-weight="700" fill="#e0685a">✕</text>';const m=op[s-1]+f,[n,l]=viName(m),[col,tx]=viCol(n),lab=n+' · '+l,w=Math.max(40,lab.length*6.4+12),c=Math.max(w/2+2,cx(f));
   return '<rect x="'+(c-w/2)+'" y="'+(y-10)+'" width="'+w+'" height="20" rx="10" fill="'+col+'" stroke="#fff" stroke-width="1.6"/><text x="'+c+'" y="'+(y+4.5)+'" text-anchor="middle" font-size="12" font-weight="700" fill="'+tx+'">'+lab+'</text>'}).join('')}
 function viChord(name,up){const sh=(VIG.find(x=>x[0]===name)||[])[1];if(!sh)return;VIch=name;const svg=document.querySelector('#v-vinst .vi-fb'),op=viOpen('guitarra');const L=[];
  sh.forEach((f,i)=>{const s=6-i;L.push(f<0?[s,0,1]:[s,f])});if(svg)viMark(svg,L);
@@ -5371,16 +5370,17 @@ function viLec(K,st){if(st!==2)return;const m=/^\d-0([a-z]+)-/.exec(K);if(!m||!V
    · [[avanzar]]    Avanzar: lo que viene en la clase 2.
    Además, en Mi perfil: tamaño de letra A / A+ / A++ para toda la plataforma (S.fz, por zoom del documento).
    Sonido generado en el teléfono con lbNote (el mismo motor del Laboratorio). Sin dependencias externas. ===== */
-const PLN = [['DO', 'C', 'rojo', '#e5312b'], ['RE', 'D', 'naranja', '#f07c1b'], ['MI', 'E', 'amarillo', '#f2c41b'], ['FA', 'F', 'verde', '#3fae4a'],
-  ['SOL', 'G', 'celeste', '#3fb6e8'], ['LA', 'A', 'índigo', '#4b4fc4'], ['SI', 'B', 'violeta', '#9b4fd1'], ['DO', 'C', 'rojo', '#e5312b']];
+/* Colores de nota: fuente única NCOL/NTXT (orden AMA-ML-05A) */
+const PLN = [['DO', 'C', 'rojo', 'Do'], ['RE', 'D', 'naranja', 'Re'], ['MI', 'E', 'amarillo', 'Mi'], ['FA', 'F', 'verde', 'Fa'],
+  ['SOL', 'G', 'celeste', 'Sol'], ['LA', 'A', 'índigo', 'La'], ['SI', 'B', 'violeta', 'Si'], ['DO', 'C', 'rojo', 'Do']].map(n => [n[0], n[1], n[2], NCOL[n[3]]]);
 const PLM = [60, 62, 64, 65, 67, 69, 71, 72]; /* MIDI: 60 = DO4 (DO central, 261,63 Hz), 72 = DO5 (523,25 Hz) */
 const plHz = m => 440 * Math.pow(2, (m - 69) / 12);
 const plSt = () => (S.pl = S.pl || {});
 let PLT = [], PLq = null, PLqr = false; /* fragmento que está sonando: no se guarda, hay que escucharlo antes de responder */
 function plCalla() { PLT.forEach(clearTimeout); PLT = []; document.querySelectorAll('.pl-g.on').forEach(b => b.classList.remove('on'));
   document.querySelectorAll('.pl-info[aria-live="off"]').forEach(i => i.setAttribute('aria-live', 'polite')); }
-/* G1-C01-PERFECCIONAMIENTO: letra del botón encendido con contraste de al menos 4,5:1 (negro; blanco sobre LA y SI) */
-const plTx = g => (g === 5 || g === 6 ? '#fff' : '#000');
+/* Letra del botón encendido: NTXT (contraste ≥ 4,5:1; orden AMA-ML-05A) */
+const plTx = g => ntx(PLN[g][3]);
 function plNota(m, t, d) { lbNote(m, t, d || .9, { vol: .26 }); }
 /* Toca una serie de grados y enciende cada botón mientras suena.
    Lector de pantalla (G1-C01-PERFECCIONAMIENTO): mientras suena la serie no se anuncia nota por nota;

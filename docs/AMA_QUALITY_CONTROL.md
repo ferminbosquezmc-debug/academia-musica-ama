@@ -77,6 +77,17 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-11-30 | AMA-ML-01 | candidata → v173 | Otras clases (pasos Leer y Prueba) y `subir_mastil.js` dos veces | Iguales salvo clase 3 (piano 11 varía al azar también en v172); idempotente | Probada |
 | 2026-11-30 | AMA-ML-01 | candidata (vista previa) | Teléfono real del director | 8 de 8 pruebas satisfactorias, sin observaciones | Aprobada |
 | 2026-11-30 | AMA-ML-01 | v173 | Versión viva frente a `publicada/plataforma.html`; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
+| 2026-11-30 | AMA-ML-05A | candidata (sin publicar) | Contraste de `NTXT` sobre los 7 colores | DO 4,81 · RE 7,60 · MI 12,69 · FA 7,36 · SOL 9,07 · LA 6,53 · SI 4,74 | Probada |
+| 2026-11-30 | AMA-ML-05A | candidata (sin publicar) | Clases 1 y 3 de guitarra frente a v173 | Colores y letra calculados idénticos | Probada |
+| 2026-11-30 | AMA-ML-05A | candidata (sin publicar) | 60 clases N1 × 3 pasos frente a v173 con la paleta nueva | Iguales: solo cambian los colores de nota (las clases 1 y 3 difieren en el código, no en el color) | Probada |
+| 2026-11-30 | AMA-ML-05A | candidata (sin publicar) | Dedos, estados de evaluación, batería, Nivel 4; 375 px, A++, consola; scripts dos veces | Conservados; sin desplazamiento; sin errores; idempotente | Probada |
+| 2026-11-30 | AMA-ML-05B | candidata (sin publicar) | 81 láminas: XML válido, encabezado, tamaño y número de elementos | 81/81 válidas; sin cambios de estructura; sin colores antiguos; segunda pasada sin cambios (idempotente) | Probada |
+| 2026-11-30 | AMA-ML-05B | candidata (sin publicar) | Coherencia con NCOL/NTXT y contraste de etiquetas sobre color | Solo los 7 colores del estándar; letras < 4,5:1 ajustadas (225) | Probada |
+| 2026-11-30 | AMA-ML-05B | candidata (sin publicar) | Revisión visual de muestra (P1_teclas_blancas, N1_cuerdas, J2_grados) | Misma composición y contenido; solo cambia el tono | Probada |
+| 2026-11-30 | AMA-ML-05C | candidata (sin publicar) | 33 láminas mixtas: XML, estructura, idempotencia y revisión visual (P2_noche_de_paz, J2_arpmayor) | 33/33 válidas, estructura igual, segunda pasada sin cambios; notas con colores oficiales y grados con su color de función | Probada |
+| 2026-11-30 | AMA-ML-06 | candidata v174 (sin publicar) | Conjunto: 256 imágenes citadas existen y abren; 60 clases N1 de las 5 carreras con 157 imágenes (todas cargan y tienen texto alternativo); 375 px y A++; consola; mástil 36/36 | Sin faltantes, sin errores, sin desplazamiento | Probada |
+| 2026-11-30 | AMA-ML-06 | candidata v174 | Teléfono real del director (vista previa) | 9 de 9 pruebas, 5 carreras, sin observaciones | Aprobada |
+| 2026-11-30 | AMA-ML-07 | v174 | Versión viva frente a `publicada/plataforma.html` y láminas de muestra; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | La unión con `main` no tiene conflictos (prueba en seco) y no cambia la página pública ni la plataforma | Correcto | Probada |

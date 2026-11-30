@@ -44,6 +44,8 @@ Herramienta pedagógica institucional, no una propiedad física de las notas.
 | LA | A | índigo | `#4B4FC4` |
 | SI | B | violeta | `#9B4FD1` |
 
+- **Fuente única (obligatoria, orden AMA-ML-06):** en la plataforma, los colores de nota están solo en `NCOL` y su letra accesible en `NTXT` (negra; blanca sobre LA y SI; contraste ≥ 4,5:1). Todo componente nuevo los lee de ahí (`nc()`, `ntx()`); no se copian valores. Toda lámina nueva usa exactamente estos 7 colores para las notas.
+- **Otras funciones:** grados, digitaciones, extremidades, voces y funciones armónicas no son colores de nota. Hoy algunos conservan tonos parecidos a la paleta antigua; una paleta propia para ellos es una propuesta futura (G1-17), no vigente.
 - **Nunca solo color:** toda nota lleva también su nombre o su letra; los grados llevan su número.
 - **Sostenidos y bemoles:** en escalas van en negro; en acordes, la nota conserva el color de su natural con el ♯ o ♭ al lado (v161).
 - **Batería:** el color es por extremidad (D rojo, I azul, PD verde, PI morado).
