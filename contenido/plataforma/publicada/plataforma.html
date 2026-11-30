@@ -5371,13 +5371,23 @@ const PLM = [60, 62, 64, 65, 67, 69, 71, 72]; /* MIDI: 60 = DO4 (DO central, 261
 const plHz = m => 440 * Math.pow(2, (m - 69) / 12);
 const plSt = () => (S.pl = S.pl || {});
 let PLT = [], PLq = null, PLqr = false; /* fragmento que está sonando: no se guarda, hay que escucharlo antes de responder */
-function plCalla() { PLT.forEach(clearTimeout); PLT = []; document.querySelectorAll('.pl-g.on').forEach(b => b.classList.remove('on')); }
+function plCalla() { PLT.forEach(clearTimeout); PLT = []; document.querySelectorAll('.pl-g.on').forEach(b => b.classList.remove('on'));
+  document.querySelectorAll('.pl-info[aria-live="off"]').forEach(i => i.setAttribute('aria-live', 'polite')); }
+/* G1-C01-PERFECCIONAMIENTO: letra del botón encendido con contraste de al menos 4,5:1 (negro; blanco sobre LA y SI) */
+const plTx = g => (g === 5 || g === 6 ? '#fff' : '#000');
 function plNota(m, t, d) { lbNote(m, t, d || .9, { vol: .26 }); }
-/* Toca una serie de grados y enciende cada botón mientras suena */
+/* Toca una serie de grados y enciende cada botón mientras suena.
+   Lector de pantalla (G1-C01-PERFECCIONAMIENTO): mientras suena la serie no se anuncia nota por nota;
+   se anuncia una sola vez al empezar y una vez al terminar, con todas las notas en orden. */
 function plEscala(idx, beat, root) { plCalla(); const t0 = lbNow(), c = AC(), b = beat || .55;
+  const info = root && root.querySelector('.pl-info'), sr = root && root.querySelector('.pl-st');
+  if (info) info.setAttribute('aria-live', 'off');
+  if (sr) sr.textContent = 'Suenan ' + idx.length + ' notas.';
   idx.forEach((g, j) => { plNota(PLM[g], t0 + j * b, b * 1.6);
     PLT.push(setTimeout(() => { if (!root) return; root.querySelectorAll('.pl-g').forEach(x => x.classList.toggle('on', +x.dataset.plg === g)); plInfo(root, g); }, Math.max(0, (t0 + j * b - c.currentTime) * 1000))); });
-  PLT.push(setTimeout(() => root && root.querySelectorAll('.pl-g.on').forEach(x => x.classList.remove('on')), (t0 + idx.length * b - c.currentTime) * 1000 + 300)); }
+  PLT.push(setTimeout(() => { if (!root) return; root.querySelectorAll('.pl-g.on').forEach(x => x.classList.remove('on'));
+    if (sr) sr.textContent = 'Sonó: ' + idx.map(g => PLN[g][0] + (g === 0 ? ' grave' : g === 7 ? ' agudo' : '')).join(', ') + '.';
+    if (info) info.setAttribute('aria-live', 'polite'); }, (t0 + idx.length * b - c.currentTime) * 1000 + 300)); }
 function plInfo(root, g) { const i = root.querySelector('.pl-info'); if (!i) return; const n = PLN[g];
   i.innerHTML = '<b>Grado ' + (g + 1) + (g === 7 ? ' (octava)' : '') + '</b> · <b>' + n[0] + (g === 0 ? ' grave' : g === 7 ? ' agudo' : '') + '</b> · cifrado <b>' + n[1] + '</b> · color ' + n[2]
     + '<br><span class="mute">' + plHz(PLM[g]).toFixed(2).replace('.', ',') + ' Hz' + (g === 7 ? ' · el doble que el DO grave: la misma nota, una octava más arriba' : g === 0 ? ' · el DO grave; el 8 es el mismo DO, más agudo' : '') + '</span>'; }
@@ -5391,9 +5401,9 @@ function plDescubre() { const P = plSt();
 /* 2 · Observar: explorador de notas */
 function plExplorador() {
   return '<div class="card pl" data-nn id="pl-exp"><h3>🔎 Explorador de notas</h3><p class="mute" style="font-size:15px;margin:4px 0 10px">Toca cada grado: escucha la nota y mira su nombre, su letra y su color.</p>'
-    + '<div class="pl-grid" role="group" aria-label="Grados de la escala de DO">' + PLN.map((n, g) => '<button class="pl-g" data-plg="' + g + '" style="--c:' + n[3] + '" aria-label="Grado ' + (g + 1) + ', ' + n[0] + (g === 7 ? ' agudo' : '') + ', cifrado ' + n[1] + '">'
+    + '<div class="pl-grid" role="group" aria-label="Grados de la escala de DO">' + PLN.map((n, g) => '<button class="pl-g" data-plg="' + g + '" style="--c:' + n[3] + ';--t:' + plTx(g) + '" aria-label="Grado ' + (g + 1) + ', ' + n[0] + (g === 7 ? ' agudo' : '') + ', cifrado ' + n[1] + '">'
       + '<span class="pl-n">' + (g + 1) + '</span><span class="pl-nm">' + n[0] + '</span><span class="pl-c">' + n[1] + '</span></button>').join('') + '</div>'
-    + '<p class="pl-info" aria-live="polite">Toca un grado para escucharlo.</p>'
+    + '<p class="pl-info" aria-live="polite">Toca un grado para escucharlo.</p><p class="pl-sr pl-st" role="status"></p>'
     + '<div class="pl-op"><button class="btn" data-pl="exp-sube">▶ Subir la escala</button><button class="btn ghost" data-pl="exp-baja">▶ Bajar</button><button class="btn ghost" data-pl="exp-18">▶ El 1 y el 8</button></div></div>'; }
 /* 3 · Evaluar: pregunta con sonido */
 const PLQ = [['m', 'Melodía', 'notas que suenan una después de otra, como cuando alguien canta'], ['a', 'Armonía', 'varias notas que suenan al mismo tiempo: los acordes'], ['r', 'Ritmo', 'sonidos largos y cortos sobre el pulso, sin notas: la batería']];
@@ -5462,7 +5472,7 @@ try { plFz(); } catch (e) {}
   css.textContent = '.pl{margin:16px 0}.pl h3{margin:0}.pl-op{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.pl-b{min-width:64px;min-height:44px}.pl-b.pl-ok{background:var(--gold);color:#120c04;border-color:var(--gold)}'
     + '.pl-fb{margin:12px 0 0;min-height:1.4em}.pl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}'
     + '.pl-g{display:flex;flex-direction:column;align-items:center;gap:2px;min-height:76px;padding:8px 4px;border-radius:14px;border:1px solid var(--line);border-top:6px solid var(--c);background:#1c160f;color:var(--ivory);font-family:inherit;cursor:pointer;transition:transform .12s,background .12s}'
-    + '.pl-g.on,.pl-g:active{background:var(--c);color:#120c04;transform:translateY(-2px)}.pl-g:focus-visible{outline:3px solid var(--gold);outline-offset:2px}'
+    + '.pl-g.on,.pl-g:active{background:var(--c);color:var(--t,#000);transform:translateY(-2px)}.pl-g.on .pl-n,.pl-g:active .pl-n{opacity:1}.pl-g:focus-visible{outline:3px solid var(--gold);outline-offset:2px}'
     + '.pl-n{font-size:13px;opacity:.8}.pl-nm{font-weight:700;font-size:19px}.pl-c{font-size:15px}.pl-info{margin:12px 0 0;min-height:3em;font-size:16px}'
     + '.pl-ul{list-style:none;padding:0;margin:8px 0 0}.pl-li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid rgba(255,255,255,.08)}.pl-li>span:first-child{font-size:20px}'
     + '.pl-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.pl-av{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:12px;align-items:center;margin-top:8px}.pl-av img{width:100%;border-radius:12px}.pl-av p{margin:0}'

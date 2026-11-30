@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-11-30 · plataforma v171
+Actualizado: 2026-11-30 · plataforma v172
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -48,7 +48,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Resultado:** publicada en v171 (commit 098692c). Las pruebas están en `AMA_QUALITY_CONTROL.md`.
 - **Cambios respecto al plan:** no se agregó el afinador (la afinación no se enseña en el N1), y la pregunta con sonido va en «✅ ¿Lo logré?» (paso Entregar), no en Prueba.
 
-### G1-C01-PERFECCIONAMIENTO · Guitarra N1 · Clase 1 (Desarrollada y probada, sin publicar; falta la aprobación del director)
+### G1-C01-PERFECCIONAMIENTO · Guitarra N1 · Clase 1 (Aprobada por el director; publicada en v172)
 
 - **Origen:** auditoría de la v171 del 2026-11-30 (hallazgos G1-11 a G1-15).
 - **Objetivo:** que la clase piloto cumpla el estándar visual y de accesibilidad sin cambiar lo que funciona.
@@ -56,14 +56,13 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   - modificados: `contenido/plataforma/piloto.js` y `contenido/plataforma/guitarra_img/G1_grados.svg`;
   - respaldo: `contenido/respaldo/2026-11-30_colores-estandar/plataforma/guitarra_img/G1_grados.svg`;
   - registro: `AMA_AUDIT_MATRIX_V2.md`, `AMA_QUALITY_CONTROL.md` y este plan.
-- **No cambia:** el texto de la clase, el cuadro de comentarios, las otras clases ni las otras carreras. No se publicó: `publicada/plataforma.html` sigue igual a la v171 viva.
+- **No cambia:** el texto de la clase, el cuadro de comentarios ni las otras clases. La lámina compartida cambia de color en la clase 1 de las 5 carreras, con autorización del director.
 - **Resultado:**
   1. cuadro de comentarios: la causa es el envoltorio de claude.ai; en la plataforma publicada no hay defecto y no se tocó (G1-11);
   2. `G1_grados.svg` con los colores del estándar (G1-12);
   3. contraste del explorador de al menos 4,5:1 en los 8 grados (G1-13);
   4. el lector de pantalla da un aviso al empezar y uno al terminar la escala (G1-14);
   5. el video de la clase 1 sigue pendiente dentro de A4 (G1-15).
-- **Al publicar:** `G1_grados.svg` también cambia de color en la clase 1 de piano, bajo, batería y canto, que comparten la lámina. Si el director no lo quiere, se revierte con `git checkout 098692c -- contenido/plataforma/guitarra_img/G1_grados.svg`.
 
 ### G1-MASTIL · Guitarra N1 · Clases 3, 4, 6 y 7 (Propuesta, sin autorizar)
 
@@ -99,6 +98,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-11-30 | Modificación | v172 publicada: G1-C01-PERFECCIONAMIENTO (`piloto.js` y `G1_grados.svg` para las 5 carreras); cambios integrados en `main` |
+| 2026-11-30 | Modificación | `CLAUDE.md` §1: regla permanente de eficiencia operativa |
+| 2026-11-30 | Decisión | El director aprobó G1-C01-PERFECCIONAMIENTO, autorizó la lámina corregida para las 5 carreras, la unión con `main` y la v172; agregó la regla de eficiencia operativa y dejó pendiente la producción del video |
 | 2026-11-30 | Prueba | G1-C01-PERFECCIONAMIENTO validada con `/ama-validar` sobre una copia local con el envoltorio de claude.ai: 9 pruebas, 8 probadas y 1 pendiente (teléfono real) |
 | 2026-11-30 | Modificación | G1-C01-PERFECCIONAMIENTO: `piloto.js` (contraste y lector de pantalla) y `G1_grados.svg` (colores del estándar, original respaldado). Sin publicar |
 | 2026-11-30 | Incidencia | El cuadro de comentarios tapa la pantalla solo en copias locales sin el envoltorio de claude.ai. Regla agregada a `AMA_QUALITY_CONTROL.md` §3 |
@@ -121,7 +123,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación de la v171 después de probarla en su teléfono. (pruebas satisfactorias el 2026-11-30)
-- La aprobación de G1-C01-PERFECCIONAMIENTO y si `G1_grados.svg` corregida se publica también para piano, bajo, batería y canto.
+- Cuándo producir el video de la clase 1 (G1-15, dentro de A4).
 - Actualizar la carpeta principal de la computadora del director, que está atrás de GitHub, cuando él lo autorice.
 - La autorización de G1-MASTIL.
 - El alojamiento definitivo con cuentas de estudiante (A2).

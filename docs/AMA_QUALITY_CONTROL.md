@@ -69,7 +69,8 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Lector de pantalla al subir, bajar y «El 1 y el 8» | Un aviso al empezar y otro al terminar con las notas en orden; si se interrumpe con un toque, vuelve a anunciar la nota tocada | Probada |
 | 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | `G1_grados.svg`: colores, notas en el pentagrama, contraste de etiquetas y peso | Colores del estándar; DO4 a DO5 correctos; etiquetas ≥ 4,37:1 en letra grande; 9 KB | Probada |
 | 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | 375 px y escritorio, A y A++, teclado, foco visible, movimiento reducido y consola | Sin desplazamiento horizontal, foco de 3 px, sin movimiento, sin errores; las imágenes cargan y tienen texto alternativo | Probada |
-| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Sonido y lector de pantalla en el teléfono real del director | — | Pendiente |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | v172 | Versión viva sin cambios concurrentes antes de publicar; publicada con las 20 reglas de la base | Correcto (sin repetir pruebas: el componente no cambió desde la validación) | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | v172 | Sonido y lector de pantalla en el teléfono real del director | — | Pendiente |
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | La unión con `main` no tiene conflictos (prueba en seco) y no cambia la página pública ni la plataforma | Correcto | Probada |

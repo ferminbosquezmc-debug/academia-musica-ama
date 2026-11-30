@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-11-30 · plataforma v171 (candidata G1-C01-PERFECCIONAMIENTO sin publicar)
+Actualizada: 2026-11-30 · plataforma v172
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -55,10 +55,10 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-09 | 3 a 11 | 340–560 palabras frente a 940–1.116 de las clases 1 y 2 | MEJORAR → solo donde falte explicación | Pendiente |
 | G1-10 | 1 | El afinador en la clase 1 | Descartado | La afinación no se enseña en el Nivel 1; complicaba la clase |
 | G1-11 | Todas (copia local) | El cuadro de comentarios `#opi` tapa y oscurece la pantalla en la copia local, pero no en la plataforma publicada | CONSERVAR (no es un defecto publicado) | Causa encontrada (2026-11-30): el envoltorio de claude.ai agrega `[hidden]{display:none!important}`, que gana al estilo en línea `display:flex` de `comentarios.js:23`. La copia del repositorio no tiene ese envoltorio. Las pruebas locales deben agregarlo (`AMA_QUALITY_CONTROL.md` §3). No se modificó el componente |
-| G1-12 | 1 (y clase 1 de piano, bajo, batería y canto, que comparten la lámina) | `G1_grados.svg` con 6 de 7 colores fuera del estándar | MEJORAR → colores de `AMA_VISUAL_STANDARD.md` §2 | Desarrollada y probada, sin publicar. Original en `contenido/respaldo/2026-11-30_colores-estandar/`. Al publicar cambia también en las otras 4 carreras: decide el director |
-| G1-13 | 1 | Explorador: letra del botón encendido con poco contraste (LA 2,98:1, SI 4,10:1, DO 4,45:1) | MEJORAR → letra negra, blanca sobre LA y SI | Desarrollada y probada, sin publicar (`piloto.js`). Ahora: DO 4,81 · RE 7,60 · MI 12,69 · FA 7,36 · SOL 9,07 · LA 6,53 · SI 4,74 |
-| G1-14 | 1 | Explorador: el lector de pantalla anunciaba cada nota mientras sonaba la escala | MEJORAR → un aviso al empezar y uno al terminar con todas las notas | Desarrollada y probada, sin publicar (`piloto.js`) |
-| G1-15 | 1 | La clase 1 no tiene video en el paso «Ver» (la pestaña se oculta sola cuando no hay video) | Parte de A4 | Pendiente: el guion está en Claude Docs según la bitácora; el video no está cargado en la plataforma. La auditoría del 2026-11-30 decía por error que la pestaña se veía |
+| G1-12 | 1 (y clase 1 de piano, bajo, batería y canto, que comparten la lámina) | `G1_grados.svg` con 6 de 7 colores fuera del estándar | MEJORAR → colores de `AMA_VISUAL_STANDARD.md` §2 | Resuelto (v172, también en piano, bajo, batería y canto, autorizado). Original en `contenido/respaldo/2026-11-30_colores-estandar/` |
+| G1-13 | 1 | Explorador: letra del botón encendido con poco contraste (LA 2,98:1, SI 4,10:1, DO 4,45:1) | MEJORAR → letra negra, blanca sobre LA y SI | Resuelto (v172, `piloto.js`). Ahora: DO 4,81 · RE 7,60 · MI 12,69 · FA 7,36 · SOL 9,07 · LA 6,53 · SI 4,74 |
+| G1-14 | 1 | Explorador: el lector de pantalla anunciaba cada nota mientras sonaba la escala | MEJORAR → un aviso al empezar y uno al terminar con todas las notas | Resuelto (v172, `piloto.js`) |
+| G1-15 | 1 | La clase 1 no tiene video en el paso «Ver» (la pestaña se oculta sola cuando no hay video) | Parte de A4 | Pendiente por decisión del director (2026-11-30): el guion está en Claude Docs según la bitácora; el video no está cargado en la plataforma. La auditoría del 2026-11-30 decía por error que la pestaña se veía |
 
 ## 3. Sistema institucional
 

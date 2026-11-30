@@ -37,6 +37,13 @@ Instrucciones de trabajo para **todas** las carreras, asignaturas y niveles de l
 - **Privacidad:** los datos del director y de los estudiantes no se envían a servicios externos. El micrófono se usa con permiso y sin sacar el audio del teléfono; con menores, se aplica más cuidado.
 - No se agregan servicios de pago, dependencias externas ni cambios de arquitectura sin justificarlo antes.
 - No se crean estudiantes de prueba en la plataforma real hasta terminar de subir las clases.
+- **Eficiencia operativa** (regla permanente, sin rebajar la calidad pedagógica, la precisión ni la seguridad):
+  - gastar el mínimo de tokens y créditos;
+  - leer solo los archivos que toca la orden;
+  - reutilizar componentes y verificaciones vigentes: una prueba no se repite si el componente no cambió desde que pasó;
+  - no repetir auditorías: se parte de la matriz y del registro de pruebas;
+  - agrupar las operaciones relacionadas;
+  - entregar informes breves.
 
 ## 2. Principios educativos (en toda clase, carrera y edad)
 
