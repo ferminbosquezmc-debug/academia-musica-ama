@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-11-29 · plataforma v171
+Actualizada: 2026-11-30 · plataforma v171 (candidata G1-C01-PERFECCIONAMIENTO sin publicar)
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -22,7 +22,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | A1 | Alto | La plataforma no estaba en el repositorio | Resuelto | `contenido/plataforma/publicada/plataforma.html`, se actualiza en cada versión (f3236d1) |
 | A2 | Alto | Guardar y entregar exige cuenta de claude.ai e invitación | Decisión del director | Elegir el alojamiento definitivo antes de inscripciones masivas (fase 3) |
 | A3 | Alto | Plataforma monolítica armada con parches | Pendiente | Separar datos, estilos y código (fase 3). Mitigación: módulos `*.js` con scripts `subir_*.js` repetibles |
-| A4 | Alto | El paso «Ver» no tiene videos | En curso | 12 guiones de Guitarra N1 listos (https://claude.ai/artifact/44L5yheoKrQvdcGK4yNWXw); carpetas de producción en `videos/` (sin commit); clase 9 en prueba |
+| A4 | Alto | El paso «Ver» no tiene videos | En curso | Clase 1 de guitarra: sin video cargado (G1-15). 12 guiones de Guitarra N1 listos (https://claude.ai/artifact/44L5yheoKrQvdcGK4yNWXw); carpetas de producción en `videos/` (sin commit); clase 9 en prueba |
 | A5 | Alto | «Música e IA» anunciada y no dictada | Resuelto | Escondida en `index.html` hasta tenerla (f3236d1) |
 | A6 | Alto | Docentes de relleno en la página pública | Resuelto | Sección escondida en comentarios hasta tener el equipo (f3236d1) |
 | A7 | Alto | Premio «Acorde de Re» con Re–Fa–La | Resuelto | Re–Fa♯–La en `retos.js` (v162) |
@@ -54,6 +54,11 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-08 | 3 a 11 | Ningún interactivo dentro de la clase | MEJORAR → llevar instrumento virtual, metrónomo y partitura al paso donde se usan | Pendiente |
 | G1-09 | 3 a 11 | 340–560 palabras frente a 940–1.116 de las clases 1 y 2 | MEJORAR → solo donde falte explicación | Pendiente |
 | G1-10 | 1 | El afinador en la clase 1 | Descartado | La afinación no se enseña en el Nivel 1; complicaba la clase |
+| G1-11 | Todas (copia local) | El cuadro de comentarios `#opi` tapa y oscurece la pantalla en la copia local, pero no en la plataforma publicada | CONSERVAR (no es un defecto publicado) | Causa encontrada (2026-11-30): el envoltorio de claude.ai agrega `[hidden]{display:none!important}`, que gana al estilo en línea `display:flex` de `comentarios.js:23`. La copia del repositorio no tiene ese envoltorio. Las pruebas locales deben agregarlo (`AMA_QUALITY_CONTROL.md` §3). No se modificó el componente |
+| G1-12 | 1 (y clase 1 de piano, bajo, batería y canto, que comparten la lámina) | `G1_grados.svg` con 6 de 7 colores fuera del estándar | MEJORAR → colores de `AMA_VISUAL_STANDARD.md` §2 | Desarrollada y probada, sin publicar. Original en `contenido/respaldo/2026-11-30_colores-estandar/`. Al publicar cambia también en las otras 4 carreras: decide el director |
+| G1-13 | 1 | Explorador: letra del botón encendido con poco contraste (LA 2,98:1, SI 4,10:1, DO 4,45:1) | MEJORAR → letra negra, blanca sobre LA y SI | Desarrollada y probada, sin publicar (`piloto.js`). Ahora: DO 4,81 · RE 7,60 · MI 12,69 · FA 7,36 · SOL 9,07 · LA 6,53 · SI 4,74 |
+| G1-14 | 1 | Explorador: el lector de pantalla anunciaba cada nota mientras sonaba la escala | MEJORAR → un aviso al empezar y uno al terminar con todas las notas | Desarrollada y probada, sin publicar (`piloto.js`) |
+| G1-15 | 1 | La clase 1 no tiene video en el paso «Ver» (la pestaña se oculta sola cuando no hay video) | Parte de A4 | Pendiente: el guion está en Claude Docs según la bitácora; el video no está cargado en la plataforma. La auditoría del 2026-11-30 decía por error que la pestaña se veía |
 
 ## 3. Sistema institucional
 
@@ -67,7 +72,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 ## 4. Recursos de Guitarra Nivel 1 clasificados
 
 - **CONSERVAR:** la estructura de la clase; las 4 fotos con números (clase 2); el Juego de los grados; ¿Qué suena?; Entreno mi oído; Canción con cifrado; las láminas de acordes N1 (Em, E, Am, A, D); los 12 guiones de video.
-- **MEJORAR:** las láminas con foto de 180–210 KB; la extensión de las clases 3 a 11 donde falte explicación.
+- **MEJORAR:** `G1_grados.svg` (colores, G1-12); el contraste y los avisos del explorador (G1-13 y G1-14); las láminas con foto de 180–210 KB; la extensión de las clases 3 a 11 donde falte explicación.
 - **TRANSFORMAR:** las láminas de cuerdas, acordes y ritmo (G1-05 a G1-07).
 - **SUSTITUIR:** ninguno.
 - **RETIRAR:** ninguno.

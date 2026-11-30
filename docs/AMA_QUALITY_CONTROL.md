@@ -47,6 +47,8 @@ Una clase no está terminada hasta cumplir todo:
 6. **Antes de publicar, leer la versión viva del artifact** y confirmar que es igual a `publicada/plataforma.html`: otra sesión también publica.
 7. Publicar, guardar la versión nueva en `publicada/plataforma.html` y hacer commit en el mismo paso (regla A1).
 
+**Copia local con el envoltorio de claude.ai:** la plataforma publicada se sirve dentro de un envoltorio que agrega `[hidden]:not([hidden=until-found i]){display:none!important}`. Al probar `publicada/plataforma.html` en una copia local hay que agregar ese envoltorio; sin él, el cuadro de comentarios `#opi` tapa la pantalla (hallazgo G1-11).
+
 **Lo que Claude no puede probar:** el sonido y el tacto en un teléfono real y el guardado con cuenta de estudiante. Eso lo prueba el director, y la funcionalidad queda en «probada» hasta su aprobación.
 
 ## 4. Registro de pruebas
@@ -58,7 +60,16 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-11-29 | G1-C01-PILOTO | v171 | Misión con 8/10 en grados y 5/5 en ¿Qué suena? | Se marca sola y queda guardada | Probada |
 | 2026-11-29 | G1-C01-PILOTO | v171 | Pregunta con sonido: sin escuchar, acierto y error | Respuestas y explicación correctas | Probada |
 | 2026-11-29 | G1-C01-PILOTO | v171 | Consola y comparación con v170 | Sin errores; solo cambió la clase 1 de guitarra | Probada |
-| 2026-11-29 | G1-C01-PILOTO | v171 | Teléfono real del director | — | Pendiente de aprobación |
+| 2026-11-29 | G1-C01-PILOTO | v171 | Teléfono real del director | El director informó el 2026-11-30 que sus seis pruebas fueron satisfactorias | Probada en teléfono; aprobación pendiente |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Causa del cuadro de comentarios: misma página con y sin el envoltorio de claude.ai | Sin envoltorio tapa la pantalla; con envoltorio queda oculto, abre y cierra bien. La versión viva es idéntica a `publicada/plataforma.html` | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | `subir_piloto.js` corrido dos veces | Resultado idéntico (idempotente) | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Comparación con v171 | Solo cambia el bloque de `piloto.js` (22 líneas); las otras clases y carreras no cambian | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Clases 1 de las 5 carreras y 210 clases N1, pasos 1 a 3, v171 frente a candidata | Iguales, salvo el explorador de guitarra. Las diferencias del paso 2 son del Juego de los grados (azar): también aparecen entre dos cargas de v171 | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Contraste del botón encendido en los 8 grados | Todos ≥ 4,5:1 (mínimo SI 4,74:1) | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Lector de pantalla al subir, bajar y «El 1 y el 8» | Un aviso al empezar y otro al terminar con las notas en orden; si se interrumpe con un toque, vuelve a anunciar la nota tocada | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | `G1_grados.svg`: colores, notas en el pentagrama, contraste de etiquetas y peso | Colores del estándar; DO4 a DO5 correctos; etiquetas ≥ 4,37:1 en letra grande; 9 KB | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | 375 px y escritorio, A y A++, teclado, foco visible, movimiento reducido y consola | Sin desplazamiento horizontal, foco de 3 px, sin movimiento, sin errores; las imágenes cargan y tienen texto alternativo | Probada |
+| 2026-11-30 | G1-C01-PERFECCIONAMIENTO | candidata (sin publicar) | Sonido y lector de pantalla en el teléfono real del director | — | Pendiente |
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | La unión con `main` no tiene conflictos (prueba en seco) y no cambia la página pública ni la plataforma | Correcto | Probada |

@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-11-29 · plataforma v171
+Actualizado: 2026-11-30 · plataforma v171
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -48,6 +48,23 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Resultado:** publicada en v171 (commit 098692c). Las pruebas están en `AMA_QUALITY_CONTROL.md`.
 - **Cambios respecto al plan:** no se agregó el afinador (la afinación no se enseña en el N1), y la pregunta con sonido va en «✅ ¿Lo logré?» (paso Entregar), no en Prueba.
 
+### G1-C01-PERFECCIONAMIENTO · Guitarra N1 · Clase 1 (Desarrollada y probada, sin publicar; falta la aprobación del director)
+
+- **Origen:** auditoría de la v171 del 2026-11-30 (hallazgos G1-11 a G1-15).
+- **Objetivo:** que la clase piloto cumpla el estándar visual y de accesibilidad sin cambiar lo que funciona.
+- **Archivos:**
+  - modificados: `contenido/plataforma/piloto.js` y `contenido/plataforma/guitarra_img/G1_grados.svg`;
+  - respaldo: `contenido/respaldo/2026-11-30_colores-estandar/plataforma/guitarra_img/G1_grados.svg`;
+  - registro: `AMA_AUDIT_MATRIX_V2.md`, `AMA_QUALITY_CONTROL.md` y este plan.
+- **No cambia:** el texto de la clase, el cuadro de comentarios, las otras clases ni las otras carreras. No se publicó: `publicada/plataforma.html` sigue igual a la v171 viva.
+- **Resultado:**
+  1. cuadro de comentarios: la causa es el envoltorio de claude.ai; en la plataforma publicada no hay defecto y no se tocó (G1-11);
+  2. `G1_grados.svg` con los colores del estándar (G1-12);
+  3. contraste del explorador de al menos 4,5:1 en los 8 grados (G1-13);
+  4. el lector de pantalla da un aviso al empezar y uno al terminar la escala (G1-14);
+  5. el video de la clase 1 sigue pendiente dentro de A4 (G1-15).
+- **Al publicar:** `G1_grados.svg` también cambia de color en la clase 1 de piano, bajo, batería y canto, que comparten la lámina. Si el director no lo quiere, se revierte con `git checkout 098692c -- contenido/plataforma/guitarra_img/G1_grados.svg`.
+
 ### G1-MASTIL · Guitarra N1 · Clases 3, 4, 6 y 7 (Propuesta, sin autorizar)
 
 - **Objetivo pedagógico:** ubicar y escuchar las cuerdas al aire y las notas de la 1.ª y 2.ª cuerda tocándolas en un mástil.
@@ -82,6 +99,12 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-11-30 | Prueba | G1-C01-PERFECCIONAMIENTO validada con `/ama-validar` sobre una copia local con el envoltorio de claude.ai: 9 pruebas, 8 probadas y 1 pendiente (teléfono real) |
+| 2026-11-30 | Modificación | G1-C01-PERFECCIONAMIENTO: `piloto.js` (contraste y lector de pantalla) y `G1_grados.svg` (colores del estándar, original respaldado). Sin publicar |
+| 2026-11-30 | Incidencia | El cuadro de comentarios tapa la pantalla solo en copias locales sin el envoltorio de claude.ai. Regla agregada a `AMA_QUALITY_CONTROL.md` §3 |
+| 2026-11-30 | Incidencia | La auditoría del 2026-11-30 decía que la pestaña «Ver» se veía sin video; era un error de la prueba: la pestaña se oculta sola |
+| 2026-11-30 | Decisión | El director autorizó la orden G1-C01-PERFECCIONAMIENTO; no publicar ni tocar otras clases o carreras. No eligió opción sobre la lámina compartida `G1_grados.svg`: se corrigió en el repositorio y la publicación queda a su decisión |
+| 2026-11-30 | Prueba | El director informó que sus seis pruebas de la v171 en el teléfono fueron satisfactorias |
 | 2026-11-29 | Decisión | El director autorizó unir a `main` el Sistema Maestro Institucional, después de verificar la coherencia, los conflictos y las pruebas. Pidió no actualizar todavía la carpeta local, no tocar la plataforma y no borrar archivos |
 | 2026-11-29 | Modificación | SMI-01: `CLAUDE.md` completo para toda la academia, 4 Skills en `.claude/skills/` y documentos actualizados. Todo en la rama `claude/piano-classes-content-review-3b2362`, sin unir a `main` |
 | 2026-11-29 | Decisión | El director autorizó completar el Sistema Maestro Institucional antes de unir la rama a `main`; pidió no tocar las clases ni la plataforma, no unir ramas y no borrar archivos |
@@ -97,7 +120,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 ## 5. Pendientes de decisión del director
 
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
-- La aprobación de la v171 después de probarla en su teléfono.
+- La aprobación de la v171 después de probarla en su teléfono. (pruebas satisfactorias el 2026-11-30)
+- La aprobación de G1-C01-PERFECCIONAMIENTO y si `G1_grados.svg` corregida se publica también para piano, bajo, batería y canto.
 - Actualizar la carpeta principal de la computadora del director, que está atrás de GitHub, cuando él lo autorice.
 - La autorización de G1-MASTIL.
 - El alojamiento definitivo con cuentas de estudiante (A2).
