@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-11-30 · plataforma v175
+Actualizado: 2026-12-01 · plataforma v175
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -98,7 +98,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
-| 2026-12-01 | Modificación | v175 publicada: G1-MASTIL en Guitarra N1 clases 4, 6 y 7 (clase 3 sin cambios). Versión viva idéntica a ; 20 reglas de la base conservadas; láminas sin cambios. Punto de restauración: v174 () |
+| 2026-12-01 | Modificación | v175 publicada: G1-MASTIL en Guitarra N1 clases 4, 6 y 7 (clase 3 sin cambios). Versión viva idéntica a `publicada/plataforma.html`; 20 reglas de la base conservadas; láminas sin cambios. Punto de restauración: v174 (`334accb`) |
 | 2026-12-01 | Decisión | El director aprobó la clase 7 de G1-MASTIL (10 de 10 pruebas en su teléfono, sin observaciones) y autorizó la v175 |
 | 2026-11-30 | Incidencia | AMA-ML-11A (G1-18): la lámina N1_cuerdas_1y2 es correcta (MI final con plica = blanca; 4/4 en los 4 compases; pentagrama y tablatura coinciden). El error fue del análisis anterior. Lámina sin cambios; corregida solo la duración del MI en la reproducción de Lee y toca. Lee y toca evalúa la identificación y el orden de las notas, no el ritmo |
 | 2026-11-30 | Modificación | AMA-ML-11: G1-MASTIL en Guitarra N1 clase 7 (`[[mastil-c7]]`, cuerdas 1 y 2), sin commit ni publicación: Explorar, Encuentra la nota, Escucha y encuentra (referencia MI al aire) y Lee y toca (12 notas de N1_cuerdas_1y2). Láminas, corcheas y evaluaciones conservadas |

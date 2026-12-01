@@ -101,7 +101,7 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-11-30 | AMA-ML-11 | candidata (sin publicar) | Clase 7: Lee y toca (12 notas de la lámina; con error, sin error y con ayuda de nombres) y Escuchar la lectura | Solo se logra sin errores y sin ayuda; la lectura suena en orden | Probada |
 | 2026-11-30 | AMA-ML-11 | candidata (sin publicar) | Clase 7: Practicar, Prueba y Entregar; 375 px, A++, consola. Regresión clases 3, 4 y 6 | Iguales a v174; sin desplazamiento de página (con A++ el mástil se desliza dentro de su caja); sin errores; 3, 4 y 6 sin cambios (Practicar de la clase 4 varía al azar también en v174) | Probada |
 | 2026-11-30 | AMA-ML-11 | candidata | Teléfono real del director (vista previa) | 10 de 10 pruebas satisfactorias | Aprobada |
-| 2026-12-01 | AMA-ML-12 | v175 | Candidata reconstruida desde v174 igual a la validada; versión viva frente a ; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
+| 2026-12-01 | AMA-ML-12 | v175 | Candidata reconstruida desde v174 igual a la validada; versión viva frente a `publicada/plataforma.html`; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
 | 2026-11-30 | AMA-ML-11A | candidata (sin publicar) | N1_cuerdas_1y2: plicas, compases y tablatura; reproducción de Lee y toca | Lámina correcta (4+4+4+4); reproducción sincronizada (MI blanca, DO redonda); 12 notas en el mismo orden; sin errores | Probada |
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
