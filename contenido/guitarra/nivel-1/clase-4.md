@@ -25,6 +25,8 @@
 
 ![MI, FA y SOL](guitarra/img/N1_cuerda1.svg)
 
+[[mastil-c4]]
+
 ### 🎸 Practico
 - ☐ Señalo en el pentagrama la 1.ª, la 3.ª y la 5.ª línea, y el 2.º espacio.
 - ☐ Toco la 1.ª cuerda alternando **i-m** (4 veces 4 notas).

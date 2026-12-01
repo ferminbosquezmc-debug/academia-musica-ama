@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-11-30 · plataforma v174
+Actualizado: 2026-11-30 · plataforma v175
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -64,7 +64,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   4. el lector de pantalla da un aviso al empezar y uno al terminar la escala (G1-14);
   5. el video de la clase 1 sigue pendiente dentro de A4 (G1-15).
 
-### G1-MASTIL · Guitarra N1 · Clases 3, 4, 6 y 7 (Clase 3 aprobada y publicada en v173, orden AMA-ML-01; clases 4, 6 y 7 sin autorizar)
+### G1-MASTIL · Guitarra N1 · Clases 3, 4, 6 y 7 (Clase 3 publicada en v173; clases 4, 6 y 7 aprobadas y publicadas en v175, órdenes AMA-ML-09 a 11)
 
 - **Objetivo pedagógico:** ubicar y escuchar las cuerdas al aire y las notas de la 1.ª y 2.ª cuerda tocándolas en un mástil.
 - **Idea:** un mástil interactivo reutilizable (guitarra de 6 cuerdas y bajo de 5) que suena al tocar cada nota, con nombre, letra y color.
@@ -98,6 +98,16 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-01 | Modificación | v175 publicada: G1-MASTIL en Guitarra N1 clases 4, 6 y 7 (clase 3 sin cambios). Versión viva idéntica a ; 20 reglas de la base conservadas; láminas sin cambios. Punto de restauración: v174 () |
+| 2026-12-01 | Decisión | El director aprobó la clase 7 de G1-MASTIL (10 de 10 pruebas en su teléfono, sin observaciones) y autorizó la v175 |
+| 2026-11-30 | Incidencia | AMA-ML-11A (G1-18): la lámina N1_cuerdas_1y2 es correcta (MI final con plica = blanca; 4/4 en los 4 compases; pentagrama y tablatura coinciden). El error fue del análisis anterior. Lámina sin cambios; corregida solo la duración del MI en la reproducción de Lee y toca. Lee y toca evalúa la identificación y el orden de las notas, no el ritmo |
+| 2026-11-30 | Modificación | AMA-ML-11: G1-MASTIL en Guitarra N1 clase 7 (`[[mastil-c7]]`, cuerdas 1 y 2), sin commit ni publicación: Explorar, Encuentra la nota, Escucha y encuentra (referencia MI al aire) y Lee y toca (12 notas de N1_cuerdas_1y2). Láminas, corcheas y evaluaciones conservadas |
+| 2026-11-30 | Incidencia | N1_cuerdas_1y2: el compás 2 del primer sistema suma 6 tiempos en 4/4 (DO y RE negras + MI hueca sin plica). No se modificó la lámina; hallazgo G1-18 |
+| 2026-11-30 | Decisión | El director aprobó la clase 6 de G1-MASTIL (8 de 8 pruebas en su teléfono) y autorizó la clase 7 |
+| 2026-11-30 | Modificación | AMA-ML-10: G1-MASTIL en Guitarra N1 clase 6 (`[[mastil-c6]]`, 2.ª cuerda SI–DO–RE), sin commit ni publicación; Encuentra la nota generalizado por cuerda. Lámina N1_cuerda2 y contenido de silencios conservados |
+| 2026-11-30 | Decisión | El director aprobó la clase 4 de G1-MASTIL (8 de 8 pruebas en su teléfono) y autorizó la clase 6 |
+| 2026-11-30 | Modificación | AMA-ML-09: G1-MASTIL en Guitarra N1 clase 4 (`[[mastil-c4]]`), sin commit ni publicación: `mastil.js` configurable por clase (`MLCFG`), opción `only` en `viFB` (sin ella dibuja igual), Explorar, Encuentra la nota (8 de 10, práctica) y secuencia MI–FA–SOL–FA–MI. Lámina N1_cuerda1 conservada |
+| 2026-11-30 | Incidencia | `subir_mastil.js` localizaba el módulo por sus primeros 40 caracteres e insertó una segunda copia al cambiar el encabezado; ahora usa un marcador fijo |
 | 2026-11-30 | Modificación | v174 publicada: G1-16 cerrado (paleta única `NCOL`/`NTXT` y 114 láminas con los colores oficiales). Punto de restauración: v173 (`a45eb29`) |
 | 2026-11-30 | Decisión | El director validó la v174 en su teléfono (9 de 9 pruebas, 5 carreras, sin observaciones) y autorizó publicarla. Las 256 imágenes citadas y las 261 de la vista previa no son una inconsistencia: 5 fotos de guitarra se citan con nombre armado en el código |
 | 2026-11-30 | Prueba | AMA-ML-06: validación conjunta de las fases A y B (60 clases N1 de 5 carreras, 157 imágenes, mástil 36/36); regla de fuente única `NCOL`/`NTXT` en `AMA_VISUAL_STANDARD.md` §2; G1-17 registrada como propuesta futura; vista previa privada para el director |

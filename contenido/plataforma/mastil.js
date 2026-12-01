@@ -1,46 +1,152 @@
-/* ===== G1-MASTIL (2026-11-30, orden AMA-ML-01, autorizada por el director): mástil interactivo · Guitarra Nivel 1 · Clase 3.
+/* ===== G1-MASTIL (2026-11-30, órdenes AMA-ML-01 y AMA-ML-09, autorizadas por el director): mástil interactivo · Guitarra Nivel 1.
    Primer incremento de AMA Music Lab (docs/AMA_FRETBOARD_SPEC.md y docs/AMA_MUSIC_ENGINE.md).
-   · Marcador [[mastil]] (solo guitarra, clase 3), en «👀 Observo · Las seis cuerdas al aire».
-   · Reutiliza viFB/viMark/viPluck/viName de instrumento.js (diapasón y sonido de cuerda del instrumento virtual). No hay un mástil nuevo.
-   · Afinación estándar, cuerda 1 = MI agudo (arriba), trastes 0 a 5: MIDI 40 (MI2) a 69 (LA4 = 440 Hz). f = 440 × 2^((m−69)/12).
-   · Ayudas visuales: sin nombres / notas naturales / todas las notas (se recuerda en S.ml.ver).
-   · Teclado: Tab llega al mástil; Enter o Espacio tocan; las flechas recorren cuerdas y trastes. Sin dependencias externas. ===== */
-const MLF = 5, MLG = { F: MLF, sy: 44, x0: 62, ow: 48, a11y: true, pal: 'std' }; /* pal: colores del estándar institucional */
+   · Un solo componente, configurado por clase (MLCFG). Marcadores en una línea propia:
+       [[mastil]]     clase 3 · 6 cuerdas, trastes 0–5, Explorar, «Las 6 cuerdas al aire».
+       [[mastil-c4]]  clase 4 · 1.ª cuerda, trastes 0, 1 y 3 (MI, FA, SOL), Explorar + Encuentra la nota + secuencia MI–FA–SOL–FA–MI.
+       [[mastil-c6]]  clase 6 · 2.ª cuerda, trastes 0, 1 y 3 (SI, DO, RE), lo mismo con la secuencia SI–DO–RE–DO–SI (orden AMA-ML-10).
+       [[mastil-c7]]  clase 7 · cuerdas 1 y 2 (SI, DO, RE, MI, FA, SOL): Explorar, Encuentra la nota, Escucha y encuentra (con nota de referencia)
+                      y Lee y toca la lectura de N1_cuerdas_1y2 (12 notas, en orden; logro: completa sin errores) (orden AMA-ML-11).
+   · Reutiliza viFB/viMark/viPluck/viName de instrumento.js y los colores de nota NCOL/NTXT. No hay un mástil nuevo.
+   · Afinación estándar, cuerda 1 = MI agudo (arriba). Frecuencia real: f = 440 × 2^((m−69)/12).
+   · Clase 4: nombres sin número de octava (la guitarra suena una octava más grave de lo escrito); la frecuencia es la real.
+   · Encuentra la nota: práctica de 10 preguntas, cuenta el primer intento; logro con 8 de 10 (S.ml4.best, S.ml6.best). Sin bloqueos ni cambios en las evaluaciones.
+     Mientras se pregunta no se muestran nombres, colores ni números de dedo.
+   · Teclado: Tab llega al mástil; Enter o Espacio tocan; las flechas recorren las posiciones activas. Sin dependencias externas. ===== */
 const MLCU = { 1: '1.ª, la más aguda', 2: '2.ª', 3: '3.ª', 4: '4.ª', 5: '5.ª', 6: '6.ª, la más grave' };
+const MLCFG = {
+  mastil: { id: 'ml-fb', F: 5, oct: true, aire: true, titulo: '🎸 Mástil interactivo',
+    txt: 'Toca una cuerda al aire o en los trastes 1 a 5: suena y ves su nota, cuerda, traste y octava. La 1.ª cuerda (la más aguda) está arriba.' },
+  'mastil-c4': { id: 'ml-fb-c4', F: 3, oct: false, only: ['1,0', '1,1', '1,3'], dedo: { 0: 'aire', 1: '1', 3: '3' }, encuentra: true,
+    seq: [[1, 0], [1, 1], [1, 3], [1, 1], [1, 0]], titulo: '🎸 Mis primeras notas pisadas',
+    txt: 'Solo la 1.ª cuerda: MI al aire, FA con el dedo 1 en el traste 1 y SOL con el dedo 3 en el traste 3. Tócalas y escúchalas.', st: 'ml4', cu: '1.ª' },
+  'mastil-c6': { id: 'ml-fb-c6', F: 3, oct: false, only: ['2,0', '2,1', '2,3'], dedo: { 0: 'aire', 1: '1', 3: '3' }, encuentra: true,
+    seq: [[2, 0], [2, 1], [2, 3], [2, 1], [2, 0]], titulo: '🎸 Las notas de la 2.ª cuerda',
+    txt: 'Solo la 2.ª cuerda: SI al aire, DO con el dedo 1 en el traste 1 y RE con el dedo 3 en el traste 3. Tócalas y escúchalas.', st: 'ml6', cu: '2.ª' },
+  /* Lectura de N1_cuerdas_1y2.svg (4/4, verificada en la orden AMA-ML-11A): | MI RE DO SI | DO RE MI(blanca) | SOL FA MI RE | DO(redonda) |.
+     [cuerda, traste, tiempos]. Lee y toca evalúa la identificación y el orden de las notas, no la precisión rítmica. */
+  'mastil-c7': { id: 'ml-fb-c7', F: 3, oct: false, only: ['1,0', '1,1', '1,3', '2,0', '2,1', '2,3'], dedo: { 0: 'aire', 1: '1', 3: '3' }, encuentra: true, escucha: true, ref: [1, 0],
+    lee: [[1, 0, 1], [2, 3, 1], [2, 1, 1], [2, 0, 1], [2, 1, 1], [2, 3, 1], [1, 0, 2], [1, 3, 1], [1, 1, 1], [1, 0, 1], [2, 3, 1], [2, 1, 4]], barras: [4, 7, 11],
+    titulo: '🎸 Dos cuerdas: SI, DO, RE, MI, FA y SOL', st: 'ml7', cu: '1.ª o la 2.ª',
+    txt: 'Las cuerdas 1 y 2 en los trastes 0, 1 y 3: las seis notas que ya conoces. Explora, encuentra, escucha y lee.' }
+};
 const mlHz = m => 440 * Math.pow(2, (m - 69) / 12);
-/* Datos de una posición: cuerda s (1–6), traste f (0–5) */
+const mlSt = k => k === 'mastil' ? (S.ml = S.ml || {}) : (S[MLCFG[k].st] = S[MLCFG[k].st] || {});
+const mlPk = x => { const [s, f] = String(x).split(',').map(Number); return mlPos(s, f); };
+const mlNom = (p, c) => p.n.toUpperCase() + (c.oct ? p.oct : '');
 function mlPos(s, f) { const m = viOpen('guitarra')[s - 1] + f, [n, l] = viName(m); return { s, f, m, n, l, oct: Math.floor(m / 12) - 1, hz: mlHz(m) }; }
-function mlTxt(p) { return 'Cuerda ' + MLCU[p.s] + ' · ' + (p.f ? 'traste ' + p.f : 'al aire') + ' · <b>' + p.n.toUpperCase() + p.oct + '</b> (' + p.l + ')'
-  + '<br><span class="mute">Octava ' + p.oct + ' · ' + p.hz.toFixed(2).replace('.', ',') + ' Hz · sonido sintético de cuerda</span>'; }
+function mlTxt(p, c) { const d = c.dedo && c.dedo[p.f];
+  return 'Cuerda ' + MLCU[p.s] + ' · ' + (p.f ? 'traste ' + p.f : 'al aire') + (d && p.f ? ' · dedo ' + d : '') + ' · <b>' + mlNom(p, c) + '</b> (' + p.l + ')'
+    + '<br><span class="mute">' + (c.oct ? 'Octava ' + p.oct + ' · ' : '') + p.hz.toFixed(2).replace('.', ',') + ' Hz' + (c.oct ? '' : ' (sonido real)') + ' · sonido sintético de cuerda</span>'; }
 let MLT = [];
 function mlCalla() { MLT.forEach(clearTimeout); MLT = []; document.querySelectorAll('.ml-info[aria-live="off"]').forEach(i => i.setAttribute('aria-live', 'polite')); }
-function mlVer() { return (S.ml && S.ml.ver) || 'nat'; }
-function mlMastil() { const v = mlVer();
-  return '<div class="card ml" data-nn id="ml-fb"><h3>🎸 Mástil interactivo</h3><p class="mute" style="font-size:15px;margin:4px 0 10px">Toca una cuerda al aire o en los trastes 1 a 5: suena y ves su nota, cuerda, traste y octava. La 1.ª cuerda (la más aguda) está arriba.</p>'
-    + '<div class="pl-op" role="group" aria-label="Ayudas visuales">' + [['none', 'Sin nombres'], ['nat', 'Notas naturales'], ['all', 'Todas las notas']].map(([k, t]) => '<button class="chip" data-mlv="' + k + '" aria-pressed="' + (k === v) + '">' + t + '</button>').join('') + '</div>'
-    + '<div class="vi-scroll ml-sc">' + viFB('guitarra', Object.assign({ show: v }, MLG)) + '</div>'
-    + '<p class="ml-info" aria-live="polite">Toca una posición para escucharla.</p>'
-    + '<div class="pl-op"><button class="btn ghost" data-mlx="aire">▶ Las 6 cuerdas al aire</button></div></div>'; }
-function mlToca(svg, s, f) { const p = mlPos(s, f); viPluck(p.m, 0, false); viMark(svg, [[s, f]]);
-  const i = svg.closest('.ml').querySelector('.ml-info'); if (i) i.innerHTML = mlTxt(p); }
-/* Las 6 cuerdas al aire, de la 6.ª a la 1.ª. El lector anuncia una vez al empezar y otra al terminar. */
-function mlAire(root) { mlCalla(); const svg = root.querySelector('.vi-fb'), i = root.querySelector('.ml-info'), c = AC(), t0 = c.currentTime + .1, b = .75;
-  if (c.state === 'suspended') c.resume(); i.setAttribute('aria-live', 'off'); i.textContent = 'Suenan las 6 cuerdas al aire, de la 6.ª a la 1.ª.';
-  [6, 5, 4, 3, 2, 1].forEach((s, j) => { viPluck(mlPos(s, 0).m, t0 + j * b, false);
-    MLT.push(setTimeout(() => { if (svg.isConnected) viMark(svg, [[s, 0]]); }, (j * b + .1) * 1000)); });
-  MLT.push(setTimeout(() => { if (!i.isConnected) return; i.setAttribute('aria-live', 'polite');
-    i.innerHTML = 'Sonó: ' + [6, 5, 4, 3, 2, 1].map(s => { const p = mlPos(s, 0); return p.n.toUpperCase() + p.oct; }).join(', ') + '.<br><span class="mute">La 6.ª (MI2) y la 1.ª (MI4) se llaman igual: están a dos octavas.</span>'; }, (6 * b + .4) * 1000)); }
+function mlVer(k) { const st = mlSt(k); return st.ver || 'nat'; }
+const mlG = c => ({ F: c.F, sy: 44, x0: 62, ow: 48, a11y: true, pal: 'std', only: c.only });
+/* Números de dedo sobre cada posición activa (ayuda «Dedos») */
+function mlDedos(svgTxt, c) { if (!c.dedo) return svgTxt; const x0 = 62, fw = 58, sy = 44, y0 = 26;
+  const g = c.only.map(k => { const [s, f] = k.split(',').map(Number), d = c.dedo[f]; if (!d || !f) return '';
+    const x = x0 + (f - .5) * fw, y = y0 + (s - 1) * sy + 21; return '<g pointer-events="none"><circle cx="' + x + '" cy="' + y + '" r="9" fill="#fbf7ef"/><text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#000">' + d + '</text></g>'; }).join('');
+  return svgTxt.replace('<g class="vi-mk">', g + '<g class="vi-mk">'); }
+const MLMOD = c => [['exp', 'Explorar']].concat(c.encuentra ? [['enc', 'Encuentra la nota']] : [], c.escucha ? [['esc', 'Escucha y encuentra']] : [], c.lee ? [['lee', 'Lee y toca']] : []);
+const mlRet = (st, m) => ['enc', 'esc', 'lee'].includes(m) && m;
+function mlMastil(k) { k = k || 'mastil'; const c = MLCFG[k], st = mlSt(k), md = c.encuentra ? (st.modo || 'exp') : 'exp', q = mlRet(st, md), v = q ? 'none' : mlVer(k), dd = !q && c.dedo && st.dedos !== false;
+  let h = '<div class="card ml" data-nn id="' + c.id + '" data-mlk="' + k + '"><h3>' + c.titulo + '</h3><p class="mute" style="font-size:15px;margin:4px 0 10px">' + c.txt + '</p>';
+  if (c.encuentra) h += '<div class="pl-op" role="group" aria-label="Modalidad">' + MLMOD(c).map(([m, t]) => '<button class="chip" data-mlm="' + m + '" aria-pressed="' + (m === md) + '">' + t + '</button>').join('') + '</div>';
+  if (!q) h += '<div class="pl-op" role="group" aria-label="Ayudas visuales">' + (c.dedo
+      ? [['nat', 'Nombres de las notas', v !== 'none', 'data-mlv="' + (v === 'none' ? 'nat' : 'none') + '"'], ['d', 'Números de dedo', dd, 'data-mld="1"']].map(([, t, on, a]) => '<button class="chip" ' + a + ' aria-pressed="' + on + '">' + t + '</button>').join('')
+      : [['none', 'Sin nombres'], ['nat', 'Notas naturales'], ['all', 'Todas las notas']].map(([x, t]) => '<button class="chip" data-mlv="' + x + '" aria-pressed="' + (x === v) + '">' + t + '</button>').join('')) + '</div>';
+  let svg = viFB('guitarra', Object.assign({ show: v }, mlG(c))); if (dd) svg = mlDedos(svg, c);
+  h += '<div class="vi-scroll ml-sc">' + svg + '</div>';
+  if (q === 'enc' || q === 'esc') { const e = st.e || {};
+    h += '<p class="ml-q" aria-live="polite">' + (e.obj != null ? mlPreg(c, e, q) : q === 'enc' ? 'Te diré una nota y tú la tocas en la ' + c.cu + ' cuerda. Sin nombres, colores ni dedos: ¡a demostrar!'
+        : 'Primero suena la nota de referencia, <b>' + mlNom(mlPos(c.ref[0], c.ref[1]), c) + '</b> (' + MLCU[c.ref[0]].split(',')[0] + ' cuerda al aire), y después una nota misteriosa. Compáralas y tócala en el mástil.') + '</p>'
+      + '<div class="pl-op"><button class="btn" data-mlq="go">' + (e.obj != null ? '↺ Empezar de nuevo' : '▶ Empezar (10 notas)') + '</button>'
+      + (q === 'esc' && e.obj != null ? '<button class="btn ghost" data-mlx="oir">▶ Escuchar otra vez</button><button class="btn ghost" data-mlx="ref">▶ Solo la referencia</button>' : '') + '</div>'
+      + '<p class="ml-r mute">' + mlMeta(st, q) + '</p>'; }
+  if (q === 'lee') { const L = st.l || { i: 0, err: 0 };
+    h += '<p class="ml-q" aria-live="polite">' + (L.i < c.lee.length ? 'Nota ' + (L.i + 1) + ' de ' + c.lee.length + ' · Lee en el pentagrama de arriba y tócala en el mástil.' : 'Lectura terminada.') + '</p>'
+      + '<p class="ml-lee" aria-hidden="true">' + c.lee.map(([s2, f2], j) => (c.barras.includes(j) ? '<span class="ml-bar">|</span>' : '') + '<span class="' + (j < L.i ? 'ok' : j === L.i ? 'now' : '') + '">' + (j < L.i || st.leeVer ? mlNom(mlPos(s2, f2), c) : j === L.i ? '?' : '·') + '</span>').join('') + '<span class="ml-bar">‖</span></p>'
+      + '<div class="pl-op"><button class="btn" data-mll="go">' + (L.i ? '↺ Empezar de nuevo' : '▶ Empezar la lectura') + '</button><button class="btn ghost" data-mlx="lectura">▶ Escuchar la lectura</button>'
+      + '<button class="chip" data-mll="ver" aria-pressed="' + !!st.leeVer + '">Ayuda: ver los nombres</button></div>'
+      + '<p class="ml-r mute">' + (st.leeOk ? '🏅 Ya tocaste la lectura completa sin errores.' : 'Meta: la lectura completa, en orden, sin errores (sin la ayuda de nombres). Se evalúa qué nota tocas y en qué orden, no el ritmo.') + '</p>'; }
+  h += '<p class="ml-info" aria-live="polite">' + (q ? '' : 'Toca una posición para escucharla.') + '</p>';
+  if (c.aire) h += '<div class="pl-op"><button class="btn ghost" data-mlx="aire">▶ Las 6 cuerdas al aire</button></div>';
+  if (c.seq && !q && !c.lee) h += '<div class="pl-op"><button class="btn ghost" data-mlx="seq">▶ ' + c.seq.map(([s, f]) => mlNom(mlPos(s, f), c)).join('–') + '</button></div>';
+  return h + '</div>'; }
+function mlToca(svg, s, f) { const root = svg.closest('.ml'), k = root.dataset.mlk, c = MLCFG[k], p = mlPos(s, f); viPluck(p.m, 0, false); viMark(svg, [[s, f]]);
+  const st = mlSt(k), i = root.querySelector('.ml-info');
+  if (c.encuentra && (st.modo === 'enc' || st.modo === 'esc')) return mlResp(root, k, p, i);
+  if (c.lee && st.modo === 'lee') return mlLee(root, k, p, i);
+  if (i) i.innerHTML = mlTxt(p, c); }
+/* Encuentra la nota: 10 preguntas; cuenta el primer intento; reintento libre */
+function mlNueva(k) { const st = mlSt(k), e = st.e, fr = MLCFG[k].only; let o; do { o = fr[Math.floor(Math.random() * fr.length)]; } while (fr.length > 1 && o === e.obj); e.obj = o; e.primero = true; }
+function mlPreg(c, e, q) { return 'Pregunta ' + (e.n + 1) + ' de 10 · ' + (q === 'esc' ? 'Escucha y toca la nota misteriosa.' : 'Toca: <b>' + mlNom(mlPk(e.obj), c) + '</b>'); }
+function mlMeta(st, q) { const b = q === 'esc' ? st.bestEsc : st.best; return b ? 'Tu mejor ronda: ' + b + ' de 10' + (b >= 8 ? ' · 🏅 ¡Logrado!' : ' · la meta es 8 de 10') : 'Meta: 8 de 10 al primer intento.'; }
+/* Escucha y encuentra: la referencia y luego la nota misteriosa (no exige oído absoluto) */
+function mlOir(root, soloRef) { const c = MLCFG[root.dataset.mlk], st = mlSt(root.dataset.mlk), e = st.e, a = AC(); if (a.state === 'suspended') a.resume();
+  const t0 = a.currentTime + .1; viPluck(mlPos(c.ref[0], c.ref[1]).m, t0, false); if (!soloRef && e && e.obj != null) viPluck(mlPk(e.obj).m, t0 + 1.2, false); }
+function mlResp(root, k, p, i) { const st = mlSt(k), e = st.e, c = MLCFG[k], q = st.modo; if (!e || e.obj == null) { i.textContent = 'Toca ▶ Empezar para la primera pregunta.'; return; }
+  const ok = p.s + ',' + p.f === e.obj;
+  if (!ok) { e.primero = false; i.innerHTML = '✗ Esa es <b>' + mlNom(p, c) + '</b>. ' + (q === 'esc' ? 'Escucha otra vez y compara con la referencia.' : 'Busca <b>' + mlNom(mlPk(e.obj), c) + '</b> otra vez.'); return; }
+  if (e.primero) e.ok++; e.n++;
+  const fin = e.n >= 10; let msg = '✓ <b>¡Bien! ' + mlNom(p, c) + '</b> · ' + (p.f ? 'traste ' + p.f + ', dedo ' + c.dedo[p.f] : 'cuerda al aire') + '.';
+  if (fin) { const kb = q === 'esc' ? 'bestEsc' : 'best'; st[kb] = Math.max(st[kb] || 0, e.ok); msg += ' Ronda terminada: <b>' + e.ok + ' de 10</b> al primer intento.' + (e.ok >= 8 ? ' 🏅 ¡Logrado!' : ' La meta es 8: ¡otra ronda!'); st.e = null; }
+  else { mlNueva(k); if (q === 'esc') MLT.push(setTimeout(() => root.isConnected && mlOir(root), 900)); }
+  try { save(); } catch (x) {}
+  const qq = root.querySelector('.ml-q'), r = root.querySelector('.ml-r');
+  if (qq) qq.innerHTML = fin ? 'Ronda terminada. Toca ▶ Empezar para otra.' : mlPreg(c, e, q);
+  if (r) r.textContent = mlMeta(st, q);
+  if (fin) { const b = root.querySelector('[data-mlq]'); if (b) b.textContent = '▶ Empezar (10 notas)'; }
+  i.innerHTML = msg; }
+/* Lee y toca: la lectura de la lámina, nota por nota y en orden; los errores se cuentan y no avanzan */
+function mlLee(root, k, p, i) { const st = mlSt(k), c = MLCFG[k], L = st.l; if (!L) { i.textContent = 'Toca ▶ Empezar la lectura.'; return; }
+  if (L.i >= c.lee.length) return; const [s, f] = c.lee[L.i];
+  if (p.s !== s || p.f !== f) { L.err++; try { save(); } catch (x) {} i.innerHTML = '✗ Esa es <b>' + mlNom(p, c) + '</b>. Mira otra vez la nota ' + (L.i + 1) + ' en el pentagrama.'; return; }
+  L.i++; const fin = L.i >= c.lee.length;
+  if (fin) { const ok = !L.err && !L.ayuda; if (ok) st.leeOk = true; i.innerHTML = '✓ Terminaste la lectura' + (L.err ? ' con ' + L.err + ' error' + (L.err > 1 ? 'es' : '') + '. ¡Otra vez, para hacerla sin errores!' : L.ayuda ? ' sin errores, con la ayuda de nombres. Ahora sin ayuda.' : ' sin errores. 🏅 ¡Logrado!'); }
+  else i.innerHTML = '✓ <b>' + mlNom(p, c) + '</b>. Sigue con la nota ' + (L.i + 1) + '.';
+  try { save(); } catch (x) {}
+  const n = root.querySelector('.ml-q'), sp = root.querySelectorAll('.ml-lee span:not(.ml-bar)'), rr = root.querySelector('.ml-r');
+  if (n) n.textContent = fin ? 'Lectura terminada.' : 'Nota ' + (L.i + 1) + ' de ' + c.lee.length + ' · Lee en el pentagrama de arriba y tócala en el mástil.';
+  sp.forEach((x, j) => { x.className = j < L.i ? 'ok' : j === L.i ? 'now' : ''; if (j < L.i) x.textContent = mlNom(mlPos(c.lee[j][0], c.lee[j][1]), c); else if (!st.leeVer) x.textContent = j === L.i ? '?' : '·'; });
+  if (rr && st.leeOk) rr.textContent = '🏅 Ya tocaste la lectura completa sin errores.'; }
+/* Secuencia (6 cuerdas al aire, o MI–FA–SOL–FA–MI): ilumina y suena; el lector anuncia al empezar y al terminar */
+function mlSeq(root, list, ini, finTxt, b) { mlCalla(); const svg = root.querySelector('.vi-fb'), i = root.querySelector('.ml-info'), c = AC(), t0 = c.currentTime + .1;
+  if (c.state === 'suspended') c.resume(); i.setAttribute('aria-live', 'off'); i.textContent = ini;
+  let t = 0; list.forEach(([s, f, d]) => { const tt = t; viPluck(mlPos(s, f).m, t0 + tt * b, false);
+    MLT.push(setTimeout(() => { if (svg.isConnected) viMark(svg, [[s, f]]); }, (tt * b + .1) * 1000)); t += d || 1; });
+  MLT.push(setTimeout(() => { if (!i.isConnected) return; i.setAttribute('aria-live', 'polite'); i.innerHTML = finTxt; }, (t * b + .4) * 1000)); }
+function mlLectura(root) { const c = MLCFG[root.dataset.mlk], nom = c.lee.map(([s, f]) => mlNom(mlPos(s, f), c));
+  mlSeq(root, c.lee, 'Suena la lectura de la lámina: ' + c.lee.length + ' notas.', 'Sonó la lectura.<br><span class="mute">Negras de 1 tiempo, el MI blanca (2) y el DO final redonda (4). Ahora tócala tú: aquí se evalúa que leas y toques las notas en orden, no el ritmo.</span>', .7); }
+function mlAire(root) { const L = [6, 5, 4, 3, 2, 1].map(s => [s, 0]);
+  mlSeq(root, L, 'Suenan las 6 cuerdas al aire, de la 6.ª a la 1.ª.', 'Sonó: ' + L.map(([s]) => { const p = mlPos(s, 0); return p.n.toUpperCase() + p.oct; }).join(', ') + '.<br><span class="mute">La 6.ª (MI2) y la 1.ª (MI4) se llaman igual: están a dos octavas.</span>', .75); }
+function mlSecuencia(root) { const c = MLCFG[root.dataset.mlk], nom = c.seq.map(([s, f]) => mlNom(mlPos(s, f), c)).join('–');
+  mlSeq(root, c.seq, 'Suena la secuencia ' + nom + '.', 'Sonó: ' + nom + '.<br><span class="mute">Ahora tócala tú en la guitarra: aire, dedo 1, dedo 3, dedo 1, aire.</span>', .8); }
 
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[mastil\]\]<\/p>/g, () => { try { return mlMastil(); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c[467])?)\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
+const mlRe = (root, sel) => { const k = root.dataset.mlk; mlCalla(); root.outerHTML = mlMastil(k); const n = document.querySelector('#' + MLCFG[k].id + ' ' + sel); if (n) n.focus(); };
 document.addEventListener('pointerdown', e => { const r = e.target.closest && e.target.closest('.ml [data-vf]'); if (!r) return; mlCalla(); const [s, f] = r.dataset.vf.split(',').map(Number); mlToca(r.closest('svg'), s, f); });
 document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b;
-  if (b = t.closest('.ml [data-mlv]')) { (S.ml = S.ml || {}).ver = b.dataset.mlv; try { save(); } catch (x) {} const root = b.closest('.ml'); mlCalla(); root.outerHTML = mlMastil(); const n = document.querySelector('#ml-fb [data-mlv="' + S.ml.ver + '"]'); if (n) n.focus(); return; }
-  if (b = t.closest('.ml [data-mlx="aire"]')) mlAire(b.closest('.ml')); });
+  if (b = t.closest('.ml [data-mlv]')) { const root = b.closest('.ml'); mlSt(root.dataset.mlk).ver = b.dataset.mlv; try { save(); } catch (x) {} return mlRe(root, MLCFG[root.dataset.mlk].dedo ? '[data-mlv]' : '[data-mlv="' + b.dataset.mlv + '"]'); }
+  if (b = t.closest('.ml [data-mld]')) { const root = b.closest('.ml'), st = mlSt(root.dataset.mlk); st.dedos = st.dedos === false; try { save(); } catch (x) {} return mlRe(root, '[data-mld]'); }
+  if (b = t.closest('.ml [data-mlm]')) { const root = b.closest('.ml'), st = mlSt(root.dataset.mlk); st.modo = b.dataset.mlm; st.e = null; try { save(); } catch (x) {} return mlRe(root, '[data-mlm="' + b.dataset.mlm + '"]'); }
+  if (b = t.closest('.ml [data-mlq]')) { const root = b.closest('.ml'), k = root.dataset.mlk, st = mlSt(k); st.e = { n: 0, ok: 0, obj: null }; mlNueva(k); try { save(); } catch (x) {} mlRe(root, '[data-vf]');
+    if (st.modo === 'esc') { const nr = document.getElementById(MLCFG[k].id); MLT.push(setTimeout(() => nr && nr.isConnected && mlOir(nr), 150)); } return; }
+  if (b = t.closest('.ml [data-mll="go"]')) { const root = b.closest('.ml'), st = mlSt(root.dataset.mlk); st.l = { i: 0, err: 0, ayuda: !!st.leeVer }; try { save(); } catch (x) {} return mlRe(root, '[data-vf]'); }
+  if (b = t.closest('.ml [data-mll="ver"]')) { const root = b.closest('.ml'), st = mlSt(root.dataset.mlk); st.leeVer = !st.leeVer; if (st.leeVer && st.l) st.l.ayuda = true; try { save(); } catch (x) {} return mlRe(root, '[data-mll="ver"]'); }
+  if (b = t.closest('.ml [data-mlx="oir"]')) return mlOir(b.closest('.ml'));
+  if (b = t.closest('.ml [data-mlx="ref"]')) return mlOir(b.closest('.ml'), true);
+  if (b = t.closest('.ml [data-mlx="lectura"]')) return mlLectura(b.closest('.ml'));
+  if (b = t.closest('.ml [data-mlx="aire"]')) return mlAire(b.closest('.ml'));
+  if (b = t.closest('.ml [data-mlx="seq"]')) return mlSecuencia(b.closest('.ml')); });
 document.addEventListener('keydown', e => { const r = e.target.closest && e.target.closest('.ml [data-vf]'); if (!r) return; let [s, f] = r.dataset.vf.split(',').map(Number);
   if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); mlCalla(); mlToca(r.closest('svg'), s, f); return; }
   const d = { ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1] }[e.key]; if (!d) return; e.preventDefault();
-  s = Math.min(6, Math.max(1, s + d[0])); f = Math.min(MLF, Math.max(0, f + d[1])); const n = r.closest('svg').querySelector('[data-vf="' + s + ',' + f + '"]'); if (n) n.focus(); });
+  const svg = r.closest('svg'), act = [...svg.querySelectorAll('[data-vf]')].map(x => x.dataset.vf.split(',').map(Number));
+  const cand = act.filter(([a, b]) => d[0] ? Math.sign(a - s) === d[0] && b === f : Math.sign(b - f) === d[1] && a === s).sort((p, q) => Math.abs(p[0] - s) + Math.abs(p[1] - f) - Math.abs(q[0] - s) - Math.abs(q[1] - f))[0];
+  if (cand) { const n = svg.querySelector('[data-vf="' + cand[0] + ',' + cand[1] + '"]'); if (n) n.focus(); } });
 { const css = document.createElement('style');
   css.textContent = '.ml{margin:16px 0}.ml h3{margin:0}.ml-sc{margin-top:10px}.ml rect[data-vf]{outline:none}.ml rect[data-vf]:focus-visible{stroke:var(--gold2);stroke-width:3}'
-    + '.ml-info{margin:10px 0 0;min-height:3em;font-size:16px}.ml .chip{min-height:44px}';
+    + '.ml-info{margin:10px 0 0;min-height:3em;font-size:16px}.ml .chip{min-height:44px}.ml-q{margin:10px 0 0;font-size:18px}.ml-r{margin:8px 0 0;font-size:15px}'
+    + '.ml-lee{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0 0;font-weight:700}.ml-lee span{min-width:2.4em;text-align:center;padding:4px 2px;border-radius:8px;border:1px solid var(--line)}'
+    + '.ml-lee .ok{border-color:#5fbf7a}.ml-lee .now{border-color:var(--gold2);box-shadow:0 0 0 2px var(--gold2)}.ml-lee .ml-bar{min-width:auto;border:0;color:var(--mute)}';
   document.head.append(css); }

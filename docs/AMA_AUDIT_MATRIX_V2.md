@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-11-30 · plataforma v174
+Actualizada: 2026-11-30 · plataforma v175
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -48,9 +48,10 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-02 | 1 | Sin apertura que despierte el interés | CREAR → Descubrir con sonido | Resuelto (v171) |
 | G1-03 | 1 | La consolidación no exige logro demostrado | CREAR → misión (8/10 grados y 5/5 ¿Qué suena?) | Resuelto (v171) |
 | G1-04 | Todas | Sin control de tamaño de letra | CREAR → A / A+ / A++ en Mi perfil | Resuelto (v171) |
-| G1-05 | 3, 4, 6, 7 | Cuerdas y notas como láminas fijas (N1_cuerdas, N1_cuerda1, N1_cuerda2, N1_cuerdas_1y2) | TRANSFORMAR → mástil interactivo reutilizable con el bajo | En curso: clase 3 aprobada y publicada (v173, AMA-ML-01); faltan 4, 6 y 7 |
+| G1-05 | 3, 4, 6, 7 | Cuerdas y notas como láminas fijas (N1_cuerdas, N1_cuerda1, N1_cuerda2, N1_cuerdas_1y2) | TRANSFORMAR → mástil interactivo reutilizable con el bajo | Resuelto: clases 3 (v173) y 4, 6 y 7 (v175) con el mástil interactivo, aprobadas por el director; láminas conservadas |
 | G1-16 | Todas | La paleta compartida de la plataforma (`NCOL`, usada por `nc()`) no es la del estándar (`#FFD21F`, `#283593`…) | MEJORAR, con orden propia | Resuelto (v174, publicada y verificada): paleta única `NCOL`/`NTXT`; 114 láminas corregidas y 59 conservadas por no ser color de nota; inventario en `contenido/respaldo/2026-11-30_paleta-laminas/EXCEPCIONES.md`. Aprobado por el director |
 | G1-17 | Todas | Grados, digitaciones y otras funciones pedagógicas usan tonos parecidos a la paleta antigua de notas | CREAR → paleta diferenciada para funciones | Propuesta futura del director (AMA-ML-06); no implementar sin orden |
+| G1-18 | 7 | N1_cuerdas_1y2: se informó que el compás 2 del primer sistema sumaba 6 tiempos | Descartado (AMA-ML-11A) | No era un error de la lámina: el MI final tiene plica (blanca) y los 4 compases suman 4/4; el análisis anterior no vio la plica. La lámina no se modificó. Corregida la reproducción de Lee y toca (MI = 2 tiempos) |
 | G1-06 | 9, 10, 11 | Acordes como láminas fijas | TRANSFORMAR → diagrama que suena (acorde y nota por nota) | Pendiente |
 | G1-07 | 5, 6, 7 | Ritmos sin sonido sincronizado | TRANSFORMAR → ritmo con metrónomo | Pendiente |
 | G1-08 | 3 a 11 | Ningún interactivo dentro de la clase | MEJORAR → llevar instrumento virtual, metrónomo y partitura al paso donde se usan | Pendiente |

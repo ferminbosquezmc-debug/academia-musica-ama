@@ -29,6 +29,8 @@
 
 ![SI, DO y RE](guitarra/img/N1_cuerda2.svg)
 
+[[mastil-c6]]
+
 ### 🎸 Practico
 - ☐ Leo el ritmo con silencios: ta – sh – ta – sh…
 - ☐ Lo toco en la 6.ª cuerda y apago a tiempo.

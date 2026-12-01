@@ -88,6 +88,21 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-11-30 | AMA-ML-06 | candidata v174 (sin publicar) | Conjunto: 256 imágenes citadas existen y abren; 60 clases N1 de las 5 carreras con 157 imágenes (todas cargan y tienen texto alternativo); 375 px y A++; consola; mástil 36/36 | Sin faltantes, sin errores, sin desplazamiento | Probada |
 | 2026-11-30 | AMA-ML-06 | candidata v174 | Teléfono real del director (vista previa) | 9 de 9 pruebas, 5 carreras, sin observaciones | Aprobada |
 | 2026-11-30 | AMA-ML-07 | v174 | Versión viva frente a `publicada/plataforma.html` y láminas de muestra; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
+| 2026-11-30 | AMA-ML-09 | candidata (sin publicar) | Clase 4: posiciones activas, notas, digitación, Hz y sonido | Solo 1,0 · 1,1 · 1,3; MI 329,63 · FA 349,23 · SOL 392,00 Hz (MIDI 64, 65, 67); dedos 1 y 3; sin número de octava | Probada |
+| 2026-11-30 | AMA-ML-09 | candidata (sin publicar) | Clase 4: ayudas, secuencia, Encuentra la nota (10 preguntas, primer intento, sin repetir seguidas), teclado y lector | Correctas; 9/10 logrado, 7/10 no; sin bloqueos; Practicar, Prueba y Entregar iguales a v174 | Probada |
+| 2026-11-30 | AMA-ML-09 | candidata (sin publicar) | Clase 3 (regresión): 36 posiciones, cuerdas al aire, ayudas; `viFB`/`viMark` sin opciones; 375 px, A++, consola | Sin cambios; idéntico; sin errores | Probada |
+| 2026-11-30 | AMA-ML-09 | candidata | Teléfono real del director (vista previa) | 8 de 8 pruebas satisfactorias | Aprobada |
+| 2026-11-30 | AMA-ML-10 | candidata (sin publicar) | Clase 6: posiciones, notas, dedos, Hz y sonido | Solo 2,0 · 2,1 · 2,3; SI 246,94 · DO 261,63 · RE 293,66 Hz (MIDI 59, 60, 62); dedos 1 y 3 | Probada |
+| 2026-11-30 | AMA-ML-10 | candidata (sin publicar) | Clase 6: ayudas, secuencia SI–DO–RE–DO–SI, Encuentra la nota (sin nombres, colores ni dedos), teclado, lector, 375 px, A++, consola | Correctas; 9/10 logrado y 7/10 no; sin bloqueos; Practicar, Prueba y Entregar iguales a v174 | Probada |
+| 2026-11-30 | AMA-ML-10 | candidata (sin publicar) | Regresión clases 3 y 4 | Sin cambios | Probada |
+| 2026-11-30 | AMA-ML-10 | candidata | Teléfono real del director (vista previa) | 8 de 8 pruebas satisfactorias | Aprobada |
+| 2026-11-30 | AMA-ML-11 | candidata (sin publicar) | Clase 7: 6 posiciones, notas, Hz, sonido y flechas entre cuerdas | SI 246,94 · DO 261,63 · RE 293,66 · MI 329,63 · FA 349,23 · SOL 392,00 Hz (MIDI 59–67) | Probada |
+| 2026-11-30 | AMA-ML-11 | candidata (sin publicar) | Clase 7: Encuentra la nota y Escucha y encuentra (referencia y misteriosa, texto sin revelar, sin nombres ni dedos) | 8/10 y 9/10 logrados; la referencia suena antes | Probada |
+| 2026-11-30 | AMA-ML-11 | candidata (sin publicar) | Clase 7: Lee y toca (12 notas de la lámina; con error, sin error y con ayuda de nombres) y Escuchar la lectura | Solo se logra sin errores y sin ayuda; la lectura suena en orden | Probada |
+| 2026-11-30 | AMA-ML-11 | candidata (sin publicar) | Clase 7: Practicar, Prueba y Entregar; 375 px, A++, consola. Regresión clases 3, 4 y 6 | Iguales a v174; sin desplazamiento de página (con A++ el mástil se desliza dentro de su caja); sin errores; 3, 4 y 6 sin cambios (Practicar de la clase 4 varía al azar también en v174) | Probada |
+| 2026-11-30 | AMA-ML-11 | candidata | Teléfono real del director (vista previa) | 10 de 10 pruebas satisfactorias | Aprobada |
+| 2026-12-01 | AMA-ML-12 | v175 | Candidata reconstruida desde v174 igual a la validada; versión viva frente a ; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
+| 2026-11-30 | AMA-ML-11A | candidata (sin publicar) | N1_cuerdas_1y2: plicas, compases y tablatura; reproducción de Lee y toca | Lámina correcta (4+4+4+4); reproducción sincronizada (MI blanca, DO redonda); 12 notas en el mismo orden; sin errores | Probada |
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | La unión con `main` no tiene conflictos (prueba en seco) y no cambia la página pública ni la plataforma | Correcto | Probada |

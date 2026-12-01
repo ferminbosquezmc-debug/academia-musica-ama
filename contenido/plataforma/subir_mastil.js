@@ -1,8 +1,8 @@
-/* G1-MASTIL (orden AMA-ML-01): mástil interactivo en Guitarra N1 · Clase 3.  Uso: node subir_mastil.js IN OUT [--repo]
+/* G1-MASTIL (órdenes AMA-ML-01 y AMA-ML-09): mástil interactivo en Guitarra N1 · Clases 3, 4, 6 y 7.  Uso: node subir_mastil.js IN OUT [--repo]
    Se puede correr varias veces (idempotente):
    1) Reemplaza el bloque de instrumento.js ya publicado por la versión actual del repositorio (viFB/viMark con opciones; sin opciones dibujan igual que antes).
    2) Inserta mastil.js antes del bloque del rediseño (diseno_n1.js); si ya está, lo reemplaza.
-   3) Agrega el marcador [[mastil]] SOLO a la clase 3 de guitarra (GNC1); con --repo también a contenido/guitarra/nivel-1/clase-3.md. */
+   3) Agrega [[mastil]] a la clase 3 [[mastil-c4]] a la clase 4 [[mastil-c6]] a la 6 y [[mastil-c7]] a la 7 de guitarra (GNC1); con --repo también a sus .md. */
 const fs = require('fs'), path = require('path');
 const [IN, OUT] = process.argv.slice(2), R = path.join(__dirname, '..');
 let t = fs.readFileSync(IN, 'utf8');
@@ -15,19 +15,20 @@ const INS = leer('instrumento.js').trimEnd(), FIN_I = '/* ===== /instrumento ===
   t = t.slice(0, a) + INS + '\n' + FIN_I + t.slice(b); }
 
 /* 2) mastil.js */
-const MOD = leer('mastil.js'), MARCA = MOD.slice(0, 40), FIN = '/* ===== /G1-MASTIL ===== */';
+const MOD = leer('mastil.js'), MARCA = '/* ===== G1-MASTIL (', FIN = '/* ===== /G1-MASTIL ===== */';
 { const ya = t.indexOf(MARCA);
   if (ya >= 0) { const fin = t.indexOf(FIN, ya); if (fin < 0) throw new Error('No encuentro el final del mástil'); t = t.slice(0, ya) + MOD + FIN + t.slice(fin + FIN.length); }
   else { const DZ = '/* ===== Rediseño de Guitarra Nivel 1 (2026-11-18)', k = t.split(DZ).length - 1; if (k !== 1) throw new Error('El bloque del rediseño aparece ' + k + ' veces'); t = t.replace(DZ, MOD + FIN + '\n' + DZ); } }
 
-/* 3) Marcador, solo en la clase 3 de guitarra */
-const A = '![Las seis cuerdas](guitarra/img/N1_cuerdas.svg)\n', B = A + '\n[[mastil]]\n';
-const aplica = (s, json) => { const a = json ? JSON.stringify(A).slice(1, -1) : A, b = json ? JSON.stringify(B).slice(1, -1) : B;
-  if (s.includes(b)) return s; const k = s.split(a).length - 1; if (k !== 1) throw new Error('Esperaba 1 y hay ' + k + ': ' + A); return s.replace(a, b); };
-const i0 = t.indexOf('{"n":3,', t.indexOf('const GNC1=[{"n":1,')), i1 = t.indexOf('},{"n":4,', i0);
-if (i0 < 0 || i1 < 0) throw new Error('No encuentro la clase 3 de guitarra en GNC1');
-t = t.slice(0, i0) + aplica(t.slice(i0, i1), true) + t.slice(i1);
-if (process.argv.includes('--repo')) { const f = path.join(R, 'guitarra', 'nivel-1', 'clase-3.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n');
-  m = aplica(m.replace(/\r\n/g, '\n'), false); fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); }
+/* 3) Marcadores: [[mastil]] en la clase 3 y [[mastil-c4]] en la clase 4 de guitarra (GNC1); con --repo también en sus .md */
+const MARC = [[3, '![Las seis cuerdas](guitarra/img/N1_cuerdas.svg)\n', '[[mastil]]'], [4, '![MI, FA y SOL](guitarra/img/N1_cuerda1.svg)\n', '[[mastil-c4]]'], [6, '![SI, DO y RE](guitarra/img/N1_cuerda2.svg)\n', '[[mastil-c6]]'], [7, '![Lectura en la 1.ª y la 2.ª cuerda](guitarra/img/N1_cuerdas_1y2.svg)\n', '[[mastil-c7]]']];
+for (const [n, A, M] of MARC) { const B = A + '\n' + M + '\n';
+  const aplica = (s, json) => { const a = json ? JSON.stringify(A).slice(1, -1) : A, b = json ? JSON.stringify(B).slice(1, -1) : B;
+    if (s.includes(b)) return s; const k = s.split(a).length - 1; if (k !== 1) throw new Error('Esperaba 1 y hay ' + k + ': ' + A); return s.replace(a, b); };
+  const i0 = t.indexOf('{"n":' + n + ',', t.indexOf('const GNC1=[{"n":1,')), i1 = t.indexOf('},{"n":' + (n + 1) + ',', i0);
+  if (i0 < 0 || i1 < 0) throw new Error('No encuentro la clase ' + n + ' de guitarra en GNC1');
+  t = t.slice(0, i0) + aplica(t.slice(i0, i1), true) + t.slice(i1);
+  if (process.argv.includes('--repo')) { const f = path.join(R, 'guitarra', 'nivel-1', 'clase-' + n + '.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n');
+    m = aplica(m.replace(/\r\n/g, '\n'), false); fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); } }
 fs.writeFileSync(OUT, t);
 console.log('ok', OUT, (t.length / 1024).toFixed(0) + ' KB');

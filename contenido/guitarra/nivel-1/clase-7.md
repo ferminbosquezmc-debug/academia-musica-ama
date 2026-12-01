@@ -16,6 +16,8 @@
 
 ![Lectura en la 1.ª y la 2.ª cuerda](guitarra/img/N1_cuerdas_1y2.svg)
 
+[[mastil-c7]]
+
 ### 🎸 Practico
 - ☐ Leo las corcheas con sílabas (ti-ti) y palmas, contando «1 y 2 y».
 - ☐ Corcheas en la 1.ª cuerda con i-m, a 60 BPM.
