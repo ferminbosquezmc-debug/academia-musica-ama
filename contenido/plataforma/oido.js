@@ -62,8 +62,10 @@ const ODQ = {
     const gr = (ac, t, p) => { for (let i = 0; i < 8; i++) { odGolpe(ac, t + i * p / 2, 'hh', .7); if (i % 4 === 0) odGolpe(ac, t + i * p / 2, 'bombo', .8); if (i % 4 === 2) odGolpe(ac, t + i * p / 2, 'caja', .7); } return t + 4 * p; };
     return { ok: k, toca: (ac, t) => { const t2 = gr(ac, t, P) + .5; gr(ac, t2, P * f); } }; } };
 
-function odTipo(K) { const m = /^(\d)-0([a-z]+)-(\d+)$/.exec(K); if (!m || !['guitarra', 'piano', 'bajo', 'canto', 'bateria'].includes(m[2])) return null;
-  const l = +m[1], i = +m[3]; if (l > 2 || i > 11) return null; const mes = 3 * l + Math.floor(i / 4), T = (m[2] === 'bateria' ? OD_B : OD_P)[mes];
+/* G1-OIDO (2026-12-02, SMI-08.1): también reconoce las claves del Método Integral de guitarra «<nivel>-0guitarra-c<N>»,
+   con N corrido de 1 a 36 (Nivel 1: c1–c12, Nivel 2: c13–c24, Nivel 3: c25–c36). Las claves «<nivel>-0<carrera>-<índice 0–11>» siguen igual. */
+function odTipo(K) { const m = /^(\d)-0([a-z]+)-(c?)(\d+)$/.exec(K); if (!m || !['guitarra', 'piano', 'bajo', 'canto', 'bateria'].includes(m[2])) return null;
+  const l = +m[1], i = m[3] ? +m[4] - 1 - 12 * l : +m[4]; if (l > 2 || i < 0 || i > 11) return null; const mes = 3 * l + Math.floor(i / 4), T = (m[2] === 'bateria' ? OD_B : OD_P)[mes];
   return { car: m[2], mes, k: T[0], titulo: T[1], instr: T[2], op: T[3], base: m[2] === 'bajo' ? 45 : m[2] === 'canto' ? 57 : 60 }; }
 function odNueva() { OD.q = ODQ[OD.t.k](OD.t.base); OD.resp = false; }
 function odPinta() { const d = document.getElementById('oi-lec'); if (!d || !OD) return; const fin = OD.n >= 5;

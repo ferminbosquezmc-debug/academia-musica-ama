@@ -150,3 +150,11 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | La unión con `main` no tiene conflictos (prueba en seco) y no cambia la página pública ni la plataforma | Correcto | Probada |
+| 2026-12-02 | G1-OIDO | candidata v176 (sin publicar) | Generación con `subir_oido.js`: control con el `oido.js` de v175 = v175 byte a byte; dos corridas iguales; diferencia con v175 solo en `odTipo` | Idempotente; cambio mínimo | Probada |
+| 2026-12-02 | G1-OIDO | candidata v176 | Cobertura de `odTipo` en las 5 carreras (v175 frente a v176) | Guitarra 36/36 (antes 0/36); piano, bajo, batería y canto 144/144 sin diferencias; claves antiguas sin cambio | Probada |
+| 2026-12-02 | G1-OIDO | candidata v176 | Paso Practicar de las 180 clases a 375 px | «Entreno mi oído» en 180/180 (v175: 144/180); sin desplazamiento horizontal; consola sin errores | Probada |
+| 2026-12-02 | G1-OIDO | candidata v176 | Correspondencia: tipo de ejercicio por mes en las 36 clases de guitarra | Igual a la teoría común (piano): altura, dirección, nota o acorde, tono o semitono, mayor o menor, reposo, intervalos, séptimas, grados | Probada |
+| 2026-12-02 | G1-OIDO | candidata v176 | Ronda completa en las clases 5, 13 y 36: sonido, respuestas correctas e incorrectas, retroalimentación, 5 preguntas, guardado y «mejor resultado» al volver | Sonidos generados (Web Audio); ✓/✗ con texto; resultado guardado en `S.oc` | Probada (falta oírlo en un teléfono) |
+| 2026-12-02 | G1-OIDO | candidata v176 | Teclado, foco, botones, A++ y movimiento | Tab llega a ▶ Escuchar; Enter suena y responde; foco visible (2 px); botones de 50–52 px; A++ sin elementos fuera; sin animaciones | Probada |
+| 2026-12-02 | G1-OIDO | candidata v176 | Protección audiovisual | Sin cambios en láminas, `*_img`, fotos del video C02 (SHA-1 iguales), guiones ni `ama-production-system` | Probada |
+| 2026-12-02 | G1-OIDO | v175 viva | Versión viva frente a `publicada/plataforma.html` | Idénticas (solo cambia el envoltorio) | Probada |

@@ -33,6 +33,17 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
+### G1-OIDO · «Entreno mi oído» en las 36 clases de guitarra (SMI-08.1 · Probada en copia local; espera la prueba y la aprobación del director)
+
+- **Autorizada** por el director el 2026-12-02, al aprobar el informe SMI-07.
+- **Causa:** `odTipo` (`contenido/plataforma/oido.js`) solo aceptaba claves `<nivel>-0<carrera>-<índice>`; las clases del Método Integral de guitarra usan `<nivel>-0guitarra-c<N>`, con N corrido de 1 a 36.
+- **Solución:** `odTipo` reconoce también `…-cN` y calcula el índice dentro del nivel (N − 1 − 12 × nivel). Reutiliza el mismo ejercicio, sus textos y su retroalimentación; no agrega componentes.
+- **Archivos:** `contenido/plataforma/oido.js` (MEJORAR) y `contenido/plataforma/subir_oido.js` (nuevo: sube solo este módulo, es repetible y no escribe láminas; ver INST-16).
+- **Candidata v176:** `node contenido/plataforma/subir_oido.js contenido/plataforma/publicada/plataforma.html <salida>` (SHA-256 `3b6490727e31dade…`). No se publicó y `publicada/plataforma.html` sigue en v175.
+- **Momento del principio:** ESCUCHAR y PRACTICAR (entrenamiento auditivo con retroalimentación) en las 36 clases de guitarra.
+- **Impacto audiovisual:** SIN IMPACTO, comprobado: solo código de la plataforma; láminas, guiones, videos y producción sin cambios.
+- **Pruebas:** `AMA_QUALITY_CONTROL.md` §4 (8 filas). Pendiente: el sonido en un teléfono real y la aprobación del director.
+
 ### SMI-07.1 · Protección audiovisual y continuidad pedagógica (Desarrollada; espera la aprobación del director)
 
 - **Autorizada** por el director el 2026-12-02.
@@ -132,6 +143,12 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Verificación | G1-OIDO: candidata v176 probada en una copia local (8 pruebas en `AMA_QUALITY_CONTROL.md` §4): guitarra 36/36 con «Entreno mi oído» (antes 0/36); las otras 4 carreras sin cambios (144/144); consola sin errores; 375 px, teclado y A++ correctos. Versión viva = v175. No se publicó. Pendiente: prueba del director en su teléfono y su aprobación |
+| 2026-12-02 | Modificación | G1-OIDO: `oido.js` (`odTipo` reconoce las claves `…-cN`) y `subir_oido.js` nuevo. Sin cambios en textos de clases, láminas, videos ni producción (SIN IMPACTO audiovisual, comprobado). M4 pasa a «En curso» |
+| 2026-12-02 | Incidencia | G1-OIDO: `subir_diseno_n1.js` reescribió 114 láminas de `*_img/` al generar la línea de base, aunque se corrió sin `--repo`. Se revirtió de inmediato con `git checkout` (0 cambios; fotos del video C02 con las mismas SHA-1). No se usa ese script para esta orden (INST-16) |
+| 2026-12-02 | Incidencia | Corrección del informe SMI-07: en ESCUCHAR cumplen **4** de 12 clases (1, 2, 4 y 10), no 5; 5 cumplen en parte (3, 6, 7, 11 y 12) y 3 fallan (5, 8 y 9) |
+| 2026-12-02 | Decisión | El director aprobó el informe SMI-07 (auditoría de Guitarra N1) y autorizó SMI-08.1: la orden G1-OIDO, sin publicar, sin push y sin tocar textos de clases, láminas, videos ni el cifrado |
+| 2026-12-02 | Modificación | SMI-07.1: commit `6bf4ca0` subido a `ccr-2c8b2d7b-b5lyol` con autorización del director (avance directo `61b42a9..6bf4ca0`, sin force); `main` sigue en `366ac65` |
 | 2026-12-02 | Incidencia | SMI-07.1: las Skills con el protocolo audiovisual se editaron en esta sesión, que sigue usando las versiones cargadas al empezar. Su validación operativa **no** está hecha: queda para una sesión nueva (INST-15) |
 | 2026-12-02 | Verificación | SMI-07.1: inventario audiovisual de solo lectura en `ama-production-system` (`e0bc8cc`). El video C02 usa 4 fotos idénticas (misma suma SHA-1) a las de la clase 2: `G02_partes_guitarra.jpg`, `G03_postura.jpg`, `G04_mano_izquierda.jpg` y `G05_mano_derecha.jpg`. Los videos C01 y C03 usan láminas y escenas propias. De C04 a C12 no hay configuración en producción. El documento de guiones de Claude Docs (rev 16, solo lectura) nombra las láminas académicas de las 12 clases: todas se tratan como láminas de video. El guion de la clase 9 usa «EM» |
 | 2026-12-02 | Modificación | SMI-07.1: Protocolo Permanente de Protección Audiovisual AMA en `CLAUDE.md` §3.1 (texto único), las 4 Skills, `AMA_QUALITY_CONTROL.md`, este plan y la Matriz. Sin cambios en clases, plataforma, videos ni producción |

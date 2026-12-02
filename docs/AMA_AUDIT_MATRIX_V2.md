@@ -29,7 +29,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | M1 | Medio | GitHub Pages publicaba todo el repositorio | Resuelto | `publicar.yml` solo sube `index.html`, `afinador.html` e `img/` |
 | M2 | Medio | Láminas con foto muy pesadas (440–780 KB) | Mejorado | v165 las bajó a 120–210 KB. Quedan G13_rasgueo, G14_arpegio, N1_cuerdas y N1_que_es_acorde entre 180 y 210 KB |
 | M3 | Medio | Canto más corto y 9 clases N2–N3 sin imagen | En curso | v170 sumó láminas a las clases 16, 17, 30 y 33. Las clases 24, 34 y 35 quedan con texto a propósito |
-| M4 | Medio | El oído sin lugar fijo | Resuelto | «Entreno mi oído» en el paso Practicar de las 180 clases (v164) |
+| M4 | Medio | El oído sin lugar fijo | En curso (G1-OIDO, candidata v176) | v164 lo puso en las 180 clases, pero las 36 clases del Método Integral de guitarra (claves `…-cN`) lo perdieron: v175 lo muestra en 144 de 180 (guitarra 0 de 36), comprobado en SMI-07. La candidata v176 lo muestra en 180 de 180 (SMI-08.1). Pasa a «Resuelto» cuando se publique y el director lo apruebe |
 | M5 | Medio | Calendario de evaluaciones desigual | Resuelto | `evaluaciones.js` (v163) |
 | M6 | Medio | Documento de competencias desactualizado | Resuelto | `MARCO_COMPETENCIAS.md` se genera desde la plataforma (v163) |
 | M7 | Medio | Imágenes publicadas sin fuente en el repo | Resuelto | Guardadas en `contenido/plataforma/publicada/<carrera>/img/` |
@@ -66,6 +66,8 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-21 | 5 (y todas sin evaluación mensual) | «¿Lo logré?» es una autoevaluación y la entrega no pide evidencia de tocar | MEJORAR → evidencia breve de ejecución con metrónomo | Confirmado en el código (SMI-07): `entCard` pide solo «Toca cómo te fue»; grabar es opcional y va por WhatsApp. **Falta comprobar** cómo lo revisa el docente con una cuenta de estudiante (M8) |
 | G1-15 | 1 | La clase 1 no tiene video en el paso «Ver» (la pestaña se oculta sola cuando no hay video) | Parte de A4 | Pendiente por decisión del director (2026-11-30): el guion está en Claude Docs según la bitácora; el video no está cargado en la plataforma. La auditoría del 2026-11-30 decía por error que la pestaña se veía |
 
+| G2-01 | 20 (guitarra N2) | Con A++, el paso Practicar mide 399 px de ancho a 375 px (lo desborda un contenido de la clase, no «Entreno mi oído») | MEJORAR | Pendiente. Defecto previo: igual en v175 y en la candidata v176 (SMI-08.1) |
+
 ## 3. Sistema institucional
 
 | # | Hallazgo | Estado | Evidencia |
@@ -84,6 +86,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | INST-12 | SMI-06.1 (O2): la fila de AMA Music Lab en `CLAUDE.md` §0.4 no tenía la sangría de la tabla | Resuelto (SMI-07) | Sangría corregida; el texto no cambió |
 | INST-14 | No había una norma que protegiera los videos de las mejoras pedagógicas | Resuelto (SMI-07.1, decisión del director); validación operativa pendiente (INST-15) | `CLAUDE.md` §3.1; las 4 Skills; `AMA_QUALITY_CONTROL.md` §2 y §3; `AMA_EXECUTION_PLAN.md` §3 |
 | INST-15 | Las Skills editadas en una sesión no se cargan hasta la sesión siguiente | Pendiente | Validar en una sesión nueva las Skills de SMI-07 y SMI-07.1 antes de declararlas operativas |
+| INST-16 | `subir_diseno_n1.js` copia siempre láminas de `contenido/diseno/muestra/` a `contenido/plataforma/*_img/` (aunque no se use `--repo`). Al correrlo en SMI-08.1 reescribió 114 láminas (31 de guitarra) con versiones anteriores a correcciones como G1-16; el HTML generado no cambiaba | Pendiente (decisión del director) | Detectado y revertido con `git checkout` en el mismo paso; sumas de las fotos del video C02 verificadas. G1-OIDO usa `subir_oido.js`, que no escribe láminas. Propuesta: que la copia de láminas sea opcional y no pise archivos corregidos. **Impacto audiovisual:** el script puede tocar láminas de video; no se usa hasta corregirlo |
 | INST-13 | SMI-06.1 (O3): «los 10 aspectos de calidad pedagógica» no estaban nombrados en ningún documento | Resuelto (SMI-07) | Lista del director en `AMA_QUALITY_CONTROL.md` §2 (criterio 4); referencia en `ama-auditar` §3 y `ama-validar` §1 |
 
 ## 4. Recursos de Guitarra Nivel 1 clasificados
