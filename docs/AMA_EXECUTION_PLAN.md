@@ -33,6 +33,14 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
+### SMI-08.3 · Guitarra N1 · Clase 2 · Correa, capotraste y púa (Desarrollada y probada en copia local; espera la revisión del director)
+
+- **Autorizada** por el director el 2026-12-02. Solo la clase 2.
+- **Láminas del director** (originales en `contenido/diseno/director/2026-12-02_c2_accesorios/`): `G1_pua_sujecion.svg`, `G1_capo_posicion.svg` y `G1_correa_instalada.svg`, generadas con `laminas_c2_accesorios.py` (1100 px, 115–128 KB, con texto alternativo). Revisadas: colocación y anatomía correctas.
+- **Texto:** «Mis accesorios» pasa a una pantalla de presentación y tres pantallas (púa, capotraste, correa), cada una con la lámina nueva, sus puntos clave y la lámina paso a paso que ya tenía. Una práctica de accesorios, «¿Lo logré?» ajustado y una pregunta nueva (dónde va el capotraste). Script repetible `subir_c2_accesorios.js` (con `--repo` actualiza `clase-2.md`).
+- **Impacto audiovisual:** COMPLEMENTARIA. `G1_accesorios`, `G1_pua`, `G1_capo` y `G1_correa` (video C02) y las fotos del video se conservan sin cambios; las láminas del director se agregan, no sustituyen. Videos, guiones y producción intactos.
+- **Candidata v177:** `node contenido/plataforma/subir_c2_accesorios.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v176 (SHA-256 `898881195f9d87b9…`). Sin publicar; al publicar hay que subir también las 3 láminas nuevas.
+
 ### G1-OIDO · «Entreno mi oído» en las 36 clases de guitarra (SMI-08.1 · Aprobada por el director y publicada en v176)
 
 - **Autorizada** por el director el 2026-12-02, al aprobar el informe SMI-07.
@@ -144,6 +152,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Verificación | SMI-08.3: candidata v177 en copia local. Clase 2: 11 pantallas (antes 8), 17 imágenes sin fallas, las 3 nuevas con texto alternativo y lista de texto; 375 px y A++ sin desplazamiento horizontal; Practicar con la práctica de accesorios; Prueba con 5 preguntas; consola sin errores. Las otras 11 clases sin cambios. Script repetible (dos corridas iguales). Pendiente: revisión del director |
+| 2026-12-02 | Modificación | SMI-08.3: láminas del director para la clase 2 (púa, capotraste, correa) agregadas como `G1_pua_sujecion`, `G1_capo_posicion` y `G1_correa_instalada`; `clase-2.md` ajustada; `subir_c2_accesorios.js` y `laminas_c2_accesorios.py` nuevos. COMPLEMENTARIA: láminas y fotos del video C02, videos, guiones y producción sin cambios. Sin publicar ni push |
+| 2026-12-02 | Decisión | El director autorizó SMI-08.3: ajustes de la clase 2 de Guitarra N1 (correa, capotraste y púa) con sus láminas de referencia, sin tocar videos ni otras clases, sin publicar ni hacer push |
 | 2026-12-02 | Incidencia | Flujo «Publicar sitio» (GitHub Pages) de `de0d2f3`: falló en `deploy-pages` por un error de GitHub («Fetching artifact metadata failed»). Un reintento falló por artefacto duplicado. La página pública no cambia entre `366ac65` y `de0d2f3` (`index.html`, `afinador.html`, `img/` y el flujo, iguales), así que sigue publicada con el mismo contenido. No afecta a la plataforma v176 (artifact). Pendiente: volver a correr «Publicar sitio» manualmente desde GitHub Actions |
 | 2026-12-02 | Modificación | **Plataforma v176 publicada** (G1-OIDO): versión del artifact `1796228646-ed6a`, publicada sin pasar `capabilities` (20 reglas conservadas), 262 archivos, imágenes sin cambios. Versión viva verificada: idéntica a `publicada/plataforma.html`. Antes de publicar: versión viva = v175 (`1796088340-e1c4`) y respaldo funcional en `contenido/respaldo/2026-12-02_v175-antes-de-v176/`. M4 «Resuelto». Videos, guiones, locuciones, láminas y producción sin cambios; `subir_diseno_n1.js` no se usó. Integración en `main` por avance directo, sin force |
 | 2026-12-02 | Decisión | El director aprobó formalmente G1-OIDO (8 de 8 pruebas satisfactorias en su teléfono, en la copia de prueba) y autorizó integrar en `main` y publicar la v176 |

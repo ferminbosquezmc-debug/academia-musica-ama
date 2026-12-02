@@ -163,3 +163,6 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 | 2026-12-02 | G1-OIDO | copia de prueba | Sonido real, retroalimentación y guardado en el teléfono del director (8 pruebas) | 8 de 8 satisfactorias | Aprobada (director) |
 | 2026-12-02 | G1-OIDO | v176 | Antes de publicar: versión viva = `publicada/plataforma.html` (v175, `1796088340-e1c4`); v176 regenerada = candidata aprobada (SHA-256 `3b6490727e31dade…`); respaldo funcional de la v175 | Correcto | Probada |
 | 2026-12-02 | G1-OIDO | v176 | Después de publicar: versión viva (`1796228646-ed6a`) idéntica a la v176 local; 262 archivos; 20 reglas de la base conservadas | Correcto | Aprobada |
+| 2026-12-02 | SMI-08.3 | candidata v177 (sin publicar) | Clase 2 a 375 px y con A++: 11 pantallas, 17 imágenes (3 nuevas con texto alternativo y lista de texto), Practicar, Prueba (5 preguntas), consola | Sin fallas; sin desplazamiento horizontal; sin errores | Probada |
+| 2026-12-02 | SMI-08.3 | candidata v177 | Generación repetible, otras 11 clases de guitarra iguales, `clase-2.md` igual a la plataforma; láminas nuevas de 115–128 KB | Correcto | Probada |
+| 2026-12-02 | SMI-08.3 | candidata v177 | Protección audiovisual: `G1_accesorios`, `G1_pua`, `G1_capo`, `G1_correa` y fotos del video C02 sin cambios; producción `e0bc8cc` sin cambios | Correcto | Probada |

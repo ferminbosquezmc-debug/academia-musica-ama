@@ -66,6 +66,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-21 | 5 (y todas sin evaluación mensual) | «¿Lo logré?» es una autoevaluación y la entrega no pide evidencia de tocar | MEJORAR → evidencia breve de ejecución con metrónomo | Confirmado en el código (SMI-07): `entCard` pide solo «Toca cómo te fue»; grabar es opcional y va por WhatsApp. **Falta comprobar** cómo lo revisa el docente con una cuenta de estudiante (M8) |
 | G1-15 | 1 | La clase 1 no tiene video en el paso «Ver» (la pestaña se oculta sola cuando no hay video) | Parte de A4 | Pendiente por decisión del director (2026-11-30): el guion está en Claude Docs según la bitácora; el video no está cargado en la plataforma. La auditoría del 2026-11-30 decía por error que la pestaña se veía |
 
+| G1-22 | 2 | Correa, capotraste y púa: faltaba mostrar cada accesorio solo y puesto, los puntos de sujeción de la correa, dónde no va el capotraste (encima del traste ni sobre la cejuela) y el papel del pulgar y el índice con la púa | CREAR (complementaria) → láminas del director + tres pantallas, práctica y pregunta | Desarrollada y probada en copia local (SMI-08.3, candidata v177); espera la revisión del director. Láminas del video C02 sin cambios |
 | G2-01 | 20 (guitarra N2) | Con A++, el paso Practicar mide 399 px de ancho a 375 px (lo desborda un contenido de la clase, no «Entreno mi oído») | MEJORAR | Pendiente. Defecto previo: igual en v175 y en la candidata v176 (SMI-08.1) |
 
 ## 3. Sistema institucional
