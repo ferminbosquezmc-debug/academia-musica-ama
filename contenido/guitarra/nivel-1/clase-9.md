@@ -45,6 +45,11 @@
 - ☐ Formar y soltar Em, 10 veces. Igual con EM.
 - ☐ Em | EM | Em | EM en redondas, con el pulgar.
 
+### 🎵 Interpreto · Desafío AMA
+**Em y EM en redondas**: tu primera pieza con acordes.
+
+[[rasgueo-c9]]
+
 ### 🏠 Mi tarea
 - ☐ 10–15 minutos diarios: Em, EM y el cambio entre los dos.
 

@@ -27,6 +27,11 @@
 - ☐ **Leo y toco en dos cuerdas** (la lectura de arriba), primero despacio.
 - ☐ **Primero piso, luego pulso:** la mano izquierda llega antes que la derecha.
 
+### 🎵 Interpreto · Desafío AMA
+**«Lectura en dos cuerdas»**: la lectura de arriba, ahora con su ritmo y el metrónomo.
+
+[[mastil-c7i]]
+
 ### ✏️ Escribo
 1. Dos corcheas = una ________.
 2. Escribe la cuenta: ♫ ♫ ♩ ♩ → 1 ___ 2 ___ 3 ___ 4

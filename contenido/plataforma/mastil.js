@@ -34,6 +34,15 @@ const MLCFG = {
     lee: [[1, 0, 1], [2, 3, 1], [2, 1, 1], [2, 0, 1], [2, 1, 1], [2, 3, 1], [1, 0, 2], [1, 3, 1], [1, 1, 1], [1, 0, 1], [2, 3, 1], [2, 1, 4]], barras: [4, 7, 11],
     titulo: '🎸 Dos cuerdas: SI, DO, RE, MI, FA y SOL', st: 'ml7', cu: '1.ª o la 2.ª',
     txt: 'Las cuerdas 1 y 2 en los trastes 0, 1 y 3: las seis notas que ya conoces. Explora, encuentra, escucha y lee.' },
+  /* G1-RETOS (SMI-09): Desafío AMA de la clase 7 · la misma lectura de N1_cuerdas_1y2, ahora con su ritmo y el metrónomo.
+     Compases: |MI RE DO SI|DO RE MI(blanca)|SOL FA MI RE|DO(redonda)|; frases de 2 compases. Logro: 11 de 12 a tiempo. */
+  'mastil-c7i': { id: 'ml-fb-c7i', F: 3, oct: false, only: ['1,0', '1,1', '1,3', '2,0', '2,1', '2,3'], dedo: { 0: 'aire', 1: '1', 3: '3' }, st: 'ml7i', modo0: 'int',
+    modos: [['int', '1 · Interpreta'], ['obs', '2 · Escucha y observa']],
+    lee: [[1, 0, 1], [2, 3, 1], [2, 1, 1], [2, 0, 1], [2, 1, 1], [2, 3, 1], [1, 0, 2], [1, 3, 1], [1, 1, 1], [1, 0, 1], [2, 3, 1], [2, 1, 4]],
+    barras: [4, 7, 11], cmp: [0, 4, 7, 11], frases: [[0, 6], [7, 11]], leeB: 1, obra: 'la lectura',
+    ley: 'Debajo de cada nota, sus tiempos: 1 = negra, 2 = blanca, 4 = redonda.',
+    titulo: '🏆 Desafío AMA · Lectura en dos cuerdas',
+    txt: 'La lectura que ya tocaste nota por nota, ahora con su ritmo: negras de 1 tiempo, el MI blanca (2) y el DO final redonda (4). Suenan 4 clics y entras; toca cada nota en el mástil a su tiempo. Meta: 11 de 12, a 60 BPM.' },
   /* G1-HIMNO (SMI-08.7): «Himno de la alegría» tal como lo escribe la lámina institucional N1_oda_alegria.svg (4/4, 8 compases,
      30 notas; verificado contra el pentagrama y la tablatura de la lámina): |MI MI FA SOL|SOL FA MI RE|DO DO RE MI|MI RE RE(blanca)|
      |MI MI FA SOL|SOL FA MI RE|DO DO RE MI|RE DO DO(blanca)|. Frase 1 = compases 1–4 (termina en RE); frase 2 = compases 5–8 (termina en DO). */
@@ -165,7 +174,7 @@ function mlSecuencia(root) { const c = MLCFG[root.dataset.mlk], nom = c.seq.map(
    · Interpreta: 4 clics de entrada y el metrónomo; el estudiante toca cada nota en el mástil a su tiempo. Cuenta la nota correcta tocada a
      tiempo (tolerancia: el menor entre 0,3 s y 0,35 de tiempo). Logro: 27 de 30 (90 %). Se guarda el mejor tempo logrado (S.ml8.intBest). */
 let MLP = null, MLI = null, MLPT = [];
-const mlFig = d => d >= 2 ? 'blanca (2 tiempos)' : 'negra (1 tiempo)';
+const mlFig = d => d >= 4 ? 'redonda (4 tiempos)' : d >= 2 ? 'blanca (2 tiempos)' : 'negra (1 tiempo)';
 const mlDonde = (p, c) => 'cuerda ' + MLCU[p.s].split(',')[0] + (p.f ? ', traste ' + p.f + ', dedo ' + c.dedo[p.f] : ', al aire');
 const mlCmpDe = (c, j) => { let n = 0; c.cmp.forEach((a, i) => { if (j >= a) n = i; }); return n; };
 const mlBpmMax = (st, modo) => modo === 'int' ? Math.max(60, (st.intBest || 55) + 5) : 100;
@@ -264,7 +273,7 @@ function mlIntFin(root) { if (!MLI) return; const k = MLI.k, c = MLCFG[k], st = 
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
 
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:[4678]|11n?))?)\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:7i|[4678]|11n?))?)\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
 const mlRe = (root, sel) => { const k = root.dataset.mlk; mlCalla(); mlPara(); root.outerHTML = mlMastil(k); const n = document.querySelector('#' + MLCFG[k].id + ' ' + sel); if (n) n.focus(); };
 document.addEventListener('pointerdown', e => { const r = e.target.closest && e.target.closest('.ml [data-vf]'); if (!r) return; mlCalla(); const [s, f] = r.dataset.vf.split(',').map(Number); mlToca(r.closest('svg'), s, f); });
 document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b;

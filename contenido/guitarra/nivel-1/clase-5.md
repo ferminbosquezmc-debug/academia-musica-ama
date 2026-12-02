@@ -40,6 +40,11 @@
 
 - ☐ Un dedo por traste en la 6.ª cuerda… y así hasta la 1.ª. Mi tempo hoy: ______ BPM
 
+### 🎵 Interpreto · Desafío AMA
+**«Ritmo de figuras»** en la 6.ª cuerda al aire: la lectura de arriba, ahora con el metrónomo.
+
+[[reto-c5]]
+
 ### ✏️ Completa los compases de 4/4
 | Compás | Tengo | Me falta |
 |---|---|---|
