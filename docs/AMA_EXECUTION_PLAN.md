@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v177 (SMI-08.3) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v178 (G1-ALCANCE) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -33,7 +33,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
-### SMI-08.5 · G1-ALCANCE · Progresión de las prácticas de Guitarra N1 (Desarrollada y probada en copia local; espera la revisión del director)
+### SMI-08.5 · G1-ALCANCE · Progresión de las prácticas de Guitarra N1 (Resuelta: aprobada por el director y publicada en v178)
 
 - **Autorizada** por el director el 2026-12-02, sobre la v177 (`cca97f9`).
 - **Retirado de la práctica activa** (lecciones antiguas conservadas, no se borra nada): clase 8 «Leer la partitura y tocar con claridad» (D.C., Fine, Coda, barra de repetición, octava en las cuerdas 5–3); clase 10 «Tonos, semitonos y el mástil» (posiciones, espejos) y «Acordes menores: Em, Am y Dm»; clase 11 «Escala mayor y acordes C, G y F» (cejilla, Sol mayor, Fa♯).
@@ -42,7 +42,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Seguridad del avance:** `G1MAP` no cambia (lo usa la migración del avance; una lista vacía marcaría la clase como hecha). Comprobado: un estudiante nuevo no recibe clases marcadas.
 - **Archivos:** `contenido/plataforma/alcance_g1.js` y `subir_alcance_g1.js` (repetible; no escribe en el repositorio). Textos de clases, láminas y videos sin cambios.
 - **Impacto audiovisual:** SIN IMPACTO, comprobado: los guiones no mencionan esos contenidos y no se toca ninguna lámina.
-- **Candidata v178:** `node contenido/plataforma/subir_alcance_g1.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v177 (103b91b107b5f6c3-256 `103b91b107b5f6c3…`). Sin publicar.
+- **Candidata v178:** `node contenido/plataforma/subir_alcance_g1.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v177 (SHA-256 `103b91b107b5f6c3…`). Publicada el 2026-12-02 (versión del artifact `1796236980-814a`). Respaldo funcional de la v177 en `contenido/respaldo/2026-12-02_v177-antes-de-v178/`. 8 de 8 pruebas del director en su teléfono. La lección de D.C., Fine y Coda queda como recurso pendiente de asignación curricular (G1-24).
 
 ### SMI-08.3 · Guitarra N1 · Clase 2 · Correa, capotraste y púa (Aprobada por el director y publicada en v177)
 
@@ -163,6 +163,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Incidencia | Al registrar la v178, un script de documentos se detuvo a medias y el último paso de la misma orden integró en `main` los commits ya verificados `09f1f6f` y `8b6f98f` (avance directo `cca97f9..8b6f98f`, sin force) antes del commit oficial. Integración autorizada por el director en esta orden; el commit oficial se hizo a continuación. Corregida también una línea del plan dañada por un reemplazo de texto («SHA-256») en el commit `09f1f6f` |
+| 2026-12-02 | Modificación | **Plataforma v178 publicada** (G1-ALCANCE): versión del artifact `1796236980-814a`, sin pasar `capabilities` (20 reglas conservadas), sin archivos nuevos. Verificado en vivo: página idéntica a la candidata probada (SHA-256); `G1_accesorios` y las láminas de la v177 con las mismas sumas. Respaldo funcional de la v177. Láminas, guiones (rev 16), locuciones, videos y producción sin cambios; `subir_diseno_n1.js` no se usó. Integración en `main` por avance directo, sin force. G1-ALCANCE resuelta; G1-24 (D.C., Fine, Coda) pendiente de asignación curricular |
+| 2026-12-02 | Decisión | El director aprobó formalmente G1-ALCANCE (8 de 8 pruebas satisfactorias en su teléfono), autorizó integrar en `main` y publicar la v178, y pidió conservar la lección de D.C., Fine y Coda como recurso pendiente de asignación curricular |
 | 2026-12-02 | Modificación | G1-ALCANCE: candidata v178 cargada en la copia de prueba privada https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (versión `1796233401-3f69`), idéntica a la candidata y sin capacidades. La oficial sigue en v177. Antes: commit `09f1f6f` subido a la rama de trabajo (`cca97f9..09f1f6f`, sin force); `main` sin cambios; ejercicios propios de las clases 8, 10 y 11 iguales; lecciones reubicadas visibles en las clases 14, 20 y 21; láminas (suma conjunta), guiones (rev 16) y producción sin cambios |
 | 2026-12-02 | Decisión | El director autorizó subir `09f1f6f` a la rama de trabajo, crear la copia privada de prueba de la v178 y subir los commits documentales de esta validación, sin integrar en `main` |
 | 2026-12-02 | Verificación | G1-ALCANCE: candidata v178 en copia local. Clases 8, 10 y 11 sin contenido adelantado (antes: D.C., Posición 3, acordes C, G y F); prácticas equivalentes con sonido; las demás clases de las 5 carreras sin cambios en Practicar; Nivel 2 clases 14, 20 y 21 con las lecciones reubicadas; oído 180/180 (v176) y clase 2 (v177) conservados; 375 px y A++ sin desbordes; sin errores de código; un estudiante nuevo no recibe clases marcadas. Script repetible |
