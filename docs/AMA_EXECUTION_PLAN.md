@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v176 (G1-OIDO) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v177 (SMI-08.3) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -33,13 +33,13 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
-### SMI-08.3 · Guitarra N1 · Clase 2 · Correa, capotraste y púa (Desarrollada y probada en copia local; espera la revisión del director)
+### SMI-08.3 · Guitarra N1 · Clase 2 · Correa, capotraste y púa (Aprobada por el director y publicada en v177)
 
 - **Autorizada** por el director el 2026-12-02. Solo la clase 2.
 - **Láminas del director** (originales en `contenido/diseno/director/2026-12-02_c2_accesorios/`): `G1_pua_sujecion.svg`, `G1_capo_posicion.svg` y `G1_correa_instalada.svg`, generadas con `laminas_c2_accesorios.py` (1100 px, 115–128 KB, con texto alternativo). Revisadas: colocación y anatomía correctas.
 - **Texto:** «Mis accesorios» pasa a una pantalla de presentación y tres pantallas (púa, capotraste, correa), cada una con la lámina nueva, sus puntos clave y la lámina paso a paso que ya tenía. Una práctica de accesorios, «¿Lo logré?» ajustado y una pregunta nueva (dónde va el capotraste). Script repetible `subir_c2_accesorios.js` (con `--repo` actualiza `clase-2.md`).
 - **Impacto audiovisual:** COMPLEMENTARIA. `G1_accesorios`, `G1_pua`, `G1_capo` y `G1_correa` (video C02) y las fotos del video se conservan sin cambios; las láminas del director se agregan, no sustituyen. Videos, guiones y producción intactos.
-- **Candidata v177:** `node contenido/plataforma/subir_c2_accesorios.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v176 (SHA-256 `898881195f9d87b9…`). Sin publicar en la oficial; en prueba en la copia privada. Al publicar hay que subir también las 3 láminas nuevas.
+- **Candidata v177:** `node contenido/plataforma/subir_c2_accesorios.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v176 (SHA-256 `898881195f9d87b9…`). Publicada el 2026-12-02 en la v177 (versión del artifact `1796231844-6338`), con las 3 láminas nuevas. Respaldo funcional de la v176 en `contenido/respaldo/2026-12-02_v176-antes-de-v177/`. **Completados:** los ajustes de la púa, el capotraste y la correa de la clase 2 (7 de 7 pruebas del director en su teléfono).
 
 ### G1-OIDO · «Entreno mi oído» en las 36 clases de guitarra (SMI-08.1 · Aprobada por el director y publicada en v176)
 
@@ -152,6 +152,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v177 publicada** (SMI-08.3): versión del artifact `1796231844-6338`, sin pasar `capabilities` (20 reglas conservadas), con las 3 láminas nuevas. Verificado en vivo: página idéntica a `publicada/plataforma.html`; láminas nuevas iguales al repositorio (SHA-256); `G1_accesorios` y `G1_capo` con las mismas sumas que antes; clase 2 a 375 px y A++ sin fallas, 5 preguntas, consola sin errores. Respaldo funcional de la v176. Video C02, guiones (rev 16), locuciones y producción sin cambios; `subir_diseno_n1.js` no se usó. Integración en `main` por avance directo, sin force |
+| 2026-12-02 | Decisión | El director aprobó formalmente SMI-08.3 (7 de 7 pruebas satisfactorias en su teléfono) y autorizó integrar en `main` y publicar la v177 |
 | 2026-12-02 | Modificación | SMI-08.3: candidata v177 cargada en la copia de prueba privada https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (versión `1796231408-5151`), sin capacidades, con las 3 láminas nuevas (sumas iguales a las del repositorio). La oficial sigue en v176. Antes: commit `c8a1b37` subido a la rama de trabajo (`d428c7f..c8a1b37`, sin force); `main` sin cambios; guiones (rev 16), láminas y fotos del video C02 y producción sin cambios |
 | 2026-12-02 | Decisión | El director autorizó subir `c8a1b37` a la rama de trabajo y probar la candidata v177 en una copia privada, sin integrar en `main` |
 | 2026-12-02 | Verificación | SMI-08.3: candidata v177 en copia local. Clase 2: 11 pantallas (antes 8), 17 imágenes sin fallas, las 3 nuevas con texto alternativo y lista de texto; 375 px y A++ sin desplazamiento horizontal; Practicar con la práctica de accesorios; Prueba con 5 preguntas; consola sin errores. Las otras 11 clases sin cambios. Script repetible (dos corridas iguales). Pendiente: revisión del director |
