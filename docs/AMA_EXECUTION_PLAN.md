@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v184 (bloques G-3 y P-2)
+Actualizado: 2026-12-02 · plataforma v184 (bloques G-3 y P-2) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -300,6 +300,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Decisión | El director autorizó integrar la v184 en `main` («integra en main»): avance rápido desde la rama de trabajo, sin force |
 | 2026-12-02 | Modificación | **Plataforma v184 publicada** (bloques G-3 y P-2): versión `1796255764-fd8c` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v183 local; v184 regenerada desde `publicada/` = la candidata probada (`ed00f66f5a6478ba…`); respaldo de la v183 en `contenido/respaldo/2026-12-02_v183-antes-de-v184/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión. Láminas y producción sin cambios |
 | 2026-12-02 | Decisión | El director aprobó los bloques G-3 y P-2 y autorizó publicar la v184. G1-30, N4-01 y la digitación de Sol siguen pendientes de su decisión |
 | 2026-12-02 | Modificación | Bloques G-3 y P-2: candidata v184 (SHA-256 `ed00f66f5a6478ba…`) en la copia de prueba privada con 14 puntos de revisión directa (versión `1796255530-7079`). Commits `7af8144` (G-3) y `c38a565` (P-2). Oficial v183 sin cambios; G1-30 y N4-01 siguen pendientes de decisión |
