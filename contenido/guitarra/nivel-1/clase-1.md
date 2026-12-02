@@ -66,6 +66,11 @@ El color AMA te ayuda a reconocer la nota; **lo importante es el nombre**.
 [[que-suena]]
 
 
+### 🎵 Interpreto · La escala que canto
+- Escucho la escala en el **explorador** de arriba y la canto con el nombre de cada nota, subiendo y bajando: **DO – RE – MI – FA – SOL – LA – SI – DO**.
+- La canto otra vez con su cifrado: **C – D – E – F – G – A – B – C**.
+- Al final, toco la **6.ª cuerda** con el pulgar y la dejo sonar hasta que se apague.
+
 ### ✏️ Completa la tabla
 | Grado | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 (octava) |
 |---|---|---|---|---|---|---|---|---|

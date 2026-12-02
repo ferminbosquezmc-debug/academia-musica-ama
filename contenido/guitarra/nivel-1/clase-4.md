@@ -35,6 +35,11 @@
 - ☐ SOL con el dedo 3: suena limpio.
 - ☐ MI-FA-SOL-FA-MI (como en el dibujo), 5 veces, leyendo el pentagrama.
 
+### 🎵 Interpreto · Desafío AMA
+**MI – FA – SOL – FA – MI** en la 1.ª cuerda, leída en el pentagrama, dos veces seguidas con el metrónomo.
+
+[[mastil-c4i]]
+
 ### ✏️ Escribe
 - Notas de las líneas: ____ – ____ – ____ – ____ – ____
 - Notas de los espacios: ____ – ____ – ____ – ____

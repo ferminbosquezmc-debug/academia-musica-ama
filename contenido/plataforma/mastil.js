@@ -34,6 +34,15 @@ const MLCFG = {
     lee: [[1, 0, 1], [2, 3, 1], [2, 1, 1], [2, 0, 1], [2, 1, 1], [2, 3, 1], [1, 0, 2], [1, 3, 1], [1, 1, 1], [1, 0, 1], [2, 3, 1], [2, 1, 4]], barras: [4, 7, 11],
     titulo: '🎸 Dos cuerdas: SI, DO, RE, MI, FA y SOL', st: 'ml7', cu: '1.ª o la 2.ª',
     txt: 'Las cuerdas 1 y 2 en los trastes 0, 1 y 3: las seis notas que ya conoces. Explora, encuentra, escucha y lee.' },
+  /* G1-28 (bloque G-1): Desafío AMA de la clase 4 · MI–FA–SOL–FA–MI de N1_cuerda1 (|MI FA SOL FA|MI redonda|), dos veces seguidas.
+     Logro: 9 de 10 a tiempo. */
+  'mastil-c4i': { id: 'ml-fb-c4i', F: 3, oct: false, only: ['1,0', '1,1', '1,3'], dedo: { 0: 'aire', 1: '1', 3: '3' }, st: 'ml4i', modo0: 'int',
+    modos: [['int', '1 · Interpreta'], ['obs', '2 · Escucha y observa']],
+    lee: [[1, 0, 1], [1, 1, 1], [1, 3, 1], [1, 1, 1], [1, 0, 4], [1, 0, 1], [1, 1, 1], [1, 3, 1], [1, 1, 1], [1, 0, 4]],
+    barras: [4, 5, 9], cmp: [0, 4, 5, 9], frases: [[0, 4], [5, 9]], frNom: ['1.ª vez', '2.ª vez'], leeB: 1, obra: 'la lectura',
+    ley: 'Debajo de cada nota, sus tiempos: 1 = negra, 4 = redonda (deja sonar el MI los 4 tiempos).',
+    titulo: '🏆 Desafío AMA · MI–FA–SOL–FA–MI',
+    txt: 'La lectura de la lámina, dos veces: MI al aire, FA con el dedo 1, SOL con el dedo 3, FA y MI, que dura 4 tiempos (redonda). Suenan 4 clics y entras; toca cada nota en el mástil a su tiempo. Meta: 9 de 10, a 60 BPM.' },
   /* G1-RETOS (SMI-09): Desafío AMA de la clase 7 · la misma lectura de N1_cuerdas_1y2, ahora con su ritmo y el metrónomo.
      Compases: |MI RE DO SI|DO RE MI(blanca)|SOL FA MI RE|DO(redonda)|; frases de 2 compases. Logro: 11 de 12 a tiempo. */
   'mastil-c7i': { id: 'ml-fb-c7i', F: 3, oct: false, only: ['1,0', '1,1', '1,3', '2,0', '2,1', '2,3'], dedo: { 0: 'aire', 1: '1', 3: '3' }, st: 'ml7i', modo0: 'int',
@@ -273,7 +282,7 @@ function mlIntFin(root) { if (!MLI) return; const k = MLI.k, c = MLCFG[k], st = 
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
 
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:7i|[4678]|11n?))?)\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:7i|4i|[4678]|11n?))?)\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
 const mlRe = (root, sel) => { const k = root.dataset.mlk; mlCalla(); mlPara(); root.outerHTML = mlMastil(k); const n = document.querySelector('#' + MLCFG[k].id + ' ' + sel); if (n) n.focus(); };
 document.addEventListener('pointerdown', e => { const r = e.target.closest && e.target.closest('.ml [data-vf]'); if (!r) return; mlCalla(); const [s, f] = r.dataset.vf.split(',').map(Number); mlToca(r.closest('svg'), s, f); });
 document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b;

@@ -20,6 +20,8 @@ const RTR = {
   c24: { nom: '2/4 · marcha', img: 'N1_compases', num: 2, ev: [[1, 'n', 'ta'], [1, 'n', 'ta'], [2, 'n', 'taa-aa']] },
   c34: { nom: '3/4 · vals', img: 'N1_compases', num: 3, ev: [[1, 'n', 'ta'], [1, 'n', 'ta'], [1, 'n', 'ta'], [2, 'n', 'taa-aa'], [1, 'n', 'ta']] },
   c44: { nom: '4/4', img: 'N1_compases', num: 4, ev: [[1, 'n', 'ta'], [1, 'n', 'ta'], [1, 'n', 'ta'], [1, 'n', 'ta'], [4, 'n', 'taa-aa-aa-aa']] },
+  /* G1-28 (bloque G-1), clase 2: «una redonda, dos blancas, cuatro negras y ocho corcheas» (lista «Practico» de la clase) */
+  silabas2: { nom: 'Las figuras con el pulso', img: '', num: 4, ev: [[4, 'n', 'taa-aa-aa-aa'], [2, 'n', 'taa-aa'], [2, 'n', 'taa-aa'], [1, 'n', 'ta'], [1, 'n', 'ta'], [1, 'n', 'ta'], [1, 'n', 'ta'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti']] },
   corcheas: { nom: 'Ritmo con corcheas', img: 'N1_ritmo_corcheas', num: 4, ev: [[.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [1, 'n', 'ta'], [1, 'n', 'ta'], [.5, 'n', 'ti'], [.5, 'n', 'ti'], [1, 'n', 'ta'], [2, 'n', 'taa-aa']] } };
 const RTCFG = {
   'ritmo-c5': { id: 'rt-c5', st: 'rt5', rit: ['negras', 'figuras'], modos: ['obs'], m: 40, cu: '6.ª cuerda al aire (MI)', titulo: '🥁 Escucho los ritmos de la clase',
@@ -28,6 +30,8 @@ const RTCFG = {
     txt: 'En el silencio («sh») no suena nada, pero el pulso sigue: cuenta y apaga la cuerda. En 2/4, 3/4 y 4/4 el clic fuerte marca el 1: <b>UN</b>-dos, <b>UN</b>-dos-tres, <b>UN</b>-dos-tres-cuatro.' },
   'ritmo-c7': { id: 'rt-c7', st: 'rt7', rit: ['corcheas'], modos: ['obs', 'int'], m: 64, cu: '1.ª cuerda al aire (MI)', titulo: '🥁 Las corcheas que se escuchan',
     txt: 'Cada corchea dura medio tiempo: el número cae con el clic y la «y» justo en medio. En la guitarra: i en el número, m en la «y».' },
+  'ritmo-c2': { id: 'rt-c2', st: 'rt2', rit: ['silabas2'], modos: ['obs', 'int'], m: 40, cu: '6.ª cuerda al aire (MI)', reto: true, titulo: '🏆 Desafío AMA · Las figuras con el pulso',
+    txt: 'Primero escucha y di la sílaba de cada figura con el pie en el pulso. Después, en «Interpreta», toca 👏 en cada figura y deja pasar el tiempo de las largas.' },
   'reto-c5': { id: 'rt-r5', st: 'rt5r', rit: ['figuras'], modos: ['int', 'obs'], m: 40, cu: '6.ª cuerda al aire (MI)', reto: true, titulo: '🏆 Desafío AMA · Ritmo de figuras',
     txt: 'Toca la lectura «Ritmo para leer» con el metrónomo: una nota en cada figura y deja sonar las largas. En la guitarra, la 6.ª cuerda al aire con el pulgar.' } };
 const RTFIG = (d, t) => t === 'r' ? (d >= 2 ? 'silencio de blanca (2 tiempos)' : 'silencio de negra (1 tiempo)') : d >= 4 ? 'redonda (4 tiempos)' : d >= 2 ? 'blanca (2 tiempos)' : d >= 1 ? 'negra (1 tiempo)' : 'corchea (medio tiempo)';
@@ -96,7 +100,7 @@ function rtFin(root) { if (!RTI || !root.isConnected) return; const k = RTI.k, s
   i.innerHTML = '<b>' + ok + ' de ' + n + '</b> figuras y silencios bien a ' + bpm + ' BPM · ✗ de más o en silencio: ' + mal + ' · ⏱ tarde o sin tocar: ' + tarde + '.'
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[((?:ritmo-c[567])|reto-c5)\]\]<\/p>/g, (_, k) => { try { return rtHtml(k); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[((?:ritmo-c[2567])|reto-c5)\]\]<\/p>/g, (_, k) => { try { return rtHtml(k); } catch (e) { return ''; } }); }; }
 document.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('.rt [data-rtd]'); if (!b) return; e.preventDefault(); rtToca(b.closest('.rt')); });
 document.addEventListener('keydown', e => { const b = e.target.closest && e.target.closest('.rt [data-rtd]'); if (!b || !['Enter', ' ', 'ArrowDown'].includes(e.key)) return; e.preventDefault(); rtToca(b.closest('.rt')); });
 document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b;
