@@ -180,3 +180,5 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 | 2026-12-02 | G1-HIMNO | candidata v179 | Escucha y observa (completa, frases, compases, nota sola, pausa, seguir, detener, repetir, tempo); Lee y toca (error y logro); Interpreta en tiempo real (30/30 con logro; 26/30 sin logro, con compases a repasar); detener a mitad | Correcto | Probada |
 | 2026-12-02 | G1-HIMNO | candidata v179 | Teclado, 375 px y A++ en las 4 modalidades; botones de 44 px; consola | Sin fallas; 0 errores | Probada |
 | 2026-12-02 | G1-HIMNO | candidata v179 | Regresiones (360 pasos de 180 clases frente a v178; mástiles 3, 4, 6 y 7; oído; v177; v178) y protección audiovisual (suma de láminas, guiones rev 16, producción) | Solo cambia Practicar de la clase 8; sin cambios audiovisuales | Probada |
+| 2026-12-02 | G1-HIMNO | copia de prueba v179 | Candidata regenerada desde `b18c489` = la probada; página publicada en la copia idéntica | Correcto | Probada |
+| 2026-12-02 | G1-HIMNO | copia de prueba v179 | Revisión del director en su teléfono (sonido real, las tres modalidades, A++) | — | Pendiente (director) |
