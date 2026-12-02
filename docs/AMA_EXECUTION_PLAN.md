@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v180 (SMI-09, bloque de Guitarra N1) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v181 (bloque G-1) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -17,7 +17,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### Bloque G-1 · Cierre de Guitarra N1 (Desarrollado y probado; candidata v181, espera la revisión del director)
+### Bloque G-1 · Cierre de Guitarra N1 (Aprobado por el director y publicado en v181)
 
 - **Autorizado** por el director el 2026-12-02 sobre la v180 (`c9eb0f2`), con la metodología de `CLAUDE.md` §1.1.
 - **G1-29** `df923e6`: `cualidades.js` en la clase 3. Altura (1.ª frente a 6.ª cuerda), duración (dejar sonar frente a apagar a 0,3 s), intensidad (fuerte frente a suave) y timbre (DO4 en guitarra y en piano), con los ejemplos de la tabla de la clase. Juego «¿Cuál fue?»: 10 preguntas, logro con 8 de 10.
@@ -255,6 +255,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v181 publicada** (bloque G-1): versión `1796243284-ce38` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v180 local; v181 regenerada = la candidata probada; respaldo de la v180 en `contenido/respaldo/2026-12-02_v180-antes-de-v181/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candado original intacto. Láminas y producción sin cambios |
+| 2026-12-02 | Decisión | El director aprobó la v181 y autorizó publicarla e integrarla en `main` |
 | 2026-12-02 | Modificación | Bloque G-1: candidata v181 (SHA-256 `e2284a761a181624…`) en la copia de prueba privada con 7 puntos de revisión directa (versión `1796243160-3bd8`). Commits `df923e6` (G1-29) y `7f50130` (G1-28). Oficial v180 y `main` sin cambios |
 | 2026-12-02 | Verificación | Bloque G-1: cualidades sonadas (agudo MIDI 64, grave 40; largo y corto de 0,3 s; fuerte 1,3 y suave 0,2; DO4 guitarra y piano); «¿Cuál fue?» 10/10 logrado y 7/10 no logrado; el orden de los sonidos coincide con la respuesta correcta; clase 2: 15 figuras en sus tiempos e Interpreta 15/15; clase 4: MI-FA-SOL-FA-MI (64, 65, 67, 65, 64) con el MI de 4 tiempos e Interpreta 10/10; evidencia en las entregas 2 y 4; A++ sin desbordes; teclado; regresión de 360 pasos frente a v180: solo cambian las clases 1 a 4 (y el número al azar de la clase 1); 0 errores tras corregir una pregunta vacía al terminar la ronda |
 | 2026-12-02 | Decisión | El director autorizó el bloque G-1 (G1-28, G1-29 y la decisión G1-30) |

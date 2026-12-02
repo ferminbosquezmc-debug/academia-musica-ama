@@ -1,6 +1,6 @@
 # Control de calidad AMA
 
-Actualizado: 2026-12-02 · plataforma v180 (SMI-09). Base: Prompt Maestro §12 y §14, y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (`CLAUDE.md` §2).
+Actualizado: 2026-12-02 · plataforma v181 (bloque G-1). Base: Prompt Maestro §12 y §14, y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (`CLAUDE.md` §2).
 
 Vale para todas las carreras, asignaturas y niveles, presentes y futuros. La Skill `/ama-validar` aplica este documento paso a paso, y `/ama-auditar` lo usa para diagnosticar. Las comprobaciones propias de cada carrera (por ejemplo, la salud vocal en canto o las citas RVR1960 en el Nivel 4) están en la ficha de `CLAUDE.md` §5.
 
@@ -216,4 +216,5 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-02 | G1-29 | candidata v181 | Cualidades sonadas frente a la tabla de la clase 3; juego «¿Cuál fue?» con ronda perfecta y con errores; teclado | Correcto | Probada |
 | 2026-12-02 | G1-28 | candidata v181 | Interpreto de las clases 1, 2 y 4; desafíos 2 (15/15) y 4 (10/10) y su evidencia en la entrega | Correcto | Probada |
 | 2026-12-02 | Bloque G-1 | candidata v181 | Regresión de 360 pasos frente a v180; A++ y 375 px; consola; láminas y producción; revisión directa 7/7 | Solo cambian las clases 1 a 4; 0 errores | Probada |
-| 2026-12-02 | Bloque G-1 | copia de prueba v181 | Revisión del director | — | Pendiente (director) |
+| 2026-12-02 | Bloque G-1 | copia de prueba v181 | Revisión del director | El director aprobó la v181 | **Aprobada** (director) |
+| 2026-12-02 | Bloque G-1 | v181 publicada | Viva antes = v180 local; v181 regenerada = probada; viva después = `publicada/`; sin rastros del Modo de Revisión; candado original; 20 reglas conservadas | Correcto | Aprobada (director) |
