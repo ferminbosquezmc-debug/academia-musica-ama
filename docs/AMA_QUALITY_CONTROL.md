@@ -218,3 +218,7 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-02 | Bloque G-1 | candidata v181 | Regresión de 360 pasos frente a v180; A++ y 375 px; consola; láminas y producción; revisión directa 7/7 | Solo cambian las clases 1 a 4; 0 errores | Probada |
 | 2026-12-02 | Bloque G-1 | copia de prueba v181 | Revisión del director | El director aprobó la v181 | **Aprobada** (director) |
 | 2026-12-02 | Bloque G-1 | v181 publicada | Viva antes = v180 local; v181 regenerada = probada; viva después = `publicada/`; sin rastros del Modo de Revisión; candado original; 20 reglas conservadas | Correcto | Aprobada (director) |
+| 2026-12-02 | T-01 | candidata v182 | Botones de menos de 44 px en los pasos 1 a 4 de las 180 clases; navegación por puntos y «Siguiente»; A++ | 0 botones pequeños; navegación correcta; sin desbordes | Probada |
+| 2026-12-02 | G1-21 | candidata v182 | Evidencia en la entrega de 5 carreras; marca «Ya grabé» guardada y en el texto; «Mi portafolio» | Correcto | Probada |
+| 2026-12-02 | Bloque T-1 | candidata v182 | Regresión de 360 pasos frente a v181; consola; láminas y producción; revisión directa 6/6 | Sin cambios de texto; 0 errores | Probada |
+| 2026-12-02 | Bloque T-1 | copia de prueba v182 | Revisión del director | — | Pendiente (director) |

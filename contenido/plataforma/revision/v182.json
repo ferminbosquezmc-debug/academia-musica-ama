@@ -1,0 +1,83 @@
+{
+ "version": "v182 (candidata · bloque T-1)",
+ "orden": "Bloque T-1 · transversal: T-01 y G1-21; A4 verificado",
+ "puntos": [
+  {
+   "grupo": "T-01 · botones de 44 px",
+   "id": "t1-dz",
+   "titulo": "Diapositivas: puntos, ← y «Siguiente»",
+   "ruta": "Guitarra · Nivel 1 · Clase 1 · Leer",
+   "clase": "0-0guitarra-c1",
+   "paso": 1,
+   "sel": ".dzbar",
+   "revisar": [
+    "Los puntos van en su fila y se tocan con facilidad",
+    "← y «Siguiente» cómodos con el pulgar"
+   ]
+  },
+  {
+   "grupo": "T-01 · botones de 44 px",
+   "id": "t1-num",
+   "titulo": "Números de las fotos (partes de la guitarra)",
+   "ruta": "Guitarra · Nivel 1 · Clase 2 · Leer",
+   "clase": "0-0guitarra-c2",
+   "paso": 1,
+   "sel": ".dznums",
+   "revisar": [
+    "Los números se tocan sin equivocarse"
+   ]
+  },
+  {
+   "grupo": "T-01 · botones de 44 px",
+   "id": "t1-drp",
+   "titulo": "Reproductor de ritmos de batería",
+   "ruta": "Batería · Nivel 1 · Clase 6 · Practicar",
+   "clase": "0-0bateria-5",
+   "paso": 2,
+   "sel": ".drp",
+   "revisar": [
+    "Botones de ritmo, «Escuchar» y mezcla más altos; nada se corta"
+   ]
+  },
+  {
+   "grupo": "T-01 · botones de 44 px",
+   "id": "t1-a3",
+   "titulo": "Diapositivas con A++",
+   "ruta": "Guitarra · Nivel 1 · Clase 1 · Leer · A++",
+   "clase": "0-0guitarra-c1",
+   "paso": 1,
+   "fz": 2,
+   "sel": ".dzbar",
+   "revisar": [
+    "Nada se sale a los lados"
+   ]
+  },
+  {
+   "grupo": "G1-21 · evidencia en la entrega",
+   "id": "t1-ev-p",
+   "titulo": "Entrega de piano con evidencia",
+   "ruta": "Piano · Nivel 1 · Clase 4 · Entregar",
+   "clase": "0-0piano-3",
+   "paso": 4,
+   "entrega": true,
+   "sel": "#ent",
+   "revisar": [
+    "Recuadro «Evidencia de ejecución» con metrónomo",
+    "«Ya grabé mi evidencia» y «Abrir Mi portafolio»"
+   ]
+  },
+  {
+   "grupo": "G1-21 · evidencia en la entrega",
+   "id": "t1-ev-c",
+   "titulo": "Entrega de canto con evidencia",
+   "ruta": "Canto · Nivel 1 · Clase 6 · Entregar",
+   "clase": "0-0canto-5",
+   "paso": 4,
+   "entrega": true,
+   "sel": "#ent",
+   "revisar": [
+    "Dice «cantando el ejercicio»"
+   ]
+  }
+ ]
+}

@@ -17,6 +17,15 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
+### Bloque T-1 · Transversal (Desarrollado y probado; candidata v182, espera la revisión del director)
+
+- **Autorizado** por el director el 2026-12-02 sobre la v181 (`551ae3a`).
+- **T-01** `d2b5608`: `t1.js` agrega CSS al final de la plataforma (sin tocar `diseno_n1.js`): puntos de las diapositivas con área de 44 px en su propia fila, ←, «Siguiente», «Ver todo», números de las fotos, botones del reproductor de batería y «Ver respuestas» con al menos 44 px. Resultado: 0 botones de menos de 44 px en los pasos 1 a 4 de las 180 clases (antes: 1.110 apariciones).
+- **G1-21** `fbd069f`: en la entrega de todas las clases de instrumento, recuadro «Evidencia de ejecución» (20–30 s con el metrónomo; «cantando el ejercicio» en canto), botón «Abrir Mi portafolio» (función existente) y «Ya grabé mi evidencia», que se agrega al texto de la entrega. En las clases con Desafío AMA se conserva su recuadro y se agrega la marca. Nivel 4 y Audio Técnica no cambian; la base y sus reglas no cambian.
+- **A4 verificado:** ninguna clase de instrumento define video en la plataforma (el paso «Ver» está oculto en las 180). Cargar videos es una orden audiovisual aparte.
+- **Impacto audiovisual:** SIN IMPACTO.
+- **Candidata v182:** SHA-256 `d2c208da91981163…`; se arma con `subir_alcance_g1.js` → `subir_mastil.js` → `subir_g1_bloque.js` → `subir_t1.js`. Revisión directa: 6 puntos (`revision/v182.json`), copia de prueba versión `1796243888-db35`.
+
 ### Bloque G-1 · Cierre de Guitarra N1 (Aprobado por el director y publicado en v181)
 
 - **Autorizado** por el director el 2026-12-02 sobre la v180 (`c9eb0f2`), con la metodología de `CLAUDE.md` §1.1.
@@ -255,6 +264,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | Bloque T-1: candidata v182 (SHA-256 `d2c208da91981163…`) en la copia de prueba privada con 6 puntos de revisión directa (versión `1796243888-db35`). Commits `d2b5608` (T-01) y `fbd069f` (G1-21). Oficial v181 y `main` sin cambios |
+| 2026-12-02 | Verificación | Bloque T-1: 0 botones de menos de 44 px en los pasos 1 a 4 de las 180 clases; los puntos de las diapositivas siguen funcionando (toque en el punto 3 y «Siguiente»); evidencia en entregas de guitarra, piano, bajo, batería y canto; «Ya grabé» se guarda y entra en el texto de la entrega; «Mi portafolio» abre; A++ sin desbordes; regresión de 360 pasos frente a v181: sin cambios de texto; 0 errores. A4: ninguna clase de instrumento define video |
+| 2026-12-02 | Decisión | El director autorizó el bloque T-1 |
 | 2026-12-02 | Modificación | **Plataforma v181 publicada** (bloque G-1): versión `1796243284-ce38` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v180 local; v181 regenerada = la candidata probada; respaldo de la v180 en `contenido/respaldo/2026-12-02_v180-antes-de-v181/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candado original intacto. Láminas y producción sin cambios |
 | 2026-12-02 | Decisión | El director aprobó la v181 y autorizó publicarla e integrarla en `main` |
 | 2026-12-02 | Modificación | Bloque G-1: candidata v181 (SHA-256 `e2284a761a181624…`) en la copia de prueba privada con 7 puntos de revisión directa (versión `1796243160-3bd8`). Commits `df923e6` (G1-29) y `7f50130` (G1-28). Oficial v180 y `main` sin cambios |
