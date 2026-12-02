@@ -33,6 +33,17 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
+### SMI-08.5 · G1-ALCANCE · Progresión de las prácticas de Guitarra N1 (Desarrollada y probada en copia local; espera la revisión del director)
+
+- **Autorizada** por el director el 2026-12-02, sobre la v177 (`cca97f9`).
+- **Retirado de la práctica activa** (lecciones antiguas conservadas, no se borra nada): clase 8 «Leer la partitura y tocar con claridad» (D.C., Fine, Coda, barra de repetición, octava en las cuerdas 5–3); clase 10 «Tonos, semitonos y el mástil» (posiciones, espejos) y «Acordes menores: Em, Am y Dm»; clase 11 «Escala mayor y acordes C, G y F» (cejilla, Sol mayor, Fa♯).
+- **Reubicado en el Nivel 2** (`G23MAP`): «Tonos, semitonos y el mástil» → clase 14 (octavas entre cuerdas, primera posición); «Acordes menores» → clase 20 (Dm); «Escala mayor y acordes C, G y F» → clase 21 (F con cejilla). «Leer la partitura» no tiene clase que enseñe D.C./Fine/Coda: **conservada y sin asignar, a decisión del director**.
+- **Prácticas equivalentes** (componentes existentes): clase 8, las notas del himno en el mástil que suena y errores comunes; clase 10, tonos y semitonos en la 1.ª cuerda, los dedos, Em, Am, E y A, y errores comunes; clase 11, la escala de Do que suena, D, A y E, los dos rasgueos y errores comunes. Se agregan los diagramas de E y A, que faltaban.
+- **Seguridad del avance:** `G1MAP` no cambia (lo usa la migración del avance; una lista vacía marcaría la clase como hecha). Comprobado: un estudiante nuevo no recibe clases marcadas.
+- **Archivos:** `contenido/plataforma/alcance_g1.js` y `subir_alcance_g1.js` (repetible; no escribe en el repositorio). Textos de clases, láminas y videos sin cambios.
+- **Impacto audiovisual:** SIN IMPACTO, comprobado: los guiones no mencionan esos contenidos y no se toca ninguna lámina.
+- **Candidata v178:** `node contenido/plataforma/subir_alcance_g1.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v177 (103b91b107b5f6c3-256 `103b91b107b5f6c3…`). Sin publicar.
+
 ### SMI-08.3 · Guitarra N1 · Clase 2 · Correa, capotraste y púa (Aprobada por el director y publicada en v177)
 
 - **Autorizada** por el director el 2026-12-02. Solo la clase 2.
@@ -152,6 +163,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Verificación | G1-ALCANCE: candidata v178 en copia local. Clases 8, 10 y 11 sin contenido adelantado (antes: D.C., Posición 3, acordes C, G y F); prácticas equivalentes con sonido; las demás clases de las 5 carreras sin cambios en Practicar; Nivel 2 clases 14, 20 y 21 con las lecciones reubicadas; oído 180/180 (v176) y clase 2 (v177) conservados; 375 px y A++ sin desbordes; sin errores de código; un estudiante nuevo no recibe clases marcadas. Script repetible |
+| 2026-12-02 | Modificación | G1-ALCANCE: `alcance_g1.js` y `subir_alcance_g1.js` nuevos. SIN IMPACTO audiovisual: láminas, guiones (rev 16), videos y producción sin cambios; `subir_diseno_n1.js` no se usó. Sin publicar ni push |
+| 2026-12-02 | Decisión | El director aprobó el cierre de SMI-08.3 y autorizó SMI-08.5 · G1-ALCANCE sobre la v177 (`cca97f9`), sin publicar, sin push y sin integrar en `main` |
 | 2026-12-02 | Modificación | **Plataforma v177 publicada** (SMI-08.3): versión del artifact `1796231844-6338`, sin pasar `capabilities` (20 reglas conservadas), con las 3 láminas nuevas. Verificado en vivo: página idéntica a `publicada/plataforma.html`; láminas nuevas iguales al repositorio (SHA-256); `G1_accesorios` y `G1_capo` con las mismas sumas que antes; clase 2 a 375 px y A++ sin fallas, 5 preguntas, consola sin errores. Respaldo funcional de la v176. Video C02, guiones (rev 16), locuciones y producción sin cambios; `subir_diseno_n1.js` no se usó. Integración en `main` por avance directo, sin force |
 | 2026-12-02 | Decisión | El director aprobó formalmente SMI-08.3 (7 de 7 pruebas satisfactorias en su teléfono) y autorizó integrar en `main` y publicar la v177 |
 | 2026-12-02 | Modificación | SMI-08.3: candidata v177 cargada en la copia de prueba privada https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (versión `1796231408-5151`), sin capacidades, con las 3 láminas nuevas (sumas iguales a las del repositorio). La oficial sigue en v176. Antes: commit `c8a1b37` subido a la rama de trabajo (`d428c7f..c8a1b37`, sin force); `main` sin cambios; guiones (rev 16), láminas y fotos del video C02 y producción sin cambios |
