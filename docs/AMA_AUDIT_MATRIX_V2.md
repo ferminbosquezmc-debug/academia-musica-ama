@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-12-02 (SMI-07, Fase 1) · plataforma v175
+Actualizada: 2026-12-02 (G1-OIDO publicada) · plataforma v176
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -29,7 +29,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | M1 | Medio | GitHub Pages publicaba todo el repositorio | Resuelto | `publicar.yml` solo sube `index.html`, `afinador.html` e `img/` |
 | M2 | Medio | Láminas con foto muy pesadas (440–780 KB) | Mejorado | v165 las bajó a 120–210 KB. Quedan G13_rasgueo, G14_arpegio, N1_cuerdas y N1_que_es_acorde entre 180 y 210 KB |
 | M3 | Medio | Canto más corto y 9 clases N2–N3 sin imagen | En curso | v170 sumó láminas a las clases 16, 17, 30 y 33. Las clases 24, 34 y 35 quedan con texto a propósito |
-| M4 | Medio | El oído sin lugar fijo | En curso (G1-OIDO, candidata v176) | v164 lo puso en las 180 clases, pero las 36 clases del Método Integral de guitarra (claves `…-cN`) lo perdieron: v175 lo muestra en 144 de 180 (guitarra 0 de 36), comprobado en SMI-07. La candidata v176 lo muestra en 180 de 180 (SMI-08.1). Pasa a «Resuelto» cuando se publique y el director lo apruebe |
+| M4 | Medio | El oído sin lugar fijo | Resuelto (v176, aprobado por el director el 2026-12-02) | v164 lo puso en las 180 clases, pero las 36 clases del Método Integral de guitarra (claves `…-cN`) lo perdieron: v175 lo mostraba en 144 de 180 (guitarra 0 de 36). G1-OIDO lo corrige: 180 de 180 (36/36 en guitarra, probado clase por clase); 8 de 8 pruebas del director en su teléfono. Publicado en v176 |
 | M5 | Medio | Calendario de evaluaciones desigual | Resuelto | `evaluaciones.js` (v163) |
 | M6 | Medio | Documento de competencias desactualizado | Resuelto | `MARCO_COMPETENCIAS.md` se genera desde la plataforma (v163) |
 | M7 | Medio | Imágenes publicadas sin fuente en el repo | Resuelto | Guardadas en `contenido/plataforma/publicada/<carrera>/img/` |

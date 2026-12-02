@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v175 (commit `c4b6eeb`) · `main` en `366ac65`
+Actualizado: 2026-12-02 · plataforma v176 (G1-OIDO) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -33,16 +33,16 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
-### G1-OIDO · «Entreno mi oído» en las 36 clases de guitarra (SMI-08.1 · Probada en copia local; espera la prueba y la aprobación del director)
+### G1-OIDO · «Entreno mi oído» en las 36 clases de guitarra (SMI-08.1 · Aprobada por el director y publicada en v176)
 
 - **Autorizada** por el director el 2026-12-02, al aprobar el informe SMI-07.
 - **Causa:** `odTipo` (`contenido/plataforma/oido.js`) solo aceptaba claves `<nivel>-0<carrera>-<índice>`; las clases del Método Integral de guitarra usan `<nivel>-0guitarra-c<N>`, con N corrido de 1 a 36.
 - **Solución:** `odTipo` reconoce también `…-cN` y calcula el índice dentro del nivel (N − 1 − 12 × nivel). Reutiliza el mismo ejercicio, sus textos y su retroalimentación; no agrega componentes.
 - **Archivos:** `contenido/plataforma/oido.js` (MEJORAR) y `contenido/plataforma/subir_oido.js` (nuevo: sube solo este módulo, es repetible y no escribe láminas; ver INST-16).
-- **Candidata v176:** `node contenido/plataforma/subir_oido.js contenido/plataforma/publicada/plataforma.html <salida>` (SHA-256 `3b6490727e31dade…`). No se publicó y `publicada/plataforma.html` sigue en v175.
+- **v176:** generada con `node contenido/plataforma/subir_oido.js <v175> <salida>` (SHA-256 `3b6490727e31dade…`), publicada el 2026-12-02 (versión del artifact `1796228646-ed6a`) y guardada en `publicada/plataforma.html`. Respaldo funcional de la v175 en `contenido/respaldo/2026-12-02_v175-antes-de-v176/`.
 - **Momento del principio:** ESCUCHAR y PRACTICAR (entrenamiento auditivo con retroalimentación) en las 36 clases de guitarra.
 - **Impacto audiovisual:** SIN IMPACTO, comprobado: solo código de la plataforma; láminas, guiones, videos y producción sin cambios.
-- **Pruebas:** `AMA_QUALITY_CONTROL.md` §4 (11 filas, incluidas las 36 clases una por una). Pendiente: el sonido en un teléfono real y la aprobación del director.
+- **Pruebas:** `AMA_QUALITY_CONTROL.md` §4 (11 filas, incluidas las 36 clases una por una). El director hizo 8 pruebas en su teléfono, todas satisfactorias, y aprobó la orden.
 - **Copia de prueba:** https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (independiente de la oficial, sin capacidades).
 
 ### SMI-07.1 · Protección audiovisual y continuidad pedagógica (Desarrollada; espera la aprobación del director)
@@ -144,6 +144,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v176 publicada** (G1-OIDO): versión del artifact `1796228646-ed6a`, publicada sin pasar `capabilities` (20 reglas conservadas), 262 archivos, imágenes sin cambios. Versión viva verificada: idéntica a `publicada/plataforma.html`. Antes de publicar: versión viva = v175 (`1796088340-e1c4`) y respaldo funcional en `contenido/respaldo/2026-12-02_v175-antes-de-v176/`. M4 «Resuelto». Videos, guiones, locuciones, láminas y producción sin cambios; `subir_diseno_n1.js` no se usó. Integración en `main` por avance directo, sin force |
+| 2026-12-02 | Decisión | El director aprobó formalmente G1-OIDO (8 de 8 pruebas satisfactorias en su teléfono, en la copia de prueba) y autorizó integrar en `main` y publicar la v176 |
 | 2026-12-02 | Modificación | G1-OIDO: copia de prueba independiente publicada con autorización del director (opción A): https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (privada). Página idéntica a la candidata v176, sin capacidades (sin base de datos ni cuentas reales) y con las 261 imágenes copiadas desde la oficial. La plataforma oficial sigue en v175, sin cambios. `subir_diseno_n1.js` no se usó |
 | 2026-12-02 | Verificación | G1-OIDO antes del push: candidata regenerada desde `07a0a64`, idéntica a la probada; 36/36 clases de guitarra con pregunta, sonido y retroalimentación; las otras 4 carreras sin cambios (144/144); láminas, fotos del video C02, videos y producción intactos. Commit `07a0a64` subido a `ccr-2c8b2d7b-b5lyol` (`6bf4ca0..07a0a64`, sin force) |
 | 2026-12-02 | Decisión | El director autorizó subir `07a0a64` a la rama de trabajo y publicar una copia de prueba independiente de G1-OIDO (opción A), sin tocar la v175 ni `main` |
