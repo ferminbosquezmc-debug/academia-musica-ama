@@ -12,6 +12,8 @@
   let i = 0;
   // 1. Navegación libre: en esta copia ninguna clase queda bloqueada (no marca nada como hecho)
   try { clsLock = function () { return false; }; } catch (e) {}
+  // Niveles 2 y 3: el candado de nivel tampoco aplica en esta copia (solo navegación; no cambia el progreso)
+  try { lvOpen = function () { return true; }; } catch (e) {}
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const css = document.createElement('style');
   css.textContent =

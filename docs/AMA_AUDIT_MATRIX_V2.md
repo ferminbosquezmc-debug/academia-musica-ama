@@ -146,8 +146,8 @@ Recorrido automático de las 180 clases de instrumento en la candidata v180 (cop
 | G-0 | Publicar la v180 | Complementaria | Bloque SMI-09 de Guitarra N1, con su aprobación |
 | G-1 | Cierre de Guitarra N1 | Complementaria | G1-28 (🎵 en las clases 1, 2 y 4), G1-29 (cualidades del sonido que suenan), decisión G1-30 |
 | T-1 | Transversal | Sin impacto | T-01 (botones de 44 px), evidencia de ejecución en la entrega de todas las clases (G1-21), verificación del paso «Ver» en la plataforma (A4) |
-| G-2 | Guitarra N2 y N3 | Pendiente de verificación (guiones de N2 y N3) | Desbordes A++ (15, 20, 26), mástil y acordes que suenan para lo nuevo de cada clase, ritmos con metrónomo, «🎵» que faltan |
-| P-1 | Piano N1 (teoría común) | Pendiente de verificación | Reutilizar `ritmo.js`, el oído y las modalidades de G1-HIMNO con el teclado del instrumento virtual; «🎵» que faltan |
+| G-2 | Guitarra N2 y N3 | Complementaria (ninguna lámina ni video cambia) | **Desarrollado y probado** (candidata v183): escalas en c15, c19, c25 y c32; acordes que suenan en c16, c20, c21, c22, c26 y c28; rasgueos c17 y c20; 🎵 en c19 y c20; A++ sin desbordes. Pendiente: ritmos de c23 y c30; 🎵 en c33, c35 y c36 (decisión) |
+| P-1 | Piano N1 (teoría común) | Complementaria | **Desarrollado y probado** (candidata v183): teclado que suena en c4, c5, c8 y c11; ritmos con piano en c2, c5, c6 y c7; 🎵 en c2, c5 y c7. Pendiente: cualidades en c3, 🎵 en c1 y c3, tríadas C F G (c9 a c12) |
 | J-1 | Bajo | Pendiente de verificación | Mástil de 5 cuerdas en la clase (el componente ya admite el bajo), ritmos con el bombo, «🎵» y «✏️» que faltan |
 | B-1 | Batería | Pendiente de verificación | Modalidad «Interpreta» para los ritmos numerados, «🎵» que faltan |
 | C-1 | Canto | Pendiente de verificación | Solfeo que suena y afinación con micrófono local (sin enviar audio), más explicación en N2 y N3, «✏️» |

@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v182 (bloque T-1) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v182 (bloque T-1) · candidata v183 (bloques G-2 y P-1, sin publicar) · `main` al día con la v182
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -16,6 +16,20 @@ Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y ni
 En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4), por carrera y nivel. Avance: el video de Guitarra N1 clase 3 está aprobado (2026-12-02); la clase 1 espera la decisión del director (G1-15).
 
 ## 2. Órdenes
+
+### Bloques G-2 (Guitarra N2 y N3) y P-1 (Piano N1) (Desarrollados y probados; candidata v183 en la copia de prueba, espera la revisión del director)
+
+- **Autorizados** por el director el 2026-12-02 («Sigue con G-2 y P-1») sobre la v182 (`f9040f6`).
+- **G-2** `6aec9f5`:
+  - escalas que suenan, con dedos y las modalidades de G1-HIMNO: Sol mayor (c15), Do con grados y Desafío 🎵 (c19), La menor y Mi menor (c25), pentatónica caja 1 (c32);
+  - acordes que suenan con su diagrama: c16 (G C D Em Am), c20 (C Dm Em F G Am), c21 (cejilla F y Bm), c22 (séptimas), c26 (quintas con 1-5-8), c28 (A7 y B7 móviles);
+  - rasgueos de la lámina con acento y vals 3/4 con bajo (c17) y Desafío 🎵 I–IV–V–I en Do (c20);
+  - A++: rejillas antiguas de práctica y fichas de acordes sin desbordes.
+- **P-1** `da8904a`: teclado que suena con colores, nombres y dedos (DO RE MI c4, cinco dedos c5, Himno de la alegría con «Interpreta» c8, escala de Do mano derecha c11); ritmos con piano y metrónomo (c5, c6); 🎵 nuevas con Desafío y evidencia en la entrega (c2, c5, c7).
+- **Sin hacer, con motivo:** G-2: ritmos de c23 (semicorcheas y síncopa) y c30 (estilos y tresillo), porque sus figuras están solo en la lámina; 🎵 en c33, c35 y c36 (clases de interpretación y análisis: no aplica o lo decide el director). P-1: cualidades del sonido en c3 (el piano virtual no tiene control de volumen); 🎵 en c1 y c3; tríadas C, F y G que suenan (c9 a c12), para un bloque siguiente.
+- **Observación para el director:** la lámina `G2_escala_sol` pone el dedo 1 en el traste 2, el 2 en el 3 y el 4 en el 4. El mástil la sigue tal cual; si prefiere otra digitación, se cambia en el mástil, no en la lámina.
+- **Impacto audiovisual:** COMPLEMENTARIA. Ninguna lámina ni video cambia (la plataforma no tiene videos en estas clases: A4); los componentes van al lado de las láminas.
+- **Candidata v183:** SHA-256 `f92de8b110c7955d…`; se arma con la cadena de la v182 y después `subir_g2p1.js`. Revisión directa: 22 puntos (`revision/v183.json`), copia de prueba versión `1796253850-40e5`. La copia de prueba ahora abre también los Niveles 2 y 3 sin el candado de nivel (`revision.js`; solo en esa copia).
 
 ### Bloque T-1 · Transversal (Aprobado por el director y publicado en v182)
 
@@ -264,6 +278,10 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | Bloques G-2 y P-1: candidata v183 (SHA-256 `f92de8b110c7955d…`) en la copia de prueba privada con 22 puntos de revisión directa (versión `1796253850-40e5`). Commits `6aec9f5` (G-2) y `da8904a` (P-1). Oficial v182 y `main` sin cambios |
+| 2026-12-02 | Verificación | Bloques G-2 y P-1: escalas, melodías y 20 acordes suenan con las notas correctas; rasgueo patrón 3 y vals; Desafíos c20 48/48, piano c7 10/10, himno en piano 30/30; evidencia en la entrega; A++ y 375 px sin desbordes; regresión de 360 pasos frente a v182: solo cambian las clases del bloque (y el número al azar del oído); script repetible; 0 errores. Láminas (`09fb45363311`) y producción (`e0bc8cc`) sin cambios |
+| 2026-12-02 | Incidencia | Bloque G-2: las fichas largas de acordes (por ejemplo «F · Fa mayor con cejilla (traste 1)») ensanchaban la página en A++ (c21, c26, c28). Corregido: las fichas pasan a otra línea. También el Modo de Revisión no abría los Niveles 2 y 3 por el candado de nivel; corregido en `revision.js` (solo en la copia de prueba) |
+| 2026-12-02 | Decisión | El director autorizó los bloques G-2 y P-1 |
 | 2026-12-02 | Modificación | **Plataforma v182 publicada** (bloque T-1): versión `1796251651-01eb` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v181 local; v182 regenerada = la candidata probada; respaldo de la v181 en `contenido/respaldo/2026-12-02_v181-antes-de-v182/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candado original intacto. Láminas y producción sin cambios |
 | 2026-12-02 | Decisión | El director autorizó publicar la v182 e integrarla en `main` |
 | 2026-12-02 | Modificación | Bloque T-1: candidata v182 (SHA-256 `d2c208da91981163…`) en la copia de prueba privada con 6 puntos de revisión directa (versión `1796243888-db35`). Commits `d2b5608` (T-01) y `fbd069f` (G1-21). Oficial v181 y `main` sin cambios |

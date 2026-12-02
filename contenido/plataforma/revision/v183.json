@@ -1,0 +1,296 @@
+{
+ "version": "v183 (candidata · bloques G-2 y P-1)",
+ "orden": "Bloque G-2 (Guitarra N2 y N3) y bloque P-1 (Piano N1)",
+ "puntos": [
+  {
+   "grupo": "G-2 · escalas en el mástil",
+   "id": "g2-c15",
+   "titulo": "Clase 15: escala de Sol mayor",
+   "ruta": "Guitarra · Nivel 2 · Clase 15 · Leer",
+   "clase": "1-0guitarra-c15",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-c15",
+   "revisar": [
+    "«Escucha y observa» toca SOL a SOL subiendo y bajando",
+    "Los dedos coinciden con la lámina (ver observación en el informe)"
+   ]
+  },
+  {
+   "grupo": "G-2 · escalas en el mástil",
+   "id": "g2-c25",
+   "titulo": "Clase 25: La menor y Mi menor",
+   "ruta": "Guitarra · Nivel 3 · Clase 25 · Leer",
+   "clase": "2-0guitarra-c25",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-c25a",
+   "revisar": [
+    "Las dos escalas menores suenan completas",
+    "Se diferencian de la mayor al oído"
+   ]
+  },
+  {
+   "grupo": "G-2 · escalas en el mástil",
+   "id": "g2-c32",
+   "titulo": "Clase 32: pentatónica caja 1",
+   "ruta": "Guitarra · Nivel 3 · Clase 32 · Leer",
+   "clase": "2-0guitarra-c32",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-c32",
+   "revisar": [
+    "Caja en los trastes 5 a 8 con dedos 1, 3 y 4",
+    "Suena de LA grave a DO agudo y vuelve"
+   ]
+  },
+  {
+   "grupo": "G-2 · acordes que suenan",
+   "id": "g2-c16",
+   "titulo": "Clase 16: G C D Em Am",
+   "ruta": "Guitarra · Nivel 2 · Clase 16 · Leer",
+   "clase": "1-0guitarra-c16",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c16",
+   "revisar": [
+    "Cada acorde suena al tocarlo",
+    "Diagrama con dedos y cuerdas que no se tocan (✕)"
+   ]
+  },
+  {
+   "grupo": "G-2 · acordes que suenan",
+   "id": "g2-c20a",
+   "titulo": "Clase 20: los acordes de Do",
+   "ruta": "Guitarra · Nivel 2 · Clase 20 · Leer",
+   "clase": "1-0guitarra-c20",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c20",
+   "revisar": [
+    "C Dm Em F G Am suenan; F en su forma pequeña"
+   ]
+  },
+  {
+   "grupo": "G-2 · acordes que suenan",
+   "id": "g2-c21",
+   "titulo": "Clase 21: cejilla (F y Bm)",
+   "ruta": "Guitarra · Nivel 2 · Clase 21 · Leer",
+   "clase": "1-0guitarra-c21",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c21",
+   "revisar": [
+    "F con cejilla en el traste 1 y Bm en el 2",
+    "Los nombres largos no se salen de la pantalla"
+   ]
+  },
+  {
+   "grupo": "G-2 · acordes que suenan",
+   "id": "g2-c22",
+   "titulo": "Clase 22: acordes de séptima",
+   "ruta": "Guitarra · Nivel 2 · Clase 22 · Leer",
+   "clase": "1-0guitarra-c22",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c22",
+   "revisar": [
+    "G7 D7 E7 A7 suenan"
+   ]
+  },
+  {
+   "grupo": "G-2 · acordes que suenan",
+   "id": "g2-c26",
+   "titulo": "Clase 26: quintas (power chords)",
+   "ruta": "Guitarra · Nivel 3 · Clase 26 · Leer",
+   "clase": "2-0guitarra-c26",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c26",
+   "revisar": [
+    "E5 A5 G5 C5 con 1, 5 y 8 en vez de dedos"
+   ]
+  },
+  {
+   "grupo": "G-2 · acordes que suenan",
+   "id": "g2-c28",
+   "titulo": "Clase 28: séptimas móviles",
+   "ruta": "Guitarra · Nivel 3 · Clase 28 · Leer",
+   "clase": "2-0guitarra-c28",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c28",
+   "revisar": [
+    "A7 en el traste 5 y B7 en el 2 suenan"
+   ]
+  },
+  {
+   "grupo": "G-2 · rasgueos",
+   "id": "g2-c17",
+   "titulo": "Clase 17: los cuatro patrones",
+   "ruta": "Guitarra · Nivel 2 · Clase 17 · Leer",
+   "clase": "1-0guitarra-c17",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#rg-c17",
+   "revisar": [
+    "Patrones 1 a 4 con acento en el 1",
+    "El vals marca el bajo con el pulgar (p)"
+   ]
+  },
+  {
+   "grupo": "G-2 · Desafíos 🎵",
+   "id": "g2-c19",
+   "titulo": "Clase 19: Desafío de los grados",
+   "ruta": "Guitarra · Nivel 2 · Clase 19 · Practicar · 🎵",
+   "clase": "1-0guitarra-c19",
+   "paso": 2,
+   "sel": "#ml-fb-c19",
+   "revisar": [
+    "Se toca la escala de Do a tiempo con el metrónomo",
+    "Al lograrlo queda la evidencia en la entrega"
+   ]
+  },
+  {
+   "grupo": "G-2 · Desafíos 🎵",
+   "id": "g2-c20b",
+   "titulo": "Clase 20: Desafío I–IV–V–I",
+   "ruta": "Guitarra · Nivel 2 · Clase 20 · Practicar · 🎵",
+   "clase": "1-0guitarra-c20",
+   "paso": 2,
+   "sel": "#rg-c20",
+   "revisar": [
+    "C F G C dos veces con el patrón 3",
+    "Cuenta los golpes correctos a 60 BPM"
+   ]
+  },
+  {
+   "grupo": "P-1 · teclado que suena",
+   "id": "p1-c4",
+   "titulo": "Clase 4: DO RE MI en el teclado",
+   "ruta": "Piano · Nivel 1 · Clase 4 · Practicar",
+   "clase": "0-0piano-3",
+   "paso": 2,
+   "sel": "#ml-kb-c4",
+   "revisar": [
+    "Teclas con color y nombre; dedos 1 2 3",
+    "Toca una tecla negra: dice su nombre y su sonido"
+   ]
+  },
+  {
+   "grupo": "P-1 · teclado que suena",
+   "id": "p1-c5",
+   "titulo": "Clase 5: cinco dedos",
+   "ruta": "Piano · Nivel 1 · Clase 5 · Practicar",
+   "clase": "0-0piano-4",
+   "paso": 2,
+   "sel": "#ml-kb-c5",
+   "revisar": [
+    "DO a SOL y vuelta con los dedos 1 a 5"
+   ]
+  },
+  {
+   "grupo": "P-1 · teclado que suena",
+   "id": "p1-c8",
+   "titulo": "Clase 8: Himno de la alegría",
+   "ruta": "Piano · Nivel 1 · Clase 8 · Practicar",
+   "clase": "0-0piano-7",
+   "paso": 2,
+   "sel": "#ml-kb-c8",
+   "revisar": [
+    "Melodía correcta con sus dedos",
+    "«Interpreta» cuenta las notas a tiempo"
+   ]
+  },
+  {
+   "grupo": "P-1 · teclado que suena",
+   "id": "p1-c11",
+   "titulo": "Clase 11: escala de Do con la mano derecha",
+   "ruta": "Piano · Nivel 1 · Clase 11 · Leer",
+   "clase": "0-0piano-10",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-kb-c11",
+   "revisar": [
+    "Paso del pulgar: 1 2 3 1 2 3 4 5 y vuelta"
+   ]
+  },
+  {
+   "grupo": "P-1 · ritmos con metrónomo",
+   "id": "p1-c5r",
+   "titulo": "Clase 5: ritmo con figuras",
+   "ruta": "Piano · Nivel 1 · Clase 5 · Leer",
+   "clase": "0-0piano-4",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#rt-p5",
+   "revisar": [
+    "Suena con piano y metrónomo a 60"
+   ]
+  },
+  {
+   "grupo": "P-1 · ritmos con metrónomo",
+   "id": "p1-c6",
+   "titulo": "Clase 6: ritmo de la clase 6",
+   "ruta": "Piano · Nivel 1 · Clase 6 · Leer",
+   "clase": "0-0piano-5",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#rt-p6",
+   "revisar": [
+    "Suena con piano y metrónomo a 60"
+   ]
+  },
+  {
+   "grupo": "P-1 · Desafíos 🎵",
+   "id": "p1-c2",
+   "titulo": "Clase 2: Desafío de las sílabas",
+   "ruta": "Piano · Nivel 1 · Clase 2 · Practicar · 🎵",
+   "clase": "0-0piano-1",
+   "paso": 2,
+   "sel": "#rt-p2",
+   "revisar": [
+    "Se toca al pulso; al lograrlo queda la evidencia"
+   ]
+  },
+  {
+   "grupo": "P-1 · Desafíos 🎵",
+   "id": "p1-c7",
+   "titulo": "Clase 7: Desafío con silencios",
+   "ruta": "Piano · Nivel 1 · Clase 7 · Practicar · 🎵",
+   "clase": "0-0piano-6",
+   "paso": 2,
+   "sel": "#rt-p7",
+   "revisar": [
+    "Figuras y silencios a tiempo; cuenta los aciertos"
+   ]
+  },
+  {
+   "grupo": "A++ · nada se sale",
+   "id": "g2-a3",
+   "titulo": "Clase 21 con A++",
+   "ruta": "Guitarra · Nivel 2 · Clase 21 · Leer · A++",
+   "clase": "1-0guitarra-c21",
+   "paso": 1,
+   "vertodo": true,
+   "fz": 2,
+   "sel": "#ac-c21",
+   "revisar": [
+    "Nada se sale a los lados"
+   ]
+  },
+  {
+   "grupo": "A++ · nada se sale",
+   "id": "g2-a3b",
+   "titulo": "Clase 15 con A++ (tabla de práctica)",
+   "ruta": "Guitarra · Nivel 2 · Clase 15 · Practicar · A++",
+   "clase": "1-0guitarra-c15",
+   "paso": 2,
+   "fz": 2,
+   "sel": "#lec-body",
+   "revisar": [
+    "La tabla de práctica cabe en la pantalla"
+   ]
+  }
+ ]
+}
