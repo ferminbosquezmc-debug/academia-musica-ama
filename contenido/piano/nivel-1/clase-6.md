@@ -21,6 +21,8 @@
 
 ![Compases](guitarra/img/N1_compases.svg)
 
+[[ritmo-p6]]
+
 - **El silencio en el piano:** suelto la tecla y la mano **se queda apoyada, lista**, sobre la posición de DO, rozando las teclas. No levanto la mano: así la nota que viene llega a tiempo.
 
 ![Lectura con silencios](piano/img/P1_lectura_silencios.svg)

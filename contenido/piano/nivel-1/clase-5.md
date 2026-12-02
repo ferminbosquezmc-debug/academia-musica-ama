@@ -29,6 +29,8 @@
 
 ![Ritmo para leer](guitarra/img/N1_ritmo_figuras.svg)
 
+[[ritmo-p5]]
+
 ### 🎹 Ejercicio de cinco dedos
 En posición de DO, cada dedo toca su tecla en orden: subo DO-RE-MI-FA-SOL y bajo SOL-FA-MI-RE-DO.
 
@@ -41,12 +43,19 @@ Mientras un dedo toca, los demás **descansan sobre sus teclas sin presionarlas*
 
 ![Ejercicio de cinco dedos](piano/img/P1_cinco_dedos.svg)
 
+[[teclado-c5]]
+
 ### 🎹 Practico
 - ☐ **Pie y palmas:** pie en el pulso; palmas en 4 negras, luego en 2 blancas, luego en 1 redonda.
 - ☐ **Notas repetidas:** 4 negras con cada dedo de la mano derecha en posición de DO, sin detenerme. Igual con la izquierda.
 - ☐ **Manos que conversan:** mano izquierda – mano derecha – mano izquierda – mano derecha en DO, 4 compases sin perder el pulso.
 - ☐ Leo el ritmo de figuras con sílabas y palmas; luego lo toco en el DO central.
 - ☐ Cinco dedos con cada mano, con metrónomo a 50–60 BPM. Mi tempo hoy: ______ BPM
+
+### 🎵 Interpreto · Desafío AMA
+**«Ritmo de figuras»** en la tecla DO central: la lectura de arriba, ahora con el metrónomo.
+
+[[reto-p5]]
 
 ### ✏️ Completa los compases de 4/4
 | Compás | Tengo | Me falta |

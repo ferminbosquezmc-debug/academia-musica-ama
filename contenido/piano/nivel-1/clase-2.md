@@ -77,6 +77,11 @@ Cuantas más **banderas** (o más rayitas en el silencio), más corta es la figu
 - ☐ **El pulso:** marco con el pie el pulso de una canción y cuento 1-2-3-4.
 - ☐ **Las sílabas:** con el pie en el pulso, digo una redonda, dos blancas, cuatro negras y ocho corcheas.
 
+### 🎵 Interpreto · Desafío AMA
+**Las figuras con el pulso:** una redonda, dos blancas, cuatro negras y ocho corcheas. Escucha, di las sílabas con el pie en el pulso y luego toca 👏 en cada figura.
+
+[[ritmo-p2]]
+
 ### 🛡️ Cuido mi piano
 1. Manos limpias y secas antes de tocar.
 2. Nada de bebidas ni comida encima del piano.

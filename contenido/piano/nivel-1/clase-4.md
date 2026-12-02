@@ -52,6 +52,8 @@ Con la mano derecha, en posición de DO, con postura correcta y pulso estable:
 
 ![DO-RE-MI](piano/img/P1_do_re_mi.svg)
 
+[[teclado-c4]]
+
 ```
 Notas:  DO RE MI RE DO RE MI MI RE DO RE DO
 Dedos:   1  2  3  2  1  2  3  3  2  1  2  1

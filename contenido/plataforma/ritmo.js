@@ -32,6 +32,17 @@ const RTCFG = {
     txt: 'Cada corchea dura medio tiempo: el número cae con el clic y la «y» justo en medio. En la guitarra: i en el número, m en la «y».' },
   'ritmo-c2': { id: 'rt-c2', st: 'rt2', rit: ['silabas2'], modos: ['obs', 'int'], m: 40, cu: '6.ª cuerda al aire (MI)', reto: true, titulo: '🏆 Desafío AMA · Las figuras con el pulso',
     txt: 'Primero escucha y di la sílaba de cada figura con el pie en el pulso. Después, en «Interpreta», toca 👏 en cada figura y deja pasar el tiempo de las largas.' },
+  /* P-1 (2026-12-02): Piano N1 usa las mismas láminas de ritmo (teoría común). Suena el DO central (DO4) en el piano. */
+  'ritmo-p5': { id: 'rt-p5', st: 'rtp5', piano: true, rit: ['negras', 'figuras'], modos: ['obs'], m: 60, cu: 'tecla DO central', titulo: '🥁 Escucho los ritmos de la clase',
+    txt: 'Escucha cada lámina con el metrónomo a 60 BPM: un pulso por segundo. El clic fuerte marca el 1 de cada compás.' },
+  'ritmo-p6': { id: 'rt-p6', st: 'rtp6', piano: true, rit: ['silencios', 'c24', 'c34', 'c44'], modos: ['obs', 'int'], m: 60, cu: 'tecla DO central', titulo: '🥁 Silencios y compases que se escuchan',
+    txt: 'En el silencio («sh») no suena nada, pero el pulso sigue: levanta el dedo y sigue contando. El clic fuerte marca el 1: <b>UN</b>-dos, <b>UN</b>-dos-tres, <b>UN</b>-dos-tres-cuatro.' },
+  'ritmo-p7': { id: 'rt-p7', st: 'rtp7', piano: true, rit: ['corcheas'], modos: ['int', 'obs'], m: 60, cu: 'tecla DO central', reto: true, titulo: '🏆 Desafío AMA · Las corcheas',
+    txt: 'La lectura de corcheas de la clase en la tecla DO central: el número cae con el clic y la «y» justo en medio. Meta: 9 de 10, a 60 BPM.' },
+  'ritmo-p2': { id: 'rt-p2', st: 'rtp2', piano: true, rit: ['silabas2'], modos: ['obs', 'int'], m: 60, cu: 'tecla DO central', reto: true, titulo: '🏆 Desafío AMA · Las figuras con el pulso',
+    txt: 'Primero escucha y di la sílaba de cada figura con el pie en el pulso. Después, en «Interpreta», toca 👏 en cada figura y deja pasar el tiempo de las largas.' },
+  'reto-p5': { id: 'rt-rp5', st: 'rtp5r', piano: true, rit: ['figuras'], modos: ['int', 'obs'], m: 60, cu: 'tecla DO central', reto: true, titulo: '🏆 Desafío AMA · Ritmo de figuras',
+    txt: 'Toca la lectura «Ritmo para leer» con el metrónomo en la tecla DO central: una nota en cada figura y mantén la tecla abajo en las largas.' },
   'reto-c5': { id: 'rt-r5', st: 'rt5r', rit: ['figuras'], modos: ['int', 'obs'], m: 40, cu: '6.ª cuerda al aire (MI)', reto: true, titulo: '🏆 Desafío AMA · Ritmo de figuras',
     txt: 'Toca la lectura «Ritmo para leer» con el metrónomo: una nota en cada figura y deja sonar las largas. En la guitarra, la 6.ª cuerda al aire con el pulgar.' } };
 const RTFIG = (d, t) => t === 'r' ? (d >= 2 ? 'silencio de blanca (2 tiempos)' : 'silencio de negra (1 tiempo)') : d >= 4 ? 'redonda (4 tiempos)' : d >= 2 ? 'blanca (2 tiempos)' : d >= 1 ? 'negra (1 tiempo)' : 'corchea (medio tiempo)';
@@ -63,7 +74,8 @@ function rtRe(root, sel) { rtPara(); const k = root.dataset.rtk; root.outerHTML 
 function rtVer(root, j, E) { root.querySelectorAll('.rt-f').forEach(x => x.classList.toggle('now', +x.dataset.rtj === j));
   const i = root.querySelector('.rt-info'), e = E && E[j]; if (e && i) i.textContent = 'Compás ' + (e.c + 1) + ' · tiempo ' + e.cu + ' · ' + e.s + ' · ' + RTFIG(e.d, e.t); }
 function rtAt(t, fn) { const a = AC(); RTT.push(setTimeout(fn, Math.max(0, (t - a.currentTime - .06) * 1000))); }
-function rtNota(c, t, d, beat) { viPluck(c.m, t, c.m < 50, 1, c.m < 50 ? 3000 : 4500); }
+const rtSnd = (c, t) => c.piano ? viPiano(c.m, t) : viPluck(c.m, t, c.m < 50, 1, c.m < 50 ? 3000 : 4500);
+function rtNota(c, t, d, beat) { rtSnd(c, t); }
 function rtObs(root) { rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = rtSt(k), r = rtRit(k, st), R = RTR[r], E = rtPos(R), a = AC(); if (a.state === 'suspended') a.resume();
   const beat = 60 / rtBpm(st, 'obs', r), t0 = a.currentTime + .3, fin = E[E.length - 1].p + E[E.length - 1].d, osc = [];
   const i = root.querySelector('.rt-info'); i.setAttribute('aria-live', 'off');
@@ -84,9 +96,9 @@ function rtInt(root) { rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = 
   RTT.push(setTimeout(() => rtFin(root), Math.max(0, (t0 + fin * beat - a.currentTime) * 1000) + 300)); }
 /* Un toque: si cae cerca del inicio de una nota todavía sin tocar, la cuenta; si no, es un toque de más dentro de una figura (error de esa figura) */
 function rtToca(root) { const k = root.dataset.rtk, c = RTCFG[k], a = AC(); if (a.state === 'suspended') a.resume(); const i = root.querySelector('.rt-info');
-  if (!RTI || RTI.k !== k) { viPluck(c.m, a.currentTime + .01, c.m < 50, 1, c.m < 50 ? 3000 : 4500); i.textContent = 'Así suena la ' + c.cu + '. Toca ▶ Empezar para tocar con el metrónomo.'; return; }
+  if (!RTI || RTI.k !== k) { rtSnd(c, a.currentTime + .01); i.textContent = 'Así suena la ' + c.cu + '. Toca ▶ Empezar para tocar con el metrónomo.'; return; }
   const now = a.currentTime, b = (now - RTI.t0) / RTI.beat, E = RTI.E; if (b < -RTI.tol / RTI.beat) { i.textContent = '⏳ Todavía no: espera la primera figura.'; return; }
-  viPluck(c.m, now, c.m < 50, 1, c.m < 50 ? 3000 : 4500);
+  rtSnd(c, now);
   const j = E.findIndex((e, x) => e.t === 'n' && RTI.res[x] == null && Math.abs(now - (RTI.t0 + e.p * RTI.beat)) <= RTI.tol);
   if (j >= 0) { RTI.res[j] = 'ok'; i.textContent = '✓ ' + E[j].s; }
   else { const x = E.findIndex(e => b >= e.p - 1e-6 && b < e.p + e.d); if (x >= 0) { RTI.res[x] = 'mal'; i.textContent = E[x].t === 'r' ? '✗ Era un silencio: no se toca.' : '✗ Tocaste de más: esa figura todavía suena.'; } }
@@ -100,7 +112,7 @@ function rtFin(root) { if (!RTI || !root.isConnected) return; const k = RTI.k, s
   i.innerHTML = '<b>' + ok + ' de ' + n + '</b> figuras y silencios bien a ' + bpm + ' BPM · ✗ de más o en silencio: ' + mal + ' · ⏱ tarde o sin tocar: ' + tarde + '.'
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[((?:ritmo-c[2567])|reto-c5)\]\]<\/p>/g, (_, k) => { try { return rtHtml(k); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[((?:ritmo-c[2567])|reto-c5|ritmo-p[2567]|reto-p5)\]\]<\/p>/g, (_, k) => { try { return rtHtml(k); } catch (e) { return ''; } }); }; }
 document.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('.rt [data-rtd]'); if (!b) return; e.preventDefault(); rtToca(b.closest('.rt')); });
 document.addEventListener('keydown', e => { const b = e.target.closest && e.target.closest('.rt [data-rtd]'); if (!b || !['Enter', ' ', 'ArrowDown'].includes(e.key)) return; e.preventDefault(); rtToca(b.closest('.rt')); });
 document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b;

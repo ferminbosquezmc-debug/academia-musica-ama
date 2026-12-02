@@ -28,6 +28,8 @@ Dedos      3   3   4   5  |  5   4   3   2 |  1   1   2   3 |  2   1   1
 
 ![El Himno en la posición de DO: notas y dedos](piano/img/P1_himno_dedos.svg)
 
+[[teclado-c8]]
+
 ### 🎹 Practico
 - ☐ Canto el «Himno» diciendo el nombre de las notas.
 - ☐ **Frase 1:** compases 1 a 4 con la mano derecha.

@@ -21,6 +21,8 @@ La mano tiene cinco dedos y la escala tiene siete notas más la octava. Por eso 
 
 ![Escala de Do con el paso del pulgar](piano/img/P1_escala_do_md.svg)
 
+[[teclado-c11]]
+
 ### 📖 Acompañar
 **Acompañar** = tocar los acordes que sostienen una melodía. Alguien canta o toca la melodía; el piano la acompaña con la armonía y el pulso.
 

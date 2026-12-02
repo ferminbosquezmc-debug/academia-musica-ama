@@ -25,6 +25,11 @@
 - ☐ La misma lectura contando en voz alta «1 y 2 y 3 4».
 - ☐ **Manos que conversan en corcheas:** mano izquierda en el número, mano derecha en la «y», sobre DO.
 
+### 🎵 Interpreto · Desafío AMA
+**Las corcheas** de la lámina en la tecla DO central, con el metrónomo.
+
+[[ritmo-p7]]
+
 ### ✏️ Escribo
 1. Dos corcheas = una ________.
 2. Escribe la cuenta: ♫ ♫ ♩ ♩ → 1 ___ 2 ___ 3 ___ 4
