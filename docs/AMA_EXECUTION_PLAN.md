@@ -17,6 +17,37 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
+### SMI-08.9 · G1-C11-PREP · Escala de Do, notas de las cuerdas 3 a 5 y rasgueos · Clase 11 de Guitarra N1 (Desarrollada y probada en copia local; espera la revisión del director)
+
+- **Autorizada** por el director el 2026-12-02, sobre la v179 (`be7db13`). Solo la clase 11.
+- **Diagnóstico:**
+  - la escala de Do de la lámina `N1_escala_do` (primera posición) pide DO, RE, MI, FA, SOL y LA en las cuerdas 3.ª, 4.ª y 5.ª. Ninguna clase anterior las enseña (3: cuerdas al aire; 4, 6, 7 y 8: cuerdas 1 y 2);
+  - tonos y semitonos ya se enseñan en la clase 10 (T T S T T T S);
+  - los dos rasgueos del currículo (↓ ↓ ↓ ↓ con A A D D E E A A; ↓↑ ×4 con Em Em Am Am) solo estaban en láminas y en un cuadro sin sonido;
+  - G1-ALCANCE ya retiró de la clase 11 lo avanzado (C, G, F con cejilla, escala de Sol, Fa♯) y dejó una práctica con la escala sin modalidades, D, A y E, y el cuadro de rasgueos. No se repite.
+- **Qué hace (todo en el paso Practicar de la clase 11):**
+  - `[[mastil-c11n]]`, antes de la lámina de la escala: las seis notas nuevas con nombre, color, cuerda, traste, dedo y sonido real con su octava (DO3 a LA3). Tiene Explorar, «Encuentra la nota» (logro: 8 de 10) y la secuencia DO–RE–MI–FA–SOL–LA;
+  - `[[mastil-c11]]`, debajo de la lámina: la escala de 16 negras (subiendo y bajando).
+    - **1 · Escucha y observa:** completa, subiendo, bajando, cada compás y cada nota; pausa, seguir, detener y repetir; botones **T/S** que suenan la distancia;
+    - **2 · Lee y toca:** las 16 notas en orden;
+    - **3 · Interpreta:** metrónomo desde 60 BPM; logro: 15 de 16; sube de 5 en 5 después de lograrlo;
+  - `[[rasgueo-c11]]`, al empezar «🎸 Practico»: primero la explicación (↓, ↑, pulso y muñeca).
+    - **1 · Escucha y observa:** suena con el metrónomo y resalta el tiempo, la flecha y el acorde; los botones ↓ y ↑ suenan un golpe suelto;
+    - **2 · Interpreta:** el estudiante toca ↓ o ↑ en cada golpe; logro: 29 de 32; empieza a 60 BPM y sube de 5 en 5 después de lograrlo;
+  - la práctica G1-ALCANCE de la clase 11 conserva D, A, E y los consejos. La escala sin modalidades y el cuadro de rasgueos salen de ella porque ahora son interactivos arriba; el original queda en el historial de Git.
+- **Archivos:**
+  - `contenido/plataforma/mastil.js`: dos configuraciones y extensiones reutilizables (sonido real con octava, T/S, nombres de frase y textos por obra);
+  - `rasgueo.js` (nuevo);
+  - `subir_mastil.js`: lleva `rasgueo.js` y los marcadores de la clase 11;
+  - `alcance_g1.js`: práctica de la clase 11;
+  - `contenido/guitarra/nivel-1/clase-11.md`: solo tres líneas de marcador;
+  - `revision/v180.json`: 7 puntos de revisión directa.
+- **Impacto audiovisual:** COMPLEMENTARIA. Las láminas `N1_escala_do`, `N1_rasgueo`, `G13_rasgueo`, `N1_acorde_D` y `N1_tablatura` no cambian. Guiones, videos y producción sin cambios.
+- **Candidata v180:**
+  - se arma con `node contenido/plataforma/subir_alcance_g1.js publicada/plataforma.html <tmp>` y después `node contenido/plataforma/subir_mastil.js <tmp> <salida> [--repo]`;
+  - SHA-256 `a5b74a69b0073cef…`;
+  - sin publicar. Copia privada de prueba con revisión directa: versión `1796240792-6ee7`.
+
 ### Protocolo Permanente de Revisión Directa AMA (Aprobado por el director el 2026-12-02; procedimiento institucional permanente)
 
 - **Pedido** por el director el 2026-12-02: toda versión candidata se entrega con acceso directo a lo modificado. Vale para todas las intervenciones futuras (procedimiento en `AMA_QUALITY_CONTROL.md` §3.1).
@@ -49,7 +80,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Exactitud:** melodía tomada de la lámina institucional `N1_oda_alegria.svg` (pentagrama y tablatura): 8 compases de 4/4, 30 notas; negras salvo el RE final de la frase 1 y el DO final (blancas). Alturas reales: MI4, FA4, SOL4 (1.ª cuerda), DO4, RE4 (2.ª cuerda); dedos aire, 1 y 3. Comprobado el sonido nota por nota y las duraciones (1,00 s y 2,00 s a 60 BPM).
 - **Archivos:** `contenido/plataforma/mastil.js` (configuración de la clase 8 y dos modalidades reutilizables), `subir_mastil.js` (marcador de la clase 8) y `contenido/guitarra/nivel-1/clase-8.md` (solo la línea `[[mastil-c8]]`).
 - **Impacto audiovisual:** COMPLEMENTARIA: las láminas `N1_oda_alegria` y `N1_cuerdas_1y2` (que usa el guion C08) no cambian; guiones, videos y producción sin cambios.
-- **Candidata v179:** `node contenido/plataforma/subir_mastil.js contenido/plataforma/publicada/plataforma.html <salida> [--repo]` sobre la v178 (SHA-256 `eefbe6665527d5d6…`).
+- **Candidata v179:** `node contenido/plataforma/subir_mastil.js contenido/plataforma/publicada/plataforma.html <salida> [--repo]` sobre la v178; resultado (v179) con SHA-256 `eefbe6665527d5d6…`.
 - **Aprobada** por el director el 2026-12-02 (9 pruebas pedagógicas en su teléfono, satisfactorias) y **publicada como v179** (versión `1796239645-4972` del artifact oficial). Respaldo funcional de la v178 en `contenido/respaldo/2026-12-02_v178-antes-de-v179/`.
 
 ### SMI-08.5 · G1-ALCANCE · Progresión de las prácticas de Guitarra N1 (Resuelta: aprobada por el director y publicada en v178)
@@ -183,6 +214,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | G1-C11-PREP: candidata v180 (SHA-256 `a5b74a69b0073cef…`) cargada con el Modo de Revisión (7 puntos) en la copia de prueba privada (versión `1796240792-6ee7`, sin capacidades). La copia sin el bloque de revisión es idéntica a la candidata; la candidata no contiene el modo. `publicada/`, la oficial v179 y `main` sin cambios |
+| 2026-12-02 | Verificación | G1-C11-PREP en copia local. **Exactitud:** notas = MIDI 48, 50, 52, 53, 55, 57 (DO3 130,81 Hz … LA3 220,00 Hz); escala sonada 48-50-52-53-55-57-59-60-60-59-57-55-53-52-50-48, una por segundo a 60 BPM; T/S = T T S T T T S y S T T T S T T; acordes A, D, E, Em y Am con sus notas reales; golpes ↑ solo en las 4 cuerdas agudas. **Logros:** Encuentra 10/10; Lee y toca con error y sin error; Interpreta 16/16 (abre 65) y 14/16 (compases 1 y 4); rasgueo 32/32 (abre 65) y 28/32 (compases 1, 2 y 3). **Regresiones:** 360 pasos de 180 clases frente a v179: solo cambia Practicar de la clase 11; himno (clase 8) igual; oído 180/180; v177 y v178 conservadas; 0 errores. 375 px y A++ sin desbordes (se corrigió el ancho de los botones de rasgueo) |
+| 2026-12-02 | Decisión | El director autorizó SMI-08.9 G1-C11-PREP sobre la v179 (`be7db13`): solo la clase 11, con subida a la rama de trabajo tras verificar, copia de prueba con revisión directa, candidata v180, sin publicar, sin `main` y sin force |
 | 2026-12-02 | Modificación | **Plataforma v179 publicada** (G1-HIMNO): versión `1796239645-4972` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v178 local; v179 regenerada desde `publicada/` = la probada e idempotente; respaldo de la v178 en `contenido/respaldo/2026-12-02_v178-antes-de-v179/`. Después: viva = `publicada/plataforma.html`; la oficial no contiene el Modo de Revisión (0 rastros; candado original de clases intacto). Láminas (suma `09fb45363311`) y producción (`e0bc8cc`) sin cambios |
 | 2026-12-02 | Decisión | El director aprobó G1-HIMNO v179 y el Modo de Revisión Directa tras 14 pruebas satisfactorias en su teléfono (9 pedagógicas y 5 del sistema de revisión). Autorizó publicar la v179, integrar en `main` sin force, respaldar la v178 y consolidar la revisión directa como procedimiento permanente (8 reglas). Pidió no iniciar G1-C11-PREP sin su autorización |
 | 2026-12-02 | Modificación | Commit `0af4b9b` (Modo de Revisión) verificado y subido a la rama de trabajo (`8575660..0af4b9b`, sin force), con autorización del director |

@@ -25,10 +25,10 @@ const G1ALC = {
       + tips([['Contar un tono entre MI y FA.', 'Entre MI y FA, y entre SI y DO, hay solo un semitono: un traste.'],
         ['Tocar la 6.ª cuerda en Am y en A.', 'En Am y en A empiezo en la 5.ª cuerda: la 6.ª no se toca.'],
         ['Cambiar de E a Am moviendo dedo por dedo.', 'Muevo la forma completa de E una cuerda hacia la 1.ª: queda Am.']]),
-    11: () => g1alcCab('La escala de Do, el acorde D y el rasgueo', 'Solo lo que ya sabes: la escala de Do mayor en primera posición, D, A y E, y los dos rasgueos del Nivel 1.')
-      + fb(5, [[5, 3, 'Do'], [4, 0, 'Re'], [4, 2, 'Mi'], [4, 3, 'Fa'], [3, 0, 'Sol'], [3, 2, 'La'], [2, 0, 'Si'], [2, 1, 'Do']], 'Escala de Do mayor en primera posición, de la 5.ª a la 2.ª cuerda. Toca cada punto en orden para escucharla.')
+    /* G1-C11-PREP (SMI-08.9): la escala (fb) y el cuadro de rasgueos (strum) pasan a ser interactivos en la clase
+       ([[mastil-c11n]], [[mastil-c11]] y [[rasgueo-c11]]); aquí quedan los acordes y los consejos, sin duplicar. */
+    11: () => g1alcCab('El acorde D y sus cambios', 'Solo lo que ya sabes: D, A y E. La escala de Do y los rasgueos se practican arriba, en la clase.')
       + chords(['D', 'A', 'E'])
-      + strum('Los dos rasgueos del Nivel 1', [['Negras', 'D·D·D·D·'], ['Corcheas', 'DUDUDUDU']], 'D = hacia abajo (↓) · U = hacia arriba (↑). El movimiento sale de la muñeca.')
       + tips([['Tocar la 6.ª y la 5.ª cuerda en D.', 'En D solo suenan de la 4.ª a la 1.ª.'],
         ['Mover todo el brazo al rasguear.', 'El movimiento sale de la muñeca: ↓ hacia el suelo, ↑ hacia el techo.'],
         ['Saltarse notas al subir la escala.', 'Una nota por pulso con el metrónomo, nombrándola en voz alta.']])

@@ -20,9 +20,17 @@
 ![Cómo leer la tablatura](guitarra/img/N1_tablatura.svg)
 
 ### 🎵 La escala de Do mayor
+
+[[mastil-c11n]]
+
 ![Escala de Do mayor](guitarra/img/N1_escala_do.svg)
 
+[[mastil-c11]]
+
 ### 🎸 Practico
+
+[[rasgueo-c11]]
+
 - ☐ D cuerda por cuerda (4.ª a 1.ª).
 - ☐ Rasgueo 1 (↓ ↓ ↓ ↓) con A | A | D | D | E | E | A | A.
 - ☐ Rasgueo 2 (↓↑ ↓↑ ↓↑ ↓↑) con Em | Em | Am | Am.
