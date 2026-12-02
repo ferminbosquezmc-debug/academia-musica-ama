@@ -33,6 +33,15 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
+### SMI-08.7 · G1-HIMNO · Clase 8 de Guitarra N1 (Desarrollada y probada en copia local; espera la revisión del director)
+
+- **Autorizada** por el director el 2026-12-02, sobre la v178 (`ee45b54`). Solo la clase 8.
+- **Qué hace:** `[[mastil-c8]]` debajo de la partitura y de la lámina de notas (las dos se conservan): el mismo mástil interactivo (AMA Music Lab, G1-MASTIL) con Explorar y tres modalidades: **1 · Escucha y observa** (melodía completa, cada frase, cada compás y cada nota; pausa, seguir, detener, repetir; tempo desde 60 BPM; la nota que suena se resalta en la tira y el mástil con su lugar, dedo y figura), **2 · Lee y toca** (las 30 notas en orden; logro sin errores ni ayuda) y **3 · Interpreta** (4 clics de entrada y metrónomo; el estudiante toca cada nota a su tiempo; logro: 27 de 30 correctas y a tiempo; el tempo sube de 5 en 5 solo después de lograrlo; señala los compases que hay que repasar).
+- **Exactitud:** melodía tomada de la lámina institucional `N1_oda_alegria.svg` (pentagrama y tablatura): 8 compases de 4/4, 30 notas; negras salvo el RE final de la frase 1 y el DO final (blancas). Alturas reales: MI4, FA4, SOL4 (1.ª cuerda), DO4, RE4 (2.ª cuerda); dedos aire, 1 y 3. Comprobado el sonido nota por nota y las duraciones (1,00 s y 2,00 s a 60 BPM).
+- **Archivos:** `contenido/plataforma/mastil.js` (configuración de la clase 8 y dos modalidades reutilizables), `subir_mastil.js` (marcador de la clase 8) y `contenido/guitarra/nivel-1/clase-8.md` (solo la línea `[[mastil-c8]]`).
+- **Impacto audiovisual:** COMPLEMENTARIA: las láminas `N1_oda_alegria` y `N1_cuerdas_1y2` (que usa el guion C08) no cambian; guiones, videos y producción sin cambios.
+- **Candidata v179:** `node contenido/plataforma/subir_mastil.js contenido/plataforma/publicada/plataforma.html <salida> [--repo]` sobre la v178 (SHA-256 `eefbe6665527d5d6…`). Sin publicar.
+
 ### SMI-08.5 · G1-ALCANCE · Progresión de las prácticas de Guitarra N1 (Resuelta: aprobada por el director y publicada en v178)
 
 - **Autorizada** por el director el 2026-12-02, sobre la v177 (`cca97f9`).
@@ -163,6 +172,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Verificación | G1-HIMNO: candidata v179 en copia local. Melodía sonada igual a la lámina (30 notas, duraciones 1,00 y 2,00 s a 60 BPM); pausa, seguir, detener, repetir, frases, compases, nota sola y tempo; Lee y toca con error y con logro; Interpreta en tiempo real: 30/30 con logro y desbloqueo de 65 BPM, 26/30 sin logro con compases a repasar (1, 3 y 6); teclado; A++ y 375 px sin desbordes ni botones menores de 44 px; consola sin errores. Regresiones: de 360 pasos (Leer y Practicar de 180 clases) solo cambia Practicar de la clase 8 (la clase 1 de cada carrera muestra un número al azar, igual entre dos cargas de la v178); mástiles de las clases 3, 4, 6 y 7 intactos; oído 180/180; clase 2 (v177) y práctica de G1-ALCANCE (v178) conservadas |
+| 2026-12-02 | Modificación | G1-HIMNO: `mastil.js`, `subir_mastil.js` y `clase-8.md` (marcador). COMPLEMENTARIA: láminas originales, guiones (rev 16), videos y producción sin cambios; `subir_diseno_n1.js` no se usó. Sin publicar |
+| 2026-12-02 | Decisión | El director autorizó SMI-08.7 · G1-HIMNO sobre la v178 (`ee45b54`), solo la clase 8; subir sus commits verificados a la rama de trabajo y actualizar la copia privada; sin integrar en `main` ni publicar |
 | 2026-12-02 | Incidencia | Al registrar la v178, un script de documentos se detuvo a medias y el último paso de la misma orden integró en `main` los commits ya verificados `09f1f6f` y `8b6f98f` (avance directo `cca97f9..8b6f98f`, sin force) antes del commit oficial. Integración autorizada por el director en esta orden; el commit oficial se hizo a continuación. Corregida también una línea del plan dañada por un reemplazo de texto («SHA-256») en el commit `09f1f6f` |
 | 2026-12-02 | Modificación | **Plataforma v178 publicada** (G1-ALCANCE): versión del artifact `1796236980-814a`, sin pasar `capabilities` (20 reglas conservadas), sin archivos nuevos. Verificado en vivo: página idéntica a la candidata probada (SHA-256); `G1_accesorios` y las láminas de la v177 con las mismas sumas. Respaldo funcional de la v177. Láminas, guiones (rev 16), locuciones, videos y producción sin cambios; `subir_diseno_n1.js` no se usó. Integración en `main` por avance directo, sin force. G1-ALCANCE resuelta; G1-24 (D.C., Fine, Coda) pendiente de asignación curricular |
 | 2026-12-02 | Decisión | El director aprobó formalmente G1-ALCANCE (8 de 8 pruebas satisfactorias en su teléfono), autorizó integrar en `main` y publicar la v178, y pidió conservar la lección de D.C., Fine y Coda como recurso pendiente de asignación curricular |

@@ -15,6 +15,8 @@
 
 ![Las notas del himno en la 1.ª y la 2.ª cuerda](guitarra/img/N1_cuerdas_1y2.svg)
 
+[[mastil-c8]]
+
 ### 🎸 Practico
 - ☐ Canto el «Himno» diciendo el nombre de las notas.
 - ☐ Compases del «Himno» uno por uno (3 veces cada uno).

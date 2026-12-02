@@ -2,7 +2,7 @@
    Se puede correr varias veces (idempotente):
    1) Reemplaza el bloque de instrumento.js ya publicado por la versión actual del repositorio (viFB/viMark con opciones; sin opciones dibujan igual que antes).
    2) Inserta mastil.js antes del bloque del rediseño (diseno_n1.js); si ya está, lo reemplaza.
-   3) Agrega [[mastil]] a la clase 3 [[mastil-c4]] a la clase 4 [[mastil-c6]] a la 6 y [[mastil-c7]] a la 7 de guitarra (GNC1); con --repo también a sus .md. */
+   3) Agrega [[mastil]] a la clase 3 [[mastil-c4]] a la clase 4 [[mastil-c6]] a la 6, [[mastil-c7]] a la 7 y [[mastil-c8]] a la 8 de guitarra (GNC1); con --repo también a sus .md. */
 const fs = require('fs'), path = require('path');
 const [IN, OUT] = process.argv.slice(2), R = path.join(__dirname, '..');
 let t = fs.readFileSync(IN, 'utf8');
@@ -21,7 +21,8 @@ const MOD = leer('mastil.js'), MARCA = '/* ===== G1-MASTIL (', FIN = '/* ===== /
   else { const DZ = '/* ===== Rediseño de Guitarra Nivel 1 (2026-11-18)', k = t.split(DZ).length - 1; if (k !== 1) throw new Error('El bloque del rediseño aparece ' + k + ' veces'); t = t.replace(DZ, MOD + FIN + '\n' + DZ); } }
 
 /* 3) Marcadores: [[mastil]] en la clase 3 y [[mastil-c4]] en la clase 4 de guitarra (GNC1); con --repo también en sus .md */
-const MARC = [[3, '![Las seis cuerdas](guitarra/img/N1_cuerdas.svg)\n', '[[mastil]]'], [4, '![MI, FA y SOL](guitarra/img/N1_cuerda1.svg)\n', '[[mastil-c4]]'], [6, '![SI, DO y RE](guitarra/img/N1_cuerda2.svg)\n', '[[mastil-c6]]'], [7, '![Lectura en la 1.ª y la 2.ª cuerda](guitarra/img/N1_cuerdas_1y2.svg)\n', '[[mastil-c7]]']];
+const MARC = [[3, '![Las seis cuerdas](guitarra/img/N1_cuerdas.svg)\n', '[[mastil]]'], [4, '![MI, FA y SOL](guitarra/img/N1_cuerda1.svg)\n', '[[mastil-c4]]'], [6, '![SI, DO y RE](guitarra/img/N1_cuerda2.svg)\n', '[[mastil-c6]]'], [7, '![Lectura en la 1.ª y la 2.ª cuerda](guitarra/img/N1_cuerdas_1y2.svg)\n', '[[mastil-c7]]'],
+  [8, '![Las notas del himno en la 1.ª y la 2.ª cuerda](guitarra/img/N1_cuerdas_1y2.svg)\n', '[[mastil-c8]]']]; /* clase 8: G1-HIMNO (SMI-08.7) */
 for (const [n, A, M] of MARC) { const B = A + '\n' + M + '\n';
   const aplica = (s, json) => { const a = json ? JSON.stringify(A).slice(1, -1) : A, b = json ? JSON.stringify(B).slice(1, -1) : B;
     if (s.includes(b)) return s; const k = s.split(a).length - 1; if (k !== 1) throw new Error('Esperaba 1 y hay ' + k + ': ' + A); return s.replace(a, b); };
