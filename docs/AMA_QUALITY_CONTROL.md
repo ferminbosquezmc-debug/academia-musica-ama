@@ -1,6 +1,6 @@
 # Control de calidad AMA
 
-Actualizado: 2026-12-02 · plataforma v179 · candidata v180 (SMI-09). Base: Prompt Maestro §12 y §14, y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (`CLAUDE.md` §2).
+Actualizado: 2026-12-02 · plataforma v180 (SMI-09). Base: Prompt Maestro §12 y §14, y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (`CLAUDE.md` §2).
 
 Vale para todas las carreras, asignaturas y niveles, presentes y futuros. La Skill `/ama-validar` aplica este documento paso a paso, y `/ama-auditar` lo usa para diagnosticar. Las comprobaciones propias de cada carrera (por ejemplo, la salud vocal en canto o las citas RVR1960 en el Nivel 4) están en la ficha de `CLAUDE.md` §5.
 
@@ -211,4 +211,5 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-02 | G1-EXPLICA y G1-C11-PREP | candidata v180 | Textos de las clases 4, 7, 9 y 12; rasgueo de la clase 10 antes de la canción (32 golpes, solo ↓) | Correcto | Probada |
 | 2026-12-02 | SMI-09 | candidata v180 | Regresión de 360 pasos frente a v179; oído 180/180; 375 px y A++ en las clases del bloque; botones de 44 px en los componentes nuevos; consola; suma de láminas y producción | Solo cambian las clases del bloque; 0 errores; láminas y producción iguales | Probada |
 | 2026-12-02 | Revisión directa | copia de prueba v180 | 24 puntos en 5 grupos abren su clase, paso, modalidad y tamaño; aprobar, observación (se conserva al recargar) e informe copiable; vista previa de la entrega | Correcto | Probada |
-| 2026-12-02 | SMI-09 | copia de prueba v180 | Revisión del director en su teléfono (sonido real, ejercicios, A++) | — | Pendiente (director) |
+| 2026-12-02 | SMI-09 | copia de prueba v180 | Revisión del director | El director aprobó la candidata y su publicación | **Aprobada** (director) |
+| 2026-12-02 | SMI-09 | v180 publicada | Viva antes = v179 local; v180 regenerada = probada; viva después = `publicada/`; sin rastros del Modo de Revisión; candado original; 20 reglas de la base conservadas | Correcto | Aprobada (director) |

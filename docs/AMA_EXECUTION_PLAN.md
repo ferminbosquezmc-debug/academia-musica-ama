@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v179 (G1-HIMNO) · candidata v180 (SMI-09) en la copia de prueba · `main` en v179
+Actualizado: 2026-12-02 · plataforma v180 (SMI-09, bloque de Guitarra N1) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -17,7 +17,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### SMI-09 · Sistema Maestro de Ejecución Semiautónoma y Auditoría Integral (bloque de Guitarra N1 desarrollado; candidata v180 consolidada, espera la revisión del director)
+### SMI-09 · Sistema Maestro de Ejecución Semiautónoma y Auditoría Integral (Aprobada por el director y publicada en v180)
 
 - **Autorizada** por el director el 2026-12-02 sobre la v179 (`be7db13`), con la metodología de ejecución semiautónoma (`CLAUDE.md` §1.1).
 - **Intervenciones, en orden de dependencia** (un commit verificable cada una; script `subir_g1_bloque.js`, grupos `AMA_GRUPOS`):
@@ -49,7 +49,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   Exactitud musical: sin errores (alturas, digitaciones, acordes y ritmos comprobados contra las láminas). Transversal: botones de las diapositivas (T-01) y el paso «Ver», no verificable en la copia local.
 - **Auditoría general de la academia** (solo lectura): `AMA_AUDIT_MATRIX_V2.md` §5, con el plan por bloques.
 
-### SMI-08.9 · G1-C11-PREP · Escala de Do, notas de las cuerdas 3 a 5 y rasgueos · Clase 11 de Guitarra N1 (Desarrollada y probada en copia local; espera la revisión del director)
+### SMI-08.9 · G1-C11-PREP · Escala de Do, notas de las cuerdas 3 a 5 y rasgueos · Clase 11 de Guitarra N1 (Resuelta: aprobada y publicada en v180, dentro de SMI-09)
 
 - **Autorizada** por el director el 2026-12-02, sobre la v179 (`be7db13`). Solo la clase 11.
 - **Diagnóstico:**
@@ -246,6 +246,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v180 publicada** (SMI-09): versión `1796242579-08b5` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v179 local; v180 regenerada desde `publicada/` = la candidata probada; respaldo de la v179 en `contenido/respaldo/2026-12-02_v179-antes-de-v180/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candado original de clases intacto. Láminas (`09fb45363311`) y producción (`e0bc8cc`) sin cambios |
+| 2026-12-02 | Decisión | El director aprobó la solicitud de SMI-09: publicar oficialmente la v180 e integrar los commits en `main` sin force |
 | 2026-12-02 | Modificación | SMI-09: candidata v180 consolidada (SHA-256 `bf946532b1536112…`) cargada en la copia de prueba privada con 24 puntos de revisión directa (versión `1796242194-bd0f`). Commits `74c3802`, `f2443f3`, `459b6a0`, `b10a403` y `4074b44` subidos a la rama de trabajo (`00a596c..4074b44`, sin force). `publicada/`, la oficial v179 y `main` sin cambios |
 | 2026-12-02 | Incidencia | SMI-09: el módulo nuevo de desafíos se escribió primero como `retos.js`, nombre de un módulo existente (recompensas semanales). Se detectó en la revisión de archivos, se recuperó el original desde Git antes de hacer commit y el módulo nuevo pasó a `desafios.js`; la candidata quedó igual byte a byte |
 | 2026-12-02 | Verificación | SMI-09: ritmos sonados con las duraciones de las láminas y el 1 acentuado (negras, figuras, silencios, 2/4, 3/4, 4/4, corcheas); acordes Em 40-47-52-55-59-64, EM 40-47-52-56-59-64, Am 45-52-57-60-64, A 45-52-57-61-64, D 50-57-62-66, con los dedos de las láminas; Desafíos 5, 7 y 9 con logro; tocar en un silencio cuenta como error; evidencia en la entrega; textos G1-EXPLICA presentes; regresión de 360 pasos frente a v179: solo cambian las clases del bloque (y el número al azar del juego de grados de la clase 1); oído 180/180; A++ sin desbordes en Guitarra N1; 0 errores; revisión directa 24/24 puntos; auditoría general de 180 clases |
