@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v183 oficial · candidata v184 (bloques G-3 y P-2) en revisión
+Actualizado: 2026-12-02 · plataforma v184 (bloques G-3 y P-2)
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -17,7 +17,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### Bloques G-3 (Guitarra: consolidación) y P-2 (Piano: consolidación integral) (Desarrollados y probados; esperan la aprobación del director)
+### Bloques G-3 (Guitarra: consolidación) y P-2 (Piano: consolidación integral) (Aprobados por el director y publicados en v184)
 
 - **Autorizados** por el director el 2026-12-02 junto con la publicación de la v183, en ejecución semiautónoma (§1.1).
 - **G-3** `7af8144`:
@@ -36,6 +36,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Observación para el director (digitación de Sol, guitarra):** la lámina `G2_escala_sol` usa dedo 1 en el traste 2, 2 en el 3 y 4 en el 4 (tocable). La digitación más común en primera posición es dedo = traste (2 en el 2, 3 en el 3, 4 en el 4). Se conserva la de la lámina; si prefiere la otra, se cambia en el mástil, no en la lámina.
 - **Impacto audiovisual:** COMPLEMENTARIA. Ninguna lámina, video ni sistema de producción cambia (huella de láminas `09fb45363311`; producción `e0bc8cc`, 0 cambios).
 - **Candidata v184:** SHA-256 `ed00f66f5a6478ba…`; se arma con la cadena de la v183 y después `subir_g3p2.js`. Revisión directa: 14 puntos (`revision/v184.json`), copia de prueba versión `1796255530-7079`.
+- **Aprobados** por el director el 2026-12-02 («Apruebo G-3 y P-2, publica la v184») y **publicados como v184** (versión `1796255764-fd8c` del artifact oficial). Respaldo funcional de la v183 en `contenido/respaldo/2026-12-02_v183-antes-de-v184/`.
 
 ### Bloques G-2 (Guitarra N2 y N3) y P-1 (Piano N1) (Aprobados por el director y publicados en v183)
 
@@ -299,6 +300,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v184 publicada** (bloques G-3 y P-2): versión `1796255764-fd8c` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v183 local; v184 regenerada desde `publicada/` = la candidata probada (`ed00f66f5a6478ba…`); respaldo de la v183 en `contenido/respaldo/2026-12-02_v183-antes-de-v184/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión. Láminas y producción sin cambios |
+| 2026-12-02 | Decisión | El director aprobó los bloques G-3 y P-2 y autorizó publicar la v184. G1-30, N4-01 y la digitación de Sol siguen pendientes de su decisión |
 | 2026-12-02 | Modificación | Bloques G-3 y P-2: candidata v184 (SHA-256 `ed00f66f5a6478ba…`) en la copia de prueba privada con 14 puntos de revisión directa (versión `1796255530-7079`). Commits `7af8144` (G-3) y `c38a565` (P-2). Oficial v183 sin cambios; G1-30 y N4-01 siguen pendientes de decisión |
 | 2026-12-02 | Modificación | **Plataforma v183 publicada** (bloques G-2 y P-1): versión `1796254337-97a2` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v182 local; v183 regenerada desde `publicada/` = la candidata probada; respaldo de la v182 en `contenido/respaldo/2026-12-02_v182-antes-de-v183/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candados originales de clase y de nivel intactos. Láminas y producción sin cambios |
 | 2026-12-02 | Decisión | El director aprobó los bloques G-2 y P-1 (8 pruebas en su teléfono), autorizó publicar la v183 e integrarla en `main`, y autorizó el bloque siguiente: G-3 (consolidación de guitarra) y P-2 (consolidación integral de piano) |
