@@ -17,6 +17,15 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
+### Bloque G-1 · Cierre de Guitarra N1 (Desarrollado y probado; candidata v181, espera la revisión del director)
+
+- **Autorizado** por el director el 2026-12-02 sobre la v180 (`c9eb0f2`), con la metodología de `CLAUDE.md` §1.1.
+- **G1-29** `df923e6`: `cualidades.js` en la clase 3. Altura (1.ª frente a 6.ª cuerda), duración (dejar sonar frente a apagar a 0,3 s), intensidad (fuerte frente a suave) y timbre (DO4 en guitarra y en piano), con los ejemplos de la tabla de la clase. Juego «¿Cuál fue?»: 10 preguntas, logro con 8 de 10.
+- **G1-28** `7f50130`: «🎵 Interpreto» en las clases 1 (la escala que canto, con el explorador), 2 (Desafío de las figuras con el pulso: la redonda, las dos blancas, las cuatro negras y las ocho corcheas de «Practico»; logro 14 de 15) y 4 (Desafío MI–FA–SOL–FA–MI de `N1_cuerda1`, |MI FA SOL FA|MI redonda|, dos veces; logro 9 de 10). La entrega de las clases 2 y 4 muestra el resultado.
+- **G1-30** (carga de la clase 11): sigue como decisión del director; no se tocó.
+- **Impacto audiovisual:** COMPLEMENTARIA. Láminas `N1_cualidades_sonido` y `N1_cuerda1` sin cambios; suma `09fb45363311`; producción sin cambios.
+- **Candidata v181:** SHA-256 `e2284a761a181624…`; se arma igual que la v180 (`subir_alcance_g1.js` → `subir_mastil.js` → `subir_g1_bloque.js`). Revisión directa: 7 puntos (`revision/v181.json`), copia de prueba versión `1796243160-3bd8`.
+
 ### SMI-09 · Sistema Maestro de Ejecución Semiautónoma y Auditoría Integral (Aprobada por el director y publicada en v180)
 
 - **Autorizada** por el director el 2026-12-02 sobre la v179 (`be7db13`), con la metodología de ejecución semiautónoma (`CLAUDE.md` §1.1).
@@ -246,6 +255,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | Bloque G-1: candidata v181 (SHA-256 `e2284a761a181624…`) en la copia de prueba privada con 7 puntos de revisión directa (versión `1796243160-3bd8`). Commits `df923e6` (G1-29) y `7f50130` (G1-28). Oficial v180 y `main` sin cambios |
+| 2026-12-02 | Verificación | Bloque G-1: cualidades sonadas (agudo MIDI 64, grave 40; largo y corto de 0,3 s; fuerte 1,3 y suave 0,2; DO4 guitarra y piano); «¿Cuál fue?» 10/10 logrado y 7/10 no logrado; el orden de los sonidos coincide con la respuesta correcta; clase 2: 15 figuras en sus tiempos e Interpreta 15/15; clase 4: MI-FA-SOL-FA-MI (64, 65, 67, 65, 64) con el MI de 4 tiempos e Interpreta 10/10; evidencia en las entregas 2 y 4; A++ sin desbordes; teclado; regresión de 360 pasos frente a v180: solo cambian las clases 1 a 4 (y el número al azar de la clase 1); 0 errores tras corregir una pregunta vacía al terminar la ronda |
+| 2026-12-02 | Decisión | El director autorizó el bloque G-1 (G1-28, G1-29 y la decisión G1-30) |
 | 2026-12-02 | Modificación | **Plataforma v180 publicada** (SMI-09): versión `1796242579-08b5` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v179 local; v180 regenerada desde `publicada/` = la candidata probada; respaldo de la v179 en `contenido/respaldo/2026-12-02_v179-antes-de-v180/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candado original de clases intacto. Láminas (`09fb45363311`) y producción (`e0bc8cc`) sin cambios |
 | 2026-12-02 | Decisión | El director aprobó la solicitud de SMI-09: publicar oficialmente la v180 e integrar los commits en `main` sin force |
 | 2026-12-02 | Modificación | SMI-09: candidata v180 consolidada (SHA-256 `bf946532b1536112…`) cargada en la copia de prueba privada con 24 puntos de revisión directa (versión `1796242194-bd0f`). Commits `74c3802`, `f2443f3`, `459b6a0`, `b10a403` y `4074b44` subidos a la rama de trabajo (`00a596c..4074b44`, sin force). `publicada/`, la oficial v179 y `main` sin cambios |

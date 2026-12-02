@@ -213,3 +213,7 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-02 | Revisión directa | copia de prueba v180 | 24 puntos en 5 grupos abren su clase, paso, modalidad y tamaño; aprobar, observación (se conserva al recargar) e informe copiable; vista previa de la entrega | Correcto | Probada |
 | 2026-12-02 | SMI-09 | copia de prueba v180 | Revisión del director | El director aprobó la candidata y su publicación | **Aprobada** (director) |
 | 2026-12-02 | SMI-09 | v180 publicada | Viva antes = v179 local; v180 regenerada = probada; viva después = `publicada/`; sin rastros del Modo de Revisión; candado original; 20 reglas de la base conservadas | Correcto | Aprobada (director) |
+| 2026-12-02 | G1-29 | candidata v181 | Cualidades sonadas frente a la tabla de la clase 3; juego «¿Cuál fue?» con ronda perfecta y con errores; teclado | Correcto | Probada |
+| 2026-12-02 | G1-28 | candidata v181 | Interpreto de las clases 1, 2 y 4; desafíos 2 (15/15) y 4 (10/10) y su evidencia en la entrega | Correcto | Probada |
+| 2026-12-02 | Bloque G-1 | candidata v181 | Regresión de 360 pasos frente a v180; A++ y 375 px; consola; láminas y producción; revisión directa 7/7 | Solo cambian las clases 1 a 4; 0 errores | Probada |
+| 2026-12-02 | Bloque G-1 | copia de prueba v181 | Revisión del director | — | Pendiente (director) |

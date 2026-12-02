@@ -1,0 +1,100 @@
+{
+ "version": "v181 (candidata · bloque G-1)",
+ "orden": "Bloque G-1 · Guitarra N1: G1-28 y G1-29",
+ "puntos": [
+  {
+   "grupo": "G1-29 · cualidades del sonido",
+   "id": "cq-pares",
+   "titulo": "Clase 3: las 4 cualidades que se escuchan",
+   "ruta": "Guitarra · Nivel 1 · Clase 3 · Leer · Aprendo",
+   "clase": "0-0guitarra-c3",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#cq-c3",
+   "revisar": [
+    "Agudo/grave, largo/corto, fuerte/suave y guitarra/piano suenan como dice la tabla",
+    "«Alto» = agudo"
+   ]
+  },
+  {
+   "grupo": "G1-29 · cualidades del sonido",
+   "id": "cq-juego",
+   "titulo": "Clase 3: juego «¿Cuál fue?»",
+   "ruta": "Guitarra · Nivel 1 · Clase 3 · Leer",
+   "clase": "0-0guitarra-c3",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#cq-c3 [data-cqx=\"go\"]",
+   "revisar": [
+    "10 preguntas: suenan dos sonidos y se elige el 1.º o el 2.º",
+    "Logro con 8 de 10 al primer intento"
+   ]
+  },
+  {
+   "grupo": "G1-28 · «🎵 Interpreto» en las clases 1, 2 y 4",
+   "id": "int-c1",
+   "titulo": "Clase 1: la escala que canto",
+   "ruta": "Guitarra · Nivel 1 · Clase 1 · Practicar",
+   "clase": "0-0guitarra-c1",
+   "paso": 2,
+   "revisar": [
+    "Nueva sección «🎵 Interpreto · La escala que canto», antes de «Completa la tabla»"
+   ]
+  },
+  {
+   "grupo": "G1-28 · «🎵 Interpreto» en las clases 1, 2 y 4",
+   "id": "int-c2",
+   "titulo": "Clase 2: Desafío de las figuras con el pulso",
+   "ruta": "Guitarra · Nivel 1 · Clase 2 · Practicar · Interpreto",
+   "clase": "0-0guitarra-c2",
+   "paso": 2,
+   "modo": "#rt-c2 [data-rtm=\"obs\"]",
+   "sel": "#rt-c2",
+   "revisar": [
+    "Redonda, dos blancas, cuatro negras y ocho corcheas, con el metrónomo a 60",
+    "Interpreta: 👏 en cada figura; logro 14 de 15"
+   ]
+  },
+  {
+   "grupo": "G1-28 · «🎵 Interpreto» en las clases 1, 2 y 4",
+   "id": "int-c4",
+   "titulo": "Clase 4: Desafío MI–FA–SOL–FA–MI",
+   "ruta": "Guitarra · Nivel 1 · Clase 4 · Practicar · Interpreto",
+   "clase": "0-0guitarra-c4",
+   "paso": 2,
+   "modo": "#ml-fb-c4i [data-mlm=\"int\"]",
+   "sel": "#ml-fb-c4i",
+   "revisar": [
+    "La lectura de la lámina dos veces; el MI final dura 4 tiempos",
+    "Logro 9 de 10"
+   ]
+  },
+  {
+   "grupo": "G1-28 · «🎵 Interpreto» en las clases 1, 2 y 4",
+   "id": "int-ent",
+   "titulo": "Evidencia del Desafío en la entrega de la clase 4",
+   "ruta": "Guitarra · Nivel 1 · Clase 4 · Entregar",
+   "clase": "0-0guitarra-c4",
+   "paso": 4,
+   "entrega": true,
+   "sel": "#ent",
+   "revisar": [
+    "Recuadro «Desafío AMA» con el resultado y el pedido de grabación"
+   ]
+  },
+  {
+   "grupo": "G1-28 · «🎵 Interpreto» en las clases 1, 2 y 4",
+   "id": "g1b-a3",
+   "titulo": "A++ en los componentes nuevos",
+   "ruta": "Guitarra · Nivel 1 · Clase 3 · Leer · A++",
+   "clase": "0-0guitarra-c3",
+   "paso": 1,
+   "vertodo": true,
+   "fz": 2,
+   "sel": "#cq-c3",
+   "revisar": [
+    "Nada se corta a 375 px; botones de 44 px"
+   ]
+  }
+ ]
+}
