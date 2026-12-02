@@ -15,3 +15,14 @@
     + '#v-leccion details:not(.sub)>summary{min-height:44px;padding-top:10px;padding-bottom:10px;box-sizing:border-box;cursor:pointer}'
     + '#ent [data-entev]{margin-top:8px}';
   document.head.append(css); }
+const T1INS = K => /^\d-0(guitarra|piano|bajo|bateria|canto)-/.test(K || '');
+{ const _t = entText; entText = function (D, L) { const x = _t(D, L); return T1INS(S.cur) && L && L.ev ? x + (x ? '. ' : '') + 'Evidencia de ejecución grabada' : x; }; }
+{ const _c = entCard; entCard = function (D, L) { const h = _c(D, L); if (!T1INS(S.cur)) return h;
+  const canto = /canto/.test(S.cur), reto = h.indexOf('Desafío AMA:</b>');
+  const box = (reto >= 0 ? '' : '<p class="atnext" style="margin-top:10px">🎥 <b>Evidencia de ejecución:</b> graba de 20 a 30 segundos ' + (canto ? 'cantando el ejercicio' : 'tocando lo que practicaste') + ' en esta clase, con el metrónomo (desde 60 BPM). Súbela a «Mi portafolio» o mándala en el chat del paso 3.</p>')
+    + '<button class="opt" data-entev aria-pressed="' + !!L.ev + '">' + (L.ev ? '✅ Ya grabé mi evidencia' : '☐ Ya grabé mi evidencia') + '</button>'
+    + '<button class="btn ghost" data-go="port" style="margin-top:8px">📁 Abrir Mi portafolio</button>';
+  let i = reto >= 0 ? h.indexOf('</p>', reto) + 4 : h.indexOf('</ul>') + 5; if (i < 5) return h;
+  return h.slice(0, i) + box + h.slice(i); }; }
+document.addEventListener('click', e => { const b = e.target.closest && e.target.closest('#ent [data-entev]'); if (!b) return; const K = S.cur, L = S.ls[K] = S.ls[K] || {};
+  L.ev = !L.ev; L.text = entText(LD[K], L); try { save(); } catch (x) {} lec(); const g = document.getElementById('ent'); if (g) g.scrollIntoView({ block: 'center' }); });
