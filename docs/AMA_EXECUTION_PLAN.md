@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v183 (bloques G-2 y P-1) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v183 oficial · candidata v184 (bloques G-3 y P-2) en revisión
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -16,6 +16,26 @@ Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y ni
 En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4), por carrera y nivel. Avance: el video de Guitarra N1 clase 3 está aprobado (2026-12-02); la clase 1 espera la decisión del director (G1-15).
 
 ## 2. Órdenes
+
+### Bloques G-3 (Guitarra: consolidación) y P-2 (Piano: consolidación integral) (Desarrollados y probados; esperan la aprobación del director)
+
+- **Autorizados** por el director el 2026-12-02 junto con la publicación de la v183, en ejecución semiautónoma (§1.1).
+- **G-3** `7af8144`:
+  - c23: semicorcheas ↓↑↓↑ («ti-ri-ti-ri»), escalera de dinámicas p–mf–f, crescendo y «Canción del puente» (A suave, B fuerte con acento);
+  - c30: los cinco estilos de la lámina sobre G–Em–C–D (balada, pop, vals 3/4, caribeño con golpe apagado ✕, shuffle en tresillo con E7–A7);
+  - c33: 🎵 «Estudio en Do» en el mástil: la melodía sola (DO MI FA MI · DO DO SI DO) y las 24 notas de la tablatura en 3/4;
+  - c35 y c36: **no aplica** (ensayo general y presentación final; la evidencia de ejecución existe desde T-1).
+- **P-2** `c38a565`:
+  - c3: «Las 4 cualidades» con piano (altura, duración con apagador, **intensidad** con más o menos peso, timbre) y «¿Cuál fue?»; `viPiano` admite volumen y duración (sin ellos suena igual que antes);
+  - c9 a c12: acordes C, F y G que suenan (`kbacordes.js`), con colores, nombres y dedos, mano derecha e izquierda, bajo, patrones 1–3 y metrónomo; «¿Melodía o armonía?» en c9;
+  - c19: escala de Sol mayor con FA♯ en tecla negra, dedos de la tabla y Desafío AMA con evidencia en Entregar;
+  - c20: las 7 tríadas de Do y mayor ↔ menor (sin repetir el juego «Mayor o menor» que la clase ya tiene);
+  - c29: I–IV–V7–I con acordes vecinos en Do, Sol y Fa, con bajo; teclas sin color (Nivel 3); «¿Abierta o cierra?»;
+  - 🎵 nuevas en c1, c3, c19, c20 y c29; en los desafíos de piano la evidencia dice «tu piano» (antes decía «guitarra»).
+- **Sin hacer, con motivo:** 🎵 en piano c26 (lectura a dos manos, necesita un componente polifónico) y c35 (repaso final).
+- **Observación para el director (digitación de Sol, guitarra):** la lámina `G2_escala_sol` usa dedo 1 en el traste 2, 2 en el 3 y 4 en el 4 (tocable). La digitación más común en primera posición es dedo = traste (2 en el 2, 3 en el 3, 4 en el 4). Se conserva la de la lámina; si prefiere la otra, se cambia en el mástil, no en la lámina.
+- **Impacto audiovisual:** COMPLEMENTARIA. Ninguna lámina, video ni sistema de producción cambia (huella de láminas `09fb45363311`; producción `e0bc8cc`, 0 cambios).
+- **Candidata v184:** SHA-256 `ed00f66f5a6478ba…`; se arma con la cadena de la v183 y después `subir_g3p2.js`. Revisión directa: 14 puntos (`revision/v184.json`), copia de prueba versión `1796255530-7079`.
 
 ### Bloques G-2 (Guitarra N2 y N3) y P-1 (Piano N1) (Aprobados por el director y publicados en v183)
 
@@ -279,6 +299,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | Bloques G-3 y P-2: candidata v184 (SHA-256 `ed00f66f5a6478ba…`) en la copia de prueba privada con 14 puntos de revisión directa (versión `1796255530-7079`). Commits `7af8144` (G-3) y `c38a565` (P-2). Oficial v183 sin cambios; G1-30 y N4-01 siguen pendientes de decisión |
 | 2026-12-02 | Modificación | **Plataforma v183 publicada** (bloques G-2 y P-1): versión `1796254337-97a2` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v182 local; v183 regenerada desde `publicada/` = la candidata probada; respaldo de la v182 en `contenido/respaldo/2026-12-02_v182-antes-de-v183/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candados originales de clase y de nivel intactos. Láminas y producción sin cambios |
 | 2026-12-02 | Decisión | El director aprobó los bloques G-2 y P-1 (8 pruebas en su teléfono), autorizó publicar la v183 e integrarla en `main`, y autorizó el bloque siguiente: G-3 (consolidación de guitarra) y P-2 (consolidación integral de piano) |
 | 2026-12-02 | Modificación | Bloques G-2 y P-1: candidata v183 (SHA-256 `f92de8b110c7955d…`) en la copia de prueba privada con 22 puntos de revisión directa (versión `1796253850-40e5`). Commits `6aec9f5` (G-2) y `da8904a` (P-1). Oficial v182 y `main` sin cambios |

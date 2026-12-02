@@ -1,0 +1,204 @@
+{
+ "version": "v184 (candidata · bloques G-3 y P-2)",
+ "orden": "Bloque G-3 (consolidación de guitarra) y bloque P-2 (consolidación integral de piano)",
+ "puntos": [
+  {
+   "grupo": "G-3 · guitarra",
+   "id": "g3-c23",
+   "titulo": "Clase 23: semicorcheas y dinámicas",
+   "ruta": "Guitarra · Nivel 2 · Clase 23 · Practicar",
+   "clase": "1-0guitarra-c23",
+   "paso": 2,
+   "vertodo": true,
+   "sel": "#rg-c23",
+   "revisar": [
+    "Semicorcheas ↓↑↓↑ con «ti-ri-ti-ri»",
+    "Escalera p → mf → f y crescendo se oyen distintos",
+    "«Canción del puente»: A suave y B fuerte"
+   ]
+  },
+  {
+   "grupo": "G-3 · guitarra",
+   "id": "g3-c30",
+   "titulo": "Clase 30: cinco estilos",
+   "ruta": "Guitarra · Nivel 3 · Clase 30 · Practicar",
+   "clase": "2-0guitarra-c30",
+   "paso": 2,
+   "vertodo": true,
+   "sel": "#rg-c30",
+   "revisar": [
+    "Balada, pop, vals 3/4, caribeño con golpe apagado y shuffle",
+    "El shuffle suena largo-corto (tresillo)"
+   ]
+  },
+  {
+   "grupo": "G-3 · guitarra",
+   "id": "g3-c33",
+   "titulo": "Clase 33: «Estudio en Do»",
+   "ruta": "Guitarra · Nivel 3 · Clase 33 · Practicar",
+   "clase": "2-0guitarra-c33",
+   "paso": 2,
+   "vertodo": true,
+   "sel": "#ml-fb-c33m",
+   "revisar": [
+    "Melodía DO MI FA MI · DO DO SI DO",
+    "La obra completa (24 notas, 3/4) coincide con la lámina"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N1",
+   "id": "p2-c1",
+   "titulo": "Clase 1: 🎵 La escala que canto",
+   "ruta": "Piano · Nivel 1 · Clase 1 · Practicar",
+   "clase": "0-0piano-0",
+   "paso": 2,
+   "vertodo": true,
+   "sel": "#lec-body",
+   "revisar": [
+    "Nueva sección 🎵 Interpreto adaptada al piano"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N1",
+   "id": "p2-c3",
+   "titulo": "Clase 3: las 4 cualidades (con intensidad)",
+   "ruta": "Piano · Nivel 1 · Clase 3 · Leer",
+   "clase": "0-0piano-2",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#cq-p3",
+   "revisar": [
+    "Altura, duración, intensidad y timbre se oyen claros",
+    "«¿Cuál fue?»: 10 preguntas, meta 8",
+    "🎵 «La orquesta del silencio» en Practicar"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N1",
+   "id": "p2-c9",
+   "titulo": "Clase 9: tríada de DO mayor",
+   "ruta": "Piano · Nivel 1 · Clase 9 · Leer",
+   "clase": "0-0piano-8",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#kb-p9",
+   "revisar": [
+    "C en bloque y nota por nota, mano derecha 1-3-5 e izquierda 5-3-1",
+    "Pulso y «Armonía y melodía»",
+    "«¿Melodía o armonía?»"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N1",
+   "id": "p2-c10",
+   "titulo": "Clase 10: C, F y G",
+   "ruta": "Piano · Nivel 1 · Clase 10 · Leer",
+   "clase": "0-0piano-9",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#kb-p10",
+   "revisar": [
+    "Cada acorde con colores, nombres y dedos",
+    "C – F – G – C a 60 BPM"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N1",
+   "id": "p2-c11",
+   "titulo": "Clase 11: bajo y acorde",
+   "ruta": "Piano · Nivel 1 · Clase 11 · Leer",
+   "clase": "0-0piano-10",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#kb-p11",
+   "revisar": [
+    "Patrones 1, 2 y 3 (vals)",
+    "Bajo DO 5 · FA 2 · SOL 1"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N1",
+   "id": "p2-c12",
+   "titulo": "Clase 12: mis acordes del Nivel 1",
+   "ruta": "Piano · Nivel 1 · Clase 12 · Practicar",
+   "clase": "0-0piano-11",
+   "paso": 2,
+   "vertodo": true,
+   "sel": "#kb-p12",
+   "revisar": [
+    "C, F y G con cada mano"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N2 y N3",
+   "id": "p2-c19",
+   "titulo": "Clase 19: escala de Sol · Desafío",
+   "ruta": "Piano · Nivel 2 · Clase 19 · Practicar",
+   "clase": "1-0piano-6",
+   "paso": 2,
+   "vertodo": true,
+   "sel": "#ml-kb-p19",
+   "revisar": [
+    "FA♯ (tecla negra) con color, nombre y dedo 4",
+    "Desafío AMA con metrónomo y evidencia en Entregar"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N2 y N3",
+   "id": "p2-c19e",
+   "titulo": "Clase 19: evidencia del Desafío",
+   "ruta": "Piano · Nivel 2 · Clase 19 · Entregar",
+   "clase": "1-0piano-6",
+   "paso": 4,
+   "sel": "#ent",
+   "revisar": [
+    "Recuadro del Desafío dice «tu piano»",
+    "Vista previa: en la plataforma la entrega se abre al terminar la prueba"
+   ],
+   "entrega": true
+  },
+  {
+   "grupo": "P-2 · piano N2 y N3",
+   "id": "p2-c20",
+   "titulo": "Clase 20: tríadas de Do mayor",
+   "ruta": "Piano · Nivel 2 · Clase 20 · Leer",
+   "clase": "1-0piano-7",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#kb-p20",
+   "revisar": [
+    "Los 7 grados y mayor ↔ menor (Cm, DM, EM)",
+    "🎵 «La escalera de acordes» en Practicar"
+   ]
+  },
+  {
+   "grupo": "P-2 · piano N2 y N3",
+   "id": "p2-c29",
+   "titulo": "Clase 29: I – IV – V7 – I",
+   "ruta": "Piano · Nivel 3 · Clase 29 · Leer",
+   "clase": "2-0piano-4",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#kb-p29",
+   "revisar": [
+    "Do, Sol y Fa con acordes vecinos y bajo",
+    "Sin color (Nivel 3): teclas en dorado con nombre",
+    "«¿Abierta o cierra?»"
+   ]
+  },
+  {
+   "grupo": "A++ · nada se sale",
+   "id": "a-c29",
+   "titulo": "Clase 29 con A++",
+   "ruta": "Piano · Nivel 3 · Clase 29 · Leer · A++",
+   "clase": "2-0piano-4",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#kb-p29",
+   "revisar": [
+    "El teclado y los botones caben"
+   ],
+   "fz": 2
+  }
+ ]
+}
