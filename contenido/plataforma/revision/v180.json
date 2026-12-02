@@ -1,27 +1,339 @@
 {
-  "version": "v180 (candidata)",
-  "orden": "SMI-08.9 G1-C11-PREP · Guitarra N1 · clase 11",
-  "puntos": [
-    { "id": "c11-notas", "titulo": "Notas de las cuerdas 3.ª, 4.ª y 5.ª", "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · mástil de notas",
-      "clase": "0-0guitarra-c11", "paso": 2, "modo": "#ml-fb-c11n [data-mlm=\"exp\"]", "sel": "#ml-fb-c11n",
-      "revisar": ["DO, RE, MI, FA, SOL y LA: nombre, color, cuerda, traste y dedo", "Cada nota suena real (DO3 a LA3)", "«Encuentra la nota»: logro con 8 de 10"] },
-    { "id": "c11-escala", "titulo": "Escala de Do mayor interactiva", "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · mástil de la escala",
-      "clase": "0-0guitarra-c11", "paso": 2, "modo": "#ml-fb-c11 [data-mlm=\"obs\"]", "sel": "#ml-fb-c11",
-      "revisar": ["Las 7 notas y DO agudo, con digitación 3 · aire · 2 · 3 · aire · 2 · aire · 1", "Botones T y S: se escucha cada distancia", "Cada nota de la tira suena sola"] },
-    { "id": "c11-subebaja", "titulo": "Escala subiendo y bajando", "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · Escucha y observa",
-      "clase": "0-0guitarra-c11", "paso": 2, "modo": "#ml-fb-c11 [data-mlm=\"obs\"]", "sel": "#ml-fb-c11 [data-mlo=\"todo\"]",
-      "revisar": ["«Subiendo y bajando», «Subiendo» y «Bajando»", "Pausa, seguir, detener y repetir", "Tempo desde 60 BPM"] },
-    { "id": "c11-interpreta", "titulo": "Interpretar la escala con metrónomo", "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · Interpreta",
-      "clase": "0-0guitarra-c11", "paso": 2, "modo": "#ml-fb-c11 [data-mlm=\"int\"]", "sel": "#ml-fb-c11",
-      "revisar": ["4 clics de entrada y metrónomo a 60 BPM", "Logro con 15 de 16; luego se abre +5", "Señala los compases por repasar"] },
-    { "id": "c11-rasgueo-exp", "titulo": "Explicación de los rasgueos", "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · El rasgueo y el pulso",
-      "clase": "0-0guitarra-c11", "paso": 2, "modo": "#rg-c11 [data-rgm=\"obs\"]", "sel": "#rg-c11",
-      "revisar": ["↓ abajo y ↑ arriba, y su relación con el pulso", "Botones ↓ y ↑: cada golpe suena", "«Escuchar el rasgueo»: flecha, tiempo y acorde resaltados"] },
-    { "id": "c11-rasgueo-int", "titulo": "Práctica rítmica con sonido", "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · Rasgueo · Interpreta",
-      "clase": "0-0guitarra-c11", "paso": 2, "modo": "#rg-c11 [data-rgm=\"int\"]", "sel": "#rg-c11 .rg-tap",
-      "revisar": ["Rasgueo 1 (A A D D E E A A) y Rasgueo 2 (Em Em Am Am)", "Empieza a 60 BPM; logro con 29 de 32; luego +5", "Flechas ↓ ↑ del teclado también sirven"] },
-    { "id": "c11-a3", "titulo": "Letra grande A++", "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · A++",
-      "clase": "0-0guitarra-c11", "paso": 2, "fz": 2, "modo": "#ml-fb-c11 [data-mlm=\"obs\"]", "sel": "#ml-fb-c11",
-      "revisar": ["Nada se corta a 375 px en los tres componentes", "Botones fáciles de tocar"] }
-  ]
+ "version": "v180 (candidata consolidada SMI-09)",
+ "orden": "SMI-09 · Bloque Guitarra N1: G1-C11-PREP, G1-EXPLICA, G1-07, G1-06 y G1-RETOS",
+ "puntos": [
+  {
+   "id": "c11-notas",
+   "titulo": "Notas de las cuerdas 3.ª, 4.ª y 5.ª",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · mástil de notas",
+   "clase": "0-0guitarra-c11",
+   "paso": 2,
+   "modo": "#ml-fb-c11n [data-mlm=\"exp\"]",
+   "sel": "#ml-fb-c11n",
+   "revisar": [
+    "DO, RE, MI, FA, SOL y LA: nombre, color, cuerda, traste y dedo",
+    "Cada nota suena real (DO3 a LA3)",
+    "«Encuentra la nota»: logro con 8 de 10"
+   ],
+   "grupo": "G1-C11-PREP · clases 11 y 10"
+  },
+  {
+   "id": "c11-escala",
+   "titulo": "Escala de Do mayor interactiva",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · mástil de la escala",
+   "clase": "0-0guitarra-c11",
+   "paso": 2,
+   "modo": "#ml-fb-c11 [data-mlm=\"obs\"]",
+   "sel": "#ml-fb-c11",
+   "revisar": [
+    "Las 7 notas y DO agudo, con digitación 3 · aire · 2 · 3 · aire · 2 · aire · 1",
+    "Botones T y S: se escucha cada distancia",
+    "Cada nota de la tira suena sola"
+   ],
+   "grupo": "G1-C11-PREP · clases 11 y 10"
+  },
+  {
+   "id": "c11-subebaja",
+   "titulo": "Escala subiendo y bajando",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · Escucha y observa",
+   "clase": "0-0guitarra-c11",
+   "paso": 2,
+   "modo": "#ml-fb-c11 [data-mlm=\"obs\"]",
+   "sel": "#ml-fb-c11 [data-mlo=\"todo\"]",
+   "revisar": [
+    "«Subiendo y bajando», «Subiendo» y «Bajando»",
+    "Pausa, seguir, detener y repetir",
+    "Tempo desde 60 BPM"
+   ],
+   "grupo": "G1-C11-PREP · clases 11 y 10"
+  },
+  {
+   "id": "c11-interpreta",
+   "titulo": "Interpretar la escala con metrónomo",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · Interpreta",
+   "clase": "0-0guitarra-c11",
+   "paso": 2,
+   "modo": "#ml-fb-c11 [data-mlm=\"int\"]",
+   "sel": "#ml-fb-c11",
+   "revisar": [
+    "4 clics de entrada y metrónomo a 60 BPM",
+    "Logro con 15 de 16; luego se abre +5",
+    "Señala los compases por repasar"
+   ],
+   "grupo": "G1-C11-PREP · clases 11 y 10"
+  },
+  {
+   "id": "c11-rasgueo-exp",
+   "titulo": "Explicación de los rasgueos",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · El rasgueo y el pulso",
+   "clase": "0-0guitarra-c11",
+   "paso": 2,
+   "modo": "#rg-c11 [data-rgm=\"obs\"]",
+   "sel": "#rg-c11",
+   "revisar": [
+    "↓ abajo y ↑ arriba, y su relación con el pulso",
+    "Botones ↓ y ↑: cada golpe suena",
+    "«Escuchar el rasgueo»: flecha, tiempo y acorde resaltados"
+   ],
+   "grupo": "G1-C11-PREP · clases 11 y 10"
+  },
+  {
+   "id": "c11-rasgueo-int",
+   "titulo": "Práctica rítmica con sonido",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · Rasgueo · Interpreta",
+   "clase": "0-0guitarra-c11",
+   "paso": 2,
+   "modo": "#rg-c11 [data-rgm=\"int\"]",
+   "sel": "#rg-c11 .rg-tap",
+   "revisar": [
+    "Rasgueo 1 (A A D D E E A A) y Rasgueo 2 (Em Em Am Am)",
+    "Empieza a 60 BPM; logro con 29 de 32; luego +5",
+    "Flechas ↓ ↑ del teclado también sirven"
+   ],
+   "grupo": "G1-C11-PREP · clases 11 y 10"
+  },
+  {
+   "grupo": "G1-C11-PREP · clases 11 y 10",
+   "id": "c10-rasgueo",
+   "titulo": "Clase 10: el rasgueo hacia abajo antes de «Paso a paso»",
+   "ruta": "Guitarra · Nivel 1 · Clase 10 · Practicar · canción",
+   "clase": "0-0guitarra-c10",
+   "paso": 2,
+   "modo": "#rg-c10 [data-rgm=\"obs\"]",
+   "sel": "#rg-c10",
+   "revisar": [
+    "Explicación de ↓ y del pulso antes de la letra de la canción",
+    "Suena Em Am Em Am E A E A con ↓ ↓ ↓ ↓",
+    "Interpreta: solo el botón ↓; logro 29 de 32"
+   ]
+  },
+  {
+   "id": "c11-a3",
+   "titulo": "Letra grande A++",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Practicar · A++",
+   "clase": "0-0guitarra-c11",
+   "paso": 2,
+   "fz": 2,
+   "modo": "#ml-fb-c11 [data-mlm=\"obs\"]",
+   "sel": "#ml-fb-c11",
+   "revisar": [
+    "Nada se corta a 375 px en los tres componentes",
+    "Botones fáciles de tocar"
+   ],
+   "grupo": "G1-C11-PREP · clases 11 y 10"
+  },
+  {
+   "id": "exp-c4",
+   "titulo": "Clase 4: el SOL encima del pentagrama",
+   "ruta": "Guitarra · Nivel 1 · Clase 4 · Leer · Aprendo",
+   "clase": "0-0guitarra-c4",
+   "paso": 1,
+   "vertodo": true,
+   "revisar": [
+    "Nueva línea «Encima del pentagrama…» después de las notas de los espacios"
+   ],
+   "grupo": "G1-EXPLICA · explicaciones que faltaban"
+  },
+  {
+   "id": "exp-c7",
+   "titulo": "Clase 7: ayuda del ejercicio de la cuenta",
+   "ruta": "Guitarra · Nivel 1 · Clase 7 · Practicar · Escribo",
+   "clase": "0-0guitarra-c7",
+   "paso": 2,
+   "revisar": [
+    "«Ayuda: cada par de corcheas lleva su y…» con el ejemplo ♫ ♩ → 1 y 2"
+   ],
+   "grupo": "G1-EXPLICA · explicaciones que faltaban"
+  },
+  {
+   "id": "exp-c9",
+   "titulo": "Clase 9: cómo afinar y E = EM",
+   "ruta": "Guitarra · Nivel 1 · Clase 9 · Leer",
+   "clase": "0-0guitarra-c9",
+   "paso": 1,
+   "vertodo": true,
+   "revisar": [
+    "«Cómo afinar con el afinador» antes de «Practico»",
+    "La nota «E = EM = Mi mayor, A = La mayor, D = Re mayor»"
+   ],
+   "grupo": "G1-EXPLICA · explicaciones que faltaban"
+  },
+  {
+   "id": "exp-c12",
+   "titulo": "Clase 12: el paso Leer ya no está vacío",
+   "ruta": "Guitarra · Nivel 1 · Clase 12 · Leer",
+   "clase": "0-0guitarra-c12",
+   "paso": 1,
+   "vertodo": true,
+   "revisar": [
+    "«Repaso del Nivel 1» por meses, igual a lo que enseñan las clases 1 a 11"
+   ],
+   "grupo": "G1-EXPLICA · explicaciones que faltaban"
+  },
+  {
+   "id": "rit-c5",
+   "titulo": "Clase 5: ritmo en negras y ritmo de figuras",
+   "ruta": "Guitarra · Nivel 1 · Clase 5 · Leer · Observo",
+   "clase": "0-0guitarra-c5",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#rt-c5",
+   "revisar": [
+    "Suena igual que las láminas a 60 BPM; clic fuerte en el 1",
+    "Tocar una figura: suena su duración"
+   ],
+   "grupo": "G1-07 · ritmos que suenan con metrónomo"
+  },
+  {
+   "id": "rit-c6",
+   "titulo": "Clase 6: silencios y compases 2/4, 3/4, 4/4",
+   "ruta": "Guitarra · Nivel 1 · Clase 6 · Leer · Observo",
+   "clase": "0-0guitarra-c6",
+   "paso": 1,
+   "vertodo": true,
+   "modo": "#rt-c6 [data-rtm=\"obs\"]",
+   "sel": "#rt-c6",
+   "revisar": [
+    "En los silencios no suena nada y el pulso sigue",
+    "En 2/4, 3/4 y 4/4 el clic fuerte marca el 1",
+    "Interpreta: tocar en un silencio cuenta como error"
+   ],
+   "grupo": "G1-07 · ritmos que suenan con metrónomo"
+  },
+  {
+   "id": "rit-c7",
+   "titulo": "Clase 7: las corcheas",
+   "ruta": "Guitarra · Nivel 1 · Clase 7 · Leer · Observo",
+   "clase": "0-0guitarra-c7",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#rt-c7",
+   "revisar": [
+    "ti ti ti ti ta ta | ti ti ta taa-aa, con la «y» en medio del clic"
+   ],
+   "grupo": "G1-07 · ritmos que suenan con metrónomo"
+  },
+  {
+   "id": "ac-c9",
+   "titulo": "Clase 9: Em y EM",
+   "ruta": "Guitarra · Nivel 1 · Clase 9 · Leer · diagramas",
+   "clase": "0-0guitarra-c9",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c9",
+   "revisar": [
+    "Completo, nota por nota y «Comparar»",
+    "Dedos y colores iguales a las láminas"
+   ],
+   "grupo": "G1-06 · acordes que suenan"
+  },
+  {
+   "id": "ac-c10",
+   "titulo": "Clase 10: Am y A",
+   "ruta": "Guitarra · Nivel 1 · Clase 10 · Leer · Observo",
+   "clase": "0-0guitarra-c10",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c10",
+   "revisar": [
+    "La 6.ª cuerda marcada ✕ y sin sonar"
+   ],
+   "grupo": "G1-06 · acordes que suenan"
+  },
+  {
+   "id": "ac-c11",
+   "titulo": "Clase 11: D",
+   "ruta": "Guitarra · Nivel 1 · Clase 11 · Leer · Observo",
+   "clase": "0-0guitarra-c11",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ac-c11",
+   "revisar": [
+    "Solo suenan de la 4.ª a la 1.ª"
+   ],
+   "grupo": "G1-06 · acordes que suenan"
+  },
+  {
+   "id": "ac-c12",
+   "titulo": "Clase 12: los cinco acordes del Nivel 1",
+   "ruta": "Guitarra · Nivel 1 · Clase 12 · Practicar",
+   "clase": "0-0guitarra-c12",
+   "paso": 2,
+   "sel": "#ac-c12",
+   "revisar": [
+    "Em, E, Am, A y D con sonido, junto a la lámina"
+   ],
+   "grupo": "G1-06 · acordes que suenan"
+  },
+  {
+   "id": "ret-c5",
+   "titulo": "Clase 5: Desafío del ritmo de figuras",
+   "ruta": "Guitarra · Nivel 1 · Clase 5 · Practicar · Interpreto",
+   "clase": "0-0guitarra-c5",
+   "paso": 2,
+   "sel": "#rt-r5",
+   "revisar": [
+    "4 clics de entrada; 👏 en cada nota y nada mientras suenan las largas",
+    "Logro 9 de 10; luego se abre +5"
+   ],
+   "grupo": "G1-RETOS · Desafíos AMA y evidencia"
+  },
+  {
+   "id": "ret-c7",
+   "titulo": "Clase 7: Desafío de la lectura en dos cuerdas",
+   "ruta": "Guitarra · Nivel 1 · Clase 7 · Practicar · Interpreto",
+   "clase": "0-0guitarra-c7",
+   "paso": 2,
+   "modo": "#ml-fb-c7i [data-mlm=\"int\"]",
+   "sel": "#ml-fb-c7i",
+   "revisar": [
+    "La lectura con su ritmo (MI blanca, DO redonda)",
+    "Logro 11 de 12"
+   ],
+   "grupo": "G1-RETOS · Desafíos AMA y evidencia"
+  },
+  {
+   "id": "ret-c9",
+   "titulo": "Clase 9: Desafío Em y EM en redondas",
+   "ruta": "Guitarra · Nivel 1 · Clase 9 · Practicar · Interpreto",
+   "clase": "0-0guitarra-c9",
+   "paso": 2,
+   "modo": "#rg-c9 [data-rgm=\"int\"]",
+   "sel": "#rg-c9",
+   "revisar": [
+    "Un ↓ en el 1 de cada compás, con el pulgar",
+    "Logro 7 de 8"
+   ],
+   "grupo": "G1-RETOS · Desafíos AMA y evidencia"
+  },
+  {
+   "id": "ret-ent",
+   "titulo": "Evidencia del Desafío en la entrega",
+   "ruta": "Guitarra · Nivel 1 · Clase 9 · Entregar",
+   "clase": "0-0guitarra-c9",
+   "paso": 4,
+   "entrega": true,
+   "sel": "#ent",
+   "revisar": [
+    "Recuadro «Desafío AMA» con el resultado y el pedido de grabación breve",
+    "Vista previa: en la plataforma la entrega se abre al terminar la prueba"
+   ],
+   "grupo": "G1-RETOS · Desafíos AMA y evidencia"
+  },
+  {
+   "id": "ret-a3",
+   "titulo": "A++ en ritmos, acordes y desafíos",
+   "ruta": "Guitarra · Nivel 1 · Clase 6 · Leer · A++",
+   "clase": "0-0guitarra-c6",
+   "paso": 1,
+   "vertodo": true,
+   "fz": 2,
+   "sel": "#rt-c6",
+   "revisar": [
+    "Nada se corta a 375 px",
+    "Botones de al menos 44 px"
+   ],
+   "grupo": "G1-RETOS · Desafíos AMA y evidencia"
+  }
+ ]
 }
