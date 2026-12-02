@@ -29,6 +29,8 @@ Se forman igual que C: **tecla sí, tecla no**.
 
 ![Tríadas C, F y G](piano/img/P1_triadas_CFG.svg)
 
+[[kbac-p10]]
+
 ### 📖 Sigo una canción con cifrado
 - En las canciones, el **acorde** se escribe **encima de la letra**, justo sobre la sílaba donde cambia.
 - El acorde **dura hasta que aparece otro**. En estas canciones cada acorde dura **un compás**.

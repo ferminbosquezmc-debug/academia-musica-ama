@@ -48,6 +48,8 @@ Las canciones son melodías tradicionales: canto la melodía mientras acompaño,
 ### 🎹 Mis acordes del Nivel 1
 ![Tríadas C, F y G](piano/img/P1_triadas_CFG.svg)
 
+[[kbac-p12]]
+
 ### 🎹 Mi taller final
 - ☐ Postura y numeración de los dedos.
 - ☐ Las 7 notas en el teclado y todos los DO.

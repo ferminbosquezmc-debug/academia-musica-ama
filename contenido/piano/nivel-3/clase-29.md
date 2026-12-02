@@ -37,12 +37,17 @@ La mano derecha casi no se mueve; la izquierda toca el bajo (I, IV, V, I):
 
 ![I–IV–V7–I en Do, Sol y Fa](piano/img/P3_funciones.svg)
 
+[[kbac-p29]]
+
 ### 🎹 Practico
 - ☐ **¿Reposo o tensión?** Toco C – F – G y me detengo en uno al azar; digo «tónica», «subdominante» o «dominante» y escucho si pide seguir.
 - ☐ **I – IV – V7 – I en Do**, 4 tiempos cada acorde, con pedal sincopado.
 - ☐ Lo mismo en **Sol** y en **Fa**. ¡Ojo con el FA♯ y el SI♭!
 - ☐ **Semicadencia y cadencia:** C – F – G (me detengo… ¡queda abierto!) y luego C – F – G7 – C (cierra).
 - ☐ **Progresión popular** C – G – Am – F con acordes vecinos y el bajo en la izquierda.
+
+### 🎵 Interpreto · I – IV – V7 – I en tres tonalidades
+Con el metrónomo a 60 BPM, 4 tiempos por acorde: primero en **Do**, después en **Sol** y en **Fa**, con el bajo en la mano izquierda. Termino cada vuelta con la cadencia perfecta **V7 → I**.
 
 ### ✏️ Escribo
 1. ¿Qué función tiene el acorde V? ______ ¿Y el IV? ______

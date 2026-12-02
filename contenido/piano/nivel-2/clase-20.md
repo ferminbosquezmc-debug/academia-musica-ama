@@ -30,6 +30,8 @@ Si formo una tríada sobre cada nota de la escala, usando solo sus notas, aparec
 
 ![Tríadas sobre los grados de Do mayor](piano/img/P2_triadas_grados.svg)
 
+[[kbac-p20]]
+
 ### 🎹 Practico
 - ☐ **La escalera de acordes:** con la mano derecha (1-3-5) subo los siete acordes desde DO, diciendo «mayor», «menor» o «disminuido».
 - ☐ **Mayor ↔ menor:** CM → Cm, DM → Dm, EM → Em, moviendo solo el dedo 3. (DM = RE-**FA♯**-LA; EM = MI-**SOL♯**-SI).
@@ -37,6 +39,9 @@ Si formo una tríada sobre cada nota de la escala, usando solo sus notas, aparec
 
 [[oido:acor]]
 
+
+### 🎵 Interpreto · La escalera de acordes
+Con la mano derecha (1-3-5) toco **CM – Dm – Em – FM – GM – Am – B° – CM**, una redonda por acorde con el metrónomo a 60 BPM, sin detenerme en los cambios. Primero la escucho en el teclado de arriba.
 
 ### 🖤 Lectura sorpresa (sin color)
 Leo una melodía nueva **sin color** y con las dos claves: primero digo el nombre de las notas, luego el ritmo con sílabas, y al final la toco despacio.

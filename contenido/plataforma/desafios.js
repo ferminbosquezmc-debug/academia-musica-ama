@@ -15,10 +15,12 @@ const RETEV = {
   '1-0guitarra-c20': () => (S.rg20 || {}).best9,
   '0-0piano-1': () => (S.rtp2 || {}).best_silabas2,
   '0-0piano-4': () => (S.rtp5r || {}).best_figuras,
-  '0-0piano-6': () => (S.rtp7 || {}).best_corcheas };
+  '0-0piano-6': () => (S.rtp7 || {}).best_corcheas,
+  /* G-3 y P-2 (2026-12-02) */
+  '1-0piano-6': () => (S.kbp19 || {}).intBest };
 const retEv = K => { const f = RETEV[K]; return f ? (f() || 0) : null; };
 { const _t = entText; entText = function (D, L) { const x = _t(D, L), b = retEv(S.cur); return b == null ? x : x + (x ? '. ' : '') + (b ? 'Desafío AMA logrado a ' + b + ' BPM' : 'Desafío AMA todavía sin lograr'); }; }
 { const _c = entCard; entCard = function (D, L) { const h = _c(D, L), b = retEv(S.cur); if (b == null) return h;
   const box = '<p class="atnext" style="margin-top:10px">🏆 <b>Desafío AMA:</b> ' + (b ? '✅ logrado a ' + b + ' BPM.' : 'todavía sin lograr. Vuelve al paso Practicar, sección «Interpreto».')
-    + '<br>🎥 Evidencia: graba de 20 a 30 segundos tocando el desafío en tu guitarra con el metrónomo' + (b ? ' a ' + b + ' BPM' : '') + ' y mándalo en el chat del paso 3.</p>';
+    + '<br>🎥 Evidencia: graba de 20 a 30 segundos tocando el desafío en tu ' + (/piano/.test(S.cur) ? 'piano' : 'guitarra') + ' con el metrónomo' + (b ? ' a ' + b + ' BPM' : '') + ' y mándalo en el chat del paso 3.</p>';
   const i = h.indexOf('</ul>'); return i < 0 ? h : h.slice(0, i + 5) + box + h.slice(i + 5); }; }

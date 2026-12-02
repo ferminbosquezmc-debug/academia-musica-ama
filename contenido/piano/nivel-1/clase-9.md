@@ -28,6 +28,8 @@ El acorde más sencillo del piano se forma con tres teclas blancas:
 ### 👀 Observo
 ![Tríada de DO mayor](piano/img/P1_acorde_C.svg)
 
+[[kbac-p9]]
+
 ### 🎹 Practico
 - ☐ **¿Una o juntas?** Escucho y digo «melodía» o «armonía».
 - ☐ **¿Alegre o triste?** Escucho acordes y digo «mayor» o «menor».

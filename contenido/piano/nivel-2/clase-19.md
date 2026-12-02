@@ -35,6 +35,11 @@ Cada nota de la escala tiene un **número (grado)** y un nombre:
 - ☐ **Canto los grados:** toco la escala de Do diciendo «uno, dos, tres…» en vez del nombre.
 - ☐ **La sensible quiere volver:** toco SI–DO y FA♯–SOL. ¿Qué sientes?
 
+### 🎵 Interpreto · Desafío AMA
+**La escala de Sol mayor** con la mano derecha y el metrónomo. ¡No olvides el FA♯!
+
+[[teclado-p19]]
+
 ### 🖤 Lectura sin color
 Hasta ahora las notas venían con su color. Aquí tienes una melodía **en negro**: reconoce cada nota por su lugar en el pentagrama. Escribe el nombre debajo antes de tocar.
 

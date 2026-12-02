@@ -43,6 +43,8 @@ La mano tiene cinco dedos y la escala tiene siete notas más la octava. Por eso 
 ### 👀 Observo
 ![C–F–G–C con bajo y acorde](piano/img/P1_acompanamiento.svg)
 
+[[kbac-p11]]
+
 ### 🎹 Practico
 - ☐ **El túnel del pulgar:** solo DO-RE-MI-FA con 1-2-3-1, subiendo y bajando, 5 veces.
 - ☐ **Escala completa** con la mano derecha, subiendo y bajando, a 60 BPM (una nota por pulso).

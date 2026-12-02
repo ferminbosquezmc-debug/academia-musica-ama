@@ -19,6 +19,8 @@
 
 ![Cualidades del sonido en el piano](piano/img/P1_cualidades_piano.svg)
 
+[[cualidades-p3]]
+
 ### 👀 Observo · El mapa del teclado
 Las teclas negras forman un dibujo que se repite: **2, 3, 2, 3…**
 
@@ -40,6 +42,9 @@ Una **octava** es la distancia entre una nota y la siguiente con el **mismo nomb
 - ☐ **Fuerte y suave:** una tecla 4 veces suave y 4 veces fuerte, sin tensión en el hombro.
 - ☐ **Cazador de grupos:** con los dedos 2 y 3 toco todos los grupos de 2 negras; con 2-3-4, todos los de 3.
 - ☐ **Busca el DO:** toco todos los DO del teclado con el dedo 3. Luego, todos los FA.
+
+### 🎵 Interpreto
+**La orquesta del silencio:** con el metrónomo, mantengo una tecla 4 tiempos y callo 4 tiempos; si hay un compañero o familiar, toco cuando levanta la mano y paro cuando la baja.
 
 ### 👧 Para los más pequeños
 Los grupos de 2 negras son los **hermanos gemelos**; los de 3, los **trillizos**. ¿Cuántos gemelos encuentras en tu piano? ______
