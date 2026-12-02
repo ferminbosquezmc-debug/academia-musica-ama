@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-12-02 (G1-ALCANCE publicada) · plataforma v178
+Actualizada: 2026-12-02 (G1-HIMNO publicada) · plataforma v179
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -69,7 +69,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-22 | 2 | Correa, capotraste y púa: faltaba mostrar cada accesorio solo y puesto, los puntos de sujeción de la correa, dónde no va el capotraste (encima del traste ni sobre la cejuela) y el papel del pulgar y el índice con la púa | CREAR (complementaria) → láminas del director + tres pantallas, práctica y pregunta | Resuelto (v177, aprobado por el director el 2026-12-02 tras 7 de 7 pruebas en su teléfono): púa, capotraste y correa completados. Láminas del video C02 sin cambios |
 | G1-23 | 8, 10 y 11 | Prácticas interactivas con contenido adelantado (SMI-07, H3): D.C./Fine/Coda y octava en las cuerdas 5–3 (clase 8); posiciones, «espejos» y Dm (clase 10); C, G, F con cejilla, escala de Sol mayor y Fa♯ (clase 11) | MEJORAR (G1-ALCANCE) → retirar de esas clases, reubicar en el Nivel 2 y poner prácticas equivalentes al nivel | Resuelto (v178, aprobado por el director el 2026-12-02 tras 8 de 8 pruebas en su teléfono). Lecciones retiradas conservadas y reubicadas en el Nivel 2 (clases 14, 20 y 21). «Leer la partitura» (D.C., Fine, Coda): ver G1-24 |
 | G1-24 | — | La lección «Leer la partitura y tocar con claridad» (D.C., Fine, Coda, barra de repetición) no tiene clase del método que enseñe esas marcas | CONSERVAR como recurso pendiente de asignación curricular | Pendiente (decisión del director, 2026-12-02): conservada en la plataforma (`LD['0-0guitarra-9']`) sin mostrarse en ninguna clase; se asigna cuando el mapa curricular incluya esas marcas |
-| G1-25 | 8 | El «Himno de la alegría» no sonaba en la clase (SMI-07, H2: ESCUCHAR fallido) y solo se practicaba con láminas | TRANSFORMAR (G1-HIMNO) → mástil interactivo con tres modalidades: escucha y observa, lee y toca, interpreta (con metrónomo y logro) | Desarrollada y probada en copia local (SMI-08.7, candidata v179); espera la revisión del director. Láminas originales conservadas |
+| G1-25 | 8 | El «Himno de la alegría» no sonaba en la clase (SMI-07, H2: ESCUCHAR fallido) y solo se practicaba con láminas | TRANSFORMAR (G1-HIMNO) → mástil interactivo con tres modalidades: escucha y observa, lee y toca, interpreta (con metrónomo y logro) | **Resuelto**: aprobado por el director el 2026-12-02 (9 pruebas pedagógicas en su teléfono) y publicado en v179. Láminas originales conservadas |
 | G2-01 | 20 (guitarra N2) | Con A++, el paso Practicar mide 399 px de ancho a 375 px (lo desborda un contenido de la clase, no «Entreno mi oído») | MEJORAR | Pendiente. Defecto previo: igual en v175 y en la candidata v176 (SMI-08.1) |
 
 ## 3. Sistema institucional

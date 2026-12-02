@@ -65,8 +65,9 @@ Cada criterio y cada prueba termina en uno de cuatro resultados (`AMA_QUALITY_CO
 3. Levanta una copia local (servidor en el scratchpad, con el envoltorio de claude.ai) y recorre la clase como estudiante nuevo en el navegador, a 375 px y en escritorio. Revisa la consola.
 4. Haz las pruebas propias de la orden: estados, sonido y datos guardados.
 5. Comprueba que las otras carreras no cambiaron.
-6. Lee la versión viva del artifact y confirma que es igual a `publicada/plataforma.html`. Si no lo es, **detente**: otra sesión publicó y hay que fusionar.
-7. Solo con la autorización del director:
+6. Arma la copia privada de prueba con el Modo de Revisión del Director (`AMA_QUALITY_CONTROL.md` §3.1) y entrega su enlace con los puntos modificados. Antes de publicar la oficial, comprueba que no lleva el modo.
+7. Lee la versión viva del artifact y confirma que es igual a `publicada/plataforma.html`. Si no lo es, **detente**: otra sesión publicó y hay que fusionar.
+8. Solo con la autorización del director:
    - publica sin pasar `capabilities`;
    - guarda la versión en `publicada/plataforma.html`;
    - haz commit «Plataforma vN: …».

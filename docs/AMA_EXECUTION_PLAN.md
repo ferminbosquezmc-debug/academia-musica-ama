@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v178 (G1-ALCANCE) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v179 (G1-HIMNO) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -17,13 +17,14 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### Protocolo Permanente de Revisión Directa AMA (Implementado en la copia de prueba v179; espera la revisión del director)
+### Protocolo Permanente de Revisión Directa AMA (Aprobado por el director el 2026-12-02; procedimiento institucional permanente)
 
 - **Pedido** por el director el 2026-12-02: toda versión candidata se entrega con acceso directo a lo modificado. Vale para todas las intervenciones futuras (procedimiento en `AMA_QUALITY_CONTROL.md` §3.1).
 - **Qué hace el Modo de Revisión del Director** (`contenido/plataforma/revision.js`): aviso fijo «COPIA DE PRUEBA»; panel que se abre solo con los puntos pendientes (ruta carrera · nivel · clase · sección, qué revisar, «Ir ▶» y «Marcar revisado»); botones ◀ ▶ para pasar de un punto a otro; un toque abre la clase, el paso, la modalidad del interactivo y el tamaño de letra del punto, sin completar clases anteriores; enlaces directos `#rev-N`, si el entorno conserva el `#`.
 - **Solo en la copia de prueba:** `node contenido/plataforma/preparar_revision.js <candidata.html> <copia.html> contenido/plataforma/revision/vNNN.json`. El script se niega a escribir en `publicada/` y a aplicarse dos veces. La candidata y la oficial no lo llevan. No toca `S.done`, notas, evaluaciones ni la base de datos: solo quita el candado de las clases en esa copia, cuyo guardado es del navegador y aparte de la oficial.
 - **Puntos de la v179:** `contenido/plataforma/revision/v179.json` (5 puntos de G1-HIMNO en la clase 8).
 - **Impacto audiovisual:** SIN IMPACTO.
+- **Aprobación (2026-12-02):** el director aprobó el modo tras 5 pruebas en su teléfono y lo consolidó con estas **reglas permanentes**: 1) toda candidata futura abre un panel de revisión directa con los puntos modificados; 2) el director no tiene que completar clases anteriores para revisar una mejora; 3) el sistema es exclusivo de la copia privada de prueba; 4) no afecta cuentas, evaluaciones ni progresión de los estudiantes; 5) se mantiene `CLAUDE.md` §3.1; 6) no se modifican videos, guiones, locuciones, láminas originales ni sincronizaciones; 7) `ama-production-system` sigue en solo lectura; 8) no se ejecuta `subir_diseno_n1.js`. Los archivos fuente quedan en el repositorio y la plataforma oficial no los incluye (comprobado en la v179 publicada: ningún rastro del modo y el candado original de las clases intacto).
 
 ### SMI-01 · Sistema Maestro Institucional (Cerrada el 2026-12-02: aprobada por el director, junto con su consolidación SMI-04)
 
@@ -41,14 +42,15 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
-### SMI-08.7 · G1-HIMNO · Clase 8 de Guitarra N1 (Desarrollada y probada en copia local; espera la revisión del director)
+### SMI-08.7 · G1-HIMNO · Clase 8 de Guitarra N1 (Resuelta: aprobada por el director y publicada en v179)
 
 - **Autorizada** por el director el 2026-12-02, sobre la v178 (`ee45b54`). Solo la clase 8.
 - **Qué hace:** `[[mastil-c8]]` debajo de la partitura y de la lámina de notas (las dos se conservan): el mismo mástil interactivo (AMA Music Lab, G1-MASTIL) con Explorar y tres modalidades: **1 · Escucha y observa** (melodía completa, cada frase, cada compás y cada nota; pausa, seguir, detener, repetir; tempo desde 60 BPM; la nota que suena se resalta en la tira y el mástil con su lugar, dedo y figura), **2 · Lee y toca** (las 30 notas en orden; logro sin errores ni ayuda) y **3 · Interpreta** (4 clics de entrada y metrónomo; el estudiante toca cada nota a su tiempo; logro: 27 de 30 correctas y a tiempo; el tempo sube de 5 en 5 solo después de lograrlo; señala los compases que hay que repasar).
 - **Exactitud:** melodía tomada de la lámina institucional `N1_oda_alegria.svg` (pentagrama y tablatura): 8 compases de 4/4, 30 notas; negras salvo el RE final de la frase 1 y el DO final (blancas). Alturas reales: MI4, FA4, SOL4 (1.ª cuerda), DO4, RE4 (2.ª cuerda); dedos aire, 1 y 3. Comprobado el sonido nota por nota y las duraciones (1,00 s y 2,00 s a 60 BPM).
 - **Archivos:** `contenido/plataforma/mastil.js` (configuración de la clase 8 y dos modalidades reutilizables), `subir_mastil.js` (marcador de la clase 8) y `contenido/guitarra/nivel-1/clase-8.md` (solo la línea `[[mastil-c8]]`).
 - **Impacto audiovisual:** COMPLEMENTARIA: las láminas `N1_oda_alegria` y `N1_cuerdas_1y2` (que usa el guion C08) no cambian; guiones, videos y producción sin cambios.
-- **Candidata v179:** `node contenido/plataforma/subir_mastil.js contenido/plataforma/publicada/plataforma.html <salida> [--repo]` sobre la v178 (SHA-256 `eefbe6665527d5d6…`). Sin publicar.
+- **Candidata v179:** `node contenido/plataforma/subir_mastil.js contenido/plataforma/publicada/plataforma.html <salida> [--repo]` sobre la v178 (SHA-256 `eefbe6665527d5d6…`).
+- **Aprobada** por el director el 2026-12-02 (9 pruebas pedagógicas en su teléfono, satisfactorias) y **publicada como v179** (versión `1796239645-4972` del artifact oficial). Respaldo funcional de la v178 en `contenido/respaldo/2026-12-02_v178-antes-de-v179/`.
 
 ### SMI-08.5 · G1-ALCANCE · Progresión de las prácticas de Guitarra N1 (Resuelta: aprobada por el director y publicada en v178)
 
@@ -181,6 +183,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v179 publicada** (G1-HIMNO): versión `1796239645-4972` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v178 local; v179 regenerada desde `publicada/` = la probada e idempotente; respaldo de la v178 en `contenido/respaldo/2026-12-02_v178-antes-de-v179/`. Después: viva = `publicada/plataforma.html`; la oficial no contiene el Modo de Revisión (0 rastros; candado original de clases intacto). Láminas (suma `09fb45363311`) y producción (`e0bc8cc`) sin cambios |
+| 2026-12-02 | Decisión | El director aprobó G1-HIMNO v179 y el Modo de Revisión Directa tras 14 pruebas satisfactorias en su teléfono (9 pedagógicas y 5 del sistema de revisión). Autorizó publicar la v179, integrar en `main` sin force, respaldar la v178 y consolidar la revisión directa como procedimiento permanente (8 reglas). Pidió no iniciar G1-C11-PREP sin su autorización |
+| 2026-12-02 | Modificación | Commit `0af4b9b` (Modo de Revisión) verificado y subido a la rama de trabajo (`8575660..0af4b9b`, sin force), con autorización del director |
 | 2026-12-02 | Modificación | Protocolo Permanente de Revisión Directa: Modo de Revisión del Director (`revision.js`, `preparar_revision.js`, `revision/v179.json`) cargado en la copia de prueba privada (versión `1796239077-1781`, sin capacidades). La copia sin el bloque de revisión es idéntica a la candidata v179; `publicada/`, la oficial v178 y `main` sin cambios; láminas y producción sin cambios |
 | 2026-12-02 | Modificación | G1-HIMNO: candidata v179 cargada en la copia de prueba privada https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (versión `1796238553-de02`), idéntica a la candidata y sin capacidades. Antes: commit `b18c489` verificado (candidata regenerada = probada; solo archivos autorizados) y subido a la rama de trabajo (`ee45b54..b18c489`, sin force). `main` y la oficial siguen en v178 |
 | 2026-12-02 | Verificación | G1-HIMNO: candidata v179 en copia local. Melodía sonada igual a la lámina (30 notas, duraciones 1,00 y 2,00 s a 60 BPM); pausa, seguir, detener, repetir, frases, compases, nota sola y tempo; Lee y toca con error y con logro; Interpreta en tiempo real: 30/30 con logro y desbloqueo de 65 BPM, 26/30 sin logro con compases a repasar (1, 3 y 6); teclado; A++ y 375 px sin desbordes ni botones menores de 44 px; consola sin errores. Regresiones: de 360 pasos (Leer y Practicar de 180 clases) solo cambia Practicar de la clase 8 (la clase 1 de cada carrera muestra un número al azar, igual entre dos cargas de la v178); mástiles de las clases 3, 4, 6 y 7 intactos; oído 180/180; clase 2 (v177) y práctica de G1-ALCANCE (v178) conservadas |

@@ -266,3 +266,5 @@ Cuando se cree una carrera, asignatura, nivel o curso:
 2. Pasar `/ama-validar` (pruebas de `docs/AMA_QUALITY_CONTROL.md` §3).
 3. Publicar sin pasar `capabilities`, para conservar las 20 reglas de la base de datos.
 4. Guardar la versión en `publicada/plataforma.html`, anotarla en la bitácora y en el registro de pruebas, y hacer commit «Plataforma vN: …» en el mismo paso.
+
+**Revisión directa del director (permanente, aprobada el 2026-12-02):** toda candidata se entrega en la copia privada de prueba con el Modo de Revisión del Director (`preparar_revision.js` y `revision/vNNN.json`): panel con los puntos modificados, acceso con un toque sin completar clases anteriores. Es exclusivo de esa copia, no toca cuentas, evaluaciones ni progresión, y la versión oficial nunca lo lleva. Procedimiento en `docs/AMA_QUALITY_CONTROL.md` §3.1.

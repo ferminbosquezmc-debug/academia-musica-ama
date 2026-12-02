@@ -1,6 +1,6 @@
 # Control de calidad AMA
 
-Actualizado: 2026-12-02 · plataforma v175. Base: Prompt Maestro §12 y §14, y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (`CLAUDE.md` §2).
+Actualizado: 2026-12-02 · plataforma v179. Base: Prompt Maestro §12 y §14, y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (`CLAUDE.md` §2).
 
 Vale para todas las carreras, asignaturas y niveles, presentes y futuros. La Skill `/ama-validar` aplica este documento paso a paso, y `/ama-auditar` lo usa para diagnosticar. Las comprobaciones propias de cada carrera (por ejemplo, la salud vocal en canto o las citas RVR1960 en el Nivel 4) están en la ficha de `CLAUDE.md` §5.
 
@@ -99,6 +99,8 @@ En toda intervención futura, la candidata se entrega en la **copia privada de p
 
 El modo no cambia la progresión, las evaluaciones, el guardado de los estudiantes ni la plataforma oficial, y respeta `CLAUDE.md` §3.1.
 
+**Aprobado por el director el 2026-12-02 como procedimiento institucional permanente.** Antes de publicar una versión oficial se comprueba que no contiene el modo (sin `ama-revision`, `REVDIR` ni `rv-pill`, y con el candado original de las clases).
+
 ## 4. Registro de pruebas
 
 | Fecha | Orden | Versión | Prueba | Resultado | Estado |
@@ -193,6 +195,7 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-02 | G1-HIMNO | candidata v179 | Teclado, 375 px y A++ en las 4 modalidades; botones de 44 px; consola | Sin fallas; 0 errores | Probada |
 | 2026-12-02 | G1-HIMNO | candidata v179 | Regresiones (360 pasos de 180 clases frente a v178; mástiles 3, 4, 6 y 7; oído; v177; v178) y protección audiovisual (suma de láminas, guiones rev 16, producción) | Solo cambia Practicar de la clase 8; sin cambios audiovisuales | Probada |
 | 2026-12-02 | G1-HIMNO | copia de prueba v179 | Candidata regenerada desde `b18c489` = la probada; página publicada en la copia idéntica | Correcto | Probada |
-| 2026-12-02 | G1-HIMNO | copia de prueba v179 | Revisión del director en su teléfono (sonido real, las tres modalidades, A++) | — | Pendiente (director) |
+| 2026-12-02 | G1-HIMNO | copia de prueba v179 | Revisión del director en su teléfono (sonido real, las tres modalidades, A++) | 9 pruebas pedagógicas satisfactorias (informe del director) | **Aprobada** (director) |
 | 2026-12-02 | Revisión directa | copia de prueba v179 | Modo de Revisión: panel al abrir con 5 de 5 pendientes; «Ir» y ◀ ▶ llegan a los 5 puntos (clase 8, Practicar, modalidad y A++) sin clases hechas y sin candado; «Marcar revisado» se conserva al recargar; `#rev-4` y cambio a `#rev-2`; Tab/Enter/Escape; 0 botones < 44 px; 375 px; 0 errores; copia sin el bloque = candidata v179 | Correcto | Probada |
-| 2026-12-02 | Revisión directa | copia de prueba v179 | Enlaces `#rev-N` dentro de claude.ai y uso en el teléfono del director | — | Pendiente (director) |
+| 2026-12-02 | Revisión directa | copia de prueba v179 | Sistema de revisión directa en el teléfono del director | 5 pruebas satisfactorias (informe del director) | **Aprobada** (director) |
+| 2026-12-02 | G1-HIMNO | v179 publicada | Viva antes = v178 local; v179 regenerada = probada (idempotente); viva después = `publicada/`; sin rastros del Modo de Revisión; candado original de clases; 20 reglas de la base conservadas | Correcto | Aprobada (director) |
