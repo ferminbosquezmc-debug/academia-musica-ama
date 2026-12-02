@@ -1,0 +1,21 @@
+{
+  "version": "v179 (candidata)",
+  "orden": "SMI-08.7 G1-HIMNO · Guitarra N1 · clase 8",
+  "puntos": [
+    { "id": "himno-partitura", "titulo": "Partitura del himno conservada", "ruta": "Guitarra · Nivel 1 · Clase 8 · Practicar",
+      "clase": "0-0guitarra-c8", "paso": 2, "sel": "img[src*=\"N1_oda_alegria\"]",
+      "revisar": ["La partitura y la lámina de las cuerdas 1 y 2 están iguales que antes"] },
+    { "id": "himno-obs", "titulo": "Modalidad 1 · Escucha y observa", "ruta": "Guitarra · Nivel 1 · Clase 8 · Practicar · mástil",
+      "clase": "0-0guitarra-c8", "paso": 2, "modo": "#ml-fb-c8 [data-mlm=\"obs\"]", "sel": "#ml-fb-c8",
+      "revisar": ["«Melodía completa» suena igual que la partitura", "Se iluminan la nota, la cuerda, el traste y el dedo", "Frases y compases por separado; pausa y detener"] },
+    { "id": "himno-lee", "titulo": "Modalidad 2 · Lee y toca", "ruta": "Guitarra · Nivel 1 · Clase 8 · Practicar · mástil",
+      "clase": "0-0guitarra-c8", "paso": 2, "modo": "#ml-fb-c8 [data-mlm=\"lee\"]", "sel": "#ml-fb-c8",
+      "revisar": ["Avanza nota por nota al tocar la posición correcta", "Avisa con amabilidad cuando la nota no es la indicada"] },
+    { "id": "himno-int", "titulo": "Modalidad 3 · Interpreta (desde 60 BPM)", "ruta": "Guitarra · Nivel 1 · Clase 8 · Practicar · mástil",
+      "clase": "0-0guitarra-c8", "paso": 2, "modo": "#ml-fb-c8 [data-mlm=\"int\"]", "sel": "#ml-fb-c8",
+      "revisar": ["Empieza a 60 BPM; +5 se habilita al lograr 27 de 30", "Al final marca los compases por repasar"] },
+    { "id": "himno-a3", "titulo": "Letra grande A++ en el mástil", "ruta": "Guitarra · Nivel 1 · Clase 8 · Practicar · A++",
+      "clase": "0-0guitarra-c8", "paso": 2, "fz": 2, "modo": "#ml-fb-c8 [data-mlm=\"obs\"]", "sel": "#ml-fb-c8",
+      "revisar": ["Nada se corta a 375 px", "Botones fáciles de tocar"] }
+  ]
+}

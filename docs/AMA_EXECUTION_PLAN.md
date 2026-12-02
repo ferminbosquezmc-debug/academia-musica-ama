@@ -17,6 +17,14 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
+### Protocolo Permanente de Revisión Directa AMA (Implementado en la copia de prueba v179; espera la revisión del director)
+
+- **Pedido** por el director el 2026-12-02: toda versión candidata se entrega con acceso directo a lo modificado. Vale para todas las intervenciones futuras (procedimiento en `AMA_QUALITY_CONTROL.md` §3.1).
+- **Qué hace el Modo de Revisión del Director** (`contenido/plataforma/revision.js`): aviso fijo «COPIA DE PRUEBA»; panel que se abre solo con los puntos pendientes (ruta carrera · nivel · clase · sección, qué revisar, «Ir ▶» y «Marcar revisado»); botones ◀ ▶ para pasar de un punto a otro; un toque abre la clase, el paso, la modalidad del interactivo y el tamaño de letra del punto, sin completar clases anteriores; enlaces directos `#rev-N`, si el entorno conserva el `#`.
+- **Solo en la copia de prueba:** `node contenido/plataforma/preparar_revision.js <candidata.html> <copia.html> contenido/plataforma/revision/vNNN.json`. El script se niega a escribir en `publicada/` y a aplicarse dos veces. La candidata y la oficial no lo llevan. No toca `S.done`, notas, evaluaciones ni la base de datos: solo quita el candado de las clases en esa copia, cuyo guardado es del navegador y aparte de la oficial.
+- **Puntos de la v179:** `contenido/plataforma/revision/v179.json` (5 puntos de G1-HIMNO en la clase 8).
+- **Impacto audiovisual:** SIN IMPACTO.
+
 ### SMI-01 · Sistema Maestro Institucional (Cerrada el 2026-12-02: aprobada por el director, junto con su consolidación SMI-04)
 
 - **Objetivo:** que las instrucciones institucionales valgan para todas las carreras, asignaturas y niveles, presentes y futuros.
@@ -162,7 +170,8 @@ Después de cada orden se informa:
 - interactivos incorporados;
 - pruebas ejecutadas y sus resultados;
 - problemas pendientes;
-- recomendaciones.
+- recomendaciones;
+- el enlace de la copia de prueba con el Modo de Revisión del Director y su lista de puntos (`AMA_QUALITY_CONTROL.md` §3.1).
 
 Después se espera la aprobación del director.
 
@@ -172,6 +181,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | Protocolo Permanente de Revisión Directa: Modo de Revisión del Director (`revision.js`, `preparar_revision.js`, `revision/v179.json`) cargado en la copia de prueba privada (versión `1796239077-1781`, sin capacidades). La copia sin el bloque de revisión es idéntica a la candidata v179; `publicada/`, la oficial v178 y `main` sin cambios; láminas y producción sin cambios |
 | 2026-12-02 | Modificación | G1-HIMNO: candidata v179 cargada en la copia de prueba privada https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (versión `1796238553-de02`), idéntica a la candidata y sin capacidades. Antes: commit `b18c489` verificado (candidata regenerada = probada; solo archivos autorizados) y subido a la rama de trabajo (`ee45b54..b18c489`, sin force). `main` y la oficial siguen en v178 |
 | 2026-12-02 | Verificación | G1-HIMNO: candidata v179 en copia local. Melodía sonada igual a la lámina (30 notas, duraciones 1,00 y 2,00 s a 60 BPM); pausa, seguir, detener, repetir, frases, compases, nota sola y tempo; Lee y toca con error y con logro; Interpreta en tiempo real: 30/30 con logro y desbloqueo de 65 BPM, 26/30 sin logro con compases a repasar (1, 3 y 6); teclado; A++ y 375 px sin desbordes ni botones menores de 44 px; consola sin errores. Regresiones: de 360 pasos (Leer y Practicar de 180 clases) solo cambia Practicar de la clase 8 (la clase 1 de cada carrera muestra un número al azar, igual entre dos cargas de la v178); mástiles de las clases 3, 4, 6 y 7 intactos; oído 180/180; clase 2 (v177) y práctica de G1-ALCANCE (v178) conservadas |
 | 2026-12-02 | Modificación | G1-HIMNO: `mastil.js`, `subir_mastil.js` y `clase-8.md` (marcador). COMPLEMENTARIA: láminas originales, guiones (rev 16), videos y producción sin cambios; `subir_diseno_n1.js` no se usó. Sin publicar |

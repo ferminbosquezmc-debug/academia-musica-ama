@@ -87,6 +87,18 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 
 **Lo que Claude no puede probar:** el sonido y el tacto en un teléfono real y el guardado con cuenta de estudiante. Eso lo prueba el director, y la funcionalidad queda en «probada» hasta su aprobación.
 
+### 3.1 Revisión directa del director (protocolo permanente, 2026-12-02)
+
+En toda intervención futura, la candidata se entrega en la **copia privada de prueba** con el Modo de Revisión del Director:
+
+1. Escribir `contenido/plataforma/revision/vNNN.json` con un punto por cada elemento modificado: `id`, `titulo`, `ruta` (carrera · nivel · clase · sección), `clase` (clave), `paso` (0 Ver … 4 Entregar), y si aplica `modo` (botón del interactivo), `sel` (elemento a mostrar), `fz` (2 = A++) y `revisar` (lo que hay que comprobar).
+2. Construir la copia: `node contenido/plataforma/preparar_revision.js <candidata.html> <copia.html> contenido/plataforma/revision/vNNN.json`. Nunca sobre `publicada/` ni en el artifact oficial.
+3. Probar en local: el panel abre solo; «Ir ▶» llega a cada punto sin completar clases anteriores; ◀ ▶; «Marcar revisado» se recuerda; `#rev-N`; teclado (Tab, Enter, Escape); botones de 44 px; 375 px; consola sin errores; la copia sin el bloque `ama-revision` es idéntica a la candidata.
+4. Publicar la copia de prueba sin capacidades y entregar su enlace con la lista de puntos.
+5. La versión oficial se construye siempre desde la candidata limpia, nunca desde la copia de revisión.
+
+El modo no cambia la progresión, las evaluaciones, el guardado de los estudiantes ni la plataforma oficial, y respeta `CLAUDE.md` §3.1.
+
 ## 4. Registro de pruebas
 
 | Fecha | Orden | Versión | Prueba | Resultado | Estado |
@@ -182,3 +194,5 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 | 2026-12-02 | G1-HIMNO | candidata v179 | Regresiones (360 pasos de 180 clases frente a v178; mástiles 3, 4, 6 y 7; oído; v177; v178) y protección audiovisual (suma de láminas, guiones rev 16, producción) | Solo cambia Practicar de la clase 8; sin cambios audiovisuales | Probada |
 | 2026-12-02 | G1-HIMNO | copia de prueba v179 | Candidata regenerada desde `b18c489` = la probada; página publicada en la copia idéntica | Correcto | Probada |
 | 2026-12-02 | G1-HIMNO | copia de prueba v179 | Revisión del director en su teléfono (sonido real, las tres modalidades, A++) | — | Pendiente (director) |
+| 2026-12-02 | Revisión directa | copia de prueba v179 | Modo de Revisión: panel al abrir con 5 de 5 pendientes; «Ir» y ◀ ▶ llegan a los 5 puntos (clase 8, Practicar, modalidad y A++) sin clases hechas y sin candado; «Marcar revisado» se conserva al recargar; `#rev-4` y cambio a `#rev-2`; Tab/Enter/Escape; 0 botones < 44 px; 375 px; 0 errores; copia sin el bloque = candidata v179 | Correcto | Probada |
+| 2026-12-02 | Revisión directa | copia de prueba v179 | Enlaces `#rev-N` dentro de claude.ai y uso en el teléfono del director | — | Pendiente (director) |
