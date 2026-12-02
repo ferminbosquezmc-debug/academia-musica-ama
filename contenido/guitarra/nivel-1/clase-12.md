@@ -5,6 +5,12 @@
 
 ---
 
+### 📖 Repaso del Nivel 1
+- **Mes 1:** las 7 notas con su cifrado, su grado y su color; las partes de la guitarra, la postura y las 6 cuerdas al aire (MI – LA – RE – SOL – SI – MI); el pentagrama y la clave de sol; MI, FA y SOL en la 1.ª cuerda.
+- **Mes 2:** pulso, ritmo y tempo; redonda, blanca, negra y sus silencios; los compases de 2/4, 3/4 y 4/4; las corcheas; SI, DO y RE en la 2.ª cuerda; el «Himno de la alegría».
+- **Mes 3:** los acordes Em, E, Am, A y D; tono y semitono; el rasgueo en negras y en corcheas; la tablatura; la escala de Do mayor.
+- Para prepararte, vuelve a cualquier clase desde «Clases»: los mástiles, los ritmos y los acordes que suenan siguen ahí.
+
 ### 🎵 Canción 1 · «Dos amigos» (canción AMA)
 **Acordes:** Em y Am · **Rasgueo:** ↓ ↓ ↓ ↓ · 1 compás por acorde
 

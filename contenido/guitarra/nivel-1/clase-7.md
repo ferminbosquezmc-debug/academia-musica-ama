@@ -29,6 +29,8 @@
 1. Dos corcheas = una ________.
 2. Escribe la cuenta: ♫ ♫ ♩ ♩ → 1 ___ 2 ___ 3 ___ 4
 
+**Ayuda:** cada par de corcheas (♫) lleva su **y**; la negra (♩) dura el tiempo completo, así que después de ella el espacio queda vacío. Ejemplo: ♫ ♩ → 1 **y** 2.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos: corcheas con i-m y la lectura en dos cuerdas.
 

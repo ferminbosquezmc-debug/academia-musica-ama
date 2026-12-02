@@ -10,6 +10,7 @@
 - **Clave de sol**: su espiral nace en la **2.ª línea**. Ahí vive SOL.
 - Notas en las líneas (1.ª a 5.ª): **MI – SOL – SI – RE – FA**.
 - Notas en los espacios (1.º a 4.º): **FA – LA – DO – MI**.
+- **Encima del pentagrama** siguen las notas: justo encima de la 5.ª línea (FA) se escribe **SOL**. Por eso el SOL de la 1.ª cuerda (traste 3) aparece encima del pentagrama.
 
 ![Pentagrama](guitarra/img/N1_pentagrama_basico.svg)
 

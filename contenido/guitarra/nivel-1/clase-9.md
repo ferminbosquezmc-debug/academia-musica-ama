@@ -28,6 +28,15 @@
 
 > **Cómo se escriben:** el acorde **mayor** lleva **M** mayúscula (EM = Mi mayor) y el **menor**, **m** minúscula (Em = Mi menor).
 
+> En las canciones de las clases 10 a 12 el acorde mayor se escribe solo con su letra: **E** = EM = Mi mayor, **A** = La mayor y **D** = Re mayor.
+
+### 📖 Cómo afinar con el afinador
+- **Afinar** = ajustar cada cuerda a su nota girando su clavija.
+- Las cuerdas al aire, de la 6.ª a la 1.ª: **MI – LA – RE – SOL – SI – MI** (clase 3).
+- Toca una cuerda al aire y mira el afinador: te dice qué nota suena y si está **baja** (le falta) o **alta** (se pasa).
+- Gira la clavija **despacio** y vuelve a tocar. Si la nota se aleja del centro, gira hacia el otro lado.
+- La primera vez, afina **con ayuda** de tu docente o de un adulto: una cuerda demasiado apretada se puede romper.
+
 ### 🎸 Practico
 - ☐ Afino mi guitarra con el afinador (con ayuda).
 - ☐ Em cuerda por cuerda: suenan las 6.
