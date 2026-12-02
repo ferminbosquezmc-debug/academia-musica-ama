@@ -33,7 +33,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   - c29: I–IV–V7–I con acordes vecinos en Do, Sol y Fa, con bajo; teclas sin color (Nivel 3); «¿Abierta o cierra?»;
   - 🎵 nuevas en c1, c3, c19, c20 y c29; en los desafíos de piano la evidencia dice «tu piano» (antes decía «guitarra»).
 - **Sin hacer, con motivo:** 🎵 en piano c26 (lectura a dos manos, necesita un componente polifónico) y c35 (repaso final).
-- **Observación para el director (digitación de Sol, guitarra):** la lámina `G2_escala_sol` usa dedo 1 en el traste 2, 2 en el 3 y 4 en el 4 (tocable). La digitación más común en primera posición es dedo = traste (2 en el 2, 3 en el 3, 4 en el 4). Se conserva la de la lámina; si prefiere la otra, se cambia en el mástil, no en la lámina.
+- **Observación para el director (digitación de Sol, guitarra):** la lámina `G2_escala_sol` usa dedo 1 en el traste 2, 2 en el 3 y 4 en el 4 (tocable). La digitación más común en primera posición es dedo = traste (2 en el 2, 3 en el 3, 4 en el 4). Se conserva la de la lámina; si prefiere la otra, se cambia en el mástil, no en la lámina. **Decisión del director (2026-12-02): se conserva la digitación de la lámina**; el mástil de la plataforma ya la sigue, no hay que cambiar nada.
 - **Impacto audiovisual:** COMPLEMENTARIA. Ninguna lámina, video ni sistema de producción cambia (huella de láminas `09fb45363311`; producción `e0bc8cc`, 0 cambios).
 - **Candidata v184:** SHA-256 `ed00f66f5a6478ba…`; se arma con la cadena de la v183 y después `subir_g3p2.js`. Revisión directa: 14 puntos (`revision/v184.json`), copia de prueba versión `1796255530-7079`.
 - **Aprobados** por el director el 2026-12-02 («Apruebo G-3 y P-2, publica la v184») y **publicados como v184** (versión `1796255764-fd8c` del artifact oficial). Respaldo funcional de la v183 en `contenido/respaldo/2026-12-02_v183-antes-de-v184/`.
@@ -300,6 +300,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Decisión | Digitación de la escala de Sol (guitarra, c15): el director decidió conservar la de la lámina `G2_escala_sol` (dedo 1 en el traste 2, 2 en el 3, 4 en el 4). La plataforma ya la usa: sin cambios en la lámina, el mástil ni la v184 |
 | 2026-12-02 | Decisión | El director autorizó integrar la v184 en `main` («integra en main»): avance rápido desde la rama de trabajo, sin force |
 | 2026-12-02 | Modificación | **Plataforma v184 publicada** (bloques G-3 y P-2): versión `1796255764-fd8c` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v183 local; v184 regenerada desde `publicada/` = la candidata probada (`ed00f66f5a6478ba…`); respaldo de la v183 en `contenido/respaldo/2026-12-02_v183-antes-de-v184/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión. Láminas y producción sin cambios |
 | 2026-12-02 | Decisión | El director aprobó los bloques G-3 y P-2 y autorizó publicar la v184. G1-30, N4-01 y la digitación de Sol siguen pendientes de su decisión |
