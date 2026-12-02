@@ -91,7 +91,31 @@ Cada recurso se clasifica según su valor pedagógico:
 
 - Toda transformación debe dar un beneficio pedagógico que se pueda nombrar. No se cambia algo que funciona solo por meter tecnología.
 - **Respaldo:** ningún original se borra. Lo que sale de uso se mueve a `contenido/respaldo/<AAAA-MM-DD>_<motivo>/` con la misma ruta relativa, y se anota en la bitácora.
-- **Nada es intocable por haber costado trabajo:** tampoco se conserva por razones sentimentales.
+- **Nada es intocable por haber costado trabajo:** tampoco se conserva por razones sentimentales. Excepción: los videos, que protege §3.1.
+
+### 3.1 Protocolo Permanente de Protección Audiovisual AMA
+
+Norma obligatoria del director (SMI-07.1, 2026-12-02). Este es el texto único; los demás documentos lo citan.
+
+1. **Ninguna auditoría, actualización o mejora pedagógica altera los videos ya realizados, aprobados o en producción.** Sin la autorización expresa del director queda prohibido:
+   - modificar videos existentes o volver a renderizarlos;
+   - alterar guiones audiovisuales, storyboards, duraciones o sincronizaciones;
+   - modificar las locuciones de ElevenLabs, los audios, los efectos sonoros o la firma sonora institucional AMA;
+   - sustituir las láminas que usan los videos o alterar animaciones aprobadas;
+   - eliminar o sobrescribir recursos audiovisuales;
+   - modificar los paquetes maestros de producción.
+2. **`ama-production-system` es de solo lectura** durante las intervenciones pedagógicas: se consulta, no se escribe, no se hacen commits ni se ejecutan renders.
+3. **Impacto audiovisual:** toda mejora propuesta se clasifica, antes de recomendarla, como:
+
+   | Clase | Significa |
+   | --- | --- |
+   | **SIN IMPACTO** | No afecta los videos existentes |
+   | **COMPLEMENTARIA** | Amplía el aprendizaje sin alterar el video |
+   | **IMPACTO AUDIOVISUAL** | Toca algo que usa un video: requiere autorización expresa del director |
+   | **PENDIENTE DE VERIFICACIÓN** | No se pudo consultar el recurso audiovisual; se trata como impacto hasta verificarlo |
+
+4. **Láminas compartidas:** si una lámina académica también se usa en un video, el original se conserva igual y, si hace falta un cambio, se propone una **versión independiente** con otro nombre para la clase. Inventario conocido en `docs/AMA_AUDIT_MATRIX_V2.md` §4.
+5. Crear un video nuevo es una orden audiovisual propia, con autorización expresa del director; no forma parte de una mejora pedagógica.
 
 ## 4. Estructura académica común
 
@@ -234,7 +258,7 @@ Cuando se cree una carrera, asignatura, nivel o curso:
   - `subir_diseno_n1.js` reemplaza todo lo que hay entre su bloque y `perfil()`. Los módulos nuevos van antes de ese bloque (ver `subir_piloto.js`).
   - Lector de Markdown: `mdR`. Los marcadores (`[[grados]]`, `[[explorador]]`…) van en una línea propia. En «🏠 Mi tarea» solo se conservan las líneas de lista; «✅ ¿Lo logré?» se muestra en el paso Entregar.
 - **Contenido:** `contenido/<carrera>/nivel-N/clase-N.md` y `contenido/nivel-4/`. Las láminas están en `contenido/plataforma/<carrera>_img/` (se publican como `<carrera>/img/`). Las fuentes de diseño, en `contenido/diseno/muestra/`.
-- **Videos del paso «Ver»:** los guiones están en Claude Docs. Las carpetas de producción en `videos/` no se suben al repositorio.
+- **Videos del paso «Ver»:** los guiones están en Claude Docs. Las carpetas de producción en `videos/` no se suben al repositorio. Están protegidos por §3.1.
 
 ## 9. Al publicar una versión de la plataforma
 

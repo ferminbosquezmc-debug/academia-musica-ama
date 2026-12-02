@@ -91,6 +91,8 @@ Usa el formato AMA Digital Music Classroom (`AMA_VISUAL_STANDARD.md` §7) y el s
 
 Si un estándar nuevo aparece en el sistema de producción, se consulta allí. No se copian sus especificaciones a este proyecto.
 
+**Protección audiovisual (`CLAUDE.md` §3.1):** un video nuevo es una orden audiovisual propia, con autorización expresa del director. Una clase, una lámina o un interactivo nuevos no cambian los videos existentes ni los recursos de producción, y `ama-production-system` se usa solo en lectura. Toda orden de creación declara su clase de impacto audiovisual.
+
 ## 6. Cierre
 
 Pasa `/ama-validar` antes de publicar. Anota en la bitácora y entrega el informe de `AMA_EXECUTION_PLAN.md` §3. No avances solo a la clase siguiente.

@@ -11,7 +11,7 @@ Si el director tiene otra matriz, se integra aquí y se marca qué observaciones
 
 **Alcance:** toda la academia. Las filas de una carrera o asignatura se agregan aquí con su prefijo (G = guitarra, P = piano, J = bajo, B = batería, C = canto, AT = Audio Técnica, IA = Música e IA, N4 = Formación Ministerial). Para una carrera nueva se usa el prefijo que defina su ficha. Las auditorías se hacen con `/ama-auditar`.
 
-**Cómo se usa.** Ninguna fila es infalible: antes de corregir, se verifica contra el archivo real. Cada cambio de estado se anota en la bitácora de `AMA_EXECUTION_PLAN.md`.
+**Cómo se usa.** Ninguna fila es infalible: antes de corregir, se verifica contra el archivo real. Toda corrección propuesta declara su impacto audiovisual (`CLAUDE.md` §3.1). Cada cambio de estado se anota en la bitácora de `AMA_EXECUTION_PLAN.md`.
 
 Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) · **Decisión del director** (no se ejecuta sin su respuesta).
 
@@ -82,6 +82,8 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | INST-10 | SMI-06.1 (O1): la sesión no podía leer `ama-production-system` | Resuelto (SMI-07, autorizado por el director, solo lectura) | Clon de lectura en `e0bc8cc`: existen el Protocolo AMA Motion & Sound §1–§7, `pedagogia.mjs`, `inspect_voice.mjs`, `probe_media.js` y `CLASE_PLANTILLA.config.json` |
 | INST-11 | Music Lab figura como «no implementada» (`AMA_MUSIC_LAB_MASTER.md` línea 2 y `CLAUDE.md` §0.4), pero su primer incremento ya está publicado: el mástil interactivo G1-MASTIL (`contenido/plataforma/mastil.js`, «Primer incremento de AMA Music Lab»), clases 3, 4, 6 y 7, v173 y v175, aprobado por el director | Decisión del director | Discrepancia confirmada. Propuesta: «Generación 1 en curso: mástil (G1-MASTIL) publicado; lo demás, propuesta». No se cambia el texto sin su «sí» |
 | INST-12 | SMI-06.1 (O2): la fila de AMA Music Lab en `CLAUDE.md` §0.4 no tenía la sangría de la tabla | Resuelto (SMI-07) | Sangría corregida; el texto no cambió |
+| INST-14 | No había una norma que protegiera los videos de las mejoras pedagógicas | Resuelto (SMI-07.1, decisión del director); validación operativa pendiente (INST-15) | `CLAUDE.md` §3.1; las 4 Skills; `AMA_QUALITY_CONTROL.md` §2 y §3; `AMA_EXECUTION_PLAN.md` §3 |
+| INST-15 | Las Skills editadas en una sesión no se cargan hasta la sesión siguiente | Pendiente | Validar en una sesión nueva las Skills de SMI-07 y SMI-07.1 antes de declararlas operativas |
 | INST-13 | SMI-06.1 (O3): «los 10 aspectos de calidad pedagógica» no estaban nombrados en ningún documento | Resuelto (SMI-07) | Lista del director en `AMA_QUALITY_CONTROL.md` §2 (criterio 4); referencia en `ama-auditar` §3 y `ama-validar` §1 |
 
 ## 4. Recursos de Guitarra Nivel 1 clasificados
@@ -92,3 +94,8 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 - **SUSTITUIR:** ninguno.
 - **RETIRAR:** ninguno.
 - **CREAR:** el mástil interactivo; una misión por clase.
+- **Láminas usadas en videos** (protegidas por `CLAUDE.md` §3.1; inventario de solo lectura del 2026-12-02 en `ama-production-system` `e0bc8cc`):
+  - video C02: `G02_partes_guitarra.jpg`, `G03_postura.jpg`, `G04_mano_izquierda.jpg` y `G05_mano_derecha.jpg` (misma suma SHA-1 que en `contenido/plataforma/guitarra_img/`). Si la clase 2 necesita cambiarlas, se crea una versión independiente;
+  - videos C01 y C03: láminas y escenas propias, sin láminas académicas compartidas;
+  - **guiones de las 12 clases** («Guiones de video · Guitarra Nivel 1», Claude Docs, rev 16, consultado en lectura el 2026-12-02): cada guion nombra las láminas académicas de su clase. Entre ellas: `G1_grados`, `AMA_elementos`, `G1_accesorios`, `fig_*`, `N1_cualidades_sonido`, `N1_cuerdas`, `N1_pentagrama_basico`, `N1_cuerda1`, `N1_cuerda2`, `N1_cuerdas_1y2`, `N1_ritmo_*`, `N1_figuras`, `N1_arana`, `N1_compases`, `N1_oda_alegria`, `N1_que_es_acorde`, `N1_acorde_*`, `N1_semitonos`, `AMA_cifrado_letra`, `G13_rasgueo`, `N1_rasgueo`, `N1_tablatura`, `N1_escala_do` y `N1_acordes`. **Todas las láminas de Guitarra N1 se tratan como láminas de video:** no se sustituyen; si hace falta un cambio, se crea una versión independiente;
+  - el guion de la clase 9 dice «EM es Em más el dedo 1»: cambiar el cifrado de la clase 9 tiene impacto audiovisual.

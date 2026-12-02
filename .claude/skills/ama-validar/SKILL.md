@@ -54,6 +54,8 @@ Cada criterio y cada prueba termina en uno de cuatro resultados (`AMA_QUALITY_CO
 13. **Ficha de la carrera:** se cumplen las reglas de su sección en `CLAUDE.md` §5. Si no tiene ficha, se aplican las generales y se avisa al director.
 14. **Respaldo:** todo original sustituido o retirado está en `contenido/respaldo/` o en el historial de Git, y anotado en la bitácora.
 
+**Protección audiovisual (`CLAUDE.md` §3.1), obligatoria en toda validación:** confirma con evidencia (diferencias de Git y sumas de verificación) que no cambió ningún video, guion, locución, audio, lámina usada en un video ni recurso de `ama-production-system`. Si algo cambió sin autorización expresa del director, el resultado es «Fallida» y no se publica.
+
 **Videos:** además, los controles del sistema de producción `ama-production-system`: control pedagógico (Protocolo AMA Motion & Sound §6, `scripts/audit/pedagogia.mjs`), sonoro (§3 y §4, `scripts/inspect_voice.mjs`) y técnico (`scripts/audit/probe_media.js`). El control visual no tiene script propio: se revisa con `AMA_VISUAL_STANDARD.md` §7 y el Protocolo §1, y se informa como dependencia pendiente.
 
 ## 2. Pruebas de publicación (§3 del control de calidad)

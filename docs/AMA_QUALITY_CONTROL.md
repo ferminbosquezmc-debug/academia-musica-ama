@@ -69,6 +69,8 @@ Una clase no está terminada hasta cumplir todo:
 13. **Ficha de la carrera:** se cumplen las reglas propias de su sección en `CLAUDE.md` §5. Si la carrera aún no tiene ficha, se aplican las generales y se avisa al director.
 14. **Respaldo:** todo original sustituido o retirado está en `contenido/respaldo/` o en el historial de Git, y anotado en la bitácora.
 
+**Protección audiovisual** (`CLAUDE.md` §3.1, obligatoria en toda validación, además de los 14 criterios): se comprueba con evidencia (diferencias de Git y sumas de verificación) que no cambió ningún video, guion, locución, audio, lámina usada en un video ni recurso de `ama-production-system`. Un cambio sin autorización expresa del director es «Fallida» y bloquea la publicación.
+
 En los **videos del paso «Ver»** se aplican además los controles del sistema de producción (`ama-production-system`): inspección sonora y mezcla (Protocolo AMA Motion & Sound §3 y §4, `scripts/inspect_voice.mjs`), control pedagógico del principio (§6, `scripts/audit/pedagogia.mjs`) y control técnico del archivo (`scripts/audit/probe_media.js`). El control visual de los videos se hace con la identidad de `AMA_VISUAL_STANDARD.md` §7 y el Protocolo §1; todavía no tiene un script ni un documento propio (dependencia pendiente).
 
 ## 3. Pruebas antes de publicar una versión
@@ -77,7 +79,7 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 2. Comparar la versión nueva con la anterior: solo debe cambiar lo que pide la orden.
 3. Abrir la copia local a 375 px y en escritorio: recorrido de la clase como estudiante nuevo, consola sin errores.
 4. Pruebas propias de la orden (por ejemplo, frecuencias exactas, estados de una misión).
-5. Revisar que las demás carreras no cambiaron.
+5. Revisar que las demás carreras no cambiaron y que ningún recurso audiovisual cambió (`CLAUDE.md` §3.1).
 6. **Antes de publicar, leer la versión viva del artifact** y confirmar que es igual a `publicada/plataforma.html`: otra sesión también publica.
 7. Publicar, guardar la versión nueva en `publicada/plataforma.html` y hacer commit en el mismo paso (regla A1).
 

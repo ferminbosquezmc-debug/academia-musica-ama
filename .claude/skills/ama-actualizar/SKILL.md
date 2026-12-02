@@ -28,7 +28,9 @@ description: Actualiza contenido existente de la Academia de Música ARPA (AMA) 
 - No cambies algo que funciona solo por meter tecnología.
 - **Calidad pedagógica:** si amplías una clase, que sea porque falta una explicación, un ejemplo o una práctica que su objetivo necesita, no para llegar a un número de palabras. Cuida la progresión y la continuidad con la clase anterior y la siguiente.
 - **Interactivos (AMA Music Lab):** sigue los seis documentos oficiales (`docs/AMA_MUSIC_LAB_MASTER.md`, `AMA_MUSIC_ENGINE.md`, `AMA_FRETBOARD_SPEC.md`, `AMA_GAMES_SPEC.md`, `AMA_LEARNING_PROGRESS.md` y `AMA_IMPLEMENTATION_PLAN.md`; ver `ama-crear` §4). Cada interactivo tiene un propósito pedagógico definido y va integrado en el paso de la clase donde se usa. Convertir una lámina en interactivo es TRANSFORMAR: la lámina se conserva.
-- **Videos:** se actualizan con el sistema de producción `ama-production-system` y sus estándares (ver `ama-crear` §5). Las dependencias pendientes (storyboard y control visual) se informan, no se inventan.
+- **Videos: protegidos (`CLAUDE.md` §3.1).** Una actualización pedagógica no toca videos, guiones, locuciones, audios, láminas de video, animaciones ni paquetes de producción, y no vuelve a renderizar. `ama-production-system` se usa solo en lectura. Cambiar un video es una orden audiovisual aparte, con autorización expresa del director.
+- **Antes de cambiar una lámina,** comprueba si la usa un video (Matriz §4). Si la usa, no se sustituye: se crea una versión independiente para la clase y el original queda igual.
+- Cada cambio propuesto declara su clase de impacto audiovisual: SIN IMPACTO, COMPLEMENTARIA, IMPACTO AUDIOVISUAL o PENDIENTE DE VERIFICACIÓN.
 - **En la plataforma:**
   - cambia con módulos y scripts `subir_*.js` repetibles, nunca a mano en el HTML;
   - antes de publicar, lee la versión viva y confirma que es igual a `publicada/plataforma.html`, porque otra sesión también publica;

@@ -25,7 +25,7 @@ description: Audita una clase, un nivel, una carrera, una asignatura o un recurs
 - Revisa las láminas que cita: `contenido/plataforma/<carrera>_img/` o `publicada/<carrera>/img/`. Anota su peso y su texto alternativo.
 - Busca los interactivos de la clase: los marcadores `[[…]]` y los módulos `contenido/plataforma/*.js`.
 - Revisa la clase anterior y la siguiente, para juzgar la continuidad.
-- Si la clase tiene video o guion, revísalo con los estándares del sistema de producción (ver `ama-crear` §5).
+- Si la clase tiene video o guion, revísalo con los estándares del sistema de producción (ver `ama-crear` §5), **solo en lectura**: la auditoría no cambia ni vuelve a renderizar nada (`CLAUDE.md` §3.1).
 - Verifica cada observación contra el archivo real. Si una fila de la matriz no corresponde al recurso, anótalo como discrepancia.
 
 ## 3. Revisa las 10 dimensiones (Prompt Maestro §12)
@@ -67,6 +67,8 @@ Resultado por momento: Cumple, Fallida, Pendiente o No aplica (`AMA_QUALITY_CONT
 ## 5. Clasifica cada recurso
 
 CONSERVAR · MEJORAR · TRANSFORMAR · SUSTITUIR · RETIRAR · CREAR (`CLAUDE.md` §3), con el beneficio pedagógico de cada cambio propuesto.
+
+**Impacto audiovisual (`CLAUDE.md` §3.1):** cada mejora propuesta lleva también su clase de impacto (SIN IMPACTO, COMPLEMENTARIA, IMPACTO AUDIOVISUAL o PENDIENTE DE VERIFICACIÓN). Antes de proponer cambiar una lámina, comprueba si la usa un video (inventario de la Matriz §4 y `ama-production-system`, solo lectura). Si un video la usa, propone una versión independiente y conserva el original.
 
 ## 6. Entrega
 

@@ -33,6 +33,14 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
+### SMI-07.1 · Protección audiovisual y continuidad pedagógica (Desarrollada; espera la aprobación del director)
+
+- **Autorizada** por el director el 2026-12-02.
+- **Consolidación:** commit `61b42a9` (Fase 1 de SMI-07) verificado y subido solo a la rama `ccr-2c8b2d7b-b5lyol`, con avance directo y sin force. `main` sigue en `366ac65`.
+- **Protocolo Permanente de Protección Audiovisual AMA:** texto único en `CLAUDE.md` §3.1, citado en las 4 Skills, en `AMA_QUALITY_CONTROL.md` §2 y §3, en el formato de informe (§3 de este plan) y en la Matriz (INST-14 y el inventario de láminas compartidas en §4).
+- **Validación operativa de las Skills modificadas: pendiente.** Una sesión carga las Skills al empezar, así que esta sesión no prueba sus versiones nuevas. Hay que probarlas en una sesión nueva (INST-15).
+- **No incluye:** cambios en clases, plataforma v175, videos ni producción; G1-07; integración en `main`; push de commits nuevos.
+
 ### SMI-07 · Auditoría Pedagógica Integral AMA · Guitarra Nivel 1 (Fase 1 hecha; informe entregado, espera la decisión del director)
 
 - **Autorizada** por el director el 2026-12-02, junto con la aprobación de SMI-06.1.
@@ -109,6 +117,7 @@ Después de cada orden se informa:
 - correcciones realizadas;
 - archivos modificados y nuevos;
 - recursos conservados y sustituidos;
+- impacto audiovisual de cada cambio (`CLAUDE.md` §3.1): SIN IMPACTO, COMPLEMENTARIA, IMPACTO AUDIOVISUAL o PENDIENTE DE VERIFICACIÓN, y la confirmación de que ningún video ni recurso de producción cambió;
 - mejoras pedagógicas;
 - interactivos incorporados;
 - pruebas ejecutadas y sus resultados;
@@ -123,6 +132,11 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Incidencia | SMI-07.1: las Skills con el protocolo audiovisual se editaron en esta sesión, que sigue usando las versiones cargadas al empezar. Su validación operativa **no** está hecha: queda para una sesión nueva (INST-15) |
+| 2026-12-02 | Verificación | SMI-07.1: inventario audiovisual de solo lectura en `ama-production-system` (`e0bc8cc`). El video C02 usa 4 fotos idénticas (misma suma SHA-1) a las de la clase 2: `G02_partes_guitarra.jpg`, `G03_postura.jpg`, `G04_mano_izquierda.jpg` y `G05_mano_derecha.jpg`. Los videos C01 y C03 usan láminas y escenas propias. De C04 a C12 no hay configuración en producción. El documento de guiones de Claude Docs (rev 16, solo lectura) nombra las láminas académicas de las 12 clases: todas se tratan como láminas de video. El guion de la clase 9 usa «EM» |
+| 2026-12-02 | Modificación | SMI-07.1: Protocolo Permanente de Protección Audiovisual AMA en `CLAUDE.md` §3.1 (texto único), las 4 Skills, `AMA_QUALITY_CONTROL.md`, este plan y la Matriz. Sin cambios en clases, plataforma, videos ni producción |
+| 2026-12-02 | Modificación | SMI-07.1: commit `61b42a9` subido a `ccr-2c8b2d7b-b5lyol` con autorización del director (la rama no existía en GitHub y se creó de nuevo; sin force). No se integró en `main` (`366ac65`) |
+| 2026-12-02 | Decisión | El director autorizó SMI-07.1: subir `61b42a9` solo a la rama de trabajo, adoptar el Protocolo Permanente de Protección Audiovisual AMA y continuar SMI-07 con la clasificación del impacto audiovisual. Pidió no integrar en `main` ni subir commits nuevos sin autorización |
 | 2026-12-02 | Verificación | SMI-07 (Fases 2 a 5): auditoría de las 12 clases de Guitarra N1 en una copia local de v175 (`publicada/plataforma.html`, con `[hidden]` del envoltorio). 12 de 12 textos publicados iguales al repositorio; 44 imágenes con texto alternativo, todas cargan; 375 px sin desplazamiento horizontal en los pasos Leer, Practicar y Prueba, también con A++; consola sin errores. Sin cambios en clases ni plataforma. Pendiente con teléfono real y cuenta de estudiante: sonido, videos del paso «Ver» y entrega |
 | 2026-12-02 | Incidencia | SMI-07: «Entreno mi oído» no aparece en las 36 clases del Método Integral de guitarra (claves `…-cN`): `odTipo` solo acepta claves que terminan en número. Contradice M4 («Resuelto», 180 clases). Piano, bajo, batería y canto lo muestran en sus 36 clases. Propuesto como hallazgo nuevo; no se corrigió |
 | 2026-12-02 | Verificación | SMI-07, Fase 1: discrepancia de AMA Music Lab confirmada (INST-11): `mastil.js` es su primer incremento, publicado en v173 y v175, pero `AMA_MUSIC_LAB_MASTER.md` y `CLAUDE.md` §0.4 dicen «no implementada». Queda para la decisión del director |
