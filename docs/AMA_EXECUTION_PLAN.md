@@ -42,7 +42,8 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Candidata v176:** `node contenido/plataforma/subir_oido.js contenido/plataforma/publicada/plataforma.html <salida>` (SHA-256 `3b6490727e31dade…`). No se publicó y `publicada/plataforma.html` sigue en v175.
 - **Momento del principio:** ESCUCHAR y PRACTICAR (entrenamiento auditivo con retroalimentación) en las 36 clases de guitarra.
 - **Impacto audiovisual:** SIN IMPACTO, comprobado: solo código de la plataforma; láminas, guiones, videos y producción sin cambios.
-- **Pruebas:** `AMA_QUALITY_CONTROL.md` §4 (8 filas). Pendiente: el sonido en un teléfono real y la aprobación del director.
+- **Pruebas:** `AMA_QUALITY_CONTROL.md` §4 (11 filas, incluidas las 36 clases una por una). Pendiente: el sonido en un teléfono real y la aprobación del director.
+- **Copia de prueba:** https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (independiente de la oficial, sin capacidades).
 
 ### SMI-07.1 · Protección audiovisual y continuidad pedagógica (Desarrollada; espera la aprobación del director)
 
@@ -143,6 +144,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | G1-OIDO: copia de prueba independiente publicada con autorización del director (opción A): https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (privada). Página idéntica a la candidata v176, sin capacidades (sin base de datos ni cuentas reales) y con las 261 imágenes copiadas desde la oficial. La plataforma oficial sigue en v175, sin cambios. `subir_diseno_n1.js` no se usó |
+| 2026-12-02 | Verificación | G1-OIDO antes del push: candidata regenerada desde `07a0a64`, idéntica a la probada; 36/36 clases de guitarra con pregunta, sonido y retroalimentación; las otras 4 carreras sin cambios (144/144); láminas, fotos del video C02, videos y producción intactos. Commit `07a0a64` subido a `ccr-2c8b2d7b-b5lyol` (`6bf4ca0..07a0a64`, sin force) |
+| 2026-12-02 | Decisión | El director autorizó subir `07a0a64` a la rama de trabajo y publicar una copia de prueba independiente de G1-OIDO (opción A), sin tocar la v175 ni `main` |
 | 2026-12-02 | Verificación | G1-OIDO: candidata v176 probada en una copia local (8 pruebas en `AMA_QUALITY_CONTROL.md` §4): guitarra 36/36 con «Entreno mi oído» (antes 0/36); las otras 4 carreras sin cambios (144/144); consola sin errores; 375 px, teclado y A++ correctos. Versión viva = v175. No se publicó. Pendiente: prueba del director en su teléfono y su aprobación |
 | 2026-12-02 | Modificación | G1-OIDO: `oido.js` (`odTipo` reconoce las claves `…-cN`) y `subir_oido.js` nuevo. Sin cambios en textos de clases, láminas, videos ni producción (SIN IMPACTO audiovisual, comprobado). M4 pasa a «En curso» |
 | 2026-12-02 | Incidencia | G1-OIDO: `subir_diseno_n1.js` reescribió 114 láminas de `*_img/` al generar la línea de base, aunque se corrió sin `--repo`. Se revirtió de inmediato con `git checkout` (0 cambios; fotos del video C02 con las mismas SHA-1). No se usa ese script para esta orden (INST-16) |
