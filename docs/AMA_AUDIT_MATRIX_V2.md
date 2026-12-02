@@ -22,7 +22,7 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | A1 | Alto | La plataforma no estaba en el repositorio | Resuelto | `contenido/plataforma/publicada/plataforma.html`, se actualiza en cada versión (f3236d1) |
 | A2 | Alto | Guardar y entregar exige cuenta de claude.ai e invitación | Decisión del director | Elegir el alojamiento definitivo antes de inscripciones masivas (fase 3) |
 | A3 | Alto | Plataforma monolítica armada con parches | Pendiente | Separar datos, estilos y código (fase 3). Mitigación: módulos `*.js` con scripts `subir_*.js` repetibles |
-| A4 | Alto | El paso «Ver» no tiene videos | En curso | Clase 1 de guitarra: sin video cargado (G1-15). 12 guiones de Guitarra N1 listos (https://claude.ai/artifact/44L5yheoKrQvdcGK4yNWXw); carpetas de producción en `videos/` (sin commit); clase 9 en prueba |
+| A4 | Alto | El paso «Ver» no tiene videos | En curso | Guitarra N1 clase 3: máster 1080p aprobado (V2, Release `AMA_G_N1_C03-final-9`, `ama-production-system`). Clase 1 de guitarra: sin video cargado (G1-15). 12 guiones de Guitarra N1 listos (https://claude.ai/artifact/44L5yheoKrQvdcGK4yNWXw); carpetas de producción en `videos/` (sin commit); clase 9 en prueba |
 | A5 | Alto | «Música e IA» anunciada y no dictada | Resuelto | Escondida en `index.html` hasta tenerla (f3236d1) |
 | A6 | Alto | Docentes de relleno en la página pública | Resuelto | Sección escondida en comentarios hasta tener el equipo (f3236d1) |
 | A7 | Alto | Premio «Acorde de Re» con Re–Fa–La | Resuelto | Re–Fa♯–La en `retos.js` (v162) |

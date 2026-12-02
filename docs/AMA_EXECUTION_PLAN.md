@@ -98,6 +98,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | Video Guitarra N1 Clase 03 «El sonido de mi guitarra»: versión oficial V2 aprobada por el director; máster `AMA_G_N1_C03_FINAL_1080p.mp4` (7:22,2; −16,0 LUFS; −2,4 dBTP) en la Release privada `AMA_G_N1_C03-final-9` del repositorio `ama-production-system`; V2 de respaldo en `AMA_G_N1_C03-preliminar720-8`. Producción consolidada en `main` de ese repositorio (e0bc8cc), sin reescribir historial |
+| 2026-12-02 | Decisión | El director incorporó el principio obligatorio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (`CLAUDE.md` §2, control de calidad §2.11, protocolo AMA Motion & Sound §6) y los componentes reutilizables de video: vibración de cuerdas, recorrido del sonido, comparador de timbres, mástil didáctico y octavas (protocolo §7) |
 | 2026-12-01 | Modificación | v175 publicada: G1-MASTIL en Guitarra N1 clases 4, 6 y 7 (clase 3 sin cambios). Versión viva idéntica a `publicada/plataforma.html`; 20 reglas de la base conservadas; láminas sin cambios. Punto de restauración: v174 (`334accb`) |
 | 2026-12-01 | Decisión | El director aprobó la clase 7 de G1-MASTIL (10 de 10 pruebas en su teléfono, sin observaciones) y autorizó la v175 |
 | 2026-11-30 | Incidencia | AMA-ML-11A (G1-18): la lámina N1_cuerdas_1y2 es correcta (MI final con plica = blanca; 4/4 en los 4 compases; pentagrama y tablatura coinciden). El error fue del análisis anterior. Lámina sin cambios; corregida solo la duración del MI en la reproducción de Lee y toca. Lee y toca evalúa la identificación y el orden de las notas, no el ritmo |

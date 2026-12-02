@@ -65,6 +65,15 @@ Cada procedimiento debe hacer la educación:
 - **Simple:** Inicio mínimo, «Volver» siempre visible, una idea por pantalla, «clase» (no «lección»). Los cambios se hacen «solo si aplica y es necesario».
 - **Logro demostrado:** una competencia se aprueba por lo que el estudiante demuestra, no por el tiempo que pasa en la plataforma.
 
+**Principio pedagógico obligatorio · MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR** (todas las carreras, clases y videos):
+
+- **Mostrar:** representar visualmente el concepto, el instrumento o la técnica.
+- **Escuchar:** una demostración sonora cuando corresponda.
+- **Comprender:** explicarlo con lenguaje sencillo, ejemplos y animaciones educativas.
+- **Practicar:** que el estudiante aplique lo aprendido con ejercicios, desafíos o actividades guiadas.
+
+Se adapta al objetivo de cada clase. En los videos se controla con `scripts/audit/pedagogia.mjs` del sistema de producción (protocolo AMA Motion & Sound §6).
+
 **Metodología AMA de 10 pasos**, cuando la clase lo permite: Descubrir, Comprender, Observar, Escuchar, Interactuar, Practicar, Evaluar, Retroalimentar, Consolidar y Avanzar. No es una plantilla rígida.
 
 ## 3. Evolución de los recursos (respaldando siempre los originales)

@@ -33,6 +33,7 @@ Una clase no está terminada hasta cumplir todo:
 8. **Dispositivos:** 375 px sin desplazamiento horizontal; escritorio; conexión lenta.
 9. **Rendimiento:** láminas de menos de 150 KB; sin errores de consola.
 10. **Aprendizaje:** la misión o evaluación exige logro demostrado, no tiempo en la plataforma.
+11. **Principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR:** la clase (y su video) cubre los cuatro momentos; ninguna demostración sin imagen que la muestre ni explicación sin práctica posterior.
 11. **Edades:** el lenguaje y el tono sirven a niños, jóvenes, adultos y adultos mayores, sin infantilizar.
 12. **Ficha de la carrera:** se cumplen las reglas propias de su sección en `CLAUDE.md` §5. Si la carrera aún no tiene ficha, se aplican las generales y se avisa al director.
 13. **Respaldo:** todo original sustituido o retirado está en `contenido/respaldo/` o en el historial de Git, y anotado en la bitácora.
@@ -103,6 +104,7 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-11-30 | AMA-ML-11 | candidata | Teléfono real del director (vista previa) | 10 de 10 pruebas satisfactorias | Aprobada |
 | 2026-12-01 | AMA-ML-12 | v175 | Candidata reconstruida desde v174 igual a la validada; versión viva frente a `publicada/plataforma.html`; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
 | 2026-11-30 | AMA-ML-11A | candidata (sin publicar) | N1_cuerdas_1y2: plicas, compases y tablatura; reproducción de Lee y toca | Lámina correcta (4+4+4+4); reproducción sincronizada (MI blanca, DO redonda); 12 notas en el mismo orden; sin errores | Probada |
+| 2026-12-02 | AMA-C03-03 | Video C03 final | Máster `AMA_G_N1_C03_FINAL_1080p.mp4`: 1920×1080 16:9, 30 fps, 13 266/13 266 fotogramas, 7:22,2; AAC 48 kHz; −16,0 LUFS, −2,4 dBTP; subtítulos idénticos a V2; regresión C01 L08 idéntica píxel a píxel | Correcto | Aprobada (V2 por el director) |
 | 2026-11-29 | SMI-01 | — | Las 4 Skills tienen nombre y descripción válidos, y `.claude/skills/` no está ignorado por Git | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | Los enlaces de `CLAUDE.md` a `docs/` y a las rutas de contenido existen | Correcto | Probada |
 | 2026-11-29 | SMI-01 | — | La unión con `main` no tiene conflictos (prueba en seco) y no cambia la página pública ni la plataforma | Correcto | Probada |
