@@ -41,6 +41,8 @@ B  (f)   | C    | D    | G    | Em   |
 A  (p)   | G    | Em   | C    | D    |   | G   (final)
 ```
 
+[[rasgueo-c23]]
+
 ### ✏️ Escribo
 - Ordena de más suave a más fuerte: f · p · mf · pp · ff · mp → ______________________
 - ¿Qué letra lleva la parte que vuelve en la forma [[nn:A – B – A]]? ______

@@ -30,6 +30,8 @@ La misma progresión, con un estilo distinto en cada vuelta. Sigo el orden de ab
 Vuelta 1: balada · 2: pop · 3: caribeño · 4: shuffle · 5: balada (final)
 ```
 
+[[rasgueo-c30]]
+
 ### ✏️ Escribo
 - ¿Qué diferencia hay entre contratiempo y síncopa? ______________________
 - ¿Cuántas notas caben en un tresillo? ______ ¿En el espacio de cuántas? ______

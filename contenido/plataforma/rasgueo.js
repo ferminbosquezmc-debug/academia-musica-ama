@@ -26,6 +26,22 @@ const RGPAT = {
   7: { nom: 'Patrón 3 · balada y pop', sym: '↓ · ↓↑ · ↑ ↓↑', cel: 'D·DU·UDU', acento: true, ac: ['GM', 'Em', 'CM', 'DM', 'GM', 'Em', 'CM', 'DM'], cif: ['G', 'Em', 'C', 'D', 'G', 'Em', 'C', 'D'] },
   8: { nom: 'Patrón 4 · vals 3/4', sym: 'p ↓ ↓', cel: 'B·D·D·', num: 3, acento: true, ac: ['GM', 'GM', 'CM', 'GM', 'DM', 'DM', 'GM', 'GM', 'CM', 'CM', 'GM', 'Em', 'DM', 'DM', 'GM', 'GM'], cif: ['G', 'G', 'C', 'G', 'D', 'D', 'G', 'G', 'C', 'C', 'G', 'Em', 'D', 'D', 'G', 'G'] },
   9: { nom: 'Patrón 3 con C – F – G – C', sym: '↓ · ↓↑ · ↑ ↓↑', cel: 'D·DU·UDU', acento: true, ac: ['CM', 'Fp', 'GM', 'CM', 'CM', 'Fp', 'GM', 'CM'], cif: ['C', 'F', 'G', 'C', 'C', 'F', 'G', 'C'] },
+  /* G-3 (2026-12-02), clase 23 (Guitarra N2): semicorcheas (↓↑↓↑ en cada pulso, «ti-ri-ti-ri», Em), escalera de dinámicas y crescendo
+     (patrón 1 con G: p, mf, f), y la «Canción del puente»: A suave (p) con arpegio p-i-m-a y B fuerte (f) con el patrón 3 (síncopa).
+     Clase 30 (Guitarra N3): los cinco estilos de G3_estilos, leídos de la lámina, con G – Em – C – D (dos compases por acorde):
+     balada p-i-m-a · pop ↓ · ↓↑ · ↑ ↓↑ · vals 3/4 p ↓ ↓ · caribeño p ✕ · ✕ p ✕ · ✕ (✕ = golpe apagado) · shuffle ↓ · ↓ en tresillo (E7 y A7).
+     sub = celdas por pulso (2 corcheas, 3 tresillo, 4 semicorcheas) · dyn = dinámica de cada compás.
+     Arpegio: p = bajo del acorde (pulgar) · i = 3.ª cuerda · m = 2.ª · a = 1.ª. */
+  10: { nom: 'Semicorcheas', sym: '↓↑↓↑ en cada pulso', cel: 'DUDUDUDUDUDUDUDU', sub: 4, ac: ['Em', 'Em', 'Em', 'Em'], cif: ['Em', 'Em', 'Em', 'Em'] },
+  11: { nom: 'Escalera de dinámicas', sym: 'p · mf · f', cel: 'D·D·D·D·', ac: Array(12).fill('GM'), cif: Array(12).fill('G'), dyn: ['p', 'p', 'p', 'p', 'mf', 'mf', 'mf', 'mf', 'f', 'f', 'f', 'f'] },
+  12: { nom: 'Crescendo', sym: 'de p a f', cel: 'D·D·D·D·', ac: ['GM', 'GM', 'GM', 'GM'], cif: ['G', 'G', 'G', 'G'], dyn: ['p', 'mp', 'mf', 'f'] },
+  13: { nom: 'Canción del puente · A (p)', sym: 'p i m a', cel: 'BimaBima', ac: ['GM', 'Em', 'CM', 'DM', 'GM', 'Em', 'CM', 'DM'], cif: ['G', 'Em', 'C', 'D', 'G', 'Em', 'C', 'D'], dyn: Array(8).fill('p') },
+  14: { nom: 'Canción del puente · B (f)', sym: '↓ · ↓↑ · ↑ ↓↑', cel: 'D·DU·UDU', acento: true, ac: ['CM', 'DM', 'GM', 'Em', 'CM', 'DM', 'GM', 'GM'], cif: ['C', 'D', 'G', 'Em', 'C', 'D', 'G', 'G'], dyn: Array(8).fill('f') },
+  15: { nom: 'Balada', sym: 'p i m a', cel: 'BimaBima', ac: ['GM', 'GM', 'Em', 'Em', 'CM', 'CM', 'DM', 'DM'], cif: ['G', 'G', 'Em', 'Em', 'C', 'C', 'D', 'D'] },
+  16: { nom: 'Pop · síncopa', sym: '↓ · ↓↑ · ↑ ↓↑', cel: 'D·DU·UDU', acento: true, ac: ['GM', 'GM', 'Em', 'Em', 'CM', 'CM', 'DM', 'DM'], cif: ['G', 'G', 'Em', 'Em', 'C', 'C', 'D', 'D'] },
+  17: { nom: 'Vals 3/4', sym: 'p ↓ ↓', cel: 'B·D·D·', num: 3, acento: true, ac: ['GM', 'GM', 'Em', 'Em', 'CM', 'CM', 'DM', 'DM'], cif: ['G', 'G', 'Em', 'Em', 'C', 'C', 'D', 'D'] },
+  18: { nom: 'Caribeño', sym: 'p ✕ · ✕ p ✕ · ✕', cel: 'BX·XBX·X', ac: ['GM', 'GM', 'Em', 'Em', 'CM', 'CM', 'DM', 'DM'], cif: ['G', 'G', 'Em', 'Em', 'C', 'C', 'D', 'D'] },
+  19: { nom: 'Shuffle · tresillo', sym: '↓ · ↓ en cada pulso', cel: 'D·DD·DD·DD·D', sub: 3, acento: true, ac: ['E7', 'E7', 'A7', 'A7', 'E7', 'E7', 'A7', 'A7'], cif: ['E7', 'E7', 'A7', 'A7', 'E7', 'E7', 'A7', 'A7'] },
   4: { nom: 'Redondas con el pulgar', sym: '↓ en el 1 de cada compás', cel: 'D·······', ac: ['Em', 'EM', 'Em', 'EM', 'Em', 'EM', 'Em', 'EM'], cif: ['Em', 'EM', 'Em', 'EM', 'Em', 'EM', 'Em', 'EM'] } };
 const RGEXP11 = '<p class="mute" style="font-size:15px;margin:4px 0 6px">Primero entiende el movimiento; después lo tocas con el metrónomo.</p><ul>'
     + '<li><b class="rg-d">↓ Abajo</b>: la mano va hacia el suelo y pasa de la cuerda grave a la aguda. Suena más fuerte.</li>'
@@ -33,6 +49,19 @@ const RGEXP11 = '<p class="mute" style="font-size:15px;margin:4px 0 6px">Primero
     + '<li><b>El pulso</b> se cuenta <b>1, 2, 3, 4</b>. En el <b>rasgueo 1</b> hay un ↓ en cada pulso (negras). En el <b>rasgueo 2</b> hay ↓ en el pulso y ↑ en el «y», justo en medio (corcheas).</li>'
     + '<li>El movimiento sale de la <b>muñeca</b>, no de todo el brazo.</li></ul>';
 const RGCFG = {
+  'rasgueo-c23': { id: 'rg-c23', st: 'rg23', pats: [10, 11, 12, 13, 14], titulo: '🎸 Semicorcheas, dinámicas y la «Canción del puente», con sonido',
+    exp: '<p class="mute" style="font-size:15px;margin:4px 0 6px">Escucha cada ejercicio y obsérvalo; después tócalo con el metrónomo.</p><ul>'
+      + '<li><b>Semicorcheas:</b> 4 golpes en cada pulso, <b>↓↑↓↑</b> («ti-ri-ti-ri»). Empieza lento: baja el tempo a 50 con 🐢.</li>'
+      + '<li><b>Dinámicas:</b> el mismo rasgueo en <b>p</b> (suave), <b>mf</b> (medio fuerte) y <b>f</b> (fuerte). En el crescendo cada compás suena un poco más fuerte.</li>'
+      + '<li><b>«Canción del puente»:</b> la parte A suave, con arpegio <b>p-i-m-a</b> (p = bajo con el pulgar; i, m y a = 3.ª, 2.ª y 1.ª cuerda); la parte B fuerte, con el patrón 3. Su ↑ de la «y» del 2 se deja sonar sobre el 3: la <b>síncopa</b>.</li>'
+      + '<li>En «Interpreta», el bajo y las letras del arpegio se marcan con ↓.</li></ul>' },
+  'rasgueo-c30': { id: 'rg-c30', st: 'rg30', pats: [15, 16, 17, 18, 19], titulo: '🎸 Cinco estilos, con sonido',
+    exp: '<p class="mute" style="font-size:15px;margin:4px 0 6px">Los estilos de la lámina con G – Em – C – D, dos compases por acorde. El shuffle, con E7 y A7.</p><ul>'
+      + '<li><b>Balada:</b> arpegio p-i-m-a en corcheas. <b>Pop:</b> la síncopa del patrón 3.</li>'
+      + '<li><b>Vals:</b> compás de 3/4, bajo con el pulgar y dos rasgueos.</li>'
+      + '<li><b>Caribeño:</b> bajo con el pulgar en el 1 y el 3; <b>✕ golpe apagado</b> (un «chas» corto) en todas las «y».</li>'
+      + '<li><b>Shuffle:</b> tresillo «tri-o-la» en cada pulso; suenan la 1.ª y la 3.ª sílaba: largo-corto. Practícalo a 70 BPM.</li>'
+      + '<li>En «Interpreta», el bajo, el arpegio y el golpe apagado se marcan con ↓.</li></ul>' },
   'rasgueo-c17': { id: 'rg-c17', st: 'rg17', pats: [5, 6, 7, 8], titulo: '🎸 Los cuatro patrones, con sonido y acento',
     exp: '<p class="mute" style="font-size:15px;margin:4px 0 6px">Los patrones de la lámina, con el acento en el 1 (el golpe un poco más fuerte).</p><ul>'
       + '<li>La mano se mueve <b>siempre</b> abajo-arriba, como un péndulo, aunque no toque: <b>↓</b> en los números y <b>↑</b> en las «y».</li>'
@@ -53,6 +82,11 @@ const RGCFG = {
       + '<li>El acorde suena los <b>4 tiempos</b> (redonda) mientras cuentas 1, 2, 3, 4.</li>'
       + '<li>Mientras cuentas, prepara el acorde siguiente: EM es Em + el dedo 1.</li></ul>' } };
 const RGCEL = ['1', 'y', '2', 'y', '3', 'y', '4', 'y'];
+const rgSub = P => P.sub || 2;
+const rgCel = P => { const u = rgSub(P); if (u === 2) return RGCEL; const L = []; for (let b = 1; b <= P.cel.length / u; b++) L.push(...(u === 3 ? [String(b), '', 'a'] : [String(b), 'ri', 'ti', 'ri'])); return L; };
+const RGDYN = { pp: .35, p: .5, mp: .7, mf: .9, f: 1.2, ff: 1.45 };
+const rgSim = x => x === 'D' ? '↓' : x === 'B' ? 'p' : x === 'U' ? '↑' : x === 'X' ? '✕' : 'ima'.includes(x) ? x : '·';
+const rgDesc = x => x === 'D' ? 'abajo' : x === 'U' ? 'arriba' : x === 'B' ? 'bajo con el pulgar' : x === 'X' ? 'golpe apagado' : 'ima'.includes(x) ? 'dedo ' + x : 'sin golpe';
 let RGK = 'rasgueo-c11';
 const rgC = k => RGCFG[k || RGK];
 const rgSt = k => { const c = rgC(k); return (S[c.st] = S[c.st] || {}); };
@@ -63,9 +97,14 @@ const rgBpmMax = (st, md) => md === 'int' ? Math.max(60, (st['best' + rgPn(st, r
 const rgBpm = (st, md) => Math.min(Math.max(st.bpm || 60, 40), rgBpmMax(st, md));
 /* Golpes del patrón: [compás, celda, dirección, tiempo en pulsos] */
 const rgN = P => P.num || 4;
-const rgGolpes = P => { const g = [], N = rgN(P); P.ac.forEach((_, c) => [...P.cel].forEach((x, i) => { if (x !== '·') g.push([c, i, x, c * N + i / 2, !!P.acento && i === 0]); })); return g; };
+const rgGolpes = P => { const g = [], N = rgN(P), u = rgSub(P); P.ac.forEach((_, c) => [...P.cel].forEach((x, i) => { if (x !== '·') g.push([c, i, x, c * N + i / u, !!P.acento && i === 0]); })); return g; };
 /* Un golpe del acorde: ↓ de la cuerda grave a la aguda (todas las que suenan); ↑ de la aguda a la grave, solo las agudas y más suave */
-function rgGolpe(ac, up, t, bajo, acc) { const sh = (VIG.find(x => x[0] === ac) || [])[1] || (typeof ACF !== 'undefined' && ACF[ac] && ACF[ac].f); if (!sh) return; const op = viOpen('guitarra'), o = sh.map((f, i) => [6 - i, f]).filter(x => x[1] >= 0), k = acc ? 1.35 : 1;
+/* Golpe apagado (✕): un «chas» corto de ruido filtrado, sin nota */
+function rgChas(t, k) { const a = AC(), n = Math.floor(a.sampleRate * .07), b = a.createBuffer(1, n, a.sampleRate), d = b.getChannelData(0); for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3);
+  const s = a.createBufferSource(), f = a.createBiquadFilter(), g = a.createGain(); s.buffer = b; f.type = 'bandpass'; f.frequency.value = 2200; f.Q.value = .8; g.gain.value = .9 * (k || 1); s.connect(f).connect(g).connect(a.destination); s.start(t); }
+function rgGolpe(ac, up, t, bajo, acc, x, dk) { const sh = (VIG.find(x => x[0] === ac) || [])[1] || (typeof ACF !== 'undefined' && ACF[ac] && ACF[ac].f); if (!sh) return; const op = viOpen('guitarra'), o = sh.map((f, i) => [6 - i, f]).filter(x => x[1] >= 0), k = (acc ? 1.35 : 1) * (dk || 1);
+  if (x === 'X') return rgChas(t, k);
+  if (x && 'ima'.includes(x)) { const cu = { i: 3, m: 2, a: 1 }[x], p = o.find(y => y[0] === cu); if (p) return viPluck(op[cu - 1] + p[1], t, false, .9 * k, 5000); return; }
   if (bajo) { const [s, f] = o[0]; return viPluck(op[s - 1] + f, t, true, 1.1 * k); }
   if (up) o.filter(x => x[0] <= 4).reverse().forEach(([s, f], j) => viPluck(op[s - 1] + f, t + j * .016, false, (.55 - j * .06) * k, 7500));
   else o.forEach(([s, f], j) => viPluck(op[s - 1] + f, t + j * .03, false, (1.05 + j * .04) * k, 3800)); }
@@ -79,11 +118,11 @@ function rgHtml(k) { if (k) RGK = k; const C = rgC(), st = rgSt(), pn = rgPn(st,
     + '<div class="pl-op ml-tempo" role="group" aria-label="Tempo"><button class="btn ghost" data-rgt="-"' + (b <= 40 ? ' disabled' : '') + ' aria-label="Más lento: bajar 5">🐢 −5</button>'
     + '<span class="ml-bpm"><b>' + b + '</b> BPM</span><button class="btn ghost" data-rgt="+"' + (b >= mx ? ' disabled' : '') + ' aria-label="Más rápido: subir 5">🐇 +5</button></div>'
     + (md === 'int' && b >= mx ? '<p class="mute ml-r">' + (best ? 'Para subir a ' + (mx + 5) + ' BPM, logra primero el rasgueo a ' + mx + '.' : 'Empieza a 60 BPM. Cuando lo logres, se abre 65.') + '</p>' : '')
-    + '<div class="rg-ac" aria-label="Acordes, un compás cada uno">' + P.cif.map((a, c) => '<span data-rgc="' + c + '">' + a + '</span>').join('<i>|</i>') + '</div>'
-    + '<div class="rg-g" style="grid-template-columns:repeat(' + P.cel.length + ',minmax(0,1fr))" role="img" aria-label="' + P.nom + ': ' + [...P.cel].map((x, i) => RGCEL[i] + ' ' + (x === 'D' ? 'abajo' : x === 'U' ? 'arriba' : x === 'B' ? 'bajo con el pulgar' : 'sin golpe')).join(', ') + '">'
-    + RGCEL.slice(0, P.cel.length).map((x, i) => '<b class="' + (i % 2 ? 'y' : '') + '">' + x + '</b>').join('')
-    + [...P.cel].map((x, i) => '<span data-rgi="' + i + '" class="' + (x === 'D' || x === 'B' ? 'd' : x === 'U' ? 'u' : 'n') + '">' + (x === 'D' ? '↓' : x === 'B' ? 'p' : x === 'U' ? '↑' : '·') + '</span>').join('') + '</div>'
-    + '<div class="rg-big" aria-hidden="true"><span class="rg-flecha">' + (P.cel[0] === 'D' ? '↓' : '↑') + '</span><span class="rg-pul"></span></div>'
+    + '<div class="rg-ac" aria-label="Acordes, un compás cada uno">' + P.cif.map((a, c) => '<span data-rgc="' + c + '">' + a + (P.dyn ? ' <em class="rg-dy">' + P.dyn[c] + '</em>' : '') + '</span>').join('<i>|</i>') + '</div>'
+    + '<div class="rg-g' + (P.cel.length > 8 ? ' rg-gp' : '') + '" style="grid-template-columns:repeat(' + P.cel.length + ',minmax(0,1fr))" role="img" aria-label="' + P.nom + ': ' + [...P.cel].map((x, i) => (rgCel(P)[i] || '·') + ' ' + rgDesc(x)).join(', ') + '">'
+    + rgCel(P).map((x, i) => '<b class="' + (i % rgSub(P) ? 'y' : '') + '">' + x + '</b>').join('')
+    + [...P.cel].map((x, i) => '<span data-rgi="' + i + '" class="' + (x === 'U' ? 'u' : x === '·' ? 'n' : x === 'X' ? 'x' : 'd') + '">' + rgSim(x) + '</span>').join('') + '</div>'
+    + '<div class="rg-big" aria-hidden="true"><span class="rg-flecha">' + (P.cel[0] === 'U' ? '↑' : '↓') + '</span><span class="rg-pul"></span></div>'
     + '<div class="pl-op">' + (md === 'int' ? '<button class="btn" data-rgx="int">▶ Empezar</button>' : '<button class="btn" data-rgx="obs">▶ Escuchar el rasgueo</button>') + '<button class="btn ghost" data-rgx="stop">⏹ Detener</button></div>'
     + '<div class="rg-tap' + (C.solo ? ' rg-1' : '') + '" role="group" aria-label="Golpes"><button class="rg-b rg-d" data-rgd="D" aria-label="Golpe hacia abajo">↓<small>Abajo</small></button>' + (C.solo ? '' : '<button class="rg-b rg-u" data-rgd="U" aria-label="Golpe hacia arriba">↑<small>Arriba</small></button>') + '</div>'
     + '<p class="ml-info rg-info" aria-live="polite">' + (md === 'int' ? 'Toca ▶ Empezar: suenan 4 clics y entras con el primer golpe. Toca ' + (C.solo ? '↓ (o la flecha ↓ del teclado)' : '↓ o ↑ (o las flechas del teclado)') + ' en cada golpe.' : 'Toca ▶ Escuchar el rasgueo, o ' + (C.solo ? '↓' : '↓ y ↑') + ' para oír cada golpe.') + '</p>'
@@ -94,20 +133,20 @@ const rgUsa = root => { RGK = root.dataset.rgk; return root; };
 function rgVer(root, c, i, dir) { root.querySelectorAll('.rg-g span').forEach(x => x.classList.toggle('now', +x.dataset.rgi === i));
   root.querySelectorAll('.rg-ac span').forEach(x => x.classList.toggle('now', +x.dataset.rgc === c));
   const f = root.querySelector('.rg-flecha'), p = root.querySelector('.rg-pul');
-  if (f) { f.textContent = dir === 'U' ? '↑' : '↓'; f.className = 'rg-flecha ' + (dir === 'U' ? 'u' : 'd') + ' on'; void f.offsetWidth; }
-  if (p) p.textContent = c < 0 ? '' : 'Compás ' + (c + 1) + ' · ' + (i % 2 ? '«y»' : 'pulso ' + (i / 2 + 1)) + ' · ' + (dir === 'U' ? 'arriba' : 'abajo'); }
+  if (f) { f.textContent = dir === 'U' ? '↑' : dir === 'X' ? '✕' : dir === 'B' || 'ima'.includes(dir) ? rgSim(dir) : '↓'; f.className = 'rg-flecha ' + (dir === 'U' ? 'u' : 'd') + ' on'; void f.offsetWidth; }
+  if (p) { const P = rgPat(rgSt()), u = rgSub(P); p.textContent = c < 0 ? '' : 'Compás ' + (c + 1) + ' · ' + (i % u ? (u === 2 ? '«y»' : 'entre pulsos') : 'pulso ' + (i / u + 1)) + ' · ' + rgDesc(dir) + (P.dyn ? ' · ' + P.dyn[c] : ''); } }
 /* Programa un sonido justo antes de su hora (60 ms), para poder detenerlo */
 function rgAt(t, fn) { const a = AC(); RGT.push(setTimeout(fn, Math.max(0, (t - a.currentTime - .06) * 1000))); }
 function rgObs(root) { rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
   const N = rgN(P), beat = 60 / rgBpm(st, 'obs'), t0 = a.currentTime + .3, osc = [], G = rgGolpes(P), fin = P.ac.length * N;
   const i = root.querySelector('.rg-info'); i.setAttribute('aria-live', 'off'); i.textContent = 'Suena ' + P.nom.toLowerCase() + ' con ' + P.cif.join(' | ') + '.';
   for (let n = 0; n < fin; n++) { const t = t0 + n * beat; rgAt(t, () => mlClic(t, n % N === 0, osc)); }
-  G.forEach(([c, ci, d, tp, acc]) => { const t = t0 + tp * beat; rgAt(t, () => { rgGolpe(P.ac[c], d === 'U', t, d === 'B', acc); RGT.push(setTimeout(() => root.isConnected && rgVer(root, c, ci, d), 60)); }); });
+  G.forEach(([c, ci, d, tp, acc]) => { const t = t0 + tp * beat; rgAt(t, () => { rgGolpe(P.ac[c], d === 'U', t, d === 'B', acc, d, P.dyn && RGDYN[P.dyn[c]]); RGT.push(setTimeout(() => root.isConnected && rgVer(root, c, ci, d), 60)); }); });
   RGT.push(setTimeout(() => { if (!i.isConnected) return; i.setAttribute('aria-live', 'polite'); rgVer(root, -1, -1, 'D');
     i.innerHTML = 'Sonó el rasgueo completo. Ahora tócalo tú en la guitarra, o pasa a «Interpreta».'; }, (t0 + fin * beat - a.currentTime + .2) * 1000)); }
 function rgInt(root) { rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
   const N = rgN(P), bpm = rgBpm(st, 'int'), beat = 60 / bpm, G = rgGolpes(P), fin = P.ac.length * N, t0 = a.currentTime + .3 + N * beat, osc = [];
-  const paso = beat * (/U/.test(P.cel) ? .5 : 1);
+  const paso = beat * Math.min(1, ...G.slice(1).map((g, j) => g[3] - G[j][3]).filter(x => x > 0));
   RGI = { G, t0, beat, bpm, j: 0, res: [], tol: Math.min(.25, .4 * paso), P, k: RGK };
   for (let n = -N; n < fin; n++) { const t = t0 + n * beat; rgAt(t, () => mlClic(t, ((n % N) + N) % N === 0, osc)); }
   const i = root.querySelector('.rg-info'); i.setAttribute('aria-live', 'off');
@@ -124,7 +163,7 @@ function rgToca(root, dir) { rgUsa(root); if (rgC().solo && dir === 'U') return;
     i.setAttribute('aria-live', 'polite'); i.innerHTML = (dir === 'U' ? '↑ <b>Arriba</b>: de la cuerda aguda hacia la grave, solo las agudas, más suave.' : '↓ <b>Abajo</b>: de la cuerda grave a la aguda, todas, más fuerte.') + ' Acorde ' + P.cif[c] + '.'; return; }
   if (RGI.k !== RGK) return; rgVence(root); if (!RGI) return; const j = RGI.j; if (j >= RGI.G.length) return; const [c, , d, tp] = RGI.G[j], t = RGI.t0 + tp * RGI.beat, now = a.currentTime;
   if (now < t - RGI.tol) { i.textContent = '⏳ Todavía no: espera el golpe.'; return; }
-  rgGolpe(P.ac[c], dir === 'U', now, d === 'B' && dir === 'D'); const ok = dir === (d === 'U' ? 'U' : 'D'); RGI.res[j] = ok ? 'ok' : 'mal'; RGI.j++;
+  rgGolpe(P.ac[c], dir === 'U', now, d === 'B' && dir === 'D', false, dir === 'D' && d !== 'D' && d !== 'B' ? d : null, P.dyn && RGDYN[P.dyn[c]]); const ok = dir === (d === 'U' ? 'U' : 'D'); RGI.res[j] = ok ? 'ok' : 'mal'; RGI.j++;
   i.textContent = ok ? '✓ ' + (d === 'U' ? '↑' : '↓') : '✗ Era ' + (d === 'U' ? '↑ arriba' : '↓ abajo') + '.'; rgCuenta(root);
   if (RGI.j >= RGI.G.length) RGT.push(setTimeout(() => rgFin(root), 300)); }
 function rgFin(root) { if (!RGI) return; RGK = RGI.k; const st = rgSt(), k = 'best' + rgPn(st, rgC()), r = RGI.res, n = RGI.G.length, bpm = RGI.bpm, G = RGI.G;
@@ -136,7 +175,7 @@ function rgFin(root) { if (!RGI) return; RGK = RGI.k; const st = rgSt(), k = 'be
   i.innerHTML = '<b>' + ok + ' de ' + n + '</b> golpes correctos y a tiempo a ' + bpm + ' BPM · ' + (C.solo ? '' : '✗ dirección equivocada: ' + mal + ' · ') + '⏱ tarde o sin tocar: ' + tarde + '.'
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(rasgueo-c(?:9|10|11|17|20))\]\]<\/p>/g, (_, k) => { try { return rgHtml(k); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(rasgueo-c(?:9|10|11|17|20|23|30))\]\]<\/p>/g, (_, k) => { try { return rgHtml(k); } catch (e) { return ''; } }); }; }
 document.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('.rg [data-rgd]'); if (!b) return; e.preventDefault(); rgToca(b.closest('.rg'), b.dataset.rgd); });
 document.addEventListener('keydown', e => { const root = e.target.closest && e.target.closest('.rg'); if (!root) return;
   const b = e.target.closest('[data-rgd]'), d = e.key === 'ArrowDown' ? 'D' : e.key === 'ArrowUp' ? 'U' : b && (e.key === 'Enter' || e.key === ' ') ? b.dataset.rgd : null;
@@ -154,7 +193,7 @@ document.addEventListener('click', e => { const t = e.target; if (!t.closest) re
     + '.rg-ac{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin:10px 0 0;font-weight:700}.rg-ac span{min-width:2.4em;text-align:center;padding:4px 6px;border:1px solid var(--line);border-radius:8px}.rg-ac span.now{border-color:var(--gold2);box-shadow:0 0 0 2px var(--gold2)}.rg-ac i{color:var(--mute);font-style:normal}'
     + '.rg-g{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin-top:10px;text-align:center}.rg-g b{font-size:14px;color:var(--gold2)}.rg-g b.y{opacity:.65;font-weight:400}'
     + '.rg-g span{height:40px;line-height:40px;border-radius:8px;font-size:22px;font-weight:700}.rg-g .d{background:var(--gold);color:#000}.rg-g .u{background:#fbf7ef;color:#000}.rg-g .n{border:1px dashed #5a5240;color:#5a5240}'
-    + '.rg-g span.now{outline:3px solid #fff;outline-offset:2px;transform:scale(1.08)}'
+    + '.rg-g span.now{outline:3px solid #fff;outline-offset:2px;transform:scale(1.08)}.rg-g .x{background:#3a3226;color:#fbf7ef}.rg-gp{gap:2px}.rg-gp span{font-size:15px;height:34px;line-height:34px;border-radius:6px}.rg-gp b{font-size:11px}.rg-dy{font-style:italic;font-weight:600;color:var(--gold2);font-family:Georgia,serif}'
     + '.rg-big{display:flex;align-items:center;gap:14px;margin-top:10px;min-height:64px}.rg-flecha{font-size:52px;line-height:1;font-weight:700;width:60px;text-align:center}.rg-flecha.d{color:var(--gold2)}.rg-flecha.u{color:#bfe3f5}'
     + '.rg-flecha.on.d{animation:rgab .25s ease-out}.rg-flecha.on.u{animation:rgar .25s ease-out}@keyframes rgab{from{transform:translateY(-14px)}}@keyframes rgar{from{transform:translateY(14px)}}'
     + '.rg-pul{font-size:16px}'

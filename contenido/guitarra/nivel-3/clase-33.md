@@ -38,6 +38,13 @@ Hoy tocas un **estudio original de la academia, escrito al estilo de Sor**.
 - ☐ **5. Todo junto,** lento (50 BPM), y subo de 5 en 5 cuando salga limpio tres veces.
 - ☐ **6. Expresión:** frase [[nn:A]] suave (**p**); frase [[nn:B]] un poco más fuerte (**mf**) y vuelvo a **p** en el final. Hago un pequeño **calderón** en el último DO.
 
+### 🎵 Interpreto · «Estudio en Do»
+Primero la melodía sola (paso 4) y después la obra completa (paso 5), con el metrónomo y la expresión del paso 6.
+
+[[mastil-c33m]]
+
+[[mastil-c33]]
+
 ### ✏️ Escribo
 - ¿Qué cadencia hay en los compases 7–8? ______
 - ¿Qué dedo toca la melodía? ______ ¿Y el bajo? ______
