@@ -67,10 +67,10 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 
 | # | Hallazgo | Estado | Evidencia |
 | --- | --- | --- | --- |
-| INST-01 | `CLAUDE.md` no tenía reglas propias de piano, batería, canto, Audio Técnica, Música e IA ni del Nivel 4 | Resuelto (falta la aprobación) | `CLAUDE.md` §5, fichas 5.1 a 5.8 |
-| INST-02 | No había Skills permanentes del proyecto | Resuelto (falta la aprobación) | `.claude/skills/ama-auditar`, `ama-crear`, `ama-actualizar` y `ama-validar` |
-| INST-03 | No había un mecanismo para que las carreras nuevas adopten los estándares | Resuelto (falta la aprobación) | `CLAUDE.md` §0 (herencia automática) y §6 (ficha de carrera nueva) |
-| INST-04 | No había una regla para respaldar los originales sustituidos o retirados | Resuelto (falta la aprobación) | `CLAUDE.md` §3: `contenido/respaldo/<fecha>_<motivo>/`, nunca se borra |
+| INST-01 | `CLAUDE.md` no tenía reglas propias de piano, batería, canto, Audio Técnica, Música e IA ni del Nivel 4 | Resuelto y aprobado por el director (2026-12-02) | `CLAUDE.md` §5, fichas 5.1 a 5.8 |
+| INST-02 | No había Skills permanentes del proyecto | Resuelto y aprobado por el director (2026-12-02) | `.claude/skills/ama-auditar`, `ama-crear`, `ama-actualizar` y `ama-validar` |
+| INST-03 | No había un mecanismo para que las carreras nuevas adopten los estándares | Resuelto y aprobado por el director (2026-12-02) | `CLAUDE.md` §0 (herencia automática) y §6 (ficha de carrera nueva) |
+| INST-04 | No había una regla para respaldar los originales sustituidos o retirados | Resuelto y aprobado por el director (2026-12-02) | `CLAUDE.md` §3: `contenido/respaldo/<fecha>_<motivo>/`, nunca se borra |
 | INST-05 | No había un principio pedagógico común para clases y videos | Resuelto (decisión del director, 2026-12-02) | MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR en `CLAUDE.md` §2, `AMA_QUALITY_CONTROL.md` §2 punto 11 y el plan de ejecución |
 
 ## 4. Recursos de Guitarra Nivel 1 clasificados

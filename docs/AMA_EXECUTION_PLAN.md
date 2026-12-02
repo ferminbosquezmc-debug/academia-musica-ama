@@ -17,7 +17,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### SMI-01 · Sistema Maestro Institucional (Desarrollada, probada y unida a `main` el 2026-11-29; falta la aprobación del director)
+### SMI-01 · Sistema Maestro Institucional (Aprobada por el director el 2026-12-02, junto con su consolidación SMI-04)
 
 - **Objetivo:** que las instrucciones institucionales valgan para todas las carreras, asignaturas y niveles, presentes y futuros.
 - **Archivos:**
@@ -104,6 +104,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Decisión | El director aprobó formalmente SMI-01 (Sistema Maestro Institucional) y su consolidación SMI-04. Pidió no iniciar G1-07 ni otras modificaciones pedagógicas todavía |
+| 2026-12-02 | Modificación | SMI-04 integrado en `main` con autorización del director: commit `0ac3475` por avance directo, sin force push (`ffba214..0ac3475`). Solo 3 documentos de `docs/`. GitHub Pages se ejecutó con éxito sin cambios en la página pública; la plataforma sigue en v175 |
 | 2026-12-02 | Modificación | SMI-04: consolidación documental. Este plan, `AMA_AUDIT_MATRIX_V2.md` y `AMA_QUALITY_CONTROL.md` al día con v175, G1-MASTIL completada, el video de la clase 3 y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (INST-05). Sin cambios en la plataforma ni en las clases |
 | 2026-12-02 | Verificación | SMI-04: carpeta principal y rama de trabajo avanzadas de `96c7a2c` a `ffba214` solo por avance directo, con autorización del director. Sin conflictos ni sesiones activas. `clases de piano/` (3 PDF) y `videos/` (209 archivos) intactos, comprobado con sha256 |
 | 2026-12-02 | Modificación | Video Guitarra N1 Clase 03 «El sonido de mi guitarra»: versión oficial V2 aprobada por el director; máster `AMA_G_N1_C03_FINAL_1080p.mp4` (7:22,2; −16,0 LUFS; −2,4 dBTP) en la Release privada `AMA_G_N1_C03-final-9` del repositorio `ama-production-system`; V2 de respaldo en `AMA_G_N1_C03-preliminar720-8`. Producción consolidada en `main` de ese repositorio (e0bc8cc), sin reescribir historial |
@@ -155,7 +157,6 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación formal de la v171 (G1-C01-PILOTO): sus pruebas en el teléfono fueron satisfactorias el 2026-11-30 y la v172 que la perfecciona está aprobada, pero falta la palabra del director sobre la v171.
-- La aprobación formal de SMI-01 (Sistema Maestro Institucional: INST-01 a INST-04), que está unido a `main` desde el 2026-11-29.
 - La orden para G1-07 (G1-RITMO), propuesta en SMI-04.
 - Cuándo producir el video de la clase 1 (G1-15, dentro de A4).
 - El alojamiento definitivo con cuentas de estudiante (A2).
