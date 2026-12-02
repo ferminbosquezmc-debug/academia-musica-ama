@@ -163,6 +163,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | G1-ALCANCE: candidata v178 cargada en la copia de prueba privada https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (versión `1796233401-3f69`), idéntica a la candidata y sin capacidades. La oficial sigue en v177. Antes: commit `09f1f6f` subido a la rama de trabajo (`cca97f9..09f1f6f`, sin force); `main` sin cambios; ejercicios propios de las clases 8, 10 y 11 iguales; lecciones reubicadas visibles en las clases 14, 20 y 21; láminas (suma conjunta), guiones (rev 16) y producción sin cambios |
+| 2026-12-02 | Decisión | El director autorizó subir `09f1f6f` a la rama de trabajo, crear la copia privada de prueba de la v178 y subir los commits documentales de esta validación, sin integrar en `main` |
 | 2026-12-02 | Verificación | G1-ALCANCE: candidata v178 en copia local. Clases 8, 10 y 11 sin contenido adelantado (antes: D.C., Posición 3, acordes C, G y F); prácticas equivalentes con sonido; las demás clases de las 5 carreras sin cambios en Practicar; Nivel 2 clases 14, 20 y 21 con las lecciones reubicadas; oído 180/180 (v176) y clase 2 (v177) conservados; 375 px y A++ sin desbordes; sin errores de código; un estudiante nuevo no recibe clases marcadas. Script repetible |
 | 2026-12-02 | Modificación | G1-ALCANCE: `alcance_g1.js` y `subir_alcance_g1.js` nuevos. SIN IMPACTO audiovisual: láminas, guiones (rev 16), videos y producción sin cambios; `subir_diseno_n1.js` no se usó. Sin publicar ni push |
 | 2026-12-02 | Decisión | El director aprobó el cierre de SMI-08.3 y autorizó SMI-08.5 · G1-ALCANCE sobre la v177 (`cca97f9`), sin publicar, sin push y sin integrar en `main` |

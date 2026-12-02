@@ -173,3 +173,5 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 | 2026-12-02 | G1-ALCANCE | candidata v178 | Regresiones: Practicar de 180 clases (5 carreras) frente a v177; oído 180/180; clase 2 (v177); Nivel 2 clases 14, 20 y 21; estudiante nuevo sin clases marcadas | Solo cambian las clases 8, 10, 11, 14, 20 y 21; sin regresiones | Probada |
 | 2026-12-02 | G1-ALCANCE | candidata v178 | 375 px y A++ en las clases 8, 10 y 11; errores de código; script repetible | Sin desbordes; 0 errores; idempotente | Probada |
 | 2026-12-02 | G1-ALCANCE | candidata v178 | Protección audiovisual: suma conjunta de las láminas igual antes y después; guiones rev 16 sin menciones de lo retirado; producción `e0bc8cc` | Sin cambios | Probada |
+| 2026-12-02 | G1-ALCANCE | copia de prueba v178 | Candidata regenerada desde `09f1f6f` = la probada; página publicada en la copia idéntica; ejercicios propios de las clases 8, 10 y 11 sin cambios | Correcto | Probada |
+| 2026-12-02 | G1-ALCANCE | copia de prueba v178 | Revisión del director en su teléfono | — | Pendiente (director) |
