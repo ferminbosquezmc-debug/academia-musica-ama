@@ -166,3 +166,5 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 | 2026-12-02 | SMI-08.3 | candidata v177 (sin publicar) | Clase 2 a 375 px y con A++: 11 pantallas, 17 imágenes (3 nuevas con texto alternativo y lista de texto), Practicar, Prueba (5 preguntas), consola | Sin fallas; sin desplazamiento horizontal; sin errores | Probada |
 | 2026-12-02 | SMI-08.3 | candidata v177 | Generación repetible, otras 11 clases de guitarra iguales, `clase-2.md` igual a la plataforma; láminas nuevas de 115–128 KB | Correcto | Probada |
 | 2026-12-02 | SMI-08.3 | candidata v177 | Protección audiovisual: `G1_accesorios`, `G1_pua`, `G1_capo`, `G1_correa` y fotos del video C02 sin cambios; producción `e0bc8cc` sin cambios | Correcto | Probada |
+| 2026-12-02 | SMI-08.3 | copia de prueba v177 | Candidata regenerada desde `c8a1b37` = la probada; láminas publicadas = repositorio (SHA-256); guiones rev 16 sin cambios | Correcto | Probada |
+| 2026-12-02 | SMI-08.3 | copia de prueba v177 | Revisión del director en su teléfono | — | Pendiente (director) |

@@ -39,7 +39,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Láminas del director** (originales en `contenido/diseno/director/2026-12-02_c2_accesorios/`): `G1_pua_sujecion.svg`, `G1_capo_posicion.svg` y `G1_correa_instalada.svg`, generadas con `laminas_c2_accesorios.py` (1100 px, 115–128 KB, con texto alternativo). Revisadas: colocación y anatomía correctas.
 - **Texto:** «Mis accesorios» pasa a una pantalla de presentación y tres pantallas (púa, capotraste, correa), cada una con la lámina nueva, sus puntos clave y la lámina paso a paso que ya tenía. Una práctica de accesorios, «¿Lo logré?» ajustado y una pregunta nueva (dónde va el capotraste). Script repetible `subir_c2_accesorios.js` (con `--repo` actualiza `clase-2.md`).
 - **Impacto audiovisual:** COMPLEMENTARIA. `G1_accesorios`, `G1_pua`, `G1_capo` y `G1_correa` (video C02) y las fotos del video se conservan sin cambios; las láminas del director se agregan, no sustituyen. Videos, guiones y producción intactos.
-- **Candidata v177:** `node contenido/plataforma/subir_c2_accesorios.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v176 (SHA-256 `898881195f9d87b9…`). Sin publicar; al publicar hay que subir también las 3 láminas nuevas.
+- **Candidata v177:** `node contenido/plataforma/subir_c2_accesorios.js contenido/plataforma/publicada/plataforma.html <salida>` sobre la v176 (SHA-256 `898881195f9d87b9…`). Sin publicar en la oficial; en prueba en la copia privada. Al publicar hay que subir también las 3 láminas nuevas.
 
 ### G1-OIDO · «Entreno mi oído» en las 36 clases de guitarra (SMI-08.1 · Aprobada por el director y publicada en v176)
 
@@ -152,6 +152,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | SMI-08.3: candidata v177 cargada en la copia de prueba privada https://claude.ai/artifact/RBvY9CEKic9QCbFap71FKN (versión `1796231408-5151`), sin capacidades, con las 3 láminas nuevas (sumas iguales a las del repositorio). La oficial sigue en v176. Antes: commit `c8a1b37` subido a la rama de trabajo (`d428c7f..c8a1b37`, sin force); `main` sin cambios; guiones (rev 16), láminas y fotos del video C02 y producción sin cambios |
+| 2026-12-02 | Decisión | El director autorizó subir `c8a1b37` a la rama de trabajo y probar la candidata v177 en una copia privada, sin integrar en `main` |
 | 2026-12-02 | Verificación | SMI-08.3: candidata v177 en copia local. Clase 2: 11 pantallas (antes 8), 17 imágenes sin fallas, las 3 nuevas con texto alternativo y lista de texto; 375 px y A++ sin desplazamiento horizontal; Practicar con la práctica de accesorios; Prueba con 5 preguntas; consola sin errores. Las otras 11 clases sin cambios. Script repetible (dos corridas iguales). Pendiente: revisión del director |
 | 2026-12-02 | Modificación | SMI-08.3: láminas del director para la clase 2 (púa, capotraste, correa) agregadas como `G1_pua_sujecion`, `G1_capo_posicion` y `G1_correa_instalada`; `clase-2.md` ajustada; `subir_c2_accesorios.js` y `laminas_c2_accesorios.py` nuevos. COMPLEMENTARIA: láminas y fotos del video C02, videos, guiones y producción sin cambios. Sin publicar ni push |
 | 2026-12-02 | Decisión | El director autorizó SMI-08.3: ajustes de la clase 2 de Guitarra N1 (correa, capotraste y púa) con sus láminas de referencia, sin tocar videos ni otras clases, sin publicar ni hacer push |
