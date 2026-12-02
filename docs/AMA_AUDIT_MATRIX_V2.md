@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-12-02 · plataforma v175
+Actualizada: 2026-12-02 (SMI-07, Fase 1) · plataforma v175
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -61,6 +61,9 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-12 | 1 (y clase 1 de piano, bajo, batería y canto, que comparten la lámina) | `G1_grados.svg` con 6 de 7 colores fuera del estándar | MEJORAR → colores de `AMA_VISUAL_STANDARD.md` §2 | Resuelto (v172, también en piano, bajo, batería y canto, autorizado). Original en `contenido/respaldo/2026-11-30_colores-estandar/` |
 | G1-13 | 1 | Explorador: letra del botón encendido con poco contraste (LA 2,98:1, SI 4,10:1, DO 4,45:1) | MEJORAR → letra negra, blanca sobre LA y SI | Resuelto (v172, `piloto.js`). Ahora: DO 4,81 · RE 7,60 · MI 12,69 · FA 7,36 · SOL 9,07 · LA 6,53 · SI 4,74 |
 | G1-14 | 1 | Explorador: el lector de pantalla anunciaba cada nota mientras sonaba la escala | MEJORAR → un aviso al empezar y uno al terminar con todas las notas | Resuelto (v172, `piloto.js`) |
+| G1-19 | 5 (también 7 y 9) | Falta la sección «🎵 Interpreto» (formato de `CLAUDE.md` §4): la clase no tiene una pieza musical que interpretar. Clases 3 y 6 sí la tienen; 8, 10, 11 y 12 tienen canción o melodía | CREAR → pieza breve con lo de la clase | Confirmado (SMI-06.1 y SMI-07): `clase-5.md`, `clase-7.md` y `clase-9.md` sin «🎵»; texto publicado igual al del repositorio. Pendiente de orden |
+| G1-20 | 5 | La lámina `N1_figuras` muestra la corchea y los silencios, que el texto de la clase 5 no menciona (los silencios se enseñan en la clase 6) | MEJORAR → una línea de texto que la presente como repaso de la clase 2 | Confirmado, prioridad baja: es coherente con la tabla de figuras de la clase 2, pero el texto de la clase 5 no la explica. Pendiente de orden |
+| G1-21 | 5 (y todas sin evaluación mensual) | «¿Lo logré?» es una autoevaluación y la entrega no pide evidencia de tocar | MEJORAR → evidencia breve de ejecución con metrónomo | Confirmado en el código (SMI-07): `entCard` pide solo «Toca cómo te fue»; grabar es opcional y va por WhatsApp. **Falta comprobar** cómo lo revisa el docente con una cuenta de estudiante (M8) |
 | G1-15 | 1 | La clase 1 no tiene video en el paso «Ver» (la pestaña se oculta sola cuando no hay video) | Parte de A4 | Pendiente por decisión del director (2026-11-30): el guion está en Claude Docs según la bitácora; el video no está cargado en la plataforma. La auditoría del 2026-11-30 decía por error que la pestaña se veía |
 
 ## 3. Sistema institucional
@@ -75,7 +78,11 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | INST-06 | Las 4 Skills no incluían el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (SMI-05) | Resuelto en SMI-06, integrado en `main` (validación operativa pendiente) | Sección propia en `ama-auditar` §4 y en las otras tres Skills |
 | INST-07 | `ama-validar` tenía 10 de los 14 criterios y el control de calidad repetía el número 11 (SMI-05) | Resuelto en SMI-06, integrado en `main` (validación operativa pendiente) | `ama-validar` §1; `AMA_QUALITY_CONTROL.md` §1 (cuatro resultados) y §2 (criterios 1 a 14) |
 | INST-08 | Las Skills no citaban los seis documentos de AMA Music Lab ni el sistema de producción de videos (SMI-05) | Resuelto en SMI-06, integrado en `main` (validación operativa pendiente) | `ama-crear` §4 y §5; `ama-actualizar` §2; `ama-validar` §1 |
-| INST-09 | El sistema de producción no tiene documento de storyboard ni control de calidad visual de videos | Pendiente (dependencia) | Registrado en `ama-crear` §5 y `AMA_QUALITY_CONTROL.md` §2; no se inventan especificaciones |
+| INST-09 | El sistema de producción no tiene documento de storyboard ni control de calidad visual de videos | Pendiente (dependencia) | Registrado en `ama-crear` §5 y `AMA_QUALITY_CONTROL.md` §2; no se inventan especificaciones. Confirmado en SMI-07: `ama-production-system` (`e0bc8cc`) no tiene ninguno de los dos |
+| INST-10 | SMI-06.1 (O1): la sesión no podía leer `ama-production-system` | Resuelto (SMI-07, autorizado por el director, solo lectura) | Clon de lectura en `e0bc8cc`: existen el Protocolo AMA Motion & Sound §1–§7, `pedagogia.mjs`, `inspect_voice.mjs`, `probe_media.js` y `CLASE_PLANTILLA.config.json` |
+| INST-11 | Music Lab figura como «no implementada» (`AMA_MUSIC_LAB_MASTER.md` línea 2 y `CLAUDE.md` §0.4), pero su primer incremento ya está publicado: el mástil interactivo G1-MASTIL (`contenido/plataforma/mastil.js`, «Primer incremento de AMA Music Lab»), clases 3, 4, 6 y 7, v173 y v175, aprobado por el director | Decisión del director | Discrepancia confirmada. Propuesta: «Generación 1 en curso: mástil (G1-MASTIL) publicado; lo demás, propuesta». No se cambia el texto sin su «sí» |
+| INST-12 | SMI-06.1 (O2): la fila de AMA Music Lab en `CLAUDE.md` §0.4 no tenía la sangría de la tabla | Resuelto (SMI-07) | Sangría corregida; el texto no cambió |
+| INST-13 | SMI-06.1 (O3): «los 10 aspectos de calidad pedagógica» no estaban nombrados en ningún documento | Resuelto (SMI-07) | Lista del director en `AMA_QUALITY_CONTROL.md` §2 (criterio 4); referencia en `ama-auditar` §3 y `ama-validar` §1 |
 
 ## 4. Recursos de Guitarra Nivel 1 clasificados
 

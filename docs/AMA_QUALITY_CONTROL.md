@@ -46,6 +46,18 @@ Una clase no está terminada hasta cumplir todo:
    - continuidad con la clase anterior y la siguiente, con el nivel y, en el Nivel 1, con la teoría común de las otras carreras.
 
    La cantidad de palabras **no** es por sí sola un indicador de calidad: una clase corta puede estar completa y una larga puede estar incompleta.
+
+   **Los 10 aspectos de calidad pedagógica** (definidos por el director en SMI-07, 2026-12-02). Toda auditoría pedagógica los informa uno por uno, además de los 14 criterios:
+   1. exactitud de la teoría musical (criterio 1);
+   2. profundidad y claridad de las explicaciones;
+   3. progresión del aprendizaje;
+   4. adecuación al nivel y a la edad del estudiante (criterio 12);
+   5. correspondencia entre teoría y práctica;
+   6. ejemplos visuales y sonoros;
+   7. ejercicios progresivos;
+   8. evaluación de competencias (criterio 10);
+   9. accesibilidad y funcionamiento en dispositivos móviles (criterios 7 y 8);
+   10. continuidad entre clases, niveles y carreras.
 5. **Identidad:** paleta y código cromático de `AMA_VISUAL_STANDARD.md`; nunca solo color.
 6. **Interactivos:** cada componente suena o responde de verdad, no es solo un dibujo.
 7. **Accesibilidad:** texto alternativo, teclado (Tab y Enter), foco visible, A++ sin cortes.

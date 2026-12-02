@@ -36,7 +36,7 @@ Cada criterio y cada prueba termina en uno de cuatro resultados (`AMA_QUALITY_CO
    - ejemplos visuales y sonoros;
    - ejercicios progresivos.
 
-   No uses la cantidad de palabras como único indicador.
+   Informa también los **10 aspectos de calidad pedagógica** que define `AMA_QUALITY_CONTROL.md` §2, en el criterio 4. No uses la cantidad de palabras como único indicador.
 5. **Identidad:** paleta, código cromático y nunca solo color (`AMA_VISUAL_STANDARD.md`).
 6. **Interactivos:** suenan y responden de verdad, tienen un propósito pedagógico y están integrados en la clase (AMA Music Lab).
 7. **Accesibilidad:**

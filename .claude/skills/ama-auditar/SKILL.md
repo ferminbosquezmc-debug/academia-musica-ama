@@ -47,6 +47,8 @@ description: Audita una clase, un nivel, una carrera, una asignatura o un recurs
 9. **Funcionamiento técnico:** errores de consola, enlaces e imágenes que no cargan.
 10. **Evaluación:** si mide un logro demostrado (competencias).
 
+Además, informa uno por uno los **10 aspectos de calidad pedagógica** de `docs/AMA_QUALITY_CONTROL.md` §2 (criterio 4).
+
 **La cantidad de palabras no es por sí sola un hallazgo.** Una clase corta solo es deficiente si le falta una explicación, un ejemplo o una práctica que su objetivo necesita; dilo así, con la evidencia.
 
 ## 4. Principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR

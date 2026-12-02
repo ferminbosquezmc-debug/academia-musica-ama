@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v175 (commit `c4b6eeb`) · `main` en `ffba214`
+Actualizado: 2026-12-02 · plataforma v175 (commit `c4b6eeb`) · `main` en `366ac65`
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -33,7 +33,14 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
-### SMI-06 · Fortalecimiento del Sistema Maestro (Integrada en `main` el 2026-12-02; validación operativa pendiente)
+### SMI-07 · Auditoría Pedagógica Integral AMA · Guitarra Nivel 1 (Fase 1 hecha; informe entregado, espera la decisión del director)
+
+- **Autorizada** por el director el 2026-12-02, junto con la aprobación de SMI-06.1.
+- **Fase 1 (cierre institucional):** O2 y O3 corregidos (INST-12 e INST-13); C2, C3 y C4 en la Matriz (G1-19 a G1-21); lectura de `ama-production-system` (INST-10); discrepancia de Music Lab verificada (INST-11, decisión del director).
+- **Fases 2 a 6:** auditoría de las 12 clases con `/ama-auditar`, solo diagnóstico. Sin cambios en clases, plataforma ni recursos. Los hallazgos nuevos se proponen en el informe y se escriben en la Matriz solo con autorización.
+- **No incluye:** G1-07, push ni publicación.
+
+### SMI-06 · Fortalecimiento del Sistema Maestro (Integrada en `main` el 2026-12-02; validación operativa SMI-06.1 aprobada por el director)
 
 - **Origen:** validación operativa SMI-05 del 2026-12-02 (hallazgos INST-06 a INST-09).
 - **Archivos:** las 4 Skills de `.claude/skills/` y `AMA_QUALITY_CONTROL.md`; registro en la Matriz y en este plan. No toca clases, plataforma, `index.html`, `afinador.html` ni `img/`.
@@ -43,7 +50,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   - numeración del control de calidad corregida (criterios 11 a 14) y calidad pedagógica ampliada (sin usar solo la cantidad de palabras);
   - los seis documentos de AMA Music Lab en `ama-crear` y `ama-actualizar`;
   - el sistema de producción `ama-production-system` en `ama-crear`, `ama-actualizar` y `ama-validar`, con dos dependencias pendientes: storyboard y control visual de videos.
-- **Validación operativa (SMI-06.1): pendiente.** Una sesión de Claude Code carga las Skills al empezar, así que la sesión que las editó sigue usando las versiones anteriores. La prueba se hace en una sesión nueva abierta en la carpeta principal.
+- **Validación operativa (SMI-06.1): aprobada por el director el 2026-12-02.** Hecha en una sesión nueva sobre `366ac65`: las 4 Skills cargadas y coherentes con `CLAUDE.md`; observaciones O1 a O3 cerradas en SMI-07.
 
 ### G1-C01-PILOTO · Guitarra N1 · Clase 1 (Desarrollada y probada; falta la aprobación del director)
 
@@ -116,6 +123,12 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Verificación | SMI-07 (Fases 2 a 5): auditoría de las 12 clases de Guitarra N1 en una copia local de v175 (`publicada/plataforma.html`, con `[hidden]` del envoltorio). 12 de 12 textos publicados iguales al repositorio; 44 imágenes con texto alternativo, todas cargan; 375 px sin desplazamiento horizontal en los pasos Leer, Practicar y Prueba, también con A++; consola sin errores. Sin cambios en clases ni plataforma. Pendiente con teléfono real y cuenta de estudiante: sonido, videos del paso «Ver» y entrega |
+| 2026-12-02 | Incidencia | SMI-07: «Entreno mi oído» no aparece en las 36 clases del Método Integral de guitarra (claves `…-cN`): `odTipo` solo acepta claves que terminan en número. Contradice M4 («Resuelto», 180 clases). Piano, bajo, batería y canto lo muestran en sus 36 clases. Propuesto como hallazgo nuevo; no se corrigió |
+| 2026-12-02 | Verificación | SMI-07, Fase 1: discrepancia de AMA Music Lab confirmada (INST-11): `mastil.js` es su primer incremento, publicado en v173 y v175, pero `AMA_MUSIC_LAB_MASTER.md` y `CLAUDE.md` §0.4 dicen «no implementada». Queda para la decisión del director |
+| 2026-12-02 | Modificación | SMI-07, Fase 1: sangría de la fila de Music Lab en `CLAUDE.md` §0.4 (O2); los 10 aspectos de calidad pedagógica del director en `AMA_QUALITY_CONTROL.md` §2, con referencia en `ama-auditar` y `ama-validar` (O3); G1-19 a G1-21 (C2 a C4) e INST-10 a INST-13 en la Matriz |
+| 2026-12-02 | Verificación | SMI-07, Fase 1: lectura autorizada de `ama-production-system` (`e0bc8cc`, solo lectura). Existen el Protocolo AMA Motion & Sound y los scripts de control. `pedagogia.mjs`: C03 «Principio pedagógico cubierto»; C01 y C02 «falta config.pedagogia». Sin configuraciones de C04 a C12. No hay storyboard ni control visual (INST-09) |
+| 2026-12-02 | Decisión | El director aprobó formalmente SMI-06.1 (validación operativa de las 4 Skills) y autorizó SMI-07: Auditoría Pedagógica Integral AMA, empezando por Guitarra Nivel 1. Pidió no modificar clases, recursos ni plataforma, no publicar ni hacer push sin autorización y no iniciar G1-07 |
 | 2026-12-02 | Modificación | SMI-06 integrada en `main` con autorización del director (commit `8b5249b` y este registro), solo por avance directo. Carpeta principal actualizada. Plataforma v175 sin cambios. Validación operativa pendiente en una sesión nueva |
 | 2026-12-02 | Incidencia | SMI-06.1: en la misma sesión, las 4 Skills se invocaron con su versión anterior (se cargan al empezar la sesión). No es un fallo de las Skills; la prueba queda para una sesión nueva |
 | 2026-12-02 | Modificación | SMI-06: 4 Skills y `AMA_QUALITY_CONTROL.md` fortalecidos (principio, 14 criterios, resultados con evidencia, AMA Music Lab y sistema de producción). Pruebas de SMI-05 repetidas. Commit local, sin push |
