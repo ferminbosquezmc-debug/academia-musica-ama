@@ -1,4 +1,6 @@
 /* ===== G1-C11-PREP (SMI-08.9): el rasgueo y el pulso · Guitarra N1 clase 11. Marcador en una línea propia: [[rasgueo-c11]].
+   SMI-09 (2026-12-02): el mismo componente sirve, con su configuración (RGCFG), a la clase 10 ([[rasgueo-c10]]: el rasgueo hacia
+   abajo de «Paso a paso», explicado antes de pedirlo) y a la clase 9 ([[rasgueo-c9]]: Desafío AMA, Em y EM en redondas con el pulgar).
    · Solo los dos rasgueos del currículo de la clase 11 (lámina N1_rasgueo.svg y lista «Practico»):
        Rasgueo 1 · negras   ↓ ↓ ↓ ↓        con A | A | D | D | E | E | A | A   (8 compases × 4 = 32 golpes)
        Rasgueo 2 · corcheas ↓↑ ↓↑ ↓↑ ↓↑    con Em | Em | Am | Am               (4 compases × 8 = 32 golpes)
@@ -12,11 +14,37 @@
    · El sonido se programa justo antes de cada golpe, para que «Detener» calle todo enseguida. ===== */
 const RGPAT = {
   1: { nom: 'Rasgueo 1 · negras', sym: '↓ ↓ ↓ ↓', cel: 'D·D·D·D·', ac: ['AM', 'AM', 'DM', 'DM', 'EM', 'EM', 'AM', 'AM'], cif: ['A', 'A', 'D', 'D', 'E', 'E', 'A', 'A'] },
-  2: { nom: 'Rasgueo 2 · corcheas', sym: '↓↑ ↓↑ ↓↑ ↓↑', cel: 'DUDUDUDU', ac: ['Em', 'Em', 'Am', 'Am'], cif: ['Em', 'Em', 'Am', 'Am'] } };
+  2: { nom: 'Rasgueo 2 · corcheas', sym: '↓↑ ↓↑ ↓↑ ↓↑', cel: 'DUDUDUDU', ac: ['Em', 'Em', 'Am', 'Am'], cif: ['Em', 'Em', 'Am', 'Am'] },
+  /* Clase 10: la canción «Paso a paso» (Em Am Em Am E A E A, 1 compás por acorde, ↓ ↓ ↓ ↓) */
+  3: { nom: 'Rasgueo 1 · negras', sym: '↓ ↓ ↓ ↓', cel: 'D·D·D·D·', ac: ['Em', 'Am', 'Em', 'Am', 'EM', 'AM', 'EM', 'AM'], cif: ['Em', 'Am', 'Em', 'Am', 'E', 'A', 'E', 'A'] },
+  /* Clase 9: «Em | EM | Em | EM en redondas, con el pulgar» (lista Practico), dos veces */
+  4: { nom: 'Redondas con el pulgar', sym: '↓ en el 1 de cada compás', cel: 'D·······', ac: ['Em', 'EM', 'Em', 'EM', 'Em', 'EM', 'Em', 'EM'], cif: ['Em', 'EM', 'Em', 'EM', 'Em', 'EM', 'Em', 'EM'] } };
+const RGEXP11 = '<p class="mute" style="font-size:15px;margin:4px 0 6px">Primero entiende el movimiento; después lo tocas con el metrónomo.</p><ul>'
+    + '<li><b class="rg-d">↓ Abajo</b>: la mano va hacia el suelo y pasa de la cuerda grave a la aguda. Suena más fuerte.</li>'
+    + '<li><b class="rg-u">↑ Arriba</b>: la mano va hacia el techo y roza las cuerdas agudas. Suena más suave.</li>'
+    + '<li><b>El pulso</b> se cuenta <b>1, 2, 3, 4</b>. En el <b>rasgueo 1</b> hay un ↓ en cada pulso (negras). En el <b>rasgueo 2</b> hay ↓ en el pulso y ↑ en el «y», justo en medio (corcheas).</li>'
+    + '<li>El movimiento sale de la <b>muñeca</b>, no de todo el brazo.</li></ul>';
+const RGCFG = {
+  'rasgueo-c11': { id: 'rg-c11', st: 'rg11', pats: [1, 2], titulo: '🎸 El rasgueo y el pulso', exp: RGEXP11 },
+  'rasgueo-c10': { id: 'rg-c10', st: 'rg10', pats: [3], solo: 'D', titulo: '🎸 Antes de la canción: el rasgueo hacia abajo',
+    exp: '<p class="mute" style="font-size:15px;margin:4px 0 6px">La canción «Paso a paso» pide <b>↓ ↓ ↓ ↓</b>. Antes de tocarla, entiende el movimiento.</p><ul>'
+      + '<li><b>Rasguear</b> = tocar varias cuerdas con un solo movimiento.</li>'
+      + '<li><b class="rg-d">↓ Abajo</b>: la mano va hacia el suelo y pasa de la cuerda grave a la aguda.</li>'
+      + '<li>Un <b>↓ en cada pulso</b>: 1, 2, 3, 4. Cada acorde dura <b>un compás</b> (4 golpes).</li>'
+      + '<li>El movimiento sale de la <b>muñeca</b>. En la clase 11 aprenderás el golpe hacia arriba ↑.</li></ul>' },
+  'rasgueo-c9': { id: 'rg-c9', st: 'rg9', pats: [4], solo: 'D', reto: true, titulo: '🏆 Desafío AMA · Em y EM en redondas',
+    exp: '<p class="mute" style="font-size:15px;margin:4px 0 6px">Tu primera pieza con acordes: <b>Em | EM | Em | EM</b>, dos veces, un acorde por compás.</p><ul>'
+      + '<li>Con el <b>pulgar</b>, un golpe <b class="rg-d">↓ hacia abajo</b> en el <b>1</b> de cada compás.</li>'
+      + '<li>El acorde suena los <b>4 tiempos</b> (redonda) mientras cuentas 1, 2, 3, 4.</li>'
+      + '<li>Mientras cuentas, prepara el acorde siguiente: EM es Em + el dedo 1.</li></ul>' } };
 const RGCEL = ['1', 'y', '2', 'y', '3', 'y', '4', 'y'];
-const rgSt = () => (S.rg11 = S.rg11 || {});
-const rgPat = st => RGPAT[st.pat === 2 ? 2 : 1];
-const rgBpmMax = (st, md) => md === 'int' ? Math.max(60, (st['best' + (st.pat === 2 ? 2 : 1)] || 55) + 5) : 100;
+let RGK = 'rasgueo-c11';
+const rgC = k => RGCFG[k || RGK];
+const rgSt = k => { const c = rgC(k); return (S[c.st] = S[c.st] || {}); };
+const rgPn = (st, c) => c.pats.includes(st.pat) ? st.pat : c.pats[0];
+const rgPat = st => RGPAT[rgPn(st, rgC())];
+const rgMeta = n => n < 10 ? n - 1 : Math.ceil(n * .9);
+const rgBpmMax = (st, md) => md === 'int' ? Math.max(60, (st['best' + rgPn(st, rgC())] || 55) + 5) : 100;
 const rgBpm = (st, md) => Math.min(Math.max(st.bpm || 60, 40), rgBpmMax(st, md));
 /* Golpes del patrón: [compás, celda, dirección, tiempo en pulsos] */
 const rgGolpes = P => { const g = []; P.ac.forEach((_, c) => [...P.cel].forEach((x, i) => { if (x !== '·') g.push([c, i, x, c * 4 + i / 2]); })); return g; };
@@ -26,14 +54,10 @@ function rgGolpe(ac, up, t) { const sh = (VIG.find(x => x[0] === ac) || [])[1]; 
   else o.forEach(([s, f], j) => viPluck(op[s - 1] + f, t + j * .03, false, 1.05 + j * .04, 3800)); }
 let RGT = [], RGI = null;
 function rgPara() { RGT.forEach(clearTimeout); RGT = []; RGI = null; }
-function rgHtml() { const st = rgSt(), P = rgPat(st), md = st.modo || 'obs', b = rgBpm(st, md), mx = rgBpmMax(st, md), n = rgGolpes(P).length, meta = Math.ceil(n * .9), best = st['best' + (st.pat === 2 ? 2 : 1)];
-  return '<div class="card rg" id="rg-c11" data-rgk="rasgueo-c11"><h3>🎸 El rasgueo y el pulso</h3>'
-    + '<div class="rg-exp"><p class="mute" style="font-size:15px;margin:4px 0 6px">Primero entiende el movimiento; después lo tocas con el metrónomo.</p><ul>'
-    + '<li><b class="rg-d">↓ Abajo</b>: la mano va hacia el suelo y pasa de la cuerda grave a la aguda. Suena más fuerte.</li>'
-    + '<li><b class="rg-u">↑ Arriba</b>: la mano va hacia el techo y roza las cuerdas agudas. Suena más suave.</li>'
-    + '<li><b>El pulso</b> se cuenta <b>1, 2, 3, 4</b>. En el <b>rasgueo 1</b> hay un ↓ en cada pulso (negras). En el <b>rasgueo 2</b> hay ↓ en el pulso y ↑ en el «y», justo en medio (corcheas).</li>'
-    + '<li>El movimiento sale de la <b>muñeca</b>, no de todo el brazo.</li></ul></div>'
-    + '<div class="pl-op" role="group" aria-label="Rasgueo">' + [1, 2].map(p => '<button class="chip" data-rgp="' + p + '" aria-pressed="' + ((st.pat === 2 ? 2 : 1) === p) + '">' + RGPAT[p].nom + ' · ' + RGPAT[p].sym + '</button>').join('') + '</div>'
+function rgHtml(k) { if (k) RGK = k; const C = rgC(), st = rgSt(), pn = rgPn(st, C), P = RGPAT[pn], md = st.modo || 'obs', b = rgBpm(st, md), mx = rgBpmMax(st, md), n = rgGolpes(P).length, meta = rgMeta(n), best = st['best' + pn];
+  return '<div class="card rg" id="' + C.id + '" data-rgk="' + RGK + '"><h3>' + C.titulo + '</h3>'
+    + '<div class="rg-exp">' + C.exp + '</div>'
+    + (C.pats.length > 1 ? '<div class="pl-op" role="group" aria-label="Rasgueo">' + C.pats.map(p => '<button class="chip" data-rgp="' + p + '" aria-pressed="' + (pn === p) + '">' + RGPAT[p].nom + ' · ' + RGPAT[p].sym + '</button>').join('') + '</div>' : '')
     + '<div class="pl-op" role="group" aria-label="Modalidad">' + [['obs', '1 · Escucha y observa'], ['int', '2 · Interpreta']].map(([m, t]) => '<button class="chip" data-rgm="' + m + '" aria-pressed="' + (m === md) + '">' + t + '</button>').join('') + '</div>'
     + '<div class="pl-op ml-tempo" role="group" aria-label="Tempo"><button class="btn ghost" data-rgt="-"' + (b <= 40 ? ' disabled' : '') + ' aria-label="Más lento: bajar 5">🐢 −5</button>'
     + '<span class="ml-bpm"><b>' + b + '</b> BPM</span><button class="btn ghost" data-rgt="+"' + (b >= mx ? ' disabled' : '') + ' aria-label="Más rápido: subir 5">🐇 +5</button></div>'
@@ -44,61 +68,63 @@ function rgHtml() { const st = rgSt(), P = rgPat(st), md = st.modo || 'obs', b =
     + [...P.cel].map((x, i) => '<span data-rgi="' + i + '" class="' + (x === 'D' ? 'd' : x === 'U' ? 'u' : 'n') + '">' + (x === 'D' ? '↓' : x === 'U' ? '↑' : '·') + '</span>').join('') + '</div>'
     + '<div class="rg-big" aria-hidden="true"><span class="rg-flecha">' + (P.cel[0] === 'D' ? '↓' : '↑') + '</span><span class="rg-pul"></span></div>'
     + '<div class="pl-op">' + (md === 'int' ? '<button class="btn" data-rgx="int">▶ Empezar</button>' : '<button class="btn" data-rgx="obs">▶ Escuchar el rasgueo</button>') + '<button class="btn ghost" data-rgx="stop">⏹ Detener</button></div>'
-    + '<div class="rg-tap" role="group" aria-label="Golpes: abajo o arriba"><button class="rg-b rg-d" data-rgd="D" aria-label="Golpe hacia abajo">↓<small>Abajo</small></button><button class="rg-b rg-u" data-rgd="U" aria-label="Golpe hacia arriba">↑<small>Arriba</small></button></div>'
-    + '<p class="ml-info rg-info" aria-live="polite">' + (md === 'int' ? 'Toca ▶ Empezar: suenan 4 clics y entras con el primer golpe. Toca ↓ o ↑ (o las flechas del teclado) en cada golpe.' : 'Toca ▶ Escuchar el rasgueo, o ↓ y ↑ para oír cada golpe.') + '</p>'
-    + '<p class="ml-r mute rg-meta">' + (md === 'int' ? (best ? '🏅 Ya lograste este rasgueo a ' + best + ' BPM. ' : '') + 'Meta: ' + meta + ' de ' + n + ' golpes en la dirección correcta y a tiempo, a 60 BPM. Luego sube de 5 en 5.' : 'Escucha cómo el ↓ cae en el pulso (1, 2, 3, 4)' + (P.cel[1] === 'U' ? ' y el ↑ en el «y».' : '.')) + '</p></div>'; }
-function rgRe(root, sel) { rgPara(); root.outerHTML = rgHtml(); const n = document.querySelector('#rg-c11 ' + sel); if (n) n.focus(); }
+    + '<div class="rg-tap' + (C.solo ? ' rg-1' : '') + '" role="group" aria-label="Golpes"><button class="rg-b rg-d" data-rgd="D" aria-label="Golpe hacia abajo">↓<small>Abajo</small></button>' + (C.solo ? '' : '<button class="rg-b rg-u" data-rgd="U" aria-label="Golpe hacia arriba">↑<small>Arriba</small></button>') + '</div>'
+    + '<p class="ml-info rg-info" aria-live="polite">' + (md === 'int' ? 'Toca ▶ Empezar: suenan 4 clics y entras con el primer golpe. Toca ' + (C.solo ? '↓ (o la flecha ↓ del teclado)' : '↓ o ↑ (o las flechas del teclado)') + ' en cada golpe.' : 'Toca ▶ Escuchar el rasgueo, o ' + (C.solo ? '↓' : '↓ y ↑') + ' para oír cada golpe.') + '</p>'
+    + '<p class="ml-r mute rg-meta">' + (md === 'int' ? (best ? '🏅 Ya lograste este rasgueo a ' + best + ' BPM. ' : '') + 'Meta: ' + meta + ' de ' + n + ' golpes ' + (C.solo ? '' : 'en la dirección correcta ') + 'y a tiempo, a 60 BPM. Luego sube de 5 en 5.' : P.cel[2] === '·' ? 'Escucha: un ↓ en el 1 y el acorde suena hasta el compás siguiente.' : 'Escucha cómo el ↓ cae en el pulso (1, 2, 3, 4)' + (P.cel[1] === 'U' ? ' y el ↑ en el «y».' : '.')) + '</p></div>'; }
+function rgRe(root, sel) { rgPara(); const k = root.dataset.rgk; root.outerHTML = rgHtml(k); const n = document.querySelector('#' + RGCFG[k].id + ' ' + sel); if (n) n.focus(); }
+const rgUsa = root => { RGK = root.dataset.rgk; return root; };
 /* Resalta la celda, la dirección, el pulso y el acorde */
 function rgVer(root, c, i, dir) { root.querySelectorAll('.rg-g span').forEach(x => x.classList.toggle('now', +x.dataset.rgi === i));
   root.querySelectorAll('.rg-ac span').forEach(x => x.classList.toggle('now', +x.dataset.rgc === c));
   const f = root.querySelector('.rg-flecha'), p = root.querySelector('.rg-pul');
   if (f) { f.textContent = dir === 'U' ? '↑' : '↓'; f.className = 'rg-flecha ' + (dir === 'U' ? 'u' : 'd') + ' on'; void f.offsetWidth; }
-  if (p) p.textContent = 'Compás ' + (c + 1) + ' · ' + (i % 2 ? '«y»' : 'pulso ' + (i / 2 + 1)) + ' · ' + (dir === 'U' ? 'arriba' : 'abajo'); }
+  if (p) p.textContent = c < 0 ? '' : 'Compás ' + (c + 1) + ' · ' + (i % 2 ? '«y»' : 'pulso ' + (i / 2 + 1)) + ' · ' + (dir === 'U' ? 'arriba' : 'abajo'); }
 /* Programa un sonido justo antes de su hora (60 ms), para poder detenerlo */
 function rgAt(t, fn) { const a = AC(); RGT.push(setTimeout(fn, Math.max(0, (t - a.currentTime - .06) * 1000))); }
-function rgObs(root) { rgPara(); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
+function rgObs(root) { rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
   const beat = 60 / rgBpm(st, 'obs'), t0 = a.currentTime + .3, osc = [], G = rgGolpes(P), fin = P.ac.length * 4;
   const i = root.querySelector('.rg-info'); i.setAttribute('aria-live', 'off'); i.textContent = 'Suena ' + P.nom.toLowerCase() + ' con ' + P.cif.join(' | ') + '.';
   for (let n = 0; n < fin; n++) { const t = t0 + n * beat; rgAt(t, () => mlClic(t, n % 4 === 0, osc)); }
   G.forEach(([c, ci, d, tp]) => { const t = t0 + tp * beat; rgAt(t, () => { rgGolpe(P.ac[c], d === 'U', t); RGT.push(setTimeout(() => root.isConnected && rgVer(root, c, ci, d), 60)); }); });
   RGT.push(setTimeout(() => { if (!i.isConnected) return; i.setAttribute('aria-live', 'polite'); rgVer(root, -1, -1, 'D');
     i.innerHTML = 'Sonó el rasgueo completo. Ahora tócalo tú en la guitarra, o pasa a «Interpreta».'; }, (t0 + fin * beat - a.currentTime + .2) * 1000)); }
-function rgInt(root) { rgPara(); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
+function rgInt(root) { rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
   const bpm = rgBpm(st, 'int'), beat = 60 / bpm, G = rgGolpes(P), fin = P.ac.length * 4, t0 = a.currentTime + .3 + 4 * beat, osc = [];
   const paso = beat * (P.cel[1] === 'U' ? .5 : 1);
-  RGI = { G, t0, beat, bpm, j: 0, res: [], tol: Math.min(.25, .4 * paso), P };
+  RGI = { G, t0, beat, bpm, j: 0, res: [], tol: Math.min(.25, .4 * paso), P, k: RGK };
   for (let n = -4; n < fin; n++) { const t = t0 + n * beat; rgAt(t, () => mlClic(t, n % 4 === 0, osc)); }
   const i = root.querySelector('.rg-info'); i.setAttribute('aria-live', 'off');
   [4, 3, 2, 1].forEach((n, x) => RGT.push(setTimeout(() => { if (i.isConnected) i.textContent = 'Prepárate… ' + n; }, Math.max(0, (t0 - (4 - x) * beat - a.currentTime) * 1000))));
   G.forEach(([c, ci, d, tp], j) => { const t = t0 + tp * beat;
     RGT.push(setTimeout(() => { if (!RGI || !root.isConnected) return; rgVer(root, c, ci, d); if (j === 0) i.textContent = '¡Toca! Sigue la flecha resaltada.'; }, Math.max(0, (t - a.currentTime) * 1000)));
     RGT.push(setTimeout(() => rgVence(root), Math.max(0, (t + RGI.tol - a.currentTime) * 1000) + 20)); }); }
-function rgVence(root) { if (!RGI || !root.isConnected) return; const a = AC();
+function rgVence(root) { if (!RGI || !root.isConnected || root.dataset.rgk !== RGI.k) return; const a = AC();
   while (RGI.j < RGI.G.length && a.currentTime > RGI.t0 + RGI.G[RGI.j][3] * RGI.beat + RGI.tol) { RGI.res[RGI.j] = 'tarde'; RGI.j++; }
   rgCuenta(root); if (RGI.j >= RGI.G.length) rgFin(root); }
 function rgCuenta(root) { const r = RGI.res, m = root.querySelector('.rg-meta'); if (m) m.textContent = '✓ ' + r.filter(x => x === 'ok').length + ' · ✗ ' + r.filter(x => x === 'mal').length + ' · ⏱ ' + r.filter(x => x === 'tarde').length + ' de ' + RGI.G.length + ' golpes'; }
-function rgToca(root, dir) { const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume(); const i = root.querySelector('.rg-info');
+function rgToca(root, dir) { rgUsa(root); if (rgC().solo && dir === 'U') return; const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume(); const i = root.querySelector('.rg-info');
   if (!RGI) { const c = Math.max(0, [...root.querySelectorAll('.rg-ac span')].findIndex(x => x.classList.contains('now'))); rgGolpe(P.ac[c], dir === 'U', a.currentTime + .01);
     i.setAttribute('aria-live', 'polite'); i.innerHTML = (dir === 'U' ? '↑ <b>Arriba</b>: de la cuerda aguda hacia la grave, solo las agudas, más suave.' : '↓ <b>Abajo</b>: de la cuerda grave a la aguda, todas, más fuerte.') + ' Acorde ' + P.cif[c] + '.'; return; }
-  rgVence(root); if (!RGI) return; const j = RGI.j; if (j >= RGI.G.length) return; const [c, , d, tp] = RGI.G[j], t = RGI.t0 + tp * RGI.beat, now = a.currentTime;
+  if (RGI.k !== RGK) return; rgVence(root); if (!RGI) return; const j = RGI.j; if (j >= RGI.G.length) return; const [c, , d, tp] = RGI.G[j], t = RGI.t0 + tp * RGI.beat, now = a.currentTime;
   if (now < t - RGI.tol) { i.textContent = '⏳ Todavía no: espera el golpe.'; return; }
   rgGolpe(P.ac[c], dir === 'U', now); const ok = dir === d; RGI.res[j] = ok ? 'ok' : 'mal'; RGI.j++;
   i.textContent = ok ? '✓ ' + (d === 'U' ? '↑' : '↓') : '✗ Era ' + (d === 'U' ? '↑ arriba' : '↓ abajo') + '.'; rgCuenta(root);
   if (RGI.j >= RGI.G.length) RGT.push(setTimeout(() => rgFin(root), 300)); }
-function rgFin(root) { if (!RGI) return; const st = rgSt(), k = 'best' + (st.pat === 2 ? 2 : 1), r = RGI.res, n = RGI.G.length, bpm = RGI.bpm, G = RGI.G;
-  const ok = r.filter(x => x === 'ok').length, mal = r.filter(x => x === 'mal').length, tarde = n - ok - mal, meta = Math.ceil(n * .9), logro = ok >= meta;
+function rgFin(root) { if (!RGI) return; RGK = RGI.k; const st = rgSt(), k = 'best' + rgPn(st, rgC()), r = RGI.res, n = RGI.G.length, bpm = RGI.bpm, G = RGI.G;
+  const ok = r.filter(x => x === 'ok').length, mal = r.filter(x => x === 'mal').length, tarde = n - ok - mal, meta = rgMeta(n), logro = ok >= meta;
+  if (logro) st.fe = new Date().toISOString().slice(0, 10);
   const malos = [...new Set(G.map((g, j) => r[j] !== 'ok' ? g[0] + 1 : 0).filter(Boolean))];
   if (logro) st[k] = Math.max(st[k] || 0, bpm); try { save(); } catch (x) {}
-  rgRe(root, '[data-rgx="int"]'); const nr = document.getElementById('rg-c11'); if (!nr) return; const i = nr.querySelector('.rg-info'); i.setAttribute('aria-live', 'polite');
-  i.innerHTML = '<b>' + ok + ' de ' + n + '</b> golpes correctos y a tiempo a ' + bpm + ' BPM · ✗ dirección equivocada: ' + mal + ' · ⏱ tarde o sin tocar: ' + tarde + '.'
+  const C = rgC(); rgRe(root, '[data-rgx="int"]'); const nr = document.getElementById(C.id); if (!nr) return; const i = nr.querySelector('.rg-info'); i.setAttribute('aria-live', 'polite');
+  i.innerHTML = '<b>' + ok + ' de ' + n + '</b> golpes correctos y a tiempo a ' + bpm + ' BPM · ' + (C.solo ? '' : '✗ dirección equivocada: ' + mal + ' · ') + '⏱ tarde o sin tocar: ' + tarde + '.'
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[rasgueo-c11\]\]<\/p>/g, () => { try { return rgHtml(); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(rasgueo-c(?:9|10|11))\]\]<\/p>/g, (_, k) => { try { return rgHtml(k); } catch (e) { return ''; } }); }; }
 document.addEventListener('pointerdown', e => { const b = e.target.closest && e.target.closest('.rg [data-rgd]'); if (!b) return; e.preventDefault(); rgToca(b.closest('.rg'), b.dataset.rgd); });
 document.addEventListener('keydown', e => { const root = e.target.closest && e.target.closest('.rg'); if (!root) return;
   const b = e.target.closest('[data-rgd]'), d = e.key === 'ArrowDown' ? 'D' : e.key === 'ArrowUp' ? 'U' : b && (e.key === 'Enter' || e.key === ' ') ? b.dataset.rgd : null;
   if (!d) return; e.preventDefault(); rgToca(root, d); });
-document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b; const st = () => rgSt();
+document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b; const st = () => rgSt(rgUsa(b.closest('.rg')).dataset.rgk);
   if (b = t.closest('.rg [data-rgp]')) { st().pat = +b.dataset.rgp; try { save(); } catch (x) {} return rgRe(b.closest('.rg'), '[data-rgp="' + b.dataset.rgp + '"]'); }
   if (b = t.closest('.rg [data-rgm]')) { st().modo = b.dataset.rgm; try { save(); } catch (x) {} return rgRe(b.closest('.rg'), '[data-rgm="' + b.dataset.rgm + '"]'); }
   if (b = t.closest('.rg [data-rgt]')) { const s = st(), md = s.modo || 'obs'; s.bpm = Math.min(Math.max(rgBpm(s, md) + (b.dataset.rgt === '+' ? 5 : -5), 40), rgBpmMax(s, md)); try { save(); } catch (x) {} return rgRe(b.closest('.rg'), '[data-rgt="' + b.dataset.rgt + '"]'); }
@@ -116,6 +142,6 @@ document.addEventListener('click', e => { const t = e.target; if (!t.closest) re
     + '.rg-flecha.on.d{animation:rgab .25s ease-out}.rg-flecha.on.u{animation:rgar .25s ease-out}@keyframes rgab{from{transform:translateY(-14px)}}@keyframes rgar{from{transform:translateY(14px)}}'
     + '.rg-pul{font-size:16px}'
     + '.rg-tap{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.rg-b{min-height:72px;border-radius:16px;border:2px solid var(--line);font:700 30px/1 Jost,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;touch-action:manipulation;background:#0b0905}'
-    + '.rg-b small{font-size:14px;font-weight:600}.rg-b.rg-d{border-color:var(--gold)}.rg-b.rg-u{border-color:#bfe3f5}.rg-b:active{transform:scale(.97)}.rg-info{min-height:3em}'
+    + '.rg-b small{font-size:14px;font-weight:600}.rg-b.rg-d{border-color:var(--gold)}.rg-b.rg-u{border-color:#bfe3f5}.rg-tap.rg-1{grid-template-columns:1fr}.rg-b:active{transform:scale(.97)}.rg-info{min-height:3em}'
     + '@media (prefers-reduced-motion:reduce){.rg-flecha.on.d,.rg-flecha.on.u{animation:none}.rg-g span.now{transform:none}}';
   document.head.append(css); }

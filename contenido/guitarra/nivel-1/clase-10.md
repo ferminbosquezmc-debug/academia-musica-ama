@@ -37,6 +37,8 @@ Con el botón **▶ Tocar y seguir**, el acorde que suena se ilumina en dorado y
 ### 🎵 Canción con cifrado · «Paso a paso» (canción AMA)
 **Acordes:** Em, Am, E y A · **Rasgueo:** ↓ ↓ ↓ ↓ · 1 compás por acorde
 
+[[rasgueo-c10]]
+
 ```
 @ 4/4 · 70
 Em                  Am
