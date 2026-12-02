@@ -19,6 +19,8 @@
 
 ![Cualidades del sonido](guitarra/img/N1_cualidades_sonido.svg)
 
+[[cualidades]]
+
 ### 📖 Las octavas
 Una **octava** es la distancia entre una nota y la siguiente con el **mismo nombre** (DO – DO). Suenan «iguales», pero una es más aguda. Por eso, en la tabla de la clase 1, la octava (8) es otra vez DO.
 

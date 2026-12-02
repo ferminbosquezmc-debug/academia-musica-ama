@@ -1,6 +1,6 @@
 /* SMI-09 · Bloque de Guitarra N1 (2026-12-02). Uso: node subir_g1_bloque.js IN OUT [--repo]
    Se aplica DESPUÉS de subir_alcance_g1.js y subir_mastil.js. Se puede correr varias veces (idempotente).
-   1) Inserta (o reemplaza) ritmo.js (G1-07), acordes.js (G1-06) y desafios.js (G1-RETOS) justo después del bloque G1-MASTIL.
+   1) Inserta (o reemplaza) ritmo.js (G1-07), acordes.js (G1-06), desafios.js (G1-RETOS) y cualidades.js (bloque G-1) justo después del bloque G1-MASTIL.
    2) Agrega a las clases de guitarra N1 (GNC1; con --repo también a sus .md) solo texto y marcadores nuevos; no borra ni cambia nada:
       · G1-C11-PREP (clase 10): [[rasgueo-c10]], el rasgueo hacia abajo explicado antes de la canción «Paso a paso».
       · G1-EXPLICA: clase 4 (SOL encima del pentagrama), 7 (ayuda del ejercicio de la cuenta), 9 (cómo afinar y la escritura E = EM),
@@ -17,8 +17,8 @@ const leer = f => fs.readFileSync(path.join(__dirname, f), 'utf8').replace(/\r\n
 
 /* 1) Módulos */
 /* AMA_GRUPOS (opcional, para verificar cada commit por separado): lista de grupos a aplicar, p. ej. AMA_GRUPOS=C11P,EXP. Sin ella, todos. */
-const GR = process.env.AMA_GRUPOS ? process.env.AMA_GRUPOS.split(',') : ['C11P', 'EXP', 'G07', 'G06', 'RET'], usa = g => GR.includes(g);
-const MOD = [['ritmo.js', 'G07'], ['acordes.js', 'G06'], ['desafios.js', 'RET']].filter(([, g]) => usa(g)).map(([f]) => leer(f)).join(''), INI = '/* ===== G1-07 · G1-RITMO (SMI-09', FIN = '/* ===== /SMI-09 G1 ===== */', ANC = '/* ===== /G1-MASTIL ===== */';
+const GR = process.env.AMA_GRUPOS ? process.env.AMA_GRUPOS.split(',') : ['C11P', 'EXP', 'G07', 'G06', 'RET', 'G129', 'G128'], usa = g => GR.includes(g);
+const MOD = [['ritmo.js', 'G07'], ['acordes.js', 'G06'], ['desafios.js', 'RET'], ['cualidades.js', 'G129']].filter(([, g]) => usa(g)).map(([f]) => leer(f)).join(''), INI = '/* ===== G1-07 · G1-RITMO (SMI-09', FIN = '/* ===== /SMI-09 G1 ===== */', ANC = '/* ===== /G1-MASTIL ===== */';
 { const a = t.indexOf(INI);
   if (a >= 0) { const b = t.indexOf(FIN, a); if (b < 0) throw new Error('Bloque SMI-09 sin final'); t = t.slice(0, a) + MOD + FIN + t.slice(b + FIN.length); }
   else if (MOD) { if (t.split(ANC).length !== 2) throw new Error('Esperaba un solo final de G1-MASTIL'); t = t.replace(ANC, ANC + '\n' + MOD + FIN); } }
@@ -53,6 +53,11 @@ const INS = [
   /* G1-RETOS */
   ['RET', 5, '### ✏️ Completa los compases de 4/4\n', '### 🎵 Interpreto · Desafío AMA\n**«Ritmo de figuras»** en la 6.ª cuerda al aire: la lectura de arriba, ahora con el metrónomo.\n\n[[reto-c5]]\n\n', 'antes'],
   ['RET', 7, '### ✏️ Escribo\n', '### 🎵 Interpreto · Desafío AMA\n**«Lectura en dos cuerdas»**: la lectura de arriba, ahora con su ritmo y el metrónomo.\n\n[[mastil-c7i]]\n\n', 'antes'],
+  /* Bloque G-1 (G1-28 y G1-29) */
+  ['G128', 1, '### ✏️ Completa la tabla\n', '### 🎵 Interpreto · La escala que canto\n- Escucho la escala en el **explorador** de arriba y la canto con el nombre de cada nota, subiendo y bajando: **DO – RE – MI – FA – SOL – LA – SI – DO**.\n- La canto otra vez con su cifrado: **C – D – E – F – G – A – B – C**.\n- Al final, toco la **6.ª cuerda** con el pulgar y la dejo sonar hasta que se apague.\n\n', 'antes'],
+  ['G128', 2, '### ✏️ Une con una línea\n', '### 🎵 Interpreto · Desafío AMA\n**Las figuras con el pulso:** una redonda, dos blancas, cuatro negras y ocho corcheas. Escucha, di las sílabas con el pie en el pulso y luego toca 👏 en cada figura.\n\n[[ritmo-c2]]\n\n', 'antes'],
+  ['G129', 3, '![Cualidades del sonido](guitarra/img/N1_cualidades_sonido.svg)\n', '\n[[cualidades]]\n', 'despues'],
+  ['G128', 4, '### ✏️ Escribe\n', '### 🎵 Interpreto · Desafío AMA\n**MI – FA – SOL – FA – MI** en la 1.ª cuerda, leída en el pentagrama, dos veces seguidas con el metrónomo.\n\n[[mastil-c4i]]\n\n', 'antes'],
   ['RET', 9, '### 🏠 Mi tarea\n', '### 🎵 Interpreto · Desafío AMA\n**Em y EM en redondas**: tu primera pieza con acordes.\n\n[[rasgueo-c9]]\n\n', 'antes'] ];
 const aplica = (s, A, X, donde, json) => { const a = json ? JSON.stringify(A).slice(1, -1) : A, x = json ? JSON.stringify(X).slice(1, -1) : X, b = donde === 'antes' ? x + a : a + x;
   if (s.includes(b)) return s; const k = s.split(a).length - 1; if (k !== 1) throw new Error('Esperaba 1 y hay ' + k + ': ' + A.slice(0, 70)); return s.replace(a, () => b); };
