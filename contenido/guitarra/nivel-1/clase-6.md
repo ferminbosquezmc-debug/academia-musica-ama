@@ -20,6 +20,8 @@
 
 ![Compases](guitarra/img/N1_compases.svg)
 
+[[ritmo-c6]]
+
 ### 📖 Notas de la 2.ª cuerda
 | Nota | Traste | Dedo (mano izquierda) |
 |---|---|---|

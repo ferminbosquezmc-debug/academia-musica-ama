@@ -27,6 +27,8 @@
 
 ![Ritmo para leer](guitarra/img/N1_ritmo_figuras.svg)
 
+[[ritmo-c5]]
+
 ### 🎸 Practico
 - ☐ Pie en el pulso + palmas en negras (ta ta ta ta).
 - ☐ Cuerdas **6.ª, 5.ª y 4.ª con el pulgar (p)** y cuerdas **3.ª, 2.ª y 1.ª con i-m**: 4 negras en cada una.

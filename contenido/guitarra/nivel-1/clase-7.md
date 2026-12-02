@@ -14,6 +14,8 @@
 ### 👀 Observo
 ![Ritmo con corcheas](guitarra/img/N1_ritmo_corcheas.svg)
 
+[[ritmo-c7]]
+
 ![Lectura en la 1.ª y la 2.ª cuerda](guitarra/img/N1_cuerdas_1y2.svg)
 
 [[mastil-c7]]
