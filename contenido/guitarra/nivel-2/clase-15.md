@@ -36,6 +36,8 @@ Por eso, en las canciones en Sol mayor, todos los FA se tocan como **FA♯**.
 
 ![Escala de Sol mayor en primera posición](guitarra/img/G2_escala_sol.svg)
 
+[[mastil-c15]]
+
 ### 🎸 Practico
 - ☐ **Escala en una cuerda:** DO mayor en la 2.ª cuerda (trastes 1-3-5-6-8-10-12-13), contando en voz alta «tono, tono, semitono…».
 - ☐ **SOL mayor en primera posición**, subiendo y bajando, a 60 BPM: una nota por pulso. Los números dorados del dibujo son los grados.

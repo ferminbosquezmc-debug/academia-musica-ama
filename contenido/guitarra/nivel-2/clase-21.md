@@ -28,6 +28,8 @@ Hacer **cejilla** es pisar **varias cuerdas a la vez con el dedo 1**, estirado s
 
 ![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)
 
+[[acordes-c21]]
+
 ![Cinco formas de tocar FA](guitarra/img/G_formas_fa.svg)
 
 - **Forma de Mi:** es la forma del acorde E, con la cejilla detrás. En el traste 1 es **F**; en el traste 3, **G**; en el traste 5, **A**.

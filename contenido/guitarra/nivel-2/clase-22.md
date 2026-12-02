@@ -24,6 +24,8 @@ Si al acorde mayor del **V** le sumas una cuarta nota, la **séptima**, se llama
 ### 👀 Observo · Cuatro séptimas abiertas
 ![Acordes de séptima: G7, D7, E7 y A7](guitarra/img/G2_septimas.svg)
 
+[[acordes-c22]]
+
 Compara cada séptima con su acorde mayor: **solo cambia uno o dos dedos**. Por ejemplo, A7 es A sin el dedo de la 3.ª cuerda.
 
 ### 🎸 Practico

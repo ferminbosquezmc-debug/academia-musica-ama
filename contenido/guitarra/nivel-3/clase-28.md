@@ -36,6 +36,8 @@ La barra (C/E) se lee «C con bajo en MI». ¿Recuerdas los «acordes vecinos» 
 ### 👀 Observo · Séptimas móviles y tríadas en tres cuerdas
 ![Séptimas móviles con cejilla](guitarra/img/G3_septimas_cejilla.svg)
 
+[[acordes-c28]]
+
 ![El acorde de Do en tres posiciones](guitarra/img/G3_triadas.svg)
 
 - Las **séptimas con cejilla** son las formas de E7 y A7 con la cejilla detrás: se mueven por todo el mástil como las de la clase 21.

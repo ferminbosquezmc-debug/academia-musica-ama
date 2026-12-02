@@ -15,6 +15,8 @@ Es la escala menor natural **sin** sus notas más tensas (SI y FA). Por eso casi
 ### 👀 Observo · La caja 1
 ![Pentatónica de La menor, caja 1](guitarra/img/G3_pentatonica.svg)
 
+[[mastil-c32]]
+
 - **Dedo 1** en el traste 5 en todas las cuerdas; dedos **3 y 4** en los trastes 7 y 8.
 - Las notas **doradas** son LA, la tónica: empieza y termina tus frases en ellas.
 

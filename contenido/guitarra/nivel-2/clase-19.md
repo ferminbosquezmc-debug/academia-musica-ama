@@ -38,6 +38,11 @@ Hasta ahora las notas venían con su color. Aquí tienes una melodía **en negro
 
 Pistas: DO está en la línea adicional de abajo; MI, en la 1.ª línea; SOL, en la 2.ª línea.
 
+### 🎵 Interpreto · Desafío AMA
+**La escala de DO con sus grados**, con el metrónomo: di el grado de cada nota mientras la tocas.
+
+[[mastil-c19]]
+
 ### ✏️ Escribe los grados
 En Do mayor: I = ______ · IV = ______ · V = ______ · VII = ______
 En Sol mayor: I = ______ · IV = ______ · V = ______ · VII = ______

@@ -32,6 +32,8 @@ En el Nivel 2 contaste los intervalos por grados (3.ª, 5.ª…). Ahora les pone
 
 ![Acordes de quinta](guitarra/img/G3_quintas.svg)
 
+[[acordes-c26]]
+
 ### 📖 Los acordes de quinta
 Un **acorde de quinta** («power chord») tiene solo la **nota base** y su **quinta justa** (a veces también la octava). No tiene 3.ª: **no es ni mayor ni menor**. Se escribe con un **5**: E5, A5, G5. Suena firme y es muy usado en el rock.
 

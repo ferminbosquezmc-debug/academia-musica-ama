@@ -10,6 +10,8 @@ Con **G, C, D, Em y Am** puedes acompañar cientos de canciones. G, C y D son **
 
 ![Los cinco acordes del mes 4](guitarra/img/G2_acordes_mes4.svg)
 
+[[acordes-c16]]
+
 - ✕ en una cuerda: **no** se toca. En C empiezo el rasgueo en la 5.ª cuerda; en D, en la 4.ª.
 - Las yemas de los dedos van **justo detrás del traste**, con los dedos arqueados para no apagar las cuerdas vecinas.
 

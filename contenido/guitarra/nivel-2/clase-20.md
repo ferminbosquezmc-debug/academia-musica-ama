@@ -23,6 +23,8 @@ Si construyo una tríada sobre cada nota de la escala de DO, sin alteraciones, o
 
 ![Los acordes de la tonalidad de Do mayor](guitarra/img/G2_acordes_tonalidad.svg)
 
+[[acordes-c20]]
+
 - Los mayores (**I, IV, V**) se escriben en romano grande; los menores (**ii, iii, vi**), en romano pequeño.
 - En **Sol mayor** son: G – Am – Bm – C – D – Em – F♯°. ¡Ya conoces cinco!
 
@@ -31,6 +33,11 @@ Si construyo una tríada sobre cada nota de la escala de DO, sin alteraciones, o
 - ☐ **I – IV – V – I en Do:** C – F – G – C, un compás de cada uno, con el patrón 3 de rasgueo.
 - ☐ **ii – V – I:** Dm – G – C, con arpegio p-i-m-a.
 - ☐ **I – vi – IV – V en Sol:** G – Em – C – D (la progresión del mes 4, ahora con sus grados).
+
+### 🎵 Interpreto · Desafío AMA
+**I – IV – V – I en Do:** C – F – G – C con el patrón 3 de rasgueo.
+
+[[rasgueo-c20]]
 
 ### ✅ Evaluación del mes 5
 En tu video de entrega muestra:

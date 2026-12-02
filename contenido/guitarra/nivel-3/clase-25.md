@@ -32,6 +32,10 @@ En lugar de escribir el ♯ o el ♭ cada vez, se escriben **al principio de cad
 ### 👀 Observo · Dos escalas menores
 ![Escalas de La menor y Mi menor](guitarra/img/G3_escalas_menores.svg)
 
+[[mastil-c25a]]
+
+[[mastil-c25b]]
+
 Desde ahora, en las láminas el color va **solo en lo nuevo**: el resto ya lo lees solo.
 
 ### 🎸 Practico

@@ -22,6 +22,8 @@
 ### 👀 Observo · Cuatro patrones
 ![Patrones de rasgueo](guitarra/img/G2_rasgueos.svg)
 
+[[rasgueo-c17]]
+
 **El secreto del rasgueo:** la mano derecha se mueve **siempre** abajo-arriba, como un péndulo, aunque no toque todas las veces. Hacia abajo en los números (1, 2, 3, 4) y hacia arriba en las «y».
 
 ### 🎸 Practico

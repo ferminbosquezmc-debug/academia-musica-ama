@@ -9,7 +9,13 @@ const RETEV = {
   '0-0guitarra-c4': () => (S.ml4i || {}).intBest,
   '0-0guitarra-c5': () => (S.rt5r || {}).best_figuras,
   '0-0guitarra-c7': () => (S.ml7i || {}).intBest,
-  '0-0guitarra-c9': () => (S.rg9 || {}).best4 };
+  '0-0guitarra-c9': () => (S.rg9 || {}).best4,
+  /* G-2 y P-1 (2026-12-02) */
+  '1-0guitarra-c19': () => (S.ml19 || {}).intBest,
+  '1-0guitarra-c20': () => (S.rg20 || {}).best9,
+  '0-0piano-1': () => (S.rtp2 || {}).best_silabas2,
+  '0-0piano-4': () => (S.rtp5r || {}).best_figuras,
+  '0-0piano-6': () => (S.rtp7 || {}).best_corcheas };
 const retEv = K => { const f = RETEV[K]; return f ? (f() || 0) : null; };
 { const _t = entText; entText = function (D, L) { const x = _t(D, L), b = retEv(S.cur); return b == null ? x : x + (x ? '. ' : '') + (b ? 'Desafío AMA logrado a ' + b + ' BPM' : 'Desafío AMA todavía sin lograr'); }; }
 { const _c = entCard; entCard = function (D, L) { const h = _c(D, L), b = retEv(S.cur); if (b == null) return h;
