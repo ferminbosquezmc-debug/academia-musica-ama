@@ -33,7 +33,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
-### SMI-06 · Fortalecimiento del Sistema Maestro (Desarrollada y probada; falta la aprobación del director)
+### SMI-06 · Fortalecimiento del Sistema Maestro (Integrada en `main` el 2026-12-02; validación operativa pendiente)
 
 - **Origen:** validación operativa SMI-05 del 2026-12-02 (hallazgos INST-06 a INST-09).
 - **Archivos:** las 4 Skills de `.claude/skills/` y `AMA_QUALITY_CONTROL.md`; registro en la Matriz y en este plan. No toca clases, plataforma, `index.html`, `afinador.html` ni `img/`.
@@ -43,6 +43,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   - numeración del control de calidad corregida (criterios 11 a 14) y calidad pedagógica ampliada (sin usar solo la cantidad de palabras);
   - los seis documentos de AMA Music Lab en `ama-crear` y `ama-actualizar`;
   - el sistema de producción `ama-production-system` en `ama-crear`, `ama-actualizar` y `ama-validar`, con dos dependencias pendientes: storyboard y control visual de videos.
+- **Validación operativa (SMI-06.1): pendiente.** Una sesión de Claude Code carga las Skills al empezar, así que la sesión que las editó sigue usando las versiones anteriores. La prueba se hace en una sesión nueva abierta en la carpeta principal.
 
 ### G1-C01-PILOTO · Guitarra N1 · Clase 1 (Desarrollada y probada; falta la aprobación del director)
 
@@ -115,6 +116,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | SMI-06 integrada en `main` con autorización del director (commit `8b5249b` y este registro), solo por avance directo. Carpeta principal actualizada. Plataforma v175 sin cambios. Validación operativa pendiente en una sesión nueva |
+| 2026-12-02 | Incidencia | SMI-06.1: en la misma sesión, las 4 Skills se invocaron con su versión anterior (se cargan al empezar la sesión). No es un fallo de las Skills; la prueba queda para una sesión nueva |
 | 2026-12-02 | Modificación | SMI-06: 4 Skills y `AMA_QUALITY_CONTROL.md` fortalecidos (principio, 14 criterios, resultados con evidencia, AMA Music Lab y sistema de producción). Pruebas de SMI-05 repetidas. Commit local, sin push |
 | 2026-12-02 | Decisión | El director autorizó SMI-06 con las correcciones de SMI-05. Pidió no iniciar G1-07 ni corregir la lámina de B3 |
 | 2026-12-02 | Verificación | SMI-05: las 4 Skills se reconocen y se invocan; respetan las restricciones; no incluían el principio pedagógico, `ama-validar` tenía 10 de los 14 criterios, el control de calidad repetía el número 11 y faltaban Music Lab y el sistema de producción |
@@ -173,7 +176,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación formal de la v171 (G1-C01-PILOTO): sus pruebas en el teléfono fueron satisfactorias el 2026-11-30 y la v172 que la perfecciona está aprobada, pero falta la palabra del director sobre la v171.
 - La orden para G1-07 (G1-RITMO), propuesta en SMI-04.
-- La aprobación de SMI-06 y la autorización para subirla a `main`.
+- La validación operativa de SMI-06 en una sesión nueva (SMI-06.1) y, después, su aprobación.
 - Las dependencias del sistema de producción: un documento de storyboard y un control de calidad visual de videos.
 - Cuándo producir el video de la clase 1 (G1-15, dentro de A4).
 - El alojamiento definitivo con cuentas de estudiante (A2).

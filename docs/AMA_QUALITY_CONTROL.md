@@ -126,6 +126,7 @@ En los **videos del paso «Ver»** se aplican además los controles del sistema 
 | 2026-12-01 | AMA-ML-12 | v175 | Candidata reconstruida desde v174 igual a la validada; versión viva frente a `publicada/plataforma.html`; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
 | 2026-11-30 | AMA-ML-11A | candidata (sin publicar) | N1_cuerdas_1y2: plicas, compases y tablatura; reproducción de Lee y toca | Lámina correcta (4+4+4+4); reproducción sincronizada (MI blanca, DO redonda); 12 notas en el mismo orden; sin errores | Probada |
 | 2026-12-02 | AMA-C03-03 | Video C03 final | Máster `AMA_G_N1_C03_FINAL_1080p.mp4`: 1920×1080 16:9, 30 fps, 13 266/13 266 fotogramas, 7:22,2; AAC 48 kHz; −16,0 LUFS, −2,4 dBTP; subtítulos idénticos a V2; regresión C01 L08 idéntica píxel a píxel | Correcto | Aprobada (V2 por el director) |
+| 2026-12-02 | SMI-06.1 | — | Invocación de las 4 Skills en la misma sesión que las editó | Cargaron la versión anterior; los archivos en disco son los de `8b5249b` | Pendiente (sesión nueva) |
 | 2026-12-02 | SMI-06 | — | Repetición de las 4 pruebas de SMI-05 con las Skills corregidas (ver informe SMI-06) | Ver filas siguientes | Probada |
 | 2026-12-02 | SMI-04 | — | Integración en `main`: avance directo `ffba214..0ac3475` sin force; solo 3 documentos de `docs/`; `index.html`, `afinador.html` e `img/` sin cambios; workflow «Publicar sitio» | Éxito; página pública y plataforma (v175) sin cambios | Probada |
 | 2026-12-02 | SMI-01 y SMI-04 | — | Revisión del director | Aprobación formal | Aprobada |
