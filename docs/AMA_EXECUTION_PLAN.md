@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v179 (G1-HIMNO) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v179 (G1-HIMNO) · candidata v180 (SMI-09) en la copia de prueba · `main` en v179
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -16,6 +16,38 @@ Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y ni
 En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4), por carrera y nivel. Avance: el video de Guitarra N1 clase 3 está aprobado (2026-12-02); la clase 1 espera la decisión del director (G1-15).
 
 ## 2. Órdenes
+
+### SMI-09 · Sistema Maestro de Ejecución Semiautónoma y Auditoría Integral (bloque de Guitarra N1 desarrollado; candidata v180 consolidada, espera la revisión del director)
+
+- **Autorizada** por el director el 2026-12-02 sobre la v179 (`be7db13`), con la metodología de ejecución semiautónoma (`CLAUDE.md` §1.1).
+- **Intervenciones, en orden de dependencia** (un commit verificable cada una; script `subir_g1_bloque.js`, grupos `AMA_GRUPOS`):
+  1. **G1-C11-PREP (cierre)** `74c3802`: `[[rasgueo-c10]]`, el rasgueo hacia abajo explicado y con sonido antes de «Paso a paso» (criterio de SMI-07: «rasgueo explicado antes de la clase 10»). `rasgueo.js` admite varias configuraciones.
+  2. **G1-EXPLICA** `f2443f3`: clase 4 (SOL encima del pentagrama), 7 (ayuda del ejercicio de la cuenta), 9 («Cómo afinar con el afinador» y «E = EM»), 12 («Repaso del Nivel 1» en el paso Leer). Solo texto nuevo.
+  3. **G1-07** `459b6a0`: `ritmo.js`, las 5 láminas de ritmo suenan a 60 BPM con el 1 acentuado (clases 5, 6 y 7); Interpreta con logro.
+  4. **G1-06** `b10a403`: `acordes.js`, Em, EM, Am, A y D completos, nota por nota y «Comparar» (clases 9 a 12).
+  5. **G1-RETOS** `4074b44`: «🎵 Interpreto · Desafío AMA» en las clases 5, 7 y 9 y la evidencia en la entrega (`desafios.js`).
+- **Incidencia corregida:** el primer nombre del módulo de desafíos (`retos.js`) pisaba el archivo existente de recompensas semanales; se recuperó desde Git antes de cualquier commit y el módulo se llama `desafios.js`. La candidata no cambió (comparada byte a byte).
+- **Impacto audiovisual:** COMPLEMENTARIA en todas. Láminas (suma `09fb45363311`), guiones y producción (`e0bc8cc`) sin cambios. «EM» de la clase 9 se conserva (su guion lo usa).
+- **Candidata v180 consolidada:** SHA-256 `bf946532b1536112…`; se arma con `subir_alcance_g1.js` → `subir_mastil.js` → `subir_g1_bloque.js` sobre `publicada/plataforma.html`. Revisión directa: 24 puntos en 5 grupos (`revision/v180.json`), con «Aprobar», «Observación» y «Copiar mi informe».
+- **Auditoría final de Guitarra N1** (MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR; ✔ cumple · ◐ parcial):
+
+  | Clase | M | E | C | P | Pendiente |
+  | --- | --- | --- | --- | --- | --- |
+  | 1 | ✔ | ✔ | ✔ | ✔ | Sin «🎵» (G1-28) |
+  | 2 | ✔ | ✔ | ✔ | ✔ | Muy cargada (así lo pide el mapa); sin «🎵» |
+  | 3 | ✔ | ◐ | ✔ | ✔ | Las cualidades del sonido no suenan (G1-29) |
+  | 4 | ✔ | ✔ | ✔ | ✔ | Sin «🎵» (clase de evaluación) |
+  | 5 | ✔ | ✔ | ✔ | ✔ | G1-20 (lámina de figuras sin texto, prioridad baja) |
+  | 6 | ✔ | ✔ | ✔ | ✔ | — |
+  | 7 | ✔ | ✔ | ✔ | ✔ | — |
+  | 8 | ✔ | ✔ | ✔ | ✔ | — |
+  | 9 | ✔ | ✔ | ✔ | ✔ | — |
+  | 10 | ✔ | ✔ | ✔ | ✔ | — |
+  | 11 | ✔ | ✔ | ◐ | ✔ | Cinco temas nuevos (G1-30, decisión del director) |
+  | 12 | ✔ | ✔ | ✔ | ✔ | — |
+
+  Exactitud musical: sin errores (alturas, digitaciones, acordes y ritmos comprobados contra las láminas). Transversal: botones de las diapositivas (T-01) y el paso «Ver», no verificable en la copia local.
+- **Auditoría general de la academia** (solo lectura): `AMA_AUDIT_MATRIX_V2.md` §5, con el plan por bloques.
 
 ### SMI-08.9 · G1-C11-PREP · Escala de Do, notas de las cuerdas 3 a 5 y rasgueos · Clase 11 de Guitarra N1 (Desarrollada y probada en copia local; espera la revisión del director)
 
@@ -187,8 +219,8 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ### Siguientes órdenes candidatas (sin plan todavía)
 
-- G1-ACORDES (clases 9 a 11): diagramas de acordes que suenan.
-- G1-RITMO (clases 5 a 7, hallazgo G1-07): ritmos con metrónomo sincronizado. Propuesta presentada al director en SMI-04; no se inicia sin su orden.
+- G1-ACORDES y G1-RITMO: desarrolladas en SMI-09 (candidata v180).
+- Plan por bloques de la academia: `AMA_AUDIT_MATRIX_V2.md` §5.
 - G1-C02 en adelante: misión por clase.
 
 ## 3. Formato del informe de entrega
@@ -214,6 +246,10 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | SMI-09: candidata v180 consolidada (SHA-256 `bf946532b1536112…`) cargada en la copia de prueba privada con 24 puntos de revisión directa (versión `1796242194-bd0f`). Commits `74c3802`, `f2443f3`, `459b6a0`, `b10a403` y `4074b44` subidos a la rama de trabajo (`00a596c..4074b44`, sin force). `publicada/`, la oficial v179 y `main` sin cambios |
+| 2026-12-02 | Incidencia | SMI-09: el módulo nuevo de desafíos se escribió primero como `retos.js`, nombre de un módulo existente (recompensas semanales). Se detectó en la revisión de archivos, se recuperó el original desde Git antes de hacer commit y el módulo nuevo pasó a `desafios.js`; la candidata quedó igual byte a byte |
+| 2026-12-02 | Verificación | SMI-09: ritmos sonados con las duraciones de las láminas y el 1 acentuado (negras, figuras, silencios, 2/4, 3/4, 4/4, corcheas); acordes Em 40-47-52-55-59-64, EM 40-47-52-56-59-64, Am 45-52-57-60-64, A 45-52-57-61-64, D 50-57-62-66, con los dedos de las láminas; Desafíos 5, 7 y 9 con logro; tocar en un silencio cuenta como error; evidencia en la entrega; textos G1-EXPLICA presentes; regresión de 360 pasos frente a v179: solo cambian las clases del bloque (y el número al azar del juego de grados de la clase 1); oído 180/180; A++ sin desbordes en Guitarra N1; 0 errores; revisión directa 24/24 puntos; auditoría general de 180 clases |
+| 2026-12-02 | Decisión | El director autorizó SMI-09: metodología de ejecución semiautónoma, el bloque de Guitarra N1 (G1-C11-PREP, G1-EXPLICA, G1-RETOS, G1-06, G1-07), la auditoría final de las 12 clases y la auditoría general de solo lectura. Sin publicar, sin `main`, sin force, sin tocar recursos audiovisuales ni otras carreras |
 | 2026-12-02 | Modificación | G1-C11-PREP: candidata v180 (SHA-256 `a5b74a69b0073cef…`) cargada con el Modo de Revisión (7 puntos) en la copia de prueba privada (versión `1796240792-6ee7`, sin capacidades). La copia sin el bloque de revisión es idéntica a la candidata; la candidata no contiene el modo. `publicada/`, la oficial v179 y `main` sin cambios |
 | 2026-12-02 | Verificación | G1-C11-PREP en copia local. **Exactitud:** notas = MIDI 48, 50, 52, 53, 55, 57 (DO3 130,81 Hz … LA3 220,00 Hz); escala sonada 48-50-52-53-55-57-59-60-60-59-57-55-53-52-50-48, una por segundo a 60 BPM; T/S = T T S T T T S y S T T T S T T; acordes A, D, E, Em y Am con sus notas reales; golpes ↑ solo en las 4 cuerdas agudas. **Logros:** Encuentra 10/10; Lee y toca con error y sin error; Interpreta 16/16 (abre 65) y 14/16 (compases 1 y 4); rasgueo 32/32 (abre 65) y 28/32 (compases 1, 2 y 3). **Regresiones:** 360 pasos de 180 clases frente a v179: solo cambia Practicar de la clase 11; himno (clase 8) igual; oído 180/180; v177 y v178 conservadas; 0 errores. 375 px y A++ sin desbordes (se corrigió el ancho de los botones de rasgueo) |
 | 2026-12-02 | Decisión | El director autorizó SMI-08.9 G1-C11-PREP sobre la v179 (`be7db13`): solo la clase 11, con subida a la rama de trabajo tras verificar, copia de prueba con revisión directa, candidata v180, sin publicar, sin `main` y sin force |

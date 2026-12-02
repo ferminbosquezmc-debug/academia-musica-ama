@@ -46,6 +46,18 @@ Instrucciones de trabajo para **todas** las carreras, asignaturas y niveles de l
   - agrupar las operaciones relacionadas;
   - entregar informes breves.
 
+### 1.1 Ejecución semiautónoma por bloques (SMI-09, autorizada el 2026-12-02)
+
+Cuando el director autoriza un **bloque** de intervenciones:
+
+1. Dentro del alcance autorizado no se pide permiso entre pasos ni para ajustes menores. Cada intervención sigue el ciclo: auditar → planificar → implementar → validar → detectar fallos → corregir lo que esté dentro del alcance → repetir las pruebas → documentar → seguir con la siguiente.
+2. Se respetan las dependencias pedagógicas y técnicas; no se duplica lo ya publicado.
+3. Un commit verificable por intervención, subido a la rama de trabajo sin force, y **una sola candidata consolidada** con un único enlace de revisión directa (§9) para todo el bloque.
+4. Nunca se declara superada una prueba que no se hizo. Si un problema sigue después de tres intentos razonados, se registra el bloqueo en la bitácora y se continúa con otra tarea independiente.
+5. Se verifica la integridad audiovisual antes y después de cada bloque (§3.1).
+6. **Siempre requieren autorización expresa:** publicar una versión oficial, integrar en `main`, modificar recursos audiovisuales, eliminar originales, cambiar el currículo aprobado, tocar otras carreras fuera del alcance, cambiar reglas de cuentas, seguridad o bases de datos, ejecutar `subir_diseno_n1.js` y hacer cambios estructurales importantes.
+7. Se entrega **un único informe consolidado** al final del bloque.
+
 ## 2. Principios educativos (en toda clase, carrera y edad)
 
 Cada procedimiento debe hacer la educación:
@@ -267,4 +279,4 @@ Cuando se cree una carrera, asignatura, nivel o curso:
 3. Publicar sin pasar `capabilities`, para conservar las 20 reglas de la base de datos.
 4. Guardar la versión en `publicada/plataforma.html`, anotarla en la bitácora y en el registro de pruebas, y hacer commit «Plataforma vN: …» en el mismo paso.
 
-**Revisión directa del director (permanente, aprobada el 2026-12-02):** toda candidata se entrega en la copia privada de prueba con el Modo de Revisión del Director (`preparar_revision.js` y `revision/vNNN.json`): panel con los puntos modificados, acceso con un toque sin completar clases anteriores. Es exclusivo de esa copia, no toca cuentas, evaluaciones ni progresión, y la versión oficial nunca lo lleva. Procedimiento en `docs/AMA_QUALITY_CONTROL.md` §3.1.
+**Revisión directa del director (permanente, aprobada el 2026-12-02):** toda candidata se entrega en la copia privada de prueba con el Modo de Revisión del Director (`preparar_revision.js` y `revision/vNNN.json`): panel con los puntos modificados agrupados por intervención, acceso con un toque sin completar clases anteriores, y «Aprobar», «Observación» y «Copiar mi informe» para el director. Es exclusivo de esa copia, no toca cuentas, evaluaciones ni progresión, y la versión oficial nunca lo lleva. Procedimiento en `docs/AMA_QUALITY_CONTROL.md` §3.1.

@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-12-02 (G1-HIMNO publicada) · plataforma v179
+Actualizada: 2026-12-02 (SMI-09: bloque de Guitarra N1 en la candidata v180 y auditoría general) · plataforma v179
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -52,8 +52,8 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-16 | Todas | La paleta compartida de la plataforma (`NCOL`, usada por `nc()`) no es la del estándar (`#FFD21F`, `#283593`…) | MEJORAR, con orden propia | Resuelto (v174, publicada y verificada): paleta única `NCOL`/`NTXT`; 114 láminas corregidas y 59 conservadas por no ser color de nota; inventario en `contenido/respaldo/2026-11-30_paleta-laminas/EXCEPCIONES.md`. Aprobado por el director |
 | G1-17 | Todas | Grados, digitaciones y otras funciones pedagógicas usan tonos parecidos a la paleta antigua de notas | CREAR → paleta diferenciada para funciones | Propuesta futura del director (AMA-ML-06); no implementar sin orden |
 | G1-18 | 7 | N1_cuerdas_1y2: se informó que el compás 2 del primer sistema sumaba 6 tiempos | Descartado (AMA-ML-11A) | No era un error de la lámina: el MI final tiene plica (blanca) y los 4 compases suman 4/4; el análisis anterior no vio la plica. La lámina no se modificó. Corregida la reproducción de Lee y toca (MI = 2 tiempos) |
-| G1-06 | 9, 10, 11 | Acordes como láminas fijas | TRANSFORMAR → diagrama que suena (acorde y nota por nota) | Pendiente |
-| G1-07 | 5, 6, 7 | Ritmos sin sonido sincronizado | TRANSFORMAR → ritmo con metrónomo | Pendiente |
+| G1-06 | 9, 10, 11 (y 12) | Acordes como láminas fijas | TRANSFORMAR → diagrama que suena (acorde y nota por nota) | Desarrollada y probada (SMI-09, `acordes.js`, candidata v180): Em, EM, Am, A y D completos, nota por nota y «Comparar»; formas y dedos de las láminas; láminas sin cambios. Espera la revisión del director |
+| G1-07 | 5, 6, 7 | Ritmos sin sonido sincronizado | TRANSFORMAR → ritmo con metrónomo | Desarrollada y probada (SMI-09, `ritmo.js`, candidata v180): las 5 láminas de ritmo suenan a 60 BPM con el 1 acentuado; Interpreta con logro en las clases 6 y 7 y en el Desafío de la 5. Espera la revisión del director |
 | G1-08 | 3 a 11 | Ningún interactivo dentro de la clase | MEJORAR → llevar instrumento virtual, metrónomo y partitura al paso donde se usan | Pendiente |
 | G1-09 | 3 a 11 | 340–560 palabras frente a 940–1.116 de las clases 1 y 2 | MEJORAR → solo donde falte explicación | Pendiente |
 | G1-10 | 1 | El afinador en la clase 1 | Descartado | La afinación no se enseña en el Nivel 1; complicaba la clase |
@@ -61,16 +61,21 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | G1-12 | 1 (y clase 1 de piano, bajo, batería y canto, que comparten la lámina) | `G1_grados.svg` con 6 de 7 colores fuera del estándar | MEJORAR → colores de `AMA_VISUAL_STANDARD.md` §2 | Resuelto (v172, también en piano, bajo, batería y canto, autorizado). Original en `contenido/respaldo/2026-11-30_colores-estandar/` |
 | G1-13 | 1 | Explorador: letra del botón encendido con poco contraste (LA 2,98:1, SI 4,10:1, DO 4,45:1) | MEJORAR → letra negra, blanca sobre LA y SI | Resuelto (v172, `piloto.js`). Ahora: DO 4,81 · RE 7,60 · MI 12,69 · FA 7,36 · SOL 9,07 · LA 6,53 · SI 4,74 |
 | G1-14 | 1 | Explorador: el lector de pantalla anunciaba cada nota mientras sonaba la escala | MEJORAR → un aviso al empezar y uno al terminar con todas las notas | Resuelto (v172, `piloto.js`) |
-| G1-19 | 5 (también 7 y 9) | Falta la sección «🎵 Interpreto» (formato de `CLAUDE.md` §4): la clase no tiene una pieza musical que interpretar. Clases 3 y 6 sí la tienen; 8, 10, 11 y 12 tienen canción o melodía | CREAR → pieza breve con lo de la clase | Confirmado (SMI-06.1 y SMI-07): `clase-5.md`, `clase-7.md` y `clase-9.md` sin «🎵»; texto publicado igual al del repositorio. Pendiente de orden |
+| G1-19 | 5 (también 7 y 9) | Falta la sección «🎵 Interpreto» (formato de `CLAUDE.md` §4) | CREAR → pieza breve con lo de la clase | Desarrollada (SMI-09, G1-RETOS, candidata v180): «🎵 Interpreto · Desafío AMA» en las clases 5, 7 y 9, con las lecturas que ya tenía cada clase (ritmo de figuras, lectura en dos cuerdas, Em y EM en redondas). Siguen sin «🎵» las clases 1, 2 y 4 (G1-28) |
 | G1-20 | 5 | La lámina `N1_figuras` muestra la corchea y los silencios, que el texto de la clase 5 no menciona (los silencios se enseñan en la clase 6) | MEJORAR → una línea de texto que la presente como repaso de la clase 2 | Confirmado, prioridad baja: es coherente con la tabla de figuras de la clase 2, pero el texto de la clase 5 no la explica. Pendiente de orden |
-| G1-21 | 5 (y todas sin evaluación mensual) | «¿Lo logré?» es una autoevaluación y la entrega no pide evidencia de tocar | MEJORAR → evidencia breve de ejecución con metrónomo | Confirmado en el código (SMI-07): `entCard` pide solo «Toca cómo te fue»; grabar es opcional y va por WhatsApp. **Falta comprobar** cómo lo revisa el docente con una cuenta de estudiante (M8) |
+| G1-21 | 5 (y todas sin evaluación mensual) | «¿Lo logré?» es una autoevaluación y la entrega no pide evidencia de tocar | MEJORAR → evidencia breve de ejecución con metrónomo | En parte (SMI-09, `desafios.js`): en las clases 5, 7 y 9 la entrega muestra el resultado del Desafío y pide una grabación breve; el texto de la entrega lo incluye. Sin cambios en la base ni en sus reglas. Falta: las demás clases y carreras, y comprobar la revisión del docente con una cuenta (M8) |
 | G1-15 | 1 | La clase 1 no tiene video en el paso «Ver» (la pestaña se oculta sola cuando no hay video) | Parte de A4 | Pendiente por decisión del director (2026-11-30): el guion está en Claude Docs según la bitácora; el video no está cargado en la plataforma. La auditoría del 2026-11-30 decía por error que la pestaña se veía |
 
 | G1-22 | 2 | Correa, capotraste y púa: faltaba mostrar cada accesorio solo y puesto, los puntos de sujeción de la correa, dónde no va el capotraste (encima del traste ni sobre la cejuela) y el papel del pulgar y el índice con la púa | CREAR (complementaria) → láminas del director + tres pantallas, práctica y pregunta | Resuelto (v177, aprobado por el director el 2026-12-02 tras 7 de 7 pruebas en su teléfono): púa, capotraste y correa completados. Láminas del video C02 sin cambios |
 | G1-23 | 8, 10 y 11 | Prácticas interactivas con contenido adelantado (SMI-07, H3): D.C./Fine/Coda y octava en las cuerdas 5–3 (clase 8); posiciones, «espejos» y Dm (clase 10); C, G, F con cejilla, escala de Sol mayor y Fa♯ (clase 11) | MEJORAR (G1-ALCANCE) → retirar de esas clases, reubicar en el Nivel 2 y poner prácticas equivalentes al nivel | Resuelto (v178, aprobado por el director el 2026-12-02 tras 8 de 8 pruebas en su teléfono). Lecciones retiradas conservadas y reubicadas en el Nivel 2 (clases 14, 20 y 21). «Leer la partitura» (D.C., Fine, Coda): ver G1-24 |
 | G1-24 | — | La lección «Leer la partitura y tocar con claridad» (D.C., Fine, Coda, barra de repetición) no tiene clase del método que enseñe esas marcas | CONSERVAR como recurso pendiente de asignación curricular | Pendiente (decisión del director, 2026-12-02): conservada en la plataforma (`LD['0-0guitarra-9']`) sin mostrarse en ninguna clase; se asigna cuando el mapa curricular incluya esas marcas |
 | G1-25 | 8 | El «Himno de la alegría» no sonaba en la clase (SMI-07, H2: ESCUCHAR fallido) y solo se practicaba con láminas | TRANSFORMAR (G1-HIMNO) → mástil interactivo con tres modalidades: escucha y observa, lee y toca, interpreta (con metrónomo y logro) | **Resuelto**: aprobado por el director el 2026-12-02 (9 pruebas pedagógicas en su teléfono) y publicado en v179. Láminas originales conservadas |
-| G1-26 | 11 | La escala de Do usa seis notas de las cuerdas 3.ª, 4.ª y 5.ª (DO, RE, MI, FA, SOL, LA) que ninguna clase anterior enseña (las clases 3 a 8 solo pisan notas en las cuerdas 1 y 2); la escala y los dos rasgueos solo se veían en láminas y en cuadros sin sonido (G1-ALCANCE, práctica de la clase 11) | CREAR + TRANSFORMAR (G1-C11-PREP) → mástil de las notas nuevas, escala interactiva con tres modalidades y rasgueo con sonido y metrónomo; la escala y el cuadro de rasgueos de la práctica G1-ALCANCE salen de esa práctica para no duplicar | Desarrollada y probada en copia local (SMI-08.9, candidata v180); espera la revisión del director. Láminas originales conservadas |
+| G1-26 | 11 (y 10) | La escala de Do usa seis notas de las cuerdas 3.ª, 4.ª y 5.ª que ninguna clase anterior enseña; la escala y los rasgueos solo estaban en láminas; la clase 10 pide ↓ ↓ ↓ ↓ antes de que se enseñe | CREAR + TRANSFORMAR (G1-C11-PREP) | Desarrollada y probada (SMI-08.9 y cierre en SMI-09: el rasgueo hacia abajo explicado y con sonido en la clase 10, antes de «Paso a paso»). Candidata v180; espera la revisión del director |
+| G1-27 | 4, 7, 9, 12 | Vacíos de explicación (SMI-07): el SOL encima del pentagrama (4), el ejercicio de la cuenta (7), afinar sin enseñarlo y «EM» frente a «E» de las clases 10 a 12 (9), paso «Leer» vacío (12) | CREAR (G1-EXPLICA, complementaria) | Desarrollada (SMI-09, candidata v180): solo texto nuevo, nada borrado; «EM» se conserva porque el guion de la clase 9 lo usa |
+| G1-28 | 1, 2, 4 | Sin «🎵 Interpreto» (formato de la clase) | CREAR → pieza breve o desafío con lo de la clase | Pendiente: fuera del bloque SMI-09; propuesta en el plan general (bloque G-1) |
+| G1-29 | 3 | Las cualidades del sonido (altura, duración, intensidad, timbre) no suenan (SMI-07, ESCUCHAR ◐) | CREAR → demostración sonora | Pendiente: fuera del bloque SMI-09; propuesta en el plan general (bloque G-1) |
+| G1-30 | 11 | La clase 11 trae cinco temas nuevos (D, rasgueo, tablatura, seis notas nuevas y la escala) | Decisión del director: llevar una copia de las notas nuevas a la clase 10 (complementaria) o dejarlo así. Mover temas fuera de la clase 11 tiene IMPACTO AUDIOVISUAL (su guion los incluye) | Decisión del director |
+| T-01 | Todas las carreras | Botones de menos de 44 px en el paso a paso por diapositivas (guitarra N1: 31; bajo: 65–84 por nivel; batería: 78–97) | MEJORAR → altura mínima de 44 px en la plataforma | Pendiente: cambio transversal de la plataforma, requiere autorización |
 | G2-01 | 20 (guitarra N2) | Con A++, el paso Practicar mide 399 px de ancho a 375 px (lo desborda un contenido de la clase, no «Entreno mi oído») | MEJORAR | Pendiente. Defecto previo: igual en v175 y en la candidata v176 (SMI-08.1) |
 
 ## 3. Sistema institucional
@@ -107,3 +112,43 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
   - videos C01 y C03: láminas y escenas propias, sin láminas académicas compartidas;
   - **guiones de las 12 clases** («Guiones de video · Guitarra Nivel 1», Claude Docs, rev 16, consultado en lectura el 2026-12-02): cada guion nombra las láminas académicas de su clase. Entre ellas: `G1_grados`, `AMA_elementos`, `G1_accesorios`, `fig_*`, `N1_cualidades_sonido`, `N1_cuerdas`, `N1_pentagrama_basico`, `N1_cuerda1`, `N1_cuerda2`, `N1_cuerdas_1y2`, `N1_ritmo_*`, `N1_figuras`, `N1_arana`, `N1_compases`, `N1_oda_alegria`, `N1_que_es_acorde`, `N1_acorde_*`, `N1_semitonos`, `AMA_cifrado_letra`, `G13_rasgueo`, `N1_rasgueo`, `N1_tablatura`, `N1_escala_do` y `N1_acordes`. **Todas las láminas de Guitarra N1 se tratan como láminas de video:** no se sustituyen; si hace falta un cambio, se crea una versión independiente;
   - el guion de la clase 9 dice «EM es Em más el dedo 1»: cambiar el cifrado de la clase 9 tiene impacto audiovisual.
+
+## 5. Auditoría general de la academia · SMI-09 (2026-12-02, solo lectura)
+
+Recorrido automático de las 180 clases de instrumento en la candidata v180 (copia local), pasos «Leer» y «Practicar», a 375 px; Nivel 4 leído desde `contenido/nivel-4/`. No se modificó ninguna otra carrera.
+
+**Comunes:** 0 imágenes faltantes · 0 imágenes sin texto alternativo · 0 errores de código · «Entreno mi oído» en 180 de 180 · el paso «Ver» no se pudo verificar en la copia local (los videos no se cargan allí: **PENDIENTE DE VERIFICACIÓN** en la plataforma, A4) · botones de menos de 44 px en las diapositivas (T-01).
+
+| Carrera | Nivel | Palabras (mín–prom–máx) | Clases con interactivo de AMA Music Lab | Sin «🎵» | Sin «✏️» | Observaciones |
+| --- | --- | --- | --- | --- | --- | --- |
+| Guitarra | 1 | 544–895–1.936 | 12 de 12 (v180) | 1, 2, 4 | 8, 9, 12 (evaluaciones o sin ejercicio escrito) | Ver §2 y la auditoría final del bloque en `AMA_EXECUTION_PLAN.md` |
+| Guitarra | 2 | 504–896–1.429 | 0 | 19, 20 | 16, 20, 24 | A++ desborda en las clases 15 (438 px) y 20 (399 px; G2-01) |
+| Guitarra | 3 | 456–754–1.460 | 0 | 33, 35, 36 | 28, 32, 36 | A++ desborda en la clase 26 (438 px) |
+| Piano | 1 | 341–601–1.022 | 1 (clase 2) | 1, 2, 3, 5, 7 | 2, 12 | Misma teoría que guitarra N1: los ritmos, el oído y la escala pueden reutilizarse |
+| Piano | 2 | 424–547–674 | 0 | 7, 8 | 12 | |
+| Piano | 3 | 279–490–650 | 0 | 2, 5, 11 | 12 | Clases cortas (desde 279 palabras) |
+| Bajo | 1 | 458–614–1.032 | 6 | 9 de 12 | 2, 8, 12 | 65 botones pequeños |
+| Bajo | 2 | 454–546–637 | 6 | 1, 2, 5, 10 | 9 de 12 | |
+| Bajo | 3 | 394–479–565 | 8 | 10 de 12 | 11 de 12 | 84 botones pequeños |
+| Batería | 1 | 421–732–1.286 | 9 (batería digital y ritmos) | 8 de 12 | 8, 12 | |
+| Batería | 2 | 365–516–695 | 9 | 10 de 12 | 4, 8, 12 | 97 botones pequeños |
+| Batería | 3 | 419–493–585 | 10 | 12 de 12 | 5 de 12 | |
+| Canto | 1 | 461–585–933 | 4 | 9 de 12 | 2, 8, 12 | |
+| Canto | 2 | 324–376–474 | 0 | 8 de 12 | 12 de 12 | Las clases más cortas de la academia |
+| Canto | 3 | 301–391–486 | 1 | 9 de 12 | 12 de 12 | |
+
+**Nivel 4 (solo lectura):** 24 clases y 6 módulos con contenido (1.063–1.718 palabras por clase) y fundamento bíblico en todas. La versión **RVR1960** se nombra en 16 clases; en los módulos 1 y 3 (clases 1 a 4 y 9 a 12) los pasajes se citan con libro, capítulo y versículo, pero sin la versión y con una explicación en lugar del texto del versículo. Requiere la decisión del director (N4-01): no se cambia ningún texto sin él.
+
+**Plan integral por bloques** (cada bloque con su orden, candidata, revisión directa y aprobación del director):
+
+| Bloque | Alcance | Impacto audiovisual | Contenido |
+| --- | --- | --- | --- |
+| G-0 | Publicar la v180 | Complementaria | Bloque SMI-09 de Guitarra N1, con su aprobación |
+| G-1 | Cierre de Guitarra N1 | Complementaria | G1-28 (🎵 en las clases 1, 2 y 4), G1-29 (cualidades del sonido que suenan), decisión G1-30 |
+| T-1 | Transversal | Sin impacto | T-01 (botones de 44 px), evidencia de ejecución en la entrega de todas las clases (G1-21), verificación del paso «Ver» en la plataforma (A4) |
+| G-2 | Guitarra N2 y N3 | Pendiente de verificación (guiones de N2 y N3) | Desbordes A++ (15, 20, 26), mástil y acordes que suenan para lo nuevo de cada clase, ritmos con metrónomo, «🎵» que faltan |
+| P-1 | Piano N1 (teoría común) | Pendiente de verificación | Reutilizar `ritmo.js`, el oído y las modalidades de G1-HIMNO con el teclado del instrumento virtual; «🎵» que faltan |
+| J-1 | Bajo | Pendiente de verificación | Mástil de 5 cuerdas en la clase (el componente ya admite el bajo), ritmos con el bombo, «🎵» y «✏️» que faltan |
+| B-1 | Batería | Pendiente de verificación | Modalidad «Interpreta» para los ritmos numerados, «🎵» que faltan |
+| C-1 | Canto | Pendiente de verificación | Solfeo que suena y afinación con micrófono local (sin enviar audio), más explicación en N2 y N3, «✏️» |
+| N4-1 | Nivel 4 | Sin impacto | Solo con el texto del director: N4-01 (versión RVR1960 y texto de los versículos de los módulos 1 y 3) |
