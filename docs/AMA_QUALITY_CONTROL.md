@@ -226,3 +226,5 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-02 | G-2 | candidata v183 | Escalas (Sol, La menor, Mi menor, pentatónica), 20 acordes, rasgueo patrón 3 y vals, Desafío c20 | Notas y tiempos correctos; 48/48 | Probada |
 | 2026-12-02 | P-1 | candidata v183 | Teclado (DO RE MI, cinco dedos, himno, escala), toque en teclas, ritmos con piano, Desafíos c7 y himno | Correcto; 10/10 y 30/30 | Probada |
 | 2026-12-02 | Bloques G-2 y P-1 | candidata v183 | Regresión de 360 pasos frente a v182; A++ y 375 px; consola; láminas y producción; script repetible; revisión directa 22/22 | Solo cambian las clases del bloque; 0 errores | Probada |
+| 2026-12-02 | Bloques G-2 y P-1 | copia de prueba v183 | Revisión del director (8 pruebas representativas) | Satisfactorias | **Aprobada** (director) |
+| 2026-12-02 | Bloques G-2 y P-1 | v183 publicada | Viva antes = v182 local; v183 regenerada = probada; viva después = `publicada/`; sin rastros del Modo de Revisión; candados originales; 20 reglas conservadas | Correcto | Aprobada (director) |

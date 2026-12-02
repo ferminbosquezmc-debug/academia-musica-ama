@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v182 (bloque T-1) · candidata v183 (bloques G-2 y P-1, sin publicar) · `main` al día con la v182
+Actualizado: 2026-12-02 · plataforma v183 (bloques G-2 y P-1) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -17,7 +17,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### Bloques G-2 (Guitarra N2 y N3) y P-1 (Piano N1) (Desarrollados y probados; candidata v183 en la copia de prueba, espera la revisión del director)
+### Bloques G-2 (Guitarra N2 y N3) y P-1 (Piano N1) (Aprobados por el director y publicados en v183)
 
 - **Autorizados** por el director el 2026-12-02 («Sigue con G-2 y P-1») sobre la v182 (`f9040f6`).
 - **G-2** `6aec9f5`:
@@ -30,6 +30,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **Observación para el director:** la lámina `G2_escala_sol` pone el dedo 1 en el traste 2, el 2 en el 3 y el 4 en el 4. El mástil la sigue tal cual; si prefiere otra digitación, se cambia en el mástil, no en la lámina.
 - **Impacto audiovisual:** COMPLEMENTARIA. Ninguna lámina ni video cambia (la plataforma no tiene videos en estas clases: A4); los componentes van al lado de las láminas.
 - **Candidata v183:** SHA-256 `f92de8b110c7955d…`; se arma con la cadena de la v182 y después `subir_g2p1.js`. Revisión directa: 22 puntos (`revision/v183.json`), copia de prueba versión `1796253850-40e5`. La copia de prueba ahora abre también los Niveles 2 y 3 sin el candado de nivel (`revision.js`; solo en esa copia).
+- **Aprobados** por el director el 2026-12-02 (8 pruebas representativas en su teléfono, satisfactorias) y **publicados como v183** (versión `1796254337-97a2` del artifact oficial). Respaldo funcional de la v182 en `contenido/respaldo/2026-12-02_v182-antes-de-v183/`.
 
 ### Bloque T-1 · Transversal (Aprobado por el director y publicado en v182)
 
@@ -278,6 +279,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v183 publicada** (bloques G-2 y P-1): versión `1796254337-97a2` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v182 local; v183 regenerada desde `publicada/` = la candidata probada; respaldo de la v182 en `contenido/respaldo/2026-12-02_v182-antes-de-v183/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candados originales de clase y de nivel intactos. Láminas y producción sin cambios |
+| 2026-12-02 | Decisión | El director aprobó los bloques G-2 y P-1 (8 pruebas en su teléfono), autorizó publicar la v183 e integrarla en `main`, y autorizó el bloque siguiente: G-3 (consolidación de guitarra) y P-2 (consolidación integral de piano) |
 | 2026-12-02 | Modificación | Bloques G-2 y P-1: candidata v183 (SHA-256 `f92de8b110c7955d…`) en la copia de prueba privada con 22 puntos de revisión directa (versión `1796253850-40e5`). Commits `6aec9f5` (G-2) y `da8904a` (P-1). Oficial v182 y `main` sin cambios |
 | 2026-12-02 | Verificación | Bloques G-2 y P-1: escalas, melodías y 20 acordes suenan con las notas correctas; rasgueo patrón 3 y vals; Desafíos c20 48/48, piano c7 10/10, himno en piano 30/30; evidencia en la entrega; A++ y 375 px sin desbordes; regresión de 360 pasos frente a v182: solo cambian las clases del bloque (y el número al azar del oído); script repetible; 0 errores. Láminas (`09fb45363311`) y producción (`e0bc8cc`) sin cambios |
 | 2026-12-02 | Incidencia | Bloque G-2: las fichas largas de acordes (por ejemplo «F · Fa mayor con cejilla (traste 1)») ensanchaban la página en A++ (c21, c26, c28). Corregido: las fichas pasan a otra línea. También el Modo de Revisión no abría los Niveles 2 y 3 por el candado de nivel; corregido en `revision.js` (solo en la copia de prueba) |
