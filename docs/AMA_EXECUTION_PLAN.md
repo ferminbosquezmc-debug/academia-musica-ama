@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v181 (bloque G-1) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-02 · plataforma v182 (bloque T-1) · `main` al día con la rama de trabajo
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -17,7 +17,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### Bloque T-1 · Transversal (Desarrollado y probado; candidata v182, espera la revisión del director)
+### Bloque T-1 · Transversal (Aprobado por el director y publicado en v182)
 
 - **Autorizado** por el director el 2026-12-02 sobre la v181 (`551ae3a`).
 - **T-01** `d2b5608`: `t1.js` agrega CSS al final de la plataforma (sin tocar `diseno_n1.js`): puntos de las diapositivas con área de 44 px en su propia fila, ←, «Siguiente», «Ver todo», números de las fotos, botones del reproductor de batería y «Ver respuestas» con al menos 44 px. Resultado: 0 botones de menos de 44 px en los pasos 1 a 4 de las 180 clases (antes: 1.110 apariciones).
@@ -264,6 +264,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | **Plataforma v182 publicada** (bloque T-1): versión `1796251651-01eb` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v181 local; v182 regenerada = la candidata probada; respaldo de la v181 en `contenido/respaldo/2026-12-02_v181-antes-de-v182/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión; candado original intacto. Láminas y producción sin cambios |
+| 2026-12-02 | Decisión | El director autorizó publicar la v182 e integrarla en `main` |
 | 2026-12-02 | Modificación | Bloque T-1: candidata v182 (SHA-256 `d2c208da91981163…`) en la copia de prueba privada con 6 puntos de revisión directa (versión `1796243888-db35`). Commits `d2b5608` (T-01) y `fbd069f` (G1-21). Oficial v181 y `main` sin cambios |
 | 2026-12-02 | Verificación | Bloque T-1: 0 botones de menos de 44 px en los pasos 1 a 4 de las 180 clases; los puntos de las diapositivas siguen funcionando (toque en el punto 3 y «Siguiente»); evidencia en entregas de guitarra, piano, bajo, batería y canto; «Ya grabé» se guarda y entra en el texto de la entrega; «Mi portafolio» abre; A++ sin desbordes; regresión de 360 pasos frente a v181: sin cambios de texto; 0 errores. A4: ninguna clase de instrumento define video |
 | 2026-12-02 | Decisión | El director autorizó el bloque T-1 |
