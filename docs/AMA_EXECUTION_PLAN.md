@@ -17,7 +17,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
-### SMI-01 · Sistema Maestro Institucional (Aprobada por el director el 2026-12-02, junto con su consolidación SMI-04)
+### SMI-01 · Sistema Maestro Institucional (Cerrada el 2026-12-02: aprobada por el director, junto con su consolidación SMI-04)
 
 - **Objetivo:** que las instrucciones institucionales valgan para todas las carreras, asignaturas y niveles, presentes y futuros.
 - **Archivos:**
@@ -31,7 +31,7 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
   - herencia automática para carreras nuevas;
   - identidad institucional sin cambios.
 - **No toca:** clases, plataforma publicada ni página pública.
-- **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02).
+- **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
 ### G1-C01-PILOTO · Guitarra N1 · Clase 1 (Desarrollada y probada; falta la aprobación del director)
 
@@ -104,6 +104,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Cierre | SMI-01 y SMI-04 cerradas oficialmente por orden del director. `main`, la carpeta principal y la rama de trabajo sincronizadas; `clases de piano/` y `videos/` intactos; plataforma en v175 sin cambios |
 | 2026-12-02 | Decisión | El director aprobó formalmente SMI-01 (Sistema Maestro Institucional) y su consolidación SMI-04. Pidió no iniciar G1-07 ni otras modificaciones pedagógicas todavía |
 | 2026-12-02 | Modificación | SMI-04 integrado en `main` con autorización del director: commit `0ac3475` por avance directo, sin force push (`ffba214..0ac3475`). Solo 3 documentos de `docs/`. GitHub Pages se ejecutó con éxito sin cambios en la página pública; la plataforma sigue en v175 |
 | 2026-12-02 | Modificación | SMI-04: consolidación documental. Este plan, `AMA_AUDIT_MATRIX_V2.md` y `AMA_QUALITY_CONTROL.md` al día con v175, G1-MASTIL completada, el video de la clase 3 y el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (INST-05). Sin cambios en la plataforma ni en las clases |
