@@ -1,13 +1,13 @@
 ---
 name: ama-actualizar
-description: Actualiza contenido existente de la Academia de Música ARPA (AMA) — conservar, mejorar, transformar, sustituir o retirar clases, láminas, interactivos, documentos o la plataforma — respaldando siempre los originales. Úsala cuando el director pida corregir, cambiar, reemplazar, quitar, mejorar o convertir en interactivo algo que ya existe en AMA.
+description: Actualiza contenido existente de la Academia de Música ARPA (AMA) — conservar, mejorar, transformar, sustituir o retirar clases, láminas, interactivos, videos, documentos o la plataforma — respaldando siempre los originales. Úsala cuando el director pida corregir, cambiar, reemplazar, quitar, mejorar o convertir en interactivo algo que ya existe en AMA.
 ---
 
 # /ama-actualizar · Evolución de recursos AMA
 
 ## 1. Antes de cambiar
 
-1. Lee `CLAUDE.md` §3 (evolución y respaldo) y la ficha de la carrera (§5).
+1. Lee `CLAUDE.md` §2 (principios, incluido el **principio obligatorio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR**), §3 (evolución y respaldo) y la ficha de la carrera (§5).
 2. Lee el recurso real y, si es una clase, también lo publicado en `contenido/plataforma/publicada/plataforma.html`.
 3. Clasifícalo y di el beneficio pedagógico de cada cambio:
 
@@ -19,12 +19,16 @@ description: Actualiza contenido existente de la Academia de Música ARPA (AMA) 
    | SUSTITUIR | La alternativa nueva toma su lugar | El original va a `contenido/respaldo/<AAAA-MM-DD>_<motivo>/<misma ruta>` |
    | RETIRAR | Sale de la clase | El original va a `contenido/respaldo/<AAAA-MM-DD>_<motivo>/<misma ruta>` |
 
-4. Presenta la orden con su plan breve y sus criterios de aceptación. **Espera el «sí» del director.** No hagas cambios masivos ni pases a otra clase.
+4. Di qué momento del principio mejora el cambio (MOSTRAR, ESCUCHAR, COMPRENDER o PRACTICAR) y comprueba que no se pierde ninguno de los que la clase ya cumplía.
+5. Presenta la orden con su plan breve y sus criterios de aceptación. **Espera el «sí» del director.** No hagas cambios masivos ni pases a otra clase.
 
 ## 2. Reglas al ejecutar
 
 - **Nunca borres un original:** se mueve a `contenido/respaldo/` (con `git mv`) y se anota en la bitácora.
 - No cambies algo que funciona solo por meter tecnología.
+- **Calidad pedagógica:** si amplías una clase, que sea porque falta una explicación, un ejemplo o una práctica que su objetivo necesita, no para llegar a un número de palabras. Cuida la progresión y la continuidad con la clase anterior y la siguiente.
+- **Interactivos (AMA Music Lab):** sigue los seis documentos oficiales (`docs/AMA_MUSIC_LAB_MASTER.md`, `AMA_MUSIC_ENGINE.md`, `AMA_FRETBOARD_SPEC.md`, `AMA_GAMES_SPEC.md`, `AMA_LEARNING_PROGRESS.md` y `AMA_IMPLEMENTATION_PLAN.md`; ver `ama-crear` §4). Cada interactivo tiene un propósito pedagógico definido y va integrado en el paso de la clase donde se usa. Convertir una lámina en interactivo es TRANSFORMAR: la lámina se conserva.
+- **Videos:** se actualizan con el sistema de producción `ama-production-system` y sus estándares (ver `ama-crear` §5). Las dependencias pendientes (storyboard y control visual) se informan, no se inventan.
 - **En la plataforma:**
   - cambia con módulos y scripts `subir_*.js` repetibles, nunca a mano en el HTML;
   - antes de publicar, lee la versión viva y confirma que es igual a `publicada/plataforma.html`, porque otra sesión también publica;
@@ -42,4 +46,4 @@ description: Actualiza contenido existente de la Academia de Música ARPA (AMA) 
 
 ## 4. Cierre
 
-Pasa `/ama-validar`. Entrega el informe: correcciones, archivos modificados y nuevos, recursos conservados y sustituidos (con la ruta del respaldo), mejoras, pruebas, pendientes y recomendaciones. Espera la aprobación.
+Pasa `/ama-validar`. Entrega el informe: correcciones, archivos modificados y nuevos, recursos conservados y sustituidos (con la ruta del respaldo), mejoras (con el momento del principio que fortalecen), pruebas, pendientes y recomendaciones. Espera la aprobación.

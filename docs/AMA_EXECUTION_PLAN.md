@@ -33,6 +33,17 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 - **No toca:** clases, plataforma publicada ni página pública.
 - **Continuidad:** SMI-03 (diagnóstico del 2026-12-02) y SMI-04 (sincronización por avance directo y consolidación documental del 2026-12-02; cerrada el mismo día). Siguiente: SMI-05, validación operativa de las cuatro Skills.
 
+### SMI-06 · Fortalecimiento del Sistema Maestro (Desarrollada y probada; falta la aprobación del director)
+
+- **Origen:** validación operativa SMI-05 del 2026-12-02 (hallazgos INST-06 a INST-09).
+- **Archivos:** las 4 Skills de `.claude/skills/` y `AMA_QUALITY_CONTROL.md`; registro en la Matriz y en este plan. No toca clases, plataforma, `index.html`, `afinador.html` ni `img/`.
+- **Resultado:**
+  - principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR aplicado en las 4 Skills según su función;
+  - `ama-validar` con los 14 criterios y cuatro resultados posibles (Cumple, Fallida, Pendiente, No aplica), siempre con evidencia;
+  - numeración del control de calidad corregida (criterios 11 a 14) y calidad pedagógica ampliada (sin usar solo la cantidad de palabras);
+  - los seis documentos de AMA Music Lab en `ama-crear` y `ama-actualizar`;
+  - el sistema de producción `ama-production-system` en `ama-crear`, `ama-actualizar` y `ama-validar`, con dos dependencias pendientes: storyboard y control visual de videos.
+
 ### G1-C01-PILOTO · Guitarra N1 · Clase 1 (Desarrollada y probada; falta la aprobación del director)
 
 - **Objetivo pedagógico:** reconocer las 7 notas por su nombre, cifrado, grado y sonido, y distinguir melodía, armonía y ritmo escuchándolos.
@@ -104,6 +115,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-02 | Modificación | SMI-06: 4 Skills y `AMA_QUALITY_CONTROL.md` fortalecidos (principio, 14 criterios, resultados con evidencia, AMA Music Lab y sistema de producción). Pruebas de SMI-05 repetidas. Commit local, sin push |
+| 2026-12-02 | Decisión | El director autorizó SMI-06 con las correcciones de SMI-05. Pidió no iniciar G1-07 ni corregir la lámina de B3 |
+| 2026-12-02 | Verificación | SMI-05: las 4 Skills se reconocen y se invocan; respetan las restricciones; no incluían el principio pedagógico, `ama-validar` tenía 10 de los 14 criterios, el control de calidad repetía el número 11 y faltaban Music Lab y el sistema de producción |
 | 2026-12-02 | Cierre | SMI-01 y SMI-04 cerradas oficialmente por orden del director. `main`, la carpeta principal y la rama de trabajo sincronizadas; `clases de piano/` y `videos/` intactos; plataforma en v175 sin cambios |
 | 2026-12-02 | Decisión | El director aprobó formalmente SMI-01 (Sistema Maestro Institucional) y su consolidación SMI-04. Pidió no iniciar G1-07 ni otras modificaciones pedagógicas todavía |
 | 2026-12-02 | Modificación | SMI-04 integrado en `main` con autorización del director: commit `0ac3475` por avance directo, sin force push (`ffba214..0ac3475`). Solo 3 documentos de `docs/`. GitHub Pages se ejecutó con éxito sin cambios en la página pública; la plataforma sigue en v175 |
@@ -159,5 +173,7 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación formal de la v171 (G1-C01-PILOTO): sus pruebas en el teléfono fueron satisfactorias el 2026-11-30 y la v172 que la perfecciona está aprobada, pero falta la palabra del director sobre la v171.
 - La orden para G1-07 (G1-RITMO), propuesta en SMI-04.
+- La aprobación de SMI-06 y la autorización para subirla a `main`.
+- Las dependencias del sistema de producción: un documento de storyboard y un control de calidad visual de videos.
 - Cuándo producir el video de la clase 1 (G1-15, dentro de A4).
 - El alojamiento definitivo con cuentas de estudiante (A2).

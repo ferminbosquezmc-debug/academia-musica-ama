@@ -72,6 +72,10 @@ Estados: **Pendiente** · **En curso** · **Resuelto** (publicado y comprobado) 
 | INST-03 | No había un mecanismo para que las carreras nuevas adopten los estándares | Resuelto y aprobado por el director (2026-12-02) | `CLAUDE.md` §0 (herencia automática) y §6 (ficha de carrera nueva) |
 | INST-04 | No había una regla para respaldar los originales sustituidos o retirados | Resuelto y aprobado por el director (2026-12-02) | `CLAUDE.md` §3: `contenido/respaldo/<fecha>_<motivo>/`, nunca se borra |
 | INST-05 | No había un principio pedagógico común para clases y videos | Resuelto (decisión del director, 2026-12-02) | MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR en `CLAUDE.md` §2, `AMA_QUALITY_CONTROL.md` §2 punto 11 y el plan de ejecución |
+| INST-06 | Las 4 Skills no incluían el principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (SMI-05) | Resuelto en SMI-06 (falta la aprobación) | Sección propia en `ama-auditar` §4 y en las otras tres Skills |
+| INST-07 | `ama-validar` tenía 10 de los 14 criterios y el control de calidad repetía el número 11 (SMI-05) | Resuelto en SMI-06 (falta la aprobación) | `ama-validar` §1; `AMA_QUALITY_CONTROL.md` §1 (cuatro resultados) y §2 (criterios 1 a 14) |
+| INST-08 | Las Skills no citaban los seis documentos de AMA Music Lab ni el sistema de producción de videos (SMI-05) | Resuelto en SMI-06 (falta la aprobación) | `ama-crear` §4 y §5; `ama-actualizar` §2; `ama-validar` §1 |
+| INST-09 | El sistema de producción no tiene documento de storyboard ni control de calidad visual de videos | Pendiente (dependencia) | Registrado en `ama-crear` §5 y `AMA_QUALITY_CONTROL.md` §2; no se inventan especificaciones |
 
 ## 4. Recursos de Guitarra Nivel 1 clasificados
 

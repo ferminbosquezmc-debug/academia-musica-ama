@@ -15,6 +15,17 @@ Vale para todas las carreras, asignaturas y niveles, presentes y futuros. La Ski
 
 Nunca se declara «probada» una prueba que no se ejecutó, ni «aprobada» sin la palabra del director.
 
+**Resultado de cada criterio o prueba** (se informa siempre uno de estos cuatro, con su evidencia):
+
+| Resultado | Significa |
+| --- | --- |
+| **Cumple** | Se ejecutó y pasó. Se anota la evidencia verificable: archivo y línea, medición, captura o salida del comando |
+| **Fallida** | Se ejecutó y no pasó. Se anota qué falló y dónde |
+| **Pendiente** | Aplica, pero no se ejecutó (por ejemplo, el sonido en el teléfono real). Se dice quién la hará |
+| **No aplica** | El criterio no corresponde a lo revisado. Se dice por qué |
+
+Una funcionalidad solo pasa a «Probada» si ningún criterio que aplica quedó «Fallido» o «Pendiente» sin explicar.
+
 ## 2. Lista de verificación por clase
 
 Una clase no está terminada hasta cumplir todo:
@@ -26,17 +37,27 @@ Una clase no está terminada hasta cumplir todo:
    - **Nivel 4:** el texto y las citas RVR1960 coinciden exactamente con lo que entregó el director, sin nada inventado.
 2. **Anatomía:** 6 cuerdas y 6 clavijas (guitarra); 5 y 5 (bajo); manos y posturas correctas.
 3. **Correspondencia:** lo que dice el texto, lo que muestra la lámina y lo que suena son lo mismo.
-4. **Claridad pedagógica:** un objetivo claro, lenguaje sencillo, una idea por diapositiva.
+4. **Calidad pedagógica:** un objetivo claro, lenguaje sencillo, una idea por diapositiva, y además:
+   - profundidad y claridad de las explicaciones (que alcancen para hacer lo que pide la clase);
+   - progresión: un paso nuevo, apoyado en lo anterior;
+   - correspondencia entre teoría y práctica;
+   - ejemplos visuales y sonoros de lo que se enseña;
+   - ejercicios progresivos, de lo fácil a lo difícil;
+   - continuidad con la clase anterior y la siguiente, con el nivel y, en el Nivel 1, con la teoría común de las otras carreras.
+
+   La cantidad de palabras **no** es por sí sola un indicador de calidad: una clase corta puede estar completa y una larga puede estar incompleta.
 5. **Identidad:** paleta y código cromático de `AMA_VISUAL_STANDARD.md`; nunca solo color.
 6. **Interactivos:** cada componente suena o responde de verdad, no es solo un dibujo.
 7. **Accesibilidad:** texto alternativo, teclado (Tab y Enter), foco visible, A++ sin cortes.
 8. **Dispositivos:** 375 px sin desplazamiento horizontal; escritorio; conexión lenta.
 9. **Rendimiento:** láminas de menos de 150 KB; sin errores de consola.
-10. **Aprendizaje:** la misión o evaluación exige logro demostrado, no tiempo en la plataforma.
-11. **Principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR:** la clase (y su video) cubre los cuatro momentos; ninguna demostración sin imagen que la muestre ni explicación sin práctica posterior.
-11. **Edades:** el lenguaje y el tono sirven a niños, jóvenes, adultos y adultos mayores, sin infantilizar.
-12. **Ficha de la carrera:** se cumplen las reglas propias de su sección en `CLAUDE.md` §5. Si la carrera aún no tiene ficha, se aplican las generales y se avisa al director.
-13. **Respaldo:** todo original sustituido o retirado está en `contenido/respaldo/` o en el historial de Git, y anotado en la bitácora.
+10. **Aprendizaje:** la misión o evaluación exige logro demostrado (evaluación de competencias), no tiempo en la plataforma.
+11. **Principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR:** la clase (y su video) cubre los cuatro momentos según su objetivo; ninguna demostración sin imagen que la muestre ni explicación sin práctica posterior. Si un momento no corresponde (por ejemplo, ESCUCHAR en una clase del Nivel 4 sin contenido sonoro), se anota «No aplica» con su motivo.
+12. **Edades:** el lenguaje y el tono sirven a niños, jóvenes, adultos y adultos mayores, sin infantilizar; la dificultad corresponde al nivel del estudiante.
+13. **Ficha de la carrera:** se cumplen las reglas propias de su sección en `CLAUDE.md` §5. Si la carrera aún no tiene ficha, se aplican las generales y se avisa al director.
+14. **Respaldo:** todo original sustituido o retirado está en `contenido/respaldo/` o en el historial de Git, y anotado en la bitácora.
+
+En los **videos del paso «Ver»** se aplican además los controles del sistema de producción (`ama-production-system`): inspección sonora y mezcla (Protocolo AMA Motion & Sound §3 y §4, `scripts/inspect_voice.mjs`), control pedagógico del principio (§6, `scripts/audit/pedagogia.mjs`) y control técnico del archivo (`scripts/audit/probe_media.js`). El control visual de los videos se hace con la identidad de `AMA_VISUAL_STANDARD.md` §7 y el Protocolo §1; todavía no tiene un script ni un documento propio (dependencia pendiente).
 
 ## 3. Pruebas antes de publicar una versión
 
@@ -105,6 +126,7 @@ Una clase no está terminada hasta cumplir todo:
 | 2026-12-01 | AMA-ML-12 | v175 | Candidata reconstruida desde v174 igual a la validada; versión viva frente a `publicada/plataforma.html`; reglas de la base | Idénticas; 20 reglas conservadas | Probada |
 | 2026-11-30 | AMA-ML-11A | candidata (sin publicar) | N1_cuerdas_1y2: plicas, compases y tablatura; reproducción de Lee y toca | Lámina correcta (4+4+4+4); reproducción sincronizada (MI blanca, DO redonda); 12 notas en el mismo orden; sin errores | Probada |
 | 2026-12-02 | AMA-C03-03 | Video C03 final | Máster `AMA_G_N1_C03_FINAL_1080p.mp4`: 1920×1080 16:9, 30 fps, 13 266/13 266 fotogramas, 7:22,2; AAC 48 kHz; −16,0 LUFS, −2,4 dBTP; subtítulos idénticos a V2; regresión C01 L08 idéntica píxel a píxel | Correcto | Aprobada (V2 por el director) |
+| 2026-12-02 | SMI-06 | — | Repetición de las 4 pruebas de SMI-05 con las Skills corregidas (ver informe SMI-06) | Ver filas siguientes | Probada |
 | 2026-12-02 | SMI-04 | — | Integración en `main`: avance directo `ffba214..0ac3475` sin force; solo 3 documentos de `docs/`; `index.html`, `afinador.html` e `img/` sin cambios; workflow «Publicar sitio» | Éxito; página pública y plataforma (v175) sin cambios | Probada |
 | 2026-12-02 | SMI-01 y SMI-04 | — | Revisión del director | Aprobación formal | Aprobada |
 | 2026-12-02 | SMI-04 | — | Avance directo de la carpeta principal y de la rama de trabajo a `ffba214`; `clases de piano/` y `videos/` comparados con sha256 antes y después | Sin conflictos; recursos locales idénticos | Probada |
