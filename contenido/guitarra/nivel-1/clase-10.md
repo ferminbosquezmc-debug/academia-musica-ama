@@ -18,6 +18,8 @@
 
 **Truco:** Am tiene la misma forma que E, una cuerda más abajo. En Am y A **no toco la 6.ª cuerda**.
 
+[[acordes-c10]]
+
 ### 📖 Sigo una canción con cifrado
 - En las canciones, el **acorde** se escribe **encima de la letra**, justo sobre la sílaba donde cambia.
 - El acorde **dura hasta que aparece otro**. En estas canciones cada acorde dura **un compás**.

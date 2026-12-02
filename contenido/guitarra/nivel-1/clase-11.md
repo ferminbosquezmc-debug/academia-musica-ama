@@ -17,6 +17,8 @@
 |---|---|
 | ![D](guitarra/img/N1_acorde_D.svg) | ![Rasgueos](guitarra/img/N1_rasgueo.svg) |
 
+[[acordes-c11]]
+
 ![Cómo leer la tablatura](guitarra/img/N1_tablatura.svg)
 
 ### 🎵 La escala de Do mayor

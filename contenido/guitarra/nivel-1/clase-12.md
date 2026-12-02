@@ -44,6 +44,8 @@ con tres acordes ya tengo una canción.
 ### 🎸 Mis acordes del Nivel 1
 ![Acordes del Nivel 1](guitarra/img/N1_acordes.svg)
 
+[[acordes-c12]]
+
 ### ⭐ Evaluación final del Nivel 1
 Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 1. Los acordes del Nivel 1, uno por uno, con todas las cuerdas sonando limpias.

@@ -26,6 +26,8 @@
 
 **EM = Em + el dedo 1** en la 3.ª cuerda, traste 1.
 
+[[acordes-c9]]
+
 > **Cómo se escriben:** el acorde **mayor** lleva **M** mayúscula (EM = Mi mayor) y el **menor**, **m** minúscula (Em = Mi menor).
 
 > En las canciones de las clases 10 a 12 el acorde mayor se escribe solo con su letra: **E** = EM = Mi mayor, **A** = La mayor y **D** = Re mayor.
