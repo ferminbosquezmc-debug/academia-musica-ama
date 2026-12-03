@@ -76,6 +76,12 @@ const MLCFG = {
     seq: [[5, 3], [4, 0], [4, 2], [4, 3], [3, 0], [3, 2]], seqFin: 'Cada nota, un paso más aguda: dedo 3, aire, dedo 2, dedo 3, aire, dedo 2.',
     titulo: '🎸 Notas nuevas en las cuerdas 3.ª, 4.ª y 5.ª', st: 'ml11n', cu: '3.ª, 4.ª o 5.ª',
     txt: 'Para la escala de Do necesitas seis notas nuevas: <b>DO</b> (5.ª cuerda, traste 3, dedo 3), <b>RE</b> (4.ª al aire), <b>MI</b> (4.ª, traste 2, dedo 2), <b>FA</b> (4.ª, traste 3, dedo 3), <b>SOL</b> (3.ª al aire) y <b>LA</b> (3.ª, traste 2, dedo 2). Tócalas: verás su nombre, su color, su cuerda, su traste y su dedo, y oirás su sonido real.' },
+  /* G1-30 (SMI-10, opción B del director): las mismas seis notas de [[mastil-c11n]] se adelantan en la clase 10 como preparación.
+     La clase 11 y su video no cambian. Estado propio (ml10p) para no mezclar el progreso de las dos clases. */
+  'mastil-c10p': { id: 'ml-fb-c10p', F: 3, oct: false, octR: true, only: ['5,3', '4,0', '4,2', '4,3', '3,0', '3,2'], dedo: { 0: 'aire', 2: '2', 3: '3' }, encuentra: true,
+    seq: [[5, 3], [4, 0], [4, 2], [4, 3], [3, 0], [3, 2]], seqFin: 'Seis notas, cada una un paso más aguda. De MI a FA (4.ª cuerda, trastes 2 y 3) hay 1 traste: un semitono.',
+    titulo: '🔭 Preparo la clase 11: seis notas nuevas', st: 'ml10p', cu: '3.ª, 4.ª o 5.ª',
+    txt: 'En la próxima clase tocarás la escala de Do. Conoce hoy sus seis notas nuevas: <b>DO</b> (5.ª cuerda, traste 3, dedo 3), <b>RE</b> (4.ª al aire), <b>MI</b> (4.ª, traste 2, dedo 2), <b>FA</b> (4.ª, traste 3, dedo 3), <b>SOL</b> (3.ª al aire) y <b>LA</b> (3.ª, traste 2, dedo 2). Fíjate en lo que aprendiste hoy: de <b>MI a FA</b> hay <b>1 traste</b> (semitono) y de <b>FA a SOL</b>, un tono. Tócalas sin prisa; no hace falta memorizarlas todavía.' },
   /* Escala de Do mayor tal como la escribe N1_escala_do.svg (4/4, 16 negras): |DO RE MI FA|SOL LA SI DO|DO SI LA SOL|FA MI RE DO|.
      Distancias subiendo: T T S T T T S (semitonos MI–FA y SI–DO, como en la clase 10). */
   'mastil-c11': { id: 'ml-fb-c11', F: 3, oct: false, octR: true, only: ['5,3', '4,0', '4,2', '4,3', '3,0', '3,2', '2,0', '2,1'], dedo: { 0: 'aire', 1: '1', 2: '2', 3: '3' }, st: 'ml11', modo0: 'obs',
@@ -445,7 +451,7 @@ function mlIntFin(root) { if (!MLI) return; const k = MLI.k, c = MLCFG[k], st = 
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
 
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:7i|4i|[4678]|11n?|15|19|25[ab]|32|33m?))?|teclado-(?:c(?:4|5|8|11)|p19)|mastil-j(?:3|4|6|7|1[0146]|18|19))\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:7i|4i|[4678]|10p|11n?|15|19|25[ab]|32|33m?))?|teclado-(?:c(?:4|5|8|11)|p19)|mastil-j(?:3|4|6|7|1[0146]|18|19))\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
 const mlRe = (root, sel) => { const k = root.dataset.mlk; mlCalla(); mlPara(); root.outerHTML = mlMastil(k); const n = document.querySelector('#' + MLCFG[k].id + ' ' + sel); if (n) n.focus(); };
 document.addEventListener('pointerdown', e => { const r = e.target.closest && e.target.closest('.ml [data-vf]'); if (!r) return; MLINST = r.closest('.ml').dataset.inst || 'g'; mlCalla(); const [s, f] = r.dataset.vf.split(',').map(Number); mlToca(r.closest('svg'), s, f); });
 document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b; { const rr = t.closest('.ml'); if (rr) MLINST = rr.dataset.inst || 'g'; }

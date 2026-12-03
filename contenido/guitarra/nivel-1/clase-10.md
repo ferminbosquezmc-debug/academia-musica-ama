@@ -36,6 +36,10 @@ Con el botón **▶ Tocar y seguir**, el acorde que suena se ilumina en dorado y
 - ☐ Em | Am | Em | Am en redondas → luego en blancas.
 - ☐ E | A | E | A en redondas → luego en blancas.
 
+- ☐ **Preparo la clase 11:** toco en el mástil las seis notas nuevas, sin prisa (todavía no hace falta memorizarlas).
+
+[[mastil-c10p]]
+
 ### 🎵 Canción con cifrado · «Paso a paso» (canción AMA)
 **Acordes:** Em, Am, E y A · **Rasgueo:** ↓ ↓ ↓ ↓ · 1 compás por acorde
 
@@ -58,6 +62,7 @@ DO ___ RE ___ MI ___ FA ___ SOL ___ LA ___ SI ___ DO
 
 ### 🏠 Mi tarea
 - ☐ 15 minutos: cambios Em–Am y E–A. Meta: cambiar cada 2 tiempos.
+- ☐ 5 minutos: exploro las seis notas nuevas (DO, RE, MI, FA, SOL y LA) para la clase 11.
 
 ### ✅ ¿Lo logré?
 - ☐ Sé qué es tono y semitono. ☐ Toco Am y A. ☐ Cambio sin detenerme.
