@@ -26,6 +26,11 @@ Leer a **primera vista** es cantar una melodía que nunca había visto. Mis 4 pa
 - ☐ **Primera vista:** leo la lámina en blanco y negro con los 4 pasos.
 - ☐ **Lectura sorpresa:** cada semana escribo 2 compases nuevos, los guardo un día y al siguiente los leo como si fueran de otra persona.
 
+### ✏️ Escribe
+- La nota de «casa» de la escala es el grado ____.
+- Al leer a primera vista miro primero la ______, la ______ y el ______.
+- Si me equivoco leyendo a primera vista, ______.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y una lectura nueva cada día (2 a 4 compases).
 

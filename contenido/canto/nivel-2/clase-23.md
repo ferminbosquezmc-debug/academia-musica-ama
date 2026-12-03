@@ -35,6 +35,11 @@
 - ☐ **Frente al espejo:** canto una estrofa y reviso que la cara acompañe lo que digo.
 - ☐ **Graba y escucha:** ¿se notan los cambios de volumen?
 
+### ✏️ Escribe
+- La letra **p** en la partitura significa ______.
+- Un crescendo es ir ______ el volumen poco a poco.
+- Para cantar fuerte sin dañar la voz uso más ______ y más espacio en la boca.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y una canción con dinámicas marcadas en la partitura.
 

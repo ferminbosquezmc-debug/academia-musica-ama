@@ -27,6 +27,11 @@
 - ☐ **¿Terminó o no?** Escucho una canción que me guste y en cada frase digo si cerró (termina en I) o quedó abierta (termina en V).
 - ☐ **Finales largos:** canto el final de «Mi voz» sosteniendo la última nota 4 tiempos completos.
 
+### ✏️ Escribe
+- En DO mayor, la tónica es el acorde ____ y G7 es la ______.
+- Una cadencia es el ______ de una frase.
+- La última nota de una frase llega ______ y a tiempo.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y practicar los finales de dos canciones de mi repertorio.
 

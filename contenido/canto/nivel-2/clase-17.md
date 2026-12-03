@@ -29,6 +29,11 @@ Cada palabra tiene una **sílaba fuerte**: can-**CIÓN**, co-ra-**ZÓN**, **MÚ*
 - ☐ **Hacia el final:** canto una frase que crece hacia su palabra más importante.
 - ☐ **Dos tempos:** la misma canción lenta (60 BPM) y movida (90 BPM).
 
+### ✏️ Escribe
+- En «can-ción», la sílaba fuerte es «______».
+- Frasear es cantar la melodía con sentido, como si ______.
+- Termino una frase ______, sin soltarla de golpe.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y una canción marcando frases, respiraciones y palabras fuertes.
 

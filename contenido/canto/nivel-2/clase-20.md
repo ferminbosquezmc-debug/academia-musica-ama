@@ -46,6 +46,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 3. Una lectura a primera vista corta.
 4. La segunda voz de «Estrellita» con otra persona.
 
+### ✏️ Escribe
+- Una segunda voz es otra ______ que suena al mismo tiempo que la principal.
+- Una segunda voz se aprende mejor: cada voz ______ primero, y después juntas, lento.
+- Si me pierdo cantando a dos voces, puedo taparme un ______ suavemente.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y 10 minutos de segunda voz.
 

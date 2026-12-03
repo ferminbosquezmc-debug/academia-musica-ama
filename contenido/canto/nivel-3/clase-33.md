@@ -32,6 +32,11 @@ Antes de cantar, leo la letra **como un poema**:
 - ☐ **Dos versiones:** canto la misma canción con dos intenciones distintas y pido opinión.
 - ☐ **Frente al espejo o grabándome:** reviso que la cara y la mirada acompañen la letra.
 
+### ✏️ Escribe
+- Interpretar es cantar lo escrito con mi propia ______.
+- El clímax suele ir en el momento más ______ de la letra.
+- D.C. al Fine significa volver al ______ y terminar donde dice ______.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y preparar la interpretación de mi canción solista del recital.
 

@@ -29,6 +29,11 @@ La **armadura** son los ♯ o ♭ que van al inicio del pentagrama, después de 
 
 [[vibravoice]]
 
+### ✏️ Escribe
+- La fórmula de la escala mayor es ______.
+- La escala de SOL mayor tiene una nota alterada: ______.
+- La armadura son los ♯ o ♭ al inicio del pentagrama, que valen para ______.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y las escalas de DO y SOL mayor cada día.
 

@@ -41,6 +41,11 @@ El **dictado** es escuchar una melodía corta y **repetirla** o **escribirla**:
 
 [[vibravoice]]
 
+### ✏️ Escribe
+- Una 3.ª menor tiene ____ semitonos.
+- Los intervalos justos son la ____, la ____ y la ____.
+- En un dictado, primero ______ sin cantar, dos veces.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento, intervalos desde 3 notas distintas y un dictado al día.
 

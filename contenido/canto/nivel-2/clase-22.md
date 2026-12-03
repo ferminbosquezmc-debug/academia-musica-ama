@@ -33,6 +33,11 @@ En un coro, **cada voz canta una nota del acorde**. La clave es moverse **lo men
 
 ![Cascabeles](piano/img/P2_cascabeles.svg)
 
+### ✏️ Escribe
+- Los acordes principales de DO mayor son ____, ____ y ____.
+- En un coro, cada voz canta una ______ distinta del acorde.
+- Empastar es que las voces suenen como ______.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y la voz baja de la progresión, hasta poder cantarla mientras escucho la voz alta.
 

@@ -40,6 +40,11 @@ En el Nivel 3 vas a unir tu voz de abajo a arriba, cantar a tres voces, conocer 
 
 [[vibravoice]]
 
+### ✏️ Escribe
+- La relativa menor de DO mayor es ______.
+- Dos tonalidades relativas tienen las mismas ______ y la misma ______.
+- En la escala menor, el grado 3 ______: ♭3.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento, escalas de DO mayor y LA menor, y «Canción de la luna».
 

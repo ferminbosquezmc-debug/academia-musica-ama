@@ -36,6 +36,11 @@ Los cantantes recuerdan los intervalos con el **comienzo de canciones** que ya c
 
 - ☐ **Juego «Oído musical»** de la sección Práctica, 5 minutos.
 
+### ✏️ Escribe
+- De DO a SOL hay una ____.
+- La canción AMA que empieza con una 5.ª es «______».
+- Antes de cantar un salto, ______ la segunda nota.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y 5 minutos de intervalos desde 3 notas distintas.
 

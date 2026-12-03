@@ -38,6 +38,11 @@
 
 [[vibravoice]]
 
+### ✏️ Escribe
+- Antes de enseñar las voces elijo la ______ y calentamos juntos.
+- Una voz se enseña mejor por separado, ______ por ______.
+- Un buen director corrige con respeto, diciendo primero lo ______.
+
 ### 🏠 Mi tarea
 - ☐ Preparo el plan de un ensayo de 20 minutos para una canción a dos voces.
 

@@ -30,6 +30,11 @@
 
 [[ritmos:balada,bossa,cumbia]]
 
+### ✏️ Escribe
+- La síncopa es una nota que empieza en la parte ______ y se alarga sobre la fuerte.
+- En la alabanza es muy importante una tonalidad ______ para que todos canten.
+- Al escuchar a otros cantantes tomo ideas, pero canto con mi ______ voz.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y una canción de mi repertorio en dos estilos distintos.
 

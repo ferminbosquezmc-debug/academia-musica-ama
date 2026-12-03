@@ -33,6 +33,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 3. La escala de SOL mayor.
 4. Una canción con acompañamiento, entrando a tiempo después de la introducción.
 
+### ✏️ Escribe
+- Respiro antes de entrar en el ______ tiempo antes de cantar.
+- Si una canción me queda muy aguda, pido que la toquen en otra ______.
+- Si me adelanto al acompañamiento, vuelvo al ______ del instrumento.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y 10 minutos de canciones con acompañamiento o pista.
 

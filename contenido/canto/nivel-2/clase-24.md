@@ -43,6 +43,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 | Usar el micrófono | | | |
 | Cantar con expresión y presencia | | | |
 
+### ✏️ Escribe
+- Si olvido una palabra en el escenario, sigo cantando con «______».
+- Mientras canto, miro a distintos ______ del público.
+- Al terminar, espero que termine la ______, sonrío y agradezco.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y mis tres canciones cada día hasta la presentación.
 

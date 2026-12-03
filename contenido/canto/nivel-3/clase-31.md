@@ -31,6 +31,11 @@
 
 [[vibravoice]]
 
+### ✏️ Escribe
+- Transportar es cantar la canción en otra ______.
+- Modular es cambiar de ______ dentro de la canción.
+- Pedir otra tonalidad no es una debilidad: es ______ la voz y cantar mejor.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y escribir la tonalidad cómoda de tres canciones de mi repertorio.
 

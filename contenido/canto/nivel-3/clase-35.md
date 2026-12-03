@@ -30,6 +30,11 @@
 - ☐ **Si me equivoco, sigo:** toco con la pista y, aunque me equivoque, no paro hasta el final.
 - ☐ **Prueba de sonido simulada:** practico pedir cambios en mi monitor.
 
+### ✏️ Escribe
+- Después de cantar enfrío la voz con un ______ suave y descanso.
+- Si tengo ronquera que no se va, ______, descanso y consulto a un especialista.
+- El volumen de los in-ear debe ser moderado para proteger el ______.
+
 ### 🏠 Mi tarea
 - ☐ El programa completo una vez al día, con calentamiento y enfriamiento.
 - ☐ Duermo bien y tomo agua los días antes del recital.

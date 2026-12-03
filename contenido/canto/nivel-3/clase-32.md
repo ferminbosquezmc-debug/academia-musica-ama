@@ -36,6 +36,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 3. Una canción en mi tonalidad cómoda, con modulación si es posible.
 4. Una improvisación de pregunta y respuesta con la pentatónica.
 
+### ✏️ Escribe
+- La escala pentatónica tiene ______ notas.
+- Un melisma son varias notas sobre una sola ______.
+- Regla de la improvisación vocal: poco y con sentido, volviendo a la ______.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y 5 minutos de improvisación con la pentatónica.
 - ☐ Repaso para la evaluación del mes 8.

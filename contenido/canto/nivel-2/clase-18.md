@@ -36,6 +36,11 @@ Melodía de **dominio público**. Compás de 3/4. La cantamos con solfeo, con «
 - ☐ Con «lu», en legato, con una respiración cada 4 compases.
 - ☐ Con la letra AMA y el acompañamiento.
 
+### ✏️ Escribe
+- Una blanca con puntillo vale ______ tiempos.
+- Cantar legato es cantar notas ______, sin cortar el aire.
+- En una ligadura de prolongación canto la nota ______ vez, y dura las dos.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y «Noche de paz» en legato cada día.
 

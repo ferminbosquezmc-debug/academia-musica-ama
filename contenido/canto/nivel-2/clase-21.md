@@ -34,6 +34,11 @@ Los **monitores** son los altavoces que apuntan hacia los músicos para que se e
 - ☐ **Fuerte y suave:** al subir el volumen alejo el micrófono; al bajar, lo acerco.
 - ☐ **Señas al técnico:** practico la seña de «más voz en mi monitor» (señalo mi oído y luego hacia arriba).
 
+### ✏️ Escribe
+- Frente al micrófono canto, por lo general, a unos ______ cm.
+- Si apunto el micrófono a los altavoces se produce un ______.
+- Si no me escucho en el monitor, le pido al ______ más voz.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y una canción practicando la distancia del micrófono.
 

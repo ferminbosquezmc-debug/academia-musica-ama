@@ -45,6 +45,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 3. Una sirena por los registros sin quiebres y una escala ágil.
 4. Una voz de la progresión a tres voces, con otras dos personas.
 
+### ✏️ Escribe
+- Las notas de G7 son ______ – ______ – ______ – ______.
+- En el paso de G7 a C, el FA ______ a MI.
+- C/E es el acorde de C con ______ en el bajo.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y 10 minutos de mi voz del trío.
 

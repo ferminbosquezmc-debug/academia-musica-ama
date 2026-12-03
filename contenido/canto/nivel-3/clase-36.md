@@ -37,6 +37,11 @@
 | Improvisación (clase 32) | improviso pregunta y respuesta afinado y volviendo a la melodía |
 | Escenario (clases 33 a 36) | interpreto con intención, dirijo voces y cuido mi voz |
 
+### ✏️ Escribe
+- Antes del recital caliento, tomo agua, hago la prueba de ______ y respiro.
+- El programa del recital tiene ______ partes.
+- Si me equivoco en el recital, ______.
+
 ### 🏠 Mi tarea
 - ☐ El programa completo cada día hasta el recital, con calentamiento y enfriamiento.
 - ☐ Escribo qué fue lo que más disfruté del Nivel 3 y qué quiero aprender después.

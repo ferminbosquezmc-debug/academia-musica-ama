@@ -42,6 +42,11 @@ La **agilidad** es cantar notas rápidas, limpias y afinadas. Se entrena **lento
 
 [[vibravoice]]
 
+### ✏️ Escribe
+- La voz de pecho se siente vibrar en el ______.
+- En la zona de paso ______ la voz y dejo entrar la voz de cabeza.
+- La agilidad se entrena ______ primero y luego más rápido.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y 5 minutos de sirenas y escalas ágiles. Si algo molesta, paro.
 

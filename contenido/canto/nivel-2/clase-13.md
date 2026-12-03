@@ -39,6 +39,11 @@ Un **paso cromático** es subir o bajar **de semitono en semitono**: DO – DO�
 
 [[vibravoice]]
 
+### ✏️ Escribe
+- El sostenido ______ la nota un semitono.
+- DO♯ y RE♭ son dos nombres para el mismo ______.
+- Al cantar, el sonido lo llevan las ______ de la palabra.
+
 ### 🏠 Mi tarea
 - ☐ Calentamiento y 5 minutos de pasos cromáticos con el afinador.
 
