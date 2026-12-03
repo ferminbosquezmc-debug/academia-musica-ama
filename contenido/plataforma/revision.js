@@ -14,6 +14,9 @@
   try { clsLock = function () { return false; }; } catch (e) {}
   // Niveles 2 y 3: el candado de nivel tampoco aplica en esta copia (solo navegación; no cambia el progreso)
   try { lvOpen = function () { return true; }; } catch (e) {}
+  // Audio Técnica (SMI-12): semanas y niveles abiertos solo en esta copia, para revisar sin completar las anteriores
+  try { atLocked = function () { return false; }; } catch (e) {}
+  try { atLvlLocked = function () { return false; }; } catch (e) {}
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const css = document.createElement('style');
   css.textContent =
@@ -75,7 +78,7 @@
       if (p.vertodo) { const v = [...document.querySelectorAll('#v-leccion button')].find(y => /Ver todo en una página/.test(y.innerText)); if (v) { v.click(); await espera(200); } }
       /* La entrega se abre después de la prueba: en esta copia se muestra una vista previa, sin marcar la prueba como hecha */
       if (p.entrega && !document.getElementById('ent') && typeof entCard === 'function') { const lb = document.getElementById('lec-body'), D = LD[p.clase], L = (S.ls[p.clase] = S.ls[p.clase] || {});
-        if (lb) lb.insertAdjacentHTML('beforeend', '<p class="rv-sub" style="color:#fff;margin-top:14px">🧪 Vista previa de la entrega (solo en la copia de prueba; en la plataforma se abre al terminar la prueba):</p>' + entCard(D, L)); }
+        if (lb) lb.insertAdjacentHTML('beforeend', '<p class="rv-sub" style="color:#fff;margin-top:14px">🧪 Vista previa de la entrega (solo en la copia de prueba; en la plataforma se abre al terminar la prueba):</p>' + (D.fin ? D.fin() : '') + entCard(D, L)); }
       if (p.modo) { const m = document.querySelector(p.modo); if (m) { m.click(); await espera(250); } }
       const el = p.sel && document.querySelector(p.sel);
       if (el) { const y = el.getBoundingClientRect().top + window.scrollY - 70; window.scrollTo({ top: Math.max(0, y), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });

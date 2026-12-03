@@ -162,7 +162,7 @@ Preparación de SMI-12. No se cambió nada.
 
 **Dónde está.** La carrera vive solo en la plataforma, no en el repositorio: el plan en `const AT=[…]` y los módulos en `ATC['N-s-k']`, dentro de `publicada/plataforma.html`. Tiene su vista propia, la «cabina» (`atView`).
 
-**Cantidad.** 3 niveles × (11 semanas + 1 evaluación) = **36 módulos** con 213 temas:
+**Cantidad.** 3 niveles × (11 semanas + 1 evaluación) = **36 módulos** con **207 temas** en el plan y **211 lecciones** en los módulos (corregido en SMI-12: el informe de SMI-11 decía 213 temas):
 
 | Nivel | Nombre | Evaluación |
 | --- | --- | --- |
@@ -189,7 +189,7 @@ Las evaluaciones tienen 40, 40 y 34 preguntas, y el Nivel 3 cierra con un proyec
 
 | Momento | Estado | Evidencia |
 | --- | --- | --- |
-| MOSTRAR | **Parcial** | 0 láminas y 0 fotos en los 36 módulos. 20 de las 33 semanas tienen una demostración visual (esquemas SVG o HTML: generador, dosis de ruido, patrones polares, consola, EQ…). **13** no tienen ninguna: N1 b5–b6, N2 b2–b6 y N3 b2–b7 (corregido en SMI-12: el informe de SMI-11 decía 11) |
+| MOSTRAR | **Parcial** | 0 láminas y 0 fotos en los 36 módulos. 20 de las 33 semanas tienen una demostración visual (esquemas SVG o HTML: generador, dosis de ruido, patrones polares, consola, EQ…). **13** no tienen demostración interactiva en «Ver»: N1 b5–b6, N2 b2–b6 y N3 b2–b7 (corregido en SMI-12: el informe de SMI-11 decía 11). De esas 13, 11 sí tienen un esquema fijo en «Leer»; solo los repasos N1 b6 y N2 b6 no tenían nada visual |
 | ESCUCHAR | **Débil** | Solo 3 demostraciones suenan: generador de tonos (N1 s1), ecualizador con ruido rosa (N2) y efectos reverb/delay/chorus (N2). No suenan el compresor, la compuerta, el acople, la fase, los patrones polares, la acústica de la sala ni el in-ear |
 | COMPRENDER | **Cumple** | Explicaciones claras, ejemplos de culto y evento, glosario |
 | PRACTICAR | **Parcial** | Ejercicio en las 33 semanas, pero casi siempre es elegir una opción. No hay simulación práctica de consola, ganancia ni prueba de sonido |
@@ -197,8 +197,19 @@ Las evaluaciones tienen 40, 40 y 34 preguntas, y el Nivel 3 cierra con un proyec
 **Videos:** ninguno. El paso «Ver» muestra la presentación y la demostración. Crear videos corresponde a SMI-14.
 
 **Riesgos:**
-- No hay copia en `.md`: el contenido solo se puede cambiar dentro del HTML, con scripts.
+- No había copia en `.md` (resuelto en SMI-12: `contenido/audio-tecnica/`).
 - El micrófono del teléfono no sirve para medir dB SPL reales. No se debe presentar como sonómetro.
+
+### 6.1 Auditoría técnica y académica completa · SMI-12 (2026-12-03)
+
+Sin cambios de currículo. Resultado:
+
+- **Datos técnicos:** unas 420 afirmaciones numéricas revisadas (dB, Hz, ms, distancias, potencias, dosis de ruido): correctas.
+- **Seguridad eléctrica:** correcta. Única ambigüedad: en la Semana 5 «ground lift corta la tierra» podía leerse como la tierra eléctrica. **Corregido en v187** (3 frases): separa la tierra del audio; la tierra eléctrica sigue conectada (coherente con la Semana 6).
+- **Aplicaciones:** se presentan como guía, no como medición calibrada. Correcto.
+- **PRACTICAR:** 32 de las 33 prácticas eran de elegir una opción; solo 4 lugares tenían sonido real (generador, EQ, efectos y mezcla de la cabina).
+- **Agregado en v187 (AMA Audio Lab, `audiolab.js`):** 14 herramientas con sonido generado en el teléfono (generador y osciloscopio, fase, consola de 4 canales, monitores, saturación, EQ, compresor, limitador, compuerta, reverb, delay, oído técnico, prueba de sonido guiada, búsqueda de fallas, lista de entradas y 4 juegos de relacionar). Demostración en las 13 semanas que no tenían; reto optativo en las 3 evaluaciones (no cambia la nota).
+- **Seguridad del laboratorio:** solo suena al tocar; volumen 40 % por defecto, silencio, limitador final, máximo 30 s por demostración, acople simulado y limitado (sin micrófono); los medidores dicen «dBFS (señal digital), no dB SPL».
 
 **Componentes reutilizables de AMA Music Lab:**
 - contexto de audio `AC()`;

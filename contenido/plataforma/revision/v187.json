@@ -1,0 +1,554 @@
+{
+ "version": "v187 (candidata · SMI-12)",
+ "orden": "SMI-12: evaluaciones de piano y Audio Técnica (AMA Audio Lab, 13 semanas con demostración, retos de evaluación)",
+ "puntos": [
+  {
+   "grupo": "Piano · Evaluaciones",
+   "id": "p-c8",
+   "titulo": "Clase 8: Evaluación mes 2",
+   "ruta": "Piano · Nivel 1 · Clase 8 · Entregar",
+   "clase": "0-0piano-7",
+   "paso": 4,
+   "entrega": true,
+   "revisar": [
+    "El título termina en «· Evaluación mes 2»",
+    "En Entregar aparece una sola vez la sección «⭐ Evaluación mes 2», antes de «✅ ¿Lo logré?»",
+    "Igual que en guitarra y batería; bajo y canto no cambian"
+   ]
+  },
+  {
+   "grupo": "Piano · Evaluaciones",
+   "id": "p-c12",
+   "titulo": "Clase 12: Evaluación final del Nivel 1",
+   "ruta": "Piano · Nivel 1 · Clase 12 · Entregar",
+   "clase": "0-0piano-11",
+   "paso": 4,
+   "entrega": true,
+   "revisar": [
+    "El título termina en «· Evaluación final del Nivel 1»",
+    "En Entregar aparece una sola vez la sección «⭐ Evaluación final del Nivel 1», antes de «✅ ¿Lo logré?»",
+    "Igual que en guitarra y batería; bajo y canto no cambian"
+   ]
+  },
+  {
+   "grupo": "Piano · Evaluaciones",
+   "id": "p-c16",
+   "titulo": "Clase 16: Evaluación mes 4",
+   "ruta": "Piano · Nivel 2 · Clase 16 · Entregar",
+   "clase": "1-0piano-3",
+   "paso": 4,
+   "entrega": true,
+   "revisar": [
+    "El título termina en «· Evaluación mes 4»",
+    "En Entregar aparece una sola vez la sección «⭐ Evaluación mes 4», antes de «✅ ¿Lo logré?»",
+    "Igual que en guitarra y batería; bajo y canto no cambian"
+   ]
+  },
+  {
+   "grupo": "Piano · Evaluaciones",
+   "id": "p-c24",
+   "titulo": "Clase 24: Evaluación final del Nivel 2",
+   "ruta": "Piano · Nivel 2 · Clase 24 · Entregar",
+   "clase": "1-0piano-11",
+   "paso": 4,
+   "entrega": true,
+   "revisar": [
+    "El título termina en «· Evaluación final del Nivel 2»",
+    "En Entregar aparece una sola vez la sección «⭐ Evaluación final del Nivel 2», antes de «✅ ¿Lo logré?»",
+    "Igual que en guitarra y batería; bajo y canto no cambian"
+   ]
+  },
+  {
+   "grupo": "Piano · Evaluaciones",
+   "id": "p-c32",
+   "titulo": "Clase 32: Evaluación mes 8",
+   "ruta": "Piano · Nivel 3 · Clase 32 · Entregar",
+   "clase": "2-0piano-7",
+   "paso": 4,
+   "entrega": true,
+   "revisar": [
+    "El título termina en «· Evaluación mes 8»",
+    "En Entregar aparece una sola vez la sección «⭐ Evaluación mes 8», antes de «✅ ¿Lo logré?»",
+    "Igual que en guitarra y batería; bajo y canto no cambian"
+   ]
+  },
+  {
+   "grupo": "Piano · Evaluaciones",
+   "id": "p-c36",
+   "titulo": "Clase 36: Evaluación final del Nivel 3",
+   "ruta": "Piano · Nivel 3 · Clase 36 · Entregar",
+   "clase": "2-0piano-11",
+   "paso": 4,
+   "entrega": true,
+   "revisar": [
+    "El título termina en «· Evaluación final del Nivel 3»",
+    "En Entregar aparece una sola vez la sección «⭐ Evaluación final del Nivel 3», antes de «✅ ¿Lo logré?»",
+    "Igual que en guitarra y batería; bajo y canto no cambian"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Acceso",
+   "id": "at-acc",
+   "titulo": "Botón «🔬 AMA Audio Lab» en la carrera",
+   "ruta": "Inicio › Audio Técnica",
+   "vista": "asig",
+   "sel": "[data-go=\"alab\"]",
+   "revisar": [
+    "Botón debajo de «Cabina virtual 3D»",
+    "Abre el laboratorio; «⬅ Volver a la carrera» regresa"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · A · Fundamentos",
+   "id": "lab-gen",
+   "titulo": "Generador y formas de onda",
+   "ruta": "Audio Técnica › AMA Audio Lab › Generador y formas de onda",
+   "vista": "alab",
+   "modo": "[data-al-t=\"gen\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "▶ empieza solo al tocar; volumen bajo al inicio",
+    "4 formas de onda, frecuencia y amplitud (dBFS)",
+    "Osciloscopio y espectro muestran los armónicos",
+    "Periodo y longitud de onda (343 ÷ f)",
+    "Retos: LA de 220 Hz; armónicos impares"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · A · Fundamentos",
+   "id": "lab-fase",
+   "titulo": "Fase y polaridad",
+   "ruta": "Audio Técnica › AMA Audio Lab › Fase y polaridad",
+   "vista": "alab",
+   "modo": "[data-al-t=\"fase\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Dos señales: en fase suman unos +6 dB; con polaridad invertida se cancelan (−∞)",
+    "Dos micrófonos: filtro de peine, primera cancelación y regla 3:1",
+    "Reto: cancelación total"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · B · Consola",
+   "id": "lab-mix",
+   "titulo": "Consola de 4 canales",
+   "ruta": "Audio Técnica › AMA Audio Lab › Consola de 4 canales",
+   "vista": "alab",
+   "modo": "[data-al-t=\"mix\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Batería, bajo, teclado y voz simulados",
+    "Ganancia con medidor de entrada, pasa altos, paneo, fader, envío al monitor, mute y solo",
+    "Máster con margen (headroom) y aviso de saturación",
+    "Escucha «Principal» o «Monitor»",
+    "Reto: voz al frente y picos entre −12 y −3 dBFS"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · B · Consola",
+   "id": "lab-sat",
+   "titulo": "Nivel, headroom y saturación",
+   "ruta": "Audio Técnica › AMA Audio Lab › Nivel, headroom y saturación",
+   "vista": "alab",
+   "modo": "[data-al-t=\"sat\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Nivel de grabación: picos cerca de −6 dBFS",
+    "Por encima de 0 dBFS se oye y se marca el recorte",
+    "Reto de 5 segundos sin saturar"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · C · Procesadores",
+   "id": "lab-eq",
+   "titulo": "Ecualizador",
+   "ruta": "Audio Técnica › AMA Audio Lab › Ecualizador",
+   "vista": "alab",
+   "modo": "[data-al-t=\"eq\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Antes y después",
+    "Pasa altos y banda paramétrica con curva",
+    "Reto: pasa altos de la voz entre 80 y 120 Hz"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · C · Procesadores",
+   "id": "lab-comp",
+   "titulo": "Compresor",
+   "ruta": "Audio Técnica › AMA Audio Lab › Compresor",
+   "vista": "alab",
+   "modo": "[data-al-t=\"comp\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Umbral, proporción, ataque, relajación y compensación",
+    "Medidor de reducción y curva entrada/salida",
+    "Reto: 3 a 6 dB de reducción en la voz"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · C · Procesadores",
+   "id": "lab-lim",
+   "titulo": "Limitador",
+   "ruta": "Audio Técnica › AMA Audio Lab › Limitador",
+   "vista": "alab",
+   "modo": "[data-al-t=\"lim\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Techo para los picos; aclara que es una simulación aproximada",
+    "Reto: picos de salida bajo −6 dBFS sin aplastar"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · C · Procesadores",
+   "id": "lab-gate",
+   "titulo": "Compuerta (gate)",
+   "ruta": "Audio Técnica › AMA Audio Lab › Compuerta (gate)",
+   "vista": "alab",
+   "modo": "[data-al-t=\"gate\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Batería con ruido de fondo simulado",
+    "Indicador abierta/cerrada con el nivel de entrada y el umbral",
+    "Reto: se cierra entre golpes y se abre en cada golpe"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · C · Procesadores",
+   "id": "lab-rev",
+   "titulo": "Reverberación",
+   "ruta": "Audio Técnica › AMA Audio Lab › Reverberación",
+   "vista": "alab",
+   "modo": "[data-al-t=\"rev\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Tiempo de reverberación (RT60) y cantidad",
+    "Curva de caída con reflexiones",
+    "Reto: ¿en qué sala se entienden mejor las palabras?"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · C · Procesadores",
+   "id": "lab-del",
+   "titulo": "Delay (eco)",
+   "ruta": "Audio Técnica › AMA Audio Lab › Delay (eco)",
+   "vista": "alab",
+   "modo": "[data-al-t=\"del\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Tiempo, repeticiones (limitadas al 60 %) y cantidad",
+    "Reto: delay corto que engorda la voz"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · D · Oído técnico",
+   "id": "lab-oido",
+   "titulo": "Entrena el oído técnico",
+   "ruta": "Audio Técnica › AMA Audio Lab › Entrena el oído técnico",
+   "vista": "alab",
+   "modo": "[data-al-t=\"oido\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "5 ejercicios: bandas, saturación, compresión, efectos y fase",
+    "Cada sonido dura unos 3 s y se detiene solo",
+    "Rondas de 5 preguntas con explicación; guarda la mejor ronda"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · E · Prueba de sonido",
+   "id": "lab-ps",
+   "titulo": "Prueba de sonido guiada",
+   "ruta": "Audio Técnica › AMA Audio Lab › Prueba de sonido guiada",
+   "vista": "alab",
+   "modo": "[data-al-t=\"ps\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "8 pasos: fuentes, lista de canales, ganancias, monitor, pasa altos, mezcla, acople simulado y evaluación",
+    "El acople es un tono simulado y limitado (no usa el micrófono)",
+    "La opción «quitar la tierra» se rechaza con aviso de seguridad"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · E · Prueba de sonido",
+   "id": "lab-falla",
+   "titulo": "Encuentra la falla de señal",
+   "ruta": "Audio Técnica › AMA Audio Lab › Encuentra la falla de señal",
+   "vista": "alab",
+   "modo": "[data-al-t=\"falla\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Los 7 puntos de la Lección 5 de la Semana 10, en orden",
+    "Al reparar, ▶ prueba el canal",
+    "Valora seguir el camino de la señal en orden"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · E · Prueba de sonido",
+   "id": "lab-lista",
+   "titulo": "Arma la lista de canales",
+   "ruta": "Audio Técnica › AMA Audio Lab › Arma la lista de canales",
+   "vista": "alab",
+   "modo": "[data-al-t=\"lista\"]",
+   "sel": "[data-alp]",
+   "revisar": [
+    "Orden de la lista de ejemplo de la Semana 30",
+    "¿Necesita +48 V? (condensador sí; caja directa según la DI)"
+   ]
+  },
+  {
+   "grupo": "AMA Audio Lab · Seguridad",
+   "id": "lab-seg",
+   "titulo": "Volumen, silencio y paradas automáticas",
+   "ruta": "Audio Técnica › AMA Audio Lab (barra superior)",
+   "vista": "alab",
+   "sel": ".al-bar",
+   "revisar": [
+    "Volumen de escucha que empieza en 40 %, botón Silenciar y Detener todo",
+    "Aviso: dBFS es nivel digital, no dB SPL; las apps del teléfono solo dan una guía",
+    "Se detiene solo a los 30 s, al cambiar de pantalla o al ocultar la página",
+    "No usa el micrófono"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 1",
+   "id": "at-0-5-3",
+   "titulo": "Semana 5: precisión sobre el ground lift",
+   "ruta": "Audio Técnica · Nivel 1 · Semana 5 · Leer",
+   "clase": "0-5-3",
+   "paso": 1,
+   "revisar": [
+    "Dice que el ground lift separa la tierra del audio y que la tierra eléctrica sigue conectada (también en el glosario)",
+    "Coincide con la Semana 6"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 1",
+   "id": "at-0-5-b5",
+   "titulo": "Semana 10: demostración «encuentra la falla de señal»",
+   "ruta": "Audio Técnica · Nivel 1 · Semana 10 · Ver",
+   "clase": "0-5-b5",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 1",
+   "id": "at-0-5-b6",
+   "titulo": "Semana 11: demostración «repasa el sonido»",
+   "ruta": "Audio Técnica · Nivel 1 · Semana 11 · Ver",
+   "clase": "0-5-b6",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 1",
+   "id": "at-0-5-ev",
+   "titulo": "Evaluación del Nivel 1: reto práctico opcional",
+   "ruta": "Audio Técnica · Nivel 1 · Evaluación del Nivel 1 · Practicar",
+   "clase": "0-5-ev",
+   "paso": 2,
+   "revisar": [
+    "Botones a «Encuentra la falla» y al «Generador»",
+    "No cambia la nota de la evaluación"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 2",
+   "id": "at-1-6-b2",
+   "titulo": "Semana 19: mezcla de monitor (in-ear)",
+   "ruta": "Audio Técnica · Nivel 2 · Semana 19 · Ver",
+   "clase": "1-6-b2",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 2",
+   "id": "at-1-6-b3",
+   "titulo": "Semana 20: dos micrófonos y la fase",
+   "ruta": "Audio Técnica · Nivel 2 · Semana 20 · Ver",
+   "clase": "1-6-b3",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 2",
+   "id": "at-1-6-b4",
+   "titulo": "Semana 21: mezcla en vivo",
+   "ruta": "Audio Técnica · Nivel 2 · Semana 21 · Ver",
+   "clase": "1-6-b4",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 2",
+   "id": "at-1-6-b5",
+   "titulo": "Semana 22: el nivel de grabación",
+   "ruta": "Audio Técnica · Nivel 2 · Semana 22 · Ver",
+   "clase": "1-6-b5",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 2",
+   "id": "at-1-6-b6",
+   "titulo": "Semana 23: entrena el oído técnico",
+   "ruta": "Audio Técnica · Nivel 2 · Semana 23 · Ver",
+   "clase": "1-6-b6",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 2",
+   "id": "at-1-6-ev",
+   "titulo": "Evaluación del Nivel 2: reto práctico opcional",
+   "ruta": "Audio Técnica · Nivel 2 · Evaluación del Nivel 2 · Practicar",
+   "clase": "1-6-ev",
+   "paso": 2,
+   "revisar": [
+    "Botones a la «Prueba de sonido guiada» y al «Oído técnico»"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 3",
+   "id": "at-2-6-b2",
+   "titulo": "Semana 27: la reverberación de la sala",
+   "ruta": "Audio Técnica · Nivel 3 · Semana 27 · Ver",
+   "clase": "2-6-b2",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 3",
+   "id": "at-2-6-b3",
+   "titulo": "Semana 30: arma la lista de canales",
+   "ruta": "Audio Técnica · Nivel 3 · Semana 30 · Ver",
+   "clase": "2-6-b3",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 3",
+   "id": "at-2-6-b4",
+   "titulo": "Semana 31: el limitador de la transmisión",
+   "ruta": "Audio Técnica · Nivel 3 · Semana 31 · Ver",
+   "clase": "2-6-b4",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 3",
+   "id": "at-2-6-b5",
+   "titulo": "Semana 32: síntoma y causa",
+   "ruta": "Audio Técnica · Nivel 3 · Semana 32 · Ver",
+   "clase": "2-6-b5",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 3",
+   "id": "at-2-6-b6",
+   "titulo": "Semana 33: los roles del equipo",
+   "ruta": "Audio Técnica · Nivel 3 · Semana 33 · Ver",
+   "clase": "2-6-b6",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 3",
+   "id": "at-2-6-b7",
+   "titulo": "Semana 34: la lista de revisión",
+   "ruta": "Audio Técnica · Nivel 3 · Semana 34 · Ver",
+   "clase": "2-6-b7",
+   "paso": 0,
+   "sel": "[data-alp]",
+   "revisar": [
+    "La demostración aparece en «Ver», antes de los objetivos",
+    "Usa solo lo que enseña la semana; el texto y las preguntas no cambian",
+    "▶ (si tiene sonido) empieza al tocar y se detiene solo",
+    "Enlace al AMA Audio Lab al final"
+   ]
+  },
+  {
+   "grupo": "Audio Técnica · Nivel 3",
+   "id": "at-2-6-ev",
+   "titulo": "Evaluación final: reto práctico opcional",
+   "ruta": "Audio Técnica · Nivel 3 · Evaluación final · Practicar",
+   "clase": "2-6-ev",
+   "paso": 2,
+   "revisar": [
+    "Botones a la «Prueba de sonido», «Encuentra la falla» y el «Oído técnico»"
+   ]
+  }
+ ]
+}

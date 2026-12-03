@@ -250,3 +250,8 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-03 | SMI-11 | v186 | Reconstrucción dos veces (`subir_mastil.js` → `subir_smi10.js`) | Idéntica (sha256 `49fcad45…`) e igual a la candidata probada | Probada |
 | 2026-12-03 | SMI-11 | v186 | Versión viva antes de publicar = `publicada/plataforma.html` (v185) | Igual, sin el envoltorio del artifact | Probada |
 | 2026-12-03 | SMI-11 | v186 | Publicación oficial `1796278599-2aae` sin `capabilities` | 20 reglas conservadas; la viva es igual a la v186; sin Modo de Revisión | Aprobada (director, SMI-11) |
+| 2026-12-03 | SMI-12 | v187 candidata | Piano: evaluación en clases 8, 12, 16, 24, 32 y 36; comparación con v186 | Solo cambian esas 6 clases | Probada |
+| 2026-12-03 | SMI-12 | v187 candidata | AMA Audio Lab: 14 herramientas, seguridad de volumen, 375 px, A++, detener al salir | 0 errores | Probada (sin altavoz real) |
+| 2026-12-03 | SMI-12 | v187 candidata | 13 semanas con demostración nueva y 3 retos de evaluación | 16/16 | Probada |
+| 2026-12-03 | SMI-12 | v187 candidata | Modo de Revisión: 39 puntos navegan, panel, aprobar, observación e informe | 39/39 | Probada |
+| 2026-12-03 | SMI-12 | v187 candidata | Escucha real en teléfono con audífonos | Pendiente del director | Pendiente |

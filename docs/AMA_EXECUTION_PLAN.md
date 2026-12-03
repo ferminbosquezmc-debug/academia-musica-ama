@@ -23,9 +23,9 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 | Etapa | Contenido | Estado |
 | --- | --- | --- |
-| **SMI-12** | Audio Técnica: intervención pedagógica de la carrera, a partir de la auditoría preliminar de SMI-11 | Preparada (auditoría de solo lectura hecha); espera autorización |
+| **SMI-12** | Audio Técnica: intervención pedagógica de la carrera, a partir de la auditoría preliminar de SMI-11 | Desarrollada y probada (candidata v187 en la copia privada); espera la aprobación del director |
 | **SMI-13** | Enriquecimiento académico, bíblico y espiritual del Nivel 4 (incluye N4-01: textos RVR1960 que entrega el director) | Pendiente |
-| **SMI-14** | Actualización de videos, láminas, guiones y recursos audiovisuales (incluye el video de la clase 1, G1-15). Hasta su autorización, §3.1 de `CLAUDE.md` sigue vigente y `ama-production-system` es de solo lectura | Pendiente |
+| **SMI-14** | Actualización de videos, láminas, guiones y recursos audiovisuales (incluye el video de la clase 1, G1-15). Hasta su autorización, §3.1 de `CLAUDE.md` sigue vigente y `ama-production-system` es de solo lectura. Necesidades de Audio Técnica detectadas en SMI-12: fotos reales de consola (analógica y digital), caja directa, cables XLR/TRS/TS, micrófonos dinámico y de condensador, monitores de piso e in-ear, stage plot, sala con tratamiento acústico; láminas de cadena de señal y de patrones polares; videos de prueba de sonido y de armado de escenario | Pendiente |
 | **SMI-15** | Pruebas reales de cuentas estudiantiles, alojamiento (A2) y seguridad: registro, ingreso, recuperación de acceso, permisos de la base | Pendiente |
 | **SMI-16** | Auditoría de cierre y aprobación institucional definitiva | Pendiente |
 
@@ -330,6 +330,10 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 | 2026-12-03 | Decisión | SMI-12 autorizado (Audio Técnica). Cierres: v171 aprobada por inclusión; `subir_diseno_n1.js` sigue bloqueado; Música e IA sigue como proyecto pendiente |
 | 2026-12-03 | Modificación | SMI-12 F1: `subir_piano_eval.js` (commit bb19afe) agrega título y sección ⭐ de evaluación a piano c8, 12, 16, 24, 32 y 36; solo cambia la línea PNC; idempotente |
 | 2026-12-03 | Prueba | SMI-12 F1: comparación con v186 en el navegador: solo cambian `t` y `fin` de esas 6 clases; la sección aparece una vez en Entregar, como en guitarra y batería; bajo y canto sin cambios; 0 errores |
+| 2026-12-03 | Modificación | SMI-12 F2: copia fiel de Audio Técnica en `contenido/audio-tecnica/` y `sincronizar_audio.js` (commit 0307a58). Refleja la v186; se vuelve a generar cuando se apruebe la v187 |
+| 2026-12-03 | Modificación | SMI-12 F4–F6: AMA Audio Lab (`audiolab.js`, `subir_audiolab.js`): 14 herramientas, demostración en las 13 semanas que no tenían, retos optativos en las 3 evaluaciones y aclaración del *ground lift* en la Semana 5. Sin cambiar preguntas, notas ni currículo |
+| 2026-12-03 | Prueba | SMI-12: 14 herramientas a 375 px y A++ sin desbordes ni botones pequeños; volumen inicial 0,096, máximo 0,6, silencio 0, limitador; `go()` detiene el sonido; prueba de sonido guiada, oído 5/5, fallas, lista y retos; 13 semanas suenan; comparación con v186: solo cambia lo previsto; 0 errores. Sonido probado sin altavoz (navegador sin pantalla) |
+| 2026-12-03 | Modificación | SMI-12 F9: candidata v187 con Modo de Revisión (39 puntos, `revision/v187.json`) publicada en la copia privada de prueba (versión `1796299577-bf1e`). La oficial sigue en v186 |
 | 2026-12-03 | Modificación | SMI-12 F1: tarjeta oculta de Música e IA quitada de `index.html` y respaldada en `contenido/respaldo/2026-12-03_ia-tarjeta-oculta/` |
 | 2026-12-03 | Incidencia | El informe de SMI-11 dijo «11 semanas» de Audio Técnica sin demostración visual; son **13** (N1 b5–b6, N2 b2–b6, N3 b2–b7). Corregido en `AMA_AUDIT_MATRIX_V2.md` §6 |
 | 2026-12-03 | Prueba | SMI-11 · `subir_diseno_n1.js` corregido y probado en una copia aislada (8 pruebas). Sobre la v186: 0 líneas, 0 `.md` y 0 láminas cambiadas, y salida idéntica byte a byte. Escribir sin autorización o en `publicada/`: bloqueado. Las evaluaciones faltantes de piano caen en piano (ninguna en otra carrera), con segunda pasada idéntica. Las protecciones detienen la escritura ante una lámina duplicada o un módulo ajeno. Original en `contenido/respaldo/2026-12-03_subir_diseno_n1-original/`. Sigue bloqueado. |
