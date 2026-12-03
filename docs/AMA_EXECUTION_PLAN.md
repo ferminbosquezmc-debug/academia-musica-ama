@@ -23,8 +23,8 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 | Etapa | Contenido | Estado |
 | --- | --- | --- |
-| **SMI-12** | Audio Técnica: intervención pedagógica de la carrera, a partir de la auditoría preliminar de SMI-11 | **Aprobada por el director y publicada en v187** (2026-12-03) |
-| **SMI-13** | Enriquecimiento académico, bíblico y espiritual del Nivel 4 (incluye N4-01: textos RVR1960 que entrega el director) | Pendiente |
+| **SMI-12** | Audio Técnica: intervención pedagógica de la carrera, a partir de la auditoría preliminar de SMI-11 | **Cerrada:** aprobada formalmente por el director (diez pruebas desde su teléfono, sonido incluido), publicada en v187 e integrada en `main` (2026-12-03) |
+| **SMI-13** | Enriquecimiento académico, bíblico y espiritual del Nivel 4 (incluye N4-01: textos RVR1960 que entrega el director) | En curso (preparación de solo lectura autorizada el 2026-12-03; no se implementa contenido sin aprobación expresa) |
 | **SMI-14** | Actualización de videos, láminas, guiones y recursos audiovisuales (incluye el video de la clase 1, G1-15). Hasta su autorización, §3.1 de `CLAUDE.md` sigue vigente y `ama-production-system` es de solo lectura. Necesidades de Audio Técnica detectadas en SMI-12: fotos reales de consola (analógica y digital), caja directa, cables XLR/TRS/TS, micrófonos dinámico y de condensador, monitores de piso e in-ear, stage plot, sala con tratamiento acústico; láminas de cadena de señal y de patrones polares; videos de prueba de sonido y de armado de escenario | Pendiente |
 | **SMI-15** | Pruebas reales de cuentas estudiantiles, alojamiento (A2) y seguridad: registro, ingreso, recuperación de acceso, permisos de la base | Pendiente |
 | **SMI-16** | Auditoría de cierre y aprobación institucional definitiva | Pendiente |
@@ -327,6 +327,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-03 | Modificación | SMI-13 F1: v187 integrada en `main` por avance rápido desde la rama de trabajo (sin force). SMI-12 cerrada documentalmente. `subir_diseno_n1.js` sigue bloqueado |
+| 2026-12-03 | Decisión | SMI-13 autorizado: el director aprobó formalmente la v187 (diez pruebas representativas desde su teléfono, satisfactorias, incluida la escucha), autorizó integrarla en `main` y ordenó la preparación de solo lectura del Nivel 4 (documento maestro, matriz de enriquecimiento, referencias bíblicas y recursos audiovisuales pendientes) en Markdown y DOCX. No se modifica ningún texto del Nivel 4 ni se publica versión nueva |
 | 2026-12-03 | Modificación | **Plataforma v187 publicada** (SMI-12): versión `1796302529-f4ea` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = `publicada/plataforma.html` (v186, `1796278599-2aae`). Reconstrucción `subir_piano_eval.js` → `subir_audiolab.js` idéntica dos veces (sha256 `af2017db…`) e igual a la candidata probada; sin Modo de Revisión. Respaldo de la v186 en `contenido/respaldo/2026-12-03_v186-antes-de-v187/`. Copia `contenido/audio-tecnica/` regenerada (respaldo de la anterior en `contenido/respaldo/2026-12-03_audio-tecnica-copia/`) |
 | 2026-12-03 | Decisión | El director aprobó la candidata v187 («Sí») y autorizó su publicación oficial. No se integró en `main` |
 | 2026-12-03 | Decisión | SMI-12 autorizado (Audio Técnica). Cierres: v171 aprobada por inclusión; `subir_diseno_n1.js` sigue bloqueado; Música e IA sigue como proyecto pendiente |
