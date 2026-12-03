@@ -2,10 +2,34 @@
    - Cambia los textos de las clases 2 y 11 (fotos con números, tipos de guitarra, foto del rasgueo) en GNC1 y en los .md del repo.
    - Agrega los marcadores [[partes-foto]] … al lector de Markdown y la clase .gnew a las láminas nuevas.
    - Inserta diseno_n1.js (diapositivas + fotos) con los textos de cada lámina (IMGTX) tomados de la muestra.
-   - Prepara en guitarra_img/ los archivos para publicar como guitarra/img/… (láminas, fotos y fotos envueltas en SVG). */
+   - Prepara en guitarra_img/ los archivos para publicar como guitarra/img/… (láminas, fotos y fotos envueltas en SVG).
+
+   CORRECCIÓN SEGURA (SMI-11, 2026-12-03, autorizada por el director; original en contenido/respaldo/2026-12-03_subir_diseno_n1-original/):
+   · BLOQUEO INSTITUCIONAL: por defecto es una SIMULACIÓN (dry-run): calcula, comprueba e informa, y no escribe nada.
+     Escribir exige --escribir y --autorizacion=<código de la orden aprobada por el director>. No se ejecuta sobre producción.
+   · Nunca sobrescribe láminas: solo informa las diferencias con diseno/muestra/. Con --laminas-faltantes (y --escribir) crea las que no existen.
+   · Evaluaciones: cada clase se busca por carrera, nivel y número (encabezado completo), nunca por el primer título igual.
+     Títulos o secciones de evaluación que falten solo se agregan con --evaluaciones-faltantes; si no, se informan.
+   · No reconstruye clases desde orig/: con --repo cada cambio se aplica al .md actual solo si falta y su ancla sigue ahí.
+   · Cada inserción se salta si su contenido nuevo ya está (aunque después se le hayan agregado interactivos alrededor).
+   · Comprobaciones de integridad antes de escribir: no se pierde ningún marcador [[…]], no se duplica ninguna lámina ni sección
+     de evaluación, y el bloque de módulos que se reemplaza no contiene módulos ajenos.
+   Uso: node subir_diseno_n1.js IN OUT [--repo] [--evaluaciones-faltantes] [--laminas-faltantes] [--escribir --autorizacion=CÓDIGO] */
 const fs = require('fs'), path = require('path');
-const [IN, OUT] = process.argv.slice(2), R = path.join(__dirname, '..'), MU = path.join(R, 'diseno', 'muestra'), NV = path.join(R, 'guitarra', 'nivel-1');
-let t = fs.readFileSync(IN, 'utf8');
+const ARGS = process.argv.slice(2), FL = new Set(ARGS.filter(a => a.startsWith('--'))), [IN, OUT] = ARGS.filter(a => !a.startsWith('--'));
+const REPO = FL.has('--repo'), ESCRIBIR = FL.has('--escribir'), EVF = FL.has('--evaluaciones-faltantes'), LAMF = FL.has('--laminas-faltantes');
+const AUT = (ARGS.find(a => a.startsWith('--autorizacion=')) || '').slice(15);
+if (!IN || !OUT) { console.error('Uso: node subir_diseno_n1.js IN OUT [--repo] [--evaluaciones-faltantes] [--laminas-faltantes] [--escribir --autorizacion=CÓDIGO]'); process.exit(1); }
+if (ESCRIBIR && !AUT) { console.error('BLOQUEADO: escribir exige --autorizacion=<código de la orden aprobada por el director>. Sin eso, solo simulación.'); process.exit(2); }
+if (ESCRIBIR && /publicada/.test(path.resolve(OUT))) { console.error('BLOQUEADO: la salida no se escribe en publicada/ (producción).'); process.exit(2); }
+const R = path.join(__dirname, '..'), MU = path.join(R, 'diseno', 'muestra'), NV = path.join(R, 'guitarra', 'nivel-1');
+let t = fs.readFileSync(IN, 'utf8'); const T0 = t;
+const ESCRITURAS = [], AVISOS = [], PEND = [];   /* [ruta, contenido] que se escriben solo al final, con --escribir */
+const aviso = m => AVISOS.push(m);
+/* Parte nueva de un cambio (lo que b agrega a a): si ya está en el texto, el cambio se considera hecho */
+const nuevoDe = (a, b) => { let i = 0; while (i < a.length && a[i] === b[i]) i++; let j = 0; while (j < a.length - i && a[a.length - 1 - j] === b[b.length - 1 - j]) j++;
+  const m = b.slice(i, b.length - j).trim(); return m.slice(0, 80); };
+const hecho = (s, a, b, json) => { const n = nuevoDe(a, b); return !n || s.includes(json ? JSON.stringify(n).slice(1, -1) : n); };
 const rep = (a, b, n = 1) => { const k = t.split(a).length - 1; if (k !== n) throw new Error('Esperaba ' + n + ' y hay ' + k + ': ' + a.slice(0, 90)); t = t.split(a).join(b); };
 
 /* 1) Textos de las clases */
@@ -20,33 +44,42 @@ const CAMBIOS = [
   ['![Arpegio con los dedos p, i, m y a](guitarra/img/G2_arpegio.svg)', '![La mano en el arpegio](guitarra/img/G14_arpegio.svg)\n\n![Arpegio con los dedos p, i, m y a](guitarra/img/G2_arpegio.svg)'],
   ['![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)', '![La cejilla: F y Bm](guitarra/img/G2_cejilla.svg)\n\n![Cinco formas de tocar FA](guitarra/img/G_formas_fa.svg)']];
 const esc = s => JSON.stringify(s).slice(1, -1);
-for (const [a, b] of CAMBIOS) { if (t.includes(esc(b))) continue; rep(esc(a), esc(b)); }
+for (const [a, b] of CAMBIOS) { if (t.includes(esc(b)) || hecho(t, a, b, true)) continue; if (!t.includes(esc(a))) { aviso('Cambio sin ancla (se omite): ' + a.slice(0, 60)); continue; } rep(esc(a), esc(b)); }
 
-if (process.argv.includes('--repo')) { let a2 = c2, a11 = c11; for (const [a, b] of CAMBIOS.slice(0, 3)) a2 = a2.replace(a, b); a11 = a11.replace(CAMBIOS[3][0], CAMBIOS[3][1]); /* orig/ = clases tal como estaban antes del rediseño */
-  fs.writeFileSync(path.join(NV, 'clase-2.md'), a2); fs.writeFileSync(path.join(NV, 'clase-11.md'), a11);
-  const f18 = path.join(R, 'guitarra', 'nivel-2', 'clase-18.md'), m18 = fs.readFileSync(f18, 'utf8'); if (!m18.includes('G14_arpegio')) fs.writeFileSync(f18, m18.replace(CAMBIOS[4][0], CAMBIOS[4][1]));
-  const f21 = path.join(R, 'guitarra', 'nivel-2', 'clase-21.md'), m21 = fs.readFileSync(f21, 'utf8'); if (!m21.includes('G_formas_fa')) fs.writeFileSync(f21, m21.replace(CAMBIOS[5][0], CAMBIOS[5][1])); }
+/* --repo: el cambio se aplica al .md ACTUAL solo si falta y su ancla sigue ahí (ya no se reconstruyen las clases desde orig/) */
+const mdLee = f => { const m = fs.readFileSync(f, 'utf8'); return [m.replace(/\r\n/g, '\n'), m.includes('\r\n')]; };
+const mdPon = (f, m, crlf) => ESCRITURAS.push([f, crlf ? m.replace(/\n/g, '\r\n') : m]);
+if (REPO) { const F = [path.join(NV, 'clase-2.md'), path.join(NV, 'clase-2.md'), path.join(NV, 'clase-2.md'), path.join(NV, 'clase-11.md'), path.join(R, 'guitarra', 'nivel-2', 'clase-18.md'), path.join(R, 'guitarra', 'nivel-2', 'clase-21.md')];
+  const mem = {}; CAMBIOS.forEach(([a, b], k) => { const f = F[k], [m0, crlf] = mem[f] || mdLee(f); let m = m0;
+    if (!(m.includes(b) || hecho(m, a, b, false))) { if (m.split(a).length === 2) m = m.replace(a, () => b); else aviso('Sin ancla en ' + path.relative(R, f) + ': ' + a.slice(0, 50)); }
+    mem[f] = [m, crlf]; });
+  for (const [f, [m, crlf]] of Object.entries(mem)) if (m !== mdLee(f)[0]) mdPon(f, m, crlf); }
 /* 1b) Cifrados: secciones nuevas dentro de las clases de guitarra y piano (contenido en cifrados.js). Se insertan en la página y, con --repo, en los .md. */
 for (const x of require('./cifrados.js').INS) {
   const [a, b] = x.reemplaza || [x.tras, x.tras + '\n\n' + x.texto];
-  if (!t.includes(esc(b))) rep(esc(a), esc(b));
-  if (process.argv.includes('--repo')) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n'); m = m.replace(/\r\n/g, '\n');
-    if (!m.includes(b)) { if (!m.includes(a)) throw new Error('No encuentro el ancla en ' + f + ': ' + a.slice(0, 60)); m = m.replace(a, b); fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); } } }
+  if (!(t.includes(esc(b)) || hecho(t, a, b, true))) { if (t.includes(esc(a))) rep(esc(a), esc(b)); else aviso('Cifrado sin ancla (se omite): ' + x.inst + ' ' + x.clase); }
+  if (REPO) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let [m, crlf] = mdLee(f);
+    if (!(m.includes(b) || hecho(m, a, b, false))) { if (!m.includes(a)) aviso('Sin ancla en ' + path.relative(R, f) + ': ' + a.slice(0, 60)); else { m = m.replace(a, () => b); mdPon(f, m, crlf); } } } }
 
 /* 1b2) Calendario de evaluaciones igual en las cinco carreras (evaluaciones.js): título + sección «⭐ Evaluación…». */
-{ const { EVAL, ANTES } = require('./evaluaciones.js'), CAR = { guitarra: 'Guitarra', piano: 'Piano', bateria: 'Batería' };
+{ const { EVAL, ANTES } = require('./evaluaciones.js'), CAR = { guitarra: 'Guitarra', piano: 'Piano', bateria: 'Batería', bajo: 'Bajo', canto: 'Canto' };
   for (const x of EVAL) {
     const nuevo = x.nombre + ' · ' + x.cuando, sec = esc(x.seccion);
-    /* Página: la clase empieza en su título («t» en guitarra N1, «# … Clase N: …» en las demás) y termina en el siguiente {"n" */
-    const g1 = x.inst === 'guitarra' && x.nivel === 1, T = s => g1 ? `"n":${x.clase},"t":"${s}"` : esc(`Clase ${x.clase}: ${s}\n`);
-    if (!t.includes(T(nuevo))) rep(T(x.nombre), T(nuevo));
-    const i0 = t.indexOf(T(nuevo)), i1 = (j => j < 0 ? t.length : j)(t.indexOf('{"n"', i0 + 5)), cls = t.slice(i0, i1);
-    if (!cls.includes(sec)) { const ps = ANTES.map(h => cls.indexOf(esc('\n' + h))).filter(p => p >= 0); if (!ps.length) throw new Error('Sin lugar para la evaluación en ' + x.inst + ' ' + x.clase);
-      const p = i0 + Math.min(...ps) + esc('\n').length; t = t.slice(0, p) + sec + t.slice(p); }
-    if (process.argv.includes('--repo')) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let m = fs.readFileSync(f, 'utf8'); const crlf = m.includes('\r\n'); m = m.replace(/\r\n/g, '\n');
-      const h0 = `# ${CAR[x.inst]} · Nivel ${x.nivel} · Clase ${x.clase}: `; if (!m.startsWith(h0 + nuevo)) { if (!m.startsWith(h0 + x.nombre + '\n')) throw new Error('Título inesperado en ' + f); m = m.replace(h0 + x.nombre + '\n', h0 + nuevo + '\n'); }
-      if (!m.includes(x.seccion)) { const ps = ANTES.map(h => m.indexOf('\n' + h)).filter(p => p >= 0); if (!ps.length) throw new Error('Sin lugar en ' + f); const p = Math.min(...ps) + 1; m = m.slice(0, p) + x.seccion + m.slice(p); }
-      fs.writeFileSync(f, crlf ? m.replace(/\n/g, '\r\n') : m); } } }
+    /* La clase se busca por su encabezado COMPLETO (carrera, nivel y número): «"n":N,"t":…» en guitarra N1 y «# Carrera · Nivel N · Clase C: …» en las demás.
+       Antes se buscaba «Clase C: título», que es igual en varias carreras, y la evaluación de una caía en otra (defecto corregido en SMI-11). */
+    const g1 = x.inst === 'guitarra' && x.nivel === 1, T = s => g1 ? `"n":${x.clase},"t":"${s}"` : esc(`# ${CAR[x.inst]} · Nivel ${x.nivel} · Clase ${x.clase}: ${s}\n`);
+    const nom = x.inst + ' ' + x.clase;
+    if (!t.includes(T(nuevo))) { if (t.split(T(x.nombre)).length !== 2) { aviso('Evaluación sin clase (se omite): ' + nom); continue; }
+      if (!EVF) { PEND.push('título de ' + nom + ' sin «· ' + x.cuando + '»'); } else rep(T(x.nombre), T(nuevo)); }
+    const tit = t.includes(T(nuevo)) ? T(nuevo) : T(x.nombre), i0 = t.indexOf(tit), i1 = (j => j < 0 ? t.length : j)(t.indexOf('{"n"', i0 + 5)), cls = t.slice(i0, i1);
+    if (!cls.includes(sec) && !cls.includes(esc('### ⭐ ' + x.cuando))) {
+      if (!EVF) PEND.push('sección «' + x.cuando + '» en el texto de ' + nom);
+      else { const ps = ANTES.map(h => cls.indexOf(esc('\n' + h))).filter(p => p >= 0); if (!ps.length) { aviso('Sin lugar para la evaluación en ' + nom); continue; }
+        const p = i0 + Math.min(...ps) + esc('\n').length; t = t.slice(0, p) + sec + t.slice(p); } }
+    if (REPO && EVF) { const f = path.join(R, x.inst, 'nivel-' + x.nivel, 'clase-' + x.clase + '.md'); let [m, crlf] = mdLee(f); const m0 = m;
+      const h0 = `# ${CAR[x.inst]} · Nivel ${x.nivel} · Clase ${x.clase}: `; if (!m.startsWith(h0 + nuevo)) { if (m.startsWith(h0 + x.nombre + '\n')) m = m.replace(h0 + x.nombre + '\n', h0 + nuevo + '\n'); else aviso('Título inesperado en ' + path.relative(R, f)); }
+      if (!m.includes(x.seccion)) { const ps = ANTES.map(h => m.indexOf('\n' + h)).filter(p => p >= 0); if (ps.length) { const p = Math.min(...ps) + 1; m = m.slice(0, p) + x.seccion + m.slice(p); } }
+      if (m !== m0) mdPon(f, m, crlf); } } }
 
 /* 1c) Recorrido como estudiante nuevo (2026-11-28):
    · Si la clase no tiene video, empieza en «Leer» y el botón «Ver» (vacío) no se muestra: «Paso X de 4».
@@ -109,22 +142,43 @@ const NUEVAS = Object.keys(TX);
 let mod = (fs.readFileSync(path.join(__dirname, 'diseno_n1.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'cifrado.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'recorrido.js'), 'utf8') + '\n' + fs.readFileSync(path.join(__dirname, 'oido.js'), 'utf8')).replace('/*DZNEW*/', JSON.stringify(NUEVAS)).replace('/*DZTX*/', JSON.stringify(TX));
 /* Si la página ya trae el rediseño (versión publicada), se reemplaza el bloque viejo por el nuevo; si no, se inserta antes de perfil(). */
 const MARCA = mod.slice(0, 40), ya = t.indexOf(MARCA);
-if (ya >= 0) { const fin = t.indexOf('\nfunction perfil(){', ya); if (fin < 0) throw new Error('No encuentro el final del bloque'); t = t.slice(0, ya) + mod + t.slice(fin); }
+if (ya >= 0) { const fin = t.indexOf('\nfunction perfil(){', ya); if (fin < 0) throw new Error('No encuentro el final del bloque');
+  const cab = x => new Set((x.match(/\/\* ===== [^=\n]{3,60}/g) || []).map(y => y.trim())), viejo = cab(t.slice(ya, fin)), nuevoB = cab(mod);
+  const ajenos = [...viejo].filter(y => !nuevoB.has(y)); if (ajenos.length) throw new Error('INTEGRIDAD: el bloque que se reemplazaría contiene módulos ajenos: ' + ajenos.join(' | '));
+  t = t.slice(0, ya) + mod + t.slice(fin); }
 else rep('function perfil(){', mod + '\nfunction perfil(){');
-fs.writeFileSync(OUT, t);
+/* 4) Integridad: comparación con la entrada antes de escribir nada */
+{ const cuenta = (x, re) => { const o = {}; for (const m of x.matchAll(re)) o[m[0]] = (o[m[0]] || 0) + 1; return o; };
+  const ERR = [], mk0 = cuenta(T0, /\[\[[a-z0-9-]+/g), mk1 = cuenta(t, /\[\[[a-z0-9-]+/g);
+  for (const [k, n] of Object.entries(mk0)) if ((mk1[k] || 0) < n) ERR.push('se perdería el interactivo ' + k + ']] (' + n + ' → ' + (mk1[k] || 0) + ')');
+  const im0 = cuenta(T0, /\]\([a-z]+\/img\/[\w.-]+\)/g), im1 = cuenta(t, /\]\([a-z]+\/img\/[\w.-]+\)/g);
+  for (const [k, n] of Object.entries(im1)) if (n > (im0[k] || 0) && (im0[k] || 0) >= 1) ERR.push('se duplicaría la lámina ' + k + ' (' + im0[k] + ' → ' + n + ')');
+  const ev0 = (T0.match(/### ⭐ Evaluación/g) || []).length, ev1 = (t.match(/### ⭐ Evaluación/g) || []).length;
+  if (ev1 > ev0 && !EVF) ERR.push('se agregarían secciones de evaluación sin --evaluaciones-faltantes');
+  if (ERR.length) { console.error('INTEGRIDAD: no se escribe nada.\n- ' + ERR.join('\n- ')); process.exit(3); } }
+const L0 = T0.split('\n'), L1 = t.split('\n'); let difs = 0; for (let i = 0; i < Math.max(L0.length, L1.length); i++) if (L0[i] !== L1[i]) difs++;
 
-/* 4) Archivos para publicar en guitarra/img/ */
-const PUB = path.join(R, 'plataforma', 'guitarra_img'); fs.mkdirSync(PUB, { recursive: true });
-for (const f of fs.readdirSync(path.join(MU, 'img_tec'))) fs.copyFileSync(path.join(MU, 'img_tec', f), path.join(PUB, f));
-const PBA = path.join(R, 'plataforma', 'bateria_img'); fs.mkdirSync(PBA, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_bateria'))) fs.copyFileSync(path.join(MU, 'img_bateria', f), path.join(PBA, f));
-const PBJ = path.join(R, 'plataforma', 'bajo_img'); fs.mkdirSync(PBJ, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_bajo'))) fs.copyFileSync(path.join(MU, 'img_bajo', f), path.join(PBJ, f));
-const PCA = path.join(R, 'plataforma', 'canto_img'); fs.mkdirSync(PCA, { recursive: true }); if (fs.existsSync(path.join(MU, 'img_canto'))) for (const f of fs.readdirSync(path.join(MU, 'img_canto'))) fs.copyFileSync(path.join(MU, 'img_canto', f), path.join(PCA, f));
-const PPI =path.join(R, 'plataforma', 'piano_img'); fs.mkdirSync(PPI, { recursive: true }); for (const f of fs.readdirSync(path.join(MU, 'img_piano'))) fs.copyFileSync(path.join(MU, 'img_piano', f), path.join(PPI, f));
-fs.copyFileSync(path.join(MU, 'img_ia', 'G12_acorde_lamina.svg'), path.join(PUB, 'N1_que_es_acorde.svg'));
-fs.copyFileSync(path.join(MU, 'img_ia', 'G08_cuerdas_lamina.svg'), path.join(PUB, 'N1_cuerdas.svg'));   /* G-08 girada: diapasón vertical como las demás láminas */
-const envolver = (jpg, out, w, h, label) => { const b = fs.readFileSync(path.join(MU, 'img_ia', 'web', jpg)).toString('base64');
-  fs.writeFileSync(path.join(PUB, out), `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}"><title>${label}</title><image width="${w}" height="${h}" href="data:image/jpeg;base64,${b}"/></svg>`); };
+/* 5) Láminas: NUNCA se sobrescriben. Se informa qué difiere de diseno/muestra/; con --laminas-faltantes solo se crean las que no existen. */
+const LAM = [];   /* [origen o función, destino] */
+const dir = (d, car) => { const o = path.join(MU, d); if (fs.existsSync(o)) for (const f of fs.readdirSync(o)) LAM.push([path.join(o, f), path.join(R, 'plataforma', car + '_img', f)]); };
+dir('img_tec', 'guitarra'); dir('img_bateria', 'bateria'); dir('img_bajo', 'bajo'); dir('img_canto', 'canto'); dir('img_piano', 'piano');
+const PUB = path.join(R, 'plataforma', 'guitarra_img');
+LAM.push([path.join(MU, 'img_ia', 'G12_acorde_lamina.svg'), path.join(PUB, 'N1_que_es_acorde.svg')], [path.join(MU, 'img_ia', 'G08_cuerdas_lamina.svg'), path.join(PUB, 'N1_cuerdas.svg')]);
+for (const j of ['G02_partes_guitarra', 'G03_postura', 'G04_mano_izquierda', 'G05_mano_derecha', 'G09_clasica', 'G10_acustica', 'G11_electrica']) LAM.push([path.join(MU, 'img_ia', j + '.jpg'), path.join(PUB, j + '.jpg')]);
+const envolver = (jpg, w, h, label) => () => { const b = fs.readFileSync(path.join(MU, 'img_ia', 'web', jpg)).toString('base64');
+  return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}"><title>${label}</title><image width="${w}" height="${h}" href="data:image/jpeg;base64,${b}"/></svg>`; };
 const tam = f => { const b = fs.readFileSync(path.join(MU, 'img_ia', 'web', f)); let i = 2; while (i < b.length) { const m = b[i + 1], L = b.readUInt16BE(i + 2); if (m >= 0xC0 && m <= 0xC2) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)]; i += 2 + L; } };
-[['G07_cualidades.jpg', 'N1_cualidades_sonido.svg', 'Cualidades del sonido'], ['G13_rasgueo.jpg', 'G13_rasgueo.svg', 'Mano rasgueando las cuerdas'], ['G14_arpegio.jpg', 'G14_arpegio.svg', 'Mano derecha tocando un arpegio']].forEach(([j, o, l]) => { const [w, h] = tam(j); envolver(j, o, w, h, l); });
-for (const j of ['G02_partes_guitarra', 'G03_postura', 'G04_mano_izquierda', 'G05_mano_derecha', 'G09_clasica', 'G10_acustica', 'G11_electrica']) fs.copyFileSync(path.join(MU, 'img_ia', j + '.jpg'), path.join(PUB, j + '.jpg'));
-console.log('ok', OUT, (t.length / 1024).toFixed(0) + ' KB ·', fs.readdirSync(PUB).length, 'archivos en guitarra_img ·', NUEVAS.length, 'láminas con texto');
+[['G07_cualidades.jpg', 'N1_cualidades_sonido.svg', 'Cualidades del sonido'], ['G13_rasgueo.jpg', 'G13_rasgueo.svg', 'Mano rasgueando las cuerdas'], ['G14_arpegio.jpg', 'G14_arpegio.svg', 'Mano derecha tocando un arpegio']]
+  .forEach(([j, o, l]) => { if (fs.existsSync(path.join(MU, 'img_ia', 'web', j))) { const [w, h] = tam(j); LAM.push([envolver(j, w, h, l), path.join(PUB, o)]); } });
+let lDif = 0, lFal = 0; const lNuevas = [];
+for (const [o, d] of LAM) { if (typeof o === 'string' && !fs.existsSync(o)) continue; if (!fs.existsSync(d)) { lFal++; lNuevas.push([o, d]); continue; }
+  if (typeof o === 'string' && !fs.readFileSync(o).equals(fs.readFileSync(d))) lDif++; }
+
+/* 6) Escritura (solo con --escribir y --autorizacion) */
+console.log((ESCRIBIR ? 'ESCRITURA autorizada (' + AUT + ')' : 'SIMULACIÓN: no se escribió ningún archivo') + ' · ' + difs + ' líneas cambiarían en la página · '
+  + ESCRITURAS.length + ' .md cambiarían · láminas: ' + lDif + ' distintas de la muestra (no se tocan), ' + lFal + ' faltantes' + (LAMF ? '' : ' (no se crean sin --laminas-faltantes)'));
+if (PEND.length) console.log('Pendiente (solo con --evaluaciones-faltantes):\n- ' + PEND.join('\n- '));
+if (AVISOS.length) console.log('Avisos:\n- ' + AVISOS.join('\n- '));
+if (ESCRIBIR) { fs.writeFileSync(OUT, t); for (const [f, m] of ESCRITURAS) fs.writeFileSync(f, m);
+  if (LAMF) for (const [o, d] of lNuevas) { fs.mkdirSync(path.dirname(d), { recursive: true }); if (typeof o === 'string') fs.copyFileSync(o, d); else fs.writeFileSync(d, o()); }
+  console.log('ok', OUT, (t.length / 1024).toFixed(0) + ' KB ·', NUEVAS.length, 'láminas con texto'); }
