@@ -25,6 +25,9 @@ El acorde menor tiene la **tercera menor (♭3)**: un semitono **más grave** qu
 ### 👀 Observo · La forma del arpegio menor
 ![El arpegio menor en el bajo](bajo/img/J2_arpmenor.svg)
 
+[[mastil-j19]]
+
+
 - **1:** raíz con el **dedo 1**.
 - **♭3:** misma cuerda, **tres trastes adelante** (dedo 4).
 - **5:** cuerda siguiente, **dos trastes adelante** de la raíz (dedo 3).
@@ -48,6 +51,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 1. Una lectura con figuras variadas del resumen.
 2. Los arpegios de Am y Dm.
 3. La progresión Am – Dm – G – C con arpegios.
+
+### ✏️ Escribe
+- Entre el arpegio mayor y el menor cambia la ______, que baja un semitono.
+- Las notas del arpegio de Am son ______ – ______ – ______ – ______.
+- En la forma del arpegio menor, la raíz va con el dedo ____.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: arpegios mayores y menores alternados (C – Cm, G – Gm).

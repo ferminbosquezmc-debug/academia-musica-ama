@@ -45,6 +45,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 2. Las tres clases de tríadas desde DO.
 3. Las 7 tríadas de DO mayor en arpegio.
 
+### ✏️ Escribe
+- Una negra con puntillo vale ______ pulsos.
+- La fórmula de la tríada disminuida es ______.
+- En DO mayor, la tríada que se forma sobre RE es ______.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: tríadas de DO mayor subiendo y bajando.
 - ☐ Escribo las tríadas de SOL mayor con la misma fórmula.

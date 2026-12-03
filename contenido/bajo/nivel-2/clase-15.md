@@ -50,6 +50,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 2. Raíz y quinta en C – G – Am – F, en negras.
 3. Raíz – quinta – octava en 12/8 sobre C – F – G – C, con la batería.
 
+### ✏️ Escribe
+- La octava de una raíz está ____ cuerdas más agudas y ____ trastes más.
+- En el patrón de tresillos, la raíz cae en el ______ de cada pulso, con el ______.
+- Un compás de 12/8 se siente en ____ pulsos; el 6/8 se siente en ____.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: R – 5 – 8 en tresillos con el metrónomo.
 - ☐ Escucho una balada en 12/8 y cuento los tresillos.

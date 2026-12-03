@@ -42,6 +42,9 @@ Cada acorde tiene una **raíz**: la nota que le da su nombre. La raíz de CM es 
 
 [[ritmos:b1,b2]]
 
+### 🎵 Interpreto · Raíces con la banda
+Con el **ritmo básico #2** a 60 BPM toco **CM – GM – Am – FM**: 4 negras en la raíz de cada acorde, un compás por acorde, dos vueltas sin parar. Llego a la nueva raíz justo en el 1.
+
 ### ✏️ Escribe
 - Raíz de GM: ______ · Raíz de Am: ______ · Raíz de FM: ______
 - ¿Qué toca el bajo en Em? ______

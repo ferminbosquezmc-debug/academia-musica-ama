@@ -82,6 +82,13 @@ En AMA aprendemos con el **bajo de 5 cuerdas**. Las cuerdas se cuentan **de la m
 
 - ☐ **Busco el bajo:** escucho una canción y trato de seguir con la voz las notas más graves.
 
+### 🎵 Interpreto · Mis cuerdas con la batería
+Con el **ritmo básico #1** del reproductor a 60 BPM toco cada cuerda al aire **4 veces**, una nota por pulso, de la 5.ª a la 1.ª: **SI – MI – LA – RE – SOL**. Digo el nombre de la cuerda antes de tocarla.
+
+[[ritmos:b1]]
+
+> Si tu bajo es de 4 cuerdas, omite la cuerda SI.
+
 ### ✏️ Completa la tabla
 | Cuerda | 5.ª | 4.ª | 3.ª | 2.ª | 1.ª |
 |---|---|---|---|---|---|

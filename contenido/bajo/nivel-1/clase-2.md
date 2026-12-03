@@ -85,6 +85,16 @@ La mano derecha toca como si **caminara** sobre la cuerda: un paso con el índic
 3. Conecto el cable con el amplificador **apagado** o con el volumen en cero.
 4. Lo limpio con un paño seco al terminar.
 
+### 🎵 Interpreto · Mi primer pulso con la banda
+Con el **ritmo básico #1** del reproductor a 60 BPM: pulsación alterna **i – m** en la cuerda MI al aire, una negra por pulso, durante 4 compases. Después, 2 compases de blancas y 2 de negras, sin parar.
+
+[[ritmos:b1]]
+
+### ✏️ Escribe
+- La parte del bajo que convierte la vibración en señal eléctrica se llama ____________.
+- La mano derecha pulsa alternando los dedos ______ y ______.
+- Una blanca se pronuncia «______» y dura ____ tiempos.
+
 ### 🏠 Mi tarea
 - ☐ Le explico a alguien de mi familia las partes del bajo.
 - ☐ 5 minutos al día de pulsación alterna en la cuerda MI al aire.

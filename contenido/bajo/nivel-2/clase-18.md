@@ -23,6 +23,9 @@ Un **arpegio** es un **acorde tocado nota por nota**. El acorde mayor tiene los 
 ### 👀 Observo · La forma del arpegio mayor
 ![El arpegio mayor en el bajo](bajo/img/J2_arpmayor.svg)
 
+[[mastil-j18]]
+
+
 - **1:** raíz con el **dedo 2**.
 - **3:** cuerda siguiente, **un traste atrás** (dedo 1).
 - **5:** misma cuerda que el 3, **dos trastes adelante** de la raíz (dedo 4).
@@ -49,6 +52,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 1. La escala mayor por grados en dos tonalidades.
 2. Los arpegios de C, F y G.
 3. La progresión C – F – G – C con arpegios y la batería.
+
+### ✏️ Escribe
+- El arpegio mayor del bajista usa los grados ____ – ____ – ____ – ____.
+- Dos nombres para el mismo sonido se llaman notas ______. Ejemplo: DO♯ = ______.
+- El signo % dentro de un compás indica ______.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: arpegios mayores en C, F, G y D.

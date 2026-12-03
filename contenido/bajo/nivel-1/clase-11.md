@@ -22,6 +22,9 @@ La **tablatura** (TAB) es otra forma de escribir: dice **en qué cuerda y en qu�
 ### 👀 Observo · La escala de Do
 ![La escala de Do en el bajo de cinco cuerdas](bajo/img/J1_escala.svg)
 
+[[mastil-j11]]
+
+
 | Nota | DO | RE | MI | FA | SOL | LA | SI | DO |
 |---|---|---|---|---|---|---|---|---|
 | Cuerda | SI | SI | MI | MI | MI | LA | LA | LA |
@@ -37,6 +40,11 @@ La **tablatura** (TAB) es otra forma de escribir: dice **en qué cuerda y en qu�
 - ☐ **Sube y baja** sin parar, alternando i – m.
 - ☐ **Con corcheas:** dos veces cada nota.
 - ☐ **Leo la tablatura** de la lámina y digo la cuerda y el traste de cada nota.
+
+### 🎵 Interpreto · Desafío AMA · La escala de Do
+Con el metrónomo a 60 BPM subo y bajo la escala de Do en negras, sin parar, alternando **i – m**. Después, en el mástil de arriba, elijo **«Encuentra la nota»**: la meta es 8 de 10 al primer intento.
+
+> Si tu bajo es de 4 cuerdas, omite la cuerda SI.
 
 ### ✏️ Escribe
 - La fórmula de la escala mayor es: __ – __ – __ – __ – __ – __ – __

@@ -43,6 +43,14 @@ Un **intervalo** es la **distancia entre dos notas**. Se nombra con un **número
 
 - ☐ **Juego «Oído musical»** de la sección Práctica, 5 minutos.
 
+### 🎵 Interpreto · Intervalos desde DO y desde SOL
+Con el metrónomo a 60 BPM toco los 7 intervalos desde **DO** (cuerda LA, traste 3), volviendo siempre a la raíz, y digo el nombre de cada uno. Después, la misma forma desde **SOL** (cuerda MI, traste 3).
+
+### ✏️ Escribe
+- Los intervalos justos son la ____, la ____ y la ____.
+- Una 3.ª mayor tiene ____ semitonos.
+- De DO a SOL hay una ______ justa.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: las formas de los intervalos desde tres raíces distintas.
 

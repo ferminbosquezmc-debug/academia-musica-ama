@@ -47,6 +47,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 4. Las notas de las tres cuerdas: MI – FA – SOL · LA – SI – DO · RE – MI – FA.
 5. El «Himno de la alegría» completo.
 
+### ✏️ Escribe
+- La segunda frase del himno termina en la nota ______.
+- En el himno, DO se toca en la cuerda ______, traste ____.
+- Subo el tempo cuando me sale limpio ______ veces seguidas.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: el himno completo y el repaso de las tres cuerdas.
 - ☐ Repaso para la evaluación: pulso, tempo, compases, silencios y corcheas.

@@ -34,6 +34,9 @@ Del traste 0 al 11 de cada cuerda están **las 12 notas**. En el **traste 12** (
 - ☐ **Patrón 2 de SOL mayor** subiendo y bajando.
 - ☐ **Patrón 1 → patrón 2:** subo en el patrón 1, cambio de posición y sigo en el patrón 2.
 
+### 🎵 Interpreto · Relativas
+Con el metrónomo a 60 BPM toco la escala de **DO mayor** y enseguida la de **LA menor** (cuerda MI, traste 5), subiendo y bajando, sin parar. Escucho que tienen las mismas notas y cambia la nota de reposo.
+
 ### ✏️ Escribe
 - La relativa menor de SOL mayor es ______.
 - En el traste 12 de la cuerda LA suena ______.

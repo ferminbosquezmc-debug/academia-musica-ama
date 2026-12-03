@@ -41,6 +41,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 4. Los 5 patrones encadenados en SOL mayor.
 5. Un relleno propio con la pentatónica.
 
+### ✏️ Escribe
+- La escala pentatónica tiene ______ notas.
+- La pentatónica de LA menor: LA – ____ – ____ – ____ – SOL.
+- Un buen relleno termina en la ______ del acorde nuevo, justo en el 1.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: pentatónica y rellenos.
 - ☐ Repaso para la evaluación del mes 8.

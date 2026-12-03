@@ -36,6 +36,14 @@ El **slap** es una técnica de mano derecha que hace sonar el bajo **percusivo y
 - ☐ **Con notas muertas:** T – x – P – x.
 - ☐ **Célula sincopada:** ti – taa – ti con T y P.
 
+### 🎵 Interpreto · Mi primer slap
+A 60 BPM, sin parar: 4 compases de **octavas T – P** y 4 compases de **T – x – P – x**. El pulgar rebota con un giro de la muñeca.
+
+### ✏️ Escribe
+- En el slap, la letra T significa el golpe del ______.
+- Una nota muerta es un golpe sin nota, con la mano izquierda ______ sin pisar.
+- La síncopa es una nota en la parte ______ que se prolonga sobre la parte fuerte.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: T y P en octavas, lento y parejo.
 

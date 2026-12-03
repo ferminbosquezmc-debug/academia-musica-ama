@@ -43,6 +43,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 3. Una progresión con arpegios y la batería.
 4. Los patrones 1 y 4 en SOL mayor y en otra tonalidad que saco al azar.
 
+### ✏️ Escribe
+- El bajo usa la clave de ______.
+- En el patrón 1, la raíz está en la cuerda ______, con el dedo ____.
+- Para tocar un patrón en otra tonalidad, muevo la forma hasta que la ______ quede bajo el mismo dedo.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: patrones 1 y 4 en dos tonalidades.
 - ☐ Repaso para la evaluación del mes 5.

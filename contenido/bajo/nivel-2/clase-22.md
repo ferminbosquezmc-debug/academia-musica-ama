@@ -43,6 +43,14 @@ Los bajistas también **cantan la línea** con los nombres de las notas («DO �
 - ☐ **Una cuerda, todas las notas:** cuerda LA del traste 0 al 12 diciendo cada nombre, con ♯ y ♭.
 - ☐ **Cambio de posición:** escala de DO en la cuerda LA (traste 3) y luego en la cuerda MI (traste 8).
 
+### 🎵 Interpreto · El mapa del mástil
+Con el metrónomo a 60 BPM toco la escala de DO en la cuerda LA (desde el traste 3) y enseguida en la cuerda MI (desde el traste 8), sin parar. Antes de tocar, solfeo cada compás con la voz.
+
+### ✏️ Escribe
+- Las notas naturales sin traste vacío entre ellas son ______ y ______.
+- El traste 5 de la cuerda MI suena igual que la cuerda ______ al aire.
+- En el traste 12 de cada cuerda está la misma nota de la cuerda al aire, una ______ más aguda.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: una nota distinta cada día, encontrada en las 5 cuerdas.
 - ☐ Afino mi bajo con el método del traste 5 y lo compruebo con el afinador.

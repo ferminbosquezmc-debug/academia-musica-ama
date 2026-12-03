@@ -42,6 +42,9 @@ El bajista y el baterista son un **equipo**: juntos forman la **base rítmica**.
 
 [[ritmos:b1]]
 
+### 🎵 Interpreto · Con el bombo
+Con el **ritmo básico #1** a 60 BPM toco 4 compases sin parar: **redondas** en MI, **blancas** en LA, **negras** en RE y **negras** en SOL. Las blancas, en el 1 y en el 3, caen justo con el bombo.
+
 ### ✏️ Escribe
 - ¿Cuántos tiempos dura una blanca? ____________
 - ¿Con qué parte de la batería toca el bajo? ____________

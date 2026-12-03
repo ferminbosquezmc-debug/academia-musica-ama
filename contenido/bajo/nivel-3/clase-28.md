@@ -40,6 +40,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 4. Una línea con ligados.
 5. Octavas en corcheas con el ritmo disco y la línea con inversiones.
 
+### ✏️ Escribe
+- En el acorde C/E, el bajo toca ______.
+- La octava abajo de una nota está dos cuerdas más ______ y dos trastes ______.
+- Las octavas en corcheas son muy comunes en la música ______.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: octavas y escalas en una cuerda.
 - ☐ Repaso para la evaluación del mes 7.

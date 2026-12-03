@@ -46,6 +46,11 @@ Si a la tríada mayor le agrego la **séptima menor (♭7)**, tengo un acorde de
 **Taller #5:** construyo y toco dos escalas mayores que saco al azar de unos papelitos.
 **Taller #6:** toco el blues de 12 compases completo con arpegios de séptima y la batería.
 
+### ✏️ Escribe
+- Las notas de G7 son ______ – ______ – ______ – ______.
+- En el bajo, la ♭7 está dos cuerdas más ______, en el mismo traste que la raíz.
+- El blues clásico tiene ______ compases.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: el blues de 12 compases.
 - ☐ Escribo las notas de C7 y de D7.

@@ -25,6 +25,8 @@ El bajo tiene notas **muy graves**: la cuerda SI al aire está **más de tres oc
 ### 📖 Las cuerdas al aire
 Tocar una cuerda **al aire** es pulsarla sin pisar ningún traste. En el bajo de 5 cuerdas suenan, de la más grave a la más aguda: **SI – MI – LA – RE – SOL**.
 
+[[mastil-j3]]
+
 ### 👀 Observo · Solo suena la cuerda que toco
 En el bajo las cuerdas son gruesas y siguen sonando solas si nadie las detiene. Un buen bajista **apaga** las cuerdas que no está tocando:
 
@@ -43,6 +45,13 @@ En el bajo las cuerdas son gruesas y siguen sonando solas si nadie las detiene. 
 - ☐ **Cuerdas al aire:** 4 negras en cada cuerda, de la 5.ª a la 1.ª y de vuelta, alternando i – m, a 60 BPM.
 - ☐ **Suave y fuerte:** 4 notas suaves y 4 fuertes en la cuerda LA.
 - ☐ **Detective del ruido:** toco la cuerda RE y reviso que la SI, la MI y la LA no suenen.
+
+### 🎵 Interpreto · Las 5 cuerdas, limpias
+Con el **ritmo básico #1** a 60 BPM: 4 negras en cada cuerda al aire, de la 5.ª a la 1.ª y de vuelta, alternando **i – m**. Apago las cuerdas que no toco: solo suena una nota a la vez.
+
+[[ritmos:b1]]
+
+> Si tu bajo es de 4 cuerdas, omite la cuerda SI.
 
 ### ✏️ Escribe
 - Cuerda más grave: ____________ · Cuerda más aguda: ____________

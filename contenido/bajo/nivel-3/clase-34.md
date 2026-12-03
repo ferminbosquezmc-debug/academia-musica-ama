@@ -50,6 +50,14 @@
 
 [[ritmos:balada,b5,cumbia]]
 
+### 🎵 Interpreto · Los 5 patrones en SOL
+Con el metrónomo a 60 BPM encadeno los 5 patrones de SOL mayor, del traste 2 al 15 y de vuelta, sin detenerme. Después toco con la **balada** del reproductor y copio los lugares del bombo con la raíz.
+
+### ✏️ Escribe
+- La fórmula de la tríada menor es ______.
+- Paso de un patrón al siguiente sin detenerme porque los patrones vecinos ______ notas.
+- En el patrón 4, la raíz está en la cuerda ______, con el dedo ____.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: los 5 patrones y una canción con pista.
 

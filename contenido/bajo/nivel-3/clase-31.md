@@ -39,6 +39,14 @@ La **púa** da un sonido **más brillante y marcado**, usado en rock y en alguna
 
 [[ritmos:b2]]
 
+### 🎵 Interpreto · Transporto con púa
+Con el **ritmo básico #2** a 60 BPM toco con púa, alternando abajo y arriba, la línea de «Cuando los santos marchan» en **DO** y enseguida en **RE** (todo 2 trastes más arriba).
+
+### ✏️ Escribe
+- Transportar es tocar la canción en otra ______.
+- Si muevo una 3.ª mayor un traste atrás, obtengo una 3.ª ______.
+- Con la púa se alterna ______ y ______.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: una línea transportada a tres tonalidades y corcheas con púa.
 

@@ -47,6 +47,11 @@ Cuando una nota queda **más arriba o más abajo** del pentagrama, se escribe so
 - ☐ **Signos de medida:** cuento en voz alta un compás de 4/4, uno de 3/4 y uno de 6/8 mientras toco la cuerda LA al aire.
 - ☐ **Lectura sin color:** leo 4 compases de la lámina de la clase sin mirar los colores (los tapo con un papel).
 
+### 🎵 Interpreto · Leo y toco abajo del pentagrama
+Con el metrónomo a 60 BPM leo y toco **SI – DO – RE – MI – FA – SOL** (cuerdas SI y MI) en negras, subiendo y bajando, sin mirar el bajo. Dos vueltas sin parar.
+
+> Si tu bajo es de 4 cuerdas, omite la cuerda SI.
+
 ### ✏️ Escribe
 - En 3/4, ¿cuántos pulsos hay? ______ · ¿Qué figura vale un pulso? ______
 - ¿Dónde se escribe la cuerda LA al aire? ______

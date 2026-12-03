@@ -36,6 +36,14 @@ Un **chart** es la hoja de la canción: no siempre escribe cada nota, pero sí e
 
 [[ritmos:b5,balada]]
 
+### 🎵 Interpreto · El chart completo
+Con la **balada** del reproductor de esta clase toco el chart de principio a fin, con repeticiones, casillas y D.C. al Fine, leyendo dos o tres compases adelante.
+
+### ✏️ Escribe
+- D.C. al Fine significa volver al ______ y terminar donde dice ______.
+- En unas casillas, la segunda vez salto la casilla ____ y toco la casilla ____.
+- Conviene leer ______ compases adelante.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: leo y toco el chart de la lámina.
 - ☐ Busco otro chart sencillo de una canción que me guste.

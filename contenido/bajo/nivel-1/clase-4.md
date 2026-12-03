@@ -33,6 +33,8 @@
 - El pulgar izquierdo, detrás del mástil.
 - El pulgar derecho apaga la cuerda SI.
 
+[[mastil-j4]]
+
 ### 🎸 Practico
 - ☐ Señalo en el pentagrama la 4.ª línea y digo «FA».
 - ☐ Digo los nombres de las líneas en clave de fa: SOL, SI, RE, FA, LA.

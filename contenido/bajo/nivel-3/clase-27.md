@@ -39,6 +39,14 @@ Un **ligado técnico** hace sonar **dos notas con una sola pulsación** de la ma
 - ☐ **Patrón 3 de SOL mayor** subiendo y bajando, con staccato y luego con legato.
 - ☐ **Patrones 2 → 3:** encadeno los dos patrones.
 
+### 🎵 Interpreto · Línea con ligados
+Con el metrónomo a 60 BPM toco **C – Am – F – G**, un compás por acorde, llegando a cada raíz con un **slide** desde un traste abajo. Dos vueltas sin parar.
+
+### ✏️ Escribe
+- En un hammer-on pulso una nota y «______» otra más aguda con otro dedo.
+- El punto (staccato) sobre una nota indica que es ______.
+- En un slide ______ el dedo sin soltar la cuerda.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: ligados y patrón 3.
 

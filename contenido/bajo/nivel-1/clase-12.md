@@ -80,6 +80,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 | Tocar la escala de Do | | | |
 | Acompañar una canción con raíces | | | |
 
+### ✏️ Escribe
+- Al leer un cifrado, el bajo toca la ______ del acorde en cada compás.
+- En un vals (3/4) toco la raíz en el tiempo ____ y hago silencio en el ____ y el ____.
+- «Camino de la mañana» usa las raíces ______, ______ y ______.
+
 ### 🏠 Mi tarea
 - ☐ 15 minutos al día: mis dos canciones y la escala de Do.
 - ☐ Repaso todo el Nivel 1 para la evaluación final.

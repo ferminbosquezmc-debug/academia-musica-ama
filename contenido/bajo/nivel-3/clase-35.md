@@ -43,6 +43,11 @@ Elijo **tres** estilos y preparo 8 compases de cada uno, con un relleno al final
 
 [[ritmos:balada,b2,cumbia,reggae,funk]]
 
+### ✏️ Escribe
+- Al final se enciende el ______.
+- Si me equivoco en el concierto, ______.
+- La caja directa envía mi sonido a la ______ de la sala.
+
 ### 🏠 Mi tarea
 - ☐ Toco el programa completo una vez al día.
 - ☐ Preparo mi equipo: cable de repuesto, afinador, púa y tapones.

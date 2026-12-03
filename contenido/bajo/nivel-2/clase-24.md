@@ -70,6 +70,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 | Encontrar notas en todo el mástil | | | |
 | Tocar canciones completas con la batería | | | |
 
+### ✏️ Escribe
+- En una canción en 12/8 conviene usar raíz – quinta – octava en ______.
+- En un blues uso el arpegio de séptima ______: 1 – 3 – 5 – ♭7.
+- En la estrofa toco ______ y dejo el movimiento para el coro.
+
 ### 🏠 Mi tarea
 - ☐ 15 minutos al día: mis tres canciones.
 - ☐ Repaso todo el Nivel 2 para la evaluación final.

@@ -30,6 +30,9 @@ Cada nota de la escala tiene un **número**: su **grado**. En SOL mayor: SOL = 1
 - ☐ **Con ligadura:** toco la raíz en el tiempo 4 y la dejo sonar ligada al 1 del compás siguiente.
 - ☐ **Otra tonalidad:** muevo la forma a LA mayor (raíz en la cuerda MI, traste 5) y digo los mismos grados.
 
+### 🎵 Interpreto · Los grados en voz alta
+Con el metrónomo a 60 BPM toco SOL mayor diciendo los grados («uno, dos, tres…»); después **1 – 3 – 5 – 8** y de vuelta, 4 veces. Luego muevo la forma a **LA mayor** (cuerda MI, traste 5) y repito sin parar.
+
 ### ✏️ Escribe
 - En SOL mayor, el grado 5 es ______ y el grado 7 es ______.
 - En una ligadura, ¿cuántas veces pulso la cuerda? ______

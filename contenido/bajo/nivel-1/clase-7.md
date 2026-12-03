@@ -19,6 +19,9 @@ En corcheas, la pulsación alterna es **indispensable**: si toco dos veces con e
 ### 👀 Observo · Cuerda RE: RE, MI y FA
 ![Las notas RE, MI y FA en la cuerda RE y las corcheas](bajo/img/J1_cuerdaRE.svg)
 
+[[mastil-j7]]
+
+
 | Nota | Traste | Dedo | En clave de fa |
 |---|---|---|---|
 | **RE** | al aire | — | 3.ª línea |
@@ -36,6 +39,9 @@ En corcheas, la pulsación alterna es **indispensable**: si toco dos veces con e
 - ☐ **Repaso de las tres cuerdas:** MI – FA – SOL · LA – SI – DO · RE – MI – FA.
 
 [[ritmos:b2]]
+
+### 🎵 Interpreto · Corcheas con el rock
+Con el **ritmo básico #2** (rock en corcheas) a 60 BPM: 2 compases de **RE – MI – FA** en negras y 2 en corcheas (dos de cada nota), sin parar. Mis corcheas van parejas con el hi-hat.
 
 ### ✏️ Escribe
 - ¿Cuántas corcheas hay en un compás de 4/4? ____________

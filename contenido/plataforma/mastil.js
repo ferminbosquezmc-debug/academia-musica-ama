@@ -19,6 +19,13 @@
      Mientras se pregunta no se muestran nombres, colores ni números de dedo.
    · Teclado: Tab llega al mástil; Enter o Espacio tocan; las flechas recorren las posiciones activas. Sin dependencias externas. ===== */
 const MLCU = { 1: '1.ª, la más aguda', 2: '2.ª', 3: '3.ª', 4: '4.ª', 5: '5.ª', 6: '6.ª, la más grave' };
+/* Bloque J-1 (2026-12-03): el mismo mástil sirve para el bajo de 5 cuerdas (c.bajo). Cuerdas SOL–RE–LA–MI–SI (1.ª a 5.ª), sonido real.
+   c.dedoP da el dedo por posición ('cuerda,traste'), porque en el bajo el dedo depende de la forma y no solo del traste. */
+const MLCUB = { 1: '1.ª (SOL), la más aguda', 2: '2.ª (RE)', 3: '3.ª (LA)', 4: '4.ª (MI)', 5: '5.ª (SI), la más grave' };
+const MLBJ = [43, 38, 33, 28, 23], MLB4 = 'Si tu bajo es de 4 cuerdas, omite la cuerda SI.';
+const mlCU = c => c && c.bajo ? MLCUB : MLCU;
+const mlDd = (c, s, f) => (c.dedoP && c.dedoP[s + ',' + f]) || (c.dedo && c.dedo[f]) || '';
+function mlB5(fn) { const b = VIb5; VIb5 = true; try { return fn(); } finally { VIb5 = b; } }
 const MLCFG = {
   mastil: { id: 'ml-fb', F: 5, oct: true, aire: true, titulo: '🎸 Mástil interactivo',
     txt: 'Toca una cuerda al aire o en los trastes 1 a 5: suena y ves su nota, cuerda, traste y octava. La 1.ª cuerda (la más aguda) está arriba.' },
@@ -172,14 +179,53 @@ const MLCFG = {
     barras: [4, 8, 12], cmp: [0, 4, 8, 12], frases: [[0, 7], [8, 15]], frNom: ['Subiendo', 'Bajando'], leeB: 1, ts: true, obra: 'la escala de Sol',
     ley: 'Una nota por tiempo. Subiendo, el pulgar pasa por debajo para tocar DO (dedo 1); bajando, el dedo 3 cruza por encima para tocar SI. ¡No olvides el FA♯ (tecla negra) con el dedo 4!',
     titulo: '🎵 Desafío AMA · La escala de Sol mayor con la mano derecha',
-    txt: 'Dedos de la tabla: subiendo 1 2 3 · 1 2 3 4 5 (paso del pulgar en DO); bajando 5 4 3 2 1 · 3 2 1. La 7.ª nota es <b>FA♯</b>, la sensible que quiere volver a SOL. En «Desafío AMA», tócala con el metrónomo y sube el tempo.' }
+    txt: 'Dedos de la tabla: subiendo 1 2 3 · 1 2 3 4 5 (paso del pulgar en DO); bajando 5 4 3 2 1 · 3 2 1. La 7.ª nota es <b>FA♯</b>, la sensible que quiere volver a SOL. En «Desafío AMA», tócala con el metrónomo y sube el tempo.' },
+  /* ===== J-1 · Bajo de 5 cuerdas (2026-12-03): notas y dedos tomados de las láminas y del texto de cada clase ===== */
+  'mastil-j3': { id: 'ml-fb-j3', bajo: true, F: 1, oct: false, aire: true, only: ['1,0', '2,0', '3,0', '4,0', '5,0'], encuentra: true, st: 'mlj3',
+    encTxt: 'Te diré el nombre de una cuerda y tú la tocas al aire. Sin nombres ni colores: ¡a demostrar!',
+    titulo: '🎸 Las 5 cuerdas al aire del bajo', txt: 'De la más grave a la más aguda: SI (5.ª), MI (4.ª), LA (3.ª), RE (2.ª) y SOL (1.ª). Tócalas y escúchalas. Si tu bajo es de 4 cuerdas, omite la cuerda SI.' },
+  'mastil-j4': { id: 'ml-fb-j4', bajo: true, F: 3, oct: false, only: ['4,0', '4,1', '4,3'], dedo: { 1: '1', 3: '3' }, encuentra: true, st: 'mlj4', cu: '4.ª (MI)',
+    seq: [[4, 0], [4, 1], [4, 3], [4, 1], [4, 0]], seqFin: 'Ahora tócala tú en el bajo: aire, dedo 1, dedo 3, dedo 1, aire.',
+    titulo: '🎸 Mis primeras notas · Cuerda MI', txt: 'Solo la cuerda MI (4.ª): MI al aire, FA con el dedo 1 en el traste 1 y SOL con el dedo 3 en el traste 3. Tócalas y escúchalas.' },
+  'mastil-j6': { id: 'ml-fb-j6', bajo: true, F: 3, oct: false, only: ['3,0', '3,2', '3,3'], dedo: { 2: '2', 3: '3' }, encuentra: true, st: 'mlj6', cu: '3.ª (LA)',
+    seq: [[3, 0], [3, 2], [3, 3], [3, 2], [3, 0]], seqFin: 'Ahora tócala tú en el bajo: aire, dedo 2, dedo 3, dedo 2, aire.',
+    titulo: '🎸 Cuerda LA: LA, SI y DO', txt: 'Solo la cuerda LA (3.ª): LA al aire, SI con el dedo 2 en el traste 2 y DO con el dedo 3 en el traste 3. Tócalas y escúchalas.' },
+  'mastil-j7': { id: 'ml-fb-j7', bajo: true, F: 3, oct: false, only: ['2,0', '2,2', '2,3'], dedo: { 2: '2', 3: '3' }, encuentra: true, st: 'mlj7', cu: '2.ª (RE)',
+    seq: [[2, 0], [2, 2], [2, 3], [2, 2], [2, 0]], seqFin: 'Ahora tócala tú en el bajo: aire, dedo 2, dedo 3, dedo 2, aire.',
+    titulo: '🎸 Cuerda RE: RE, MI y FA', txt: 'Solo la cuerda RE (2.ª): RE al aire, MI con el dedo 2 en el traste 2 y FA con el dedo 3 en el traste 3. Tócalas y escúchalas.' },
+  'mastil-j10': { id: 'ml-fb-j10', bajo: true, F: 3, oct: false, only: ['5,0', '5,1', '5,3'], dedo: { 1: '1', 3: '3' }, encuentra: true, st: 'mlj10', cu: '5.ª (SI)',
+    seq: [[5, 0], [5, 1], [5, 3], [5, 1], [5, 0]], seqFin: 'SI–DO es un semitono (1 traste) y DO–RE es un tono (2 trastes). Si tu bajo es de 4 cuerdas, omite la cuerda SI. DO está en la cuerda LA, traste 3, y RE es la cuerda RE al aire.',
+    titulo: '🎸 Cuerda SI: las notas más graves', txt: 'Solo la cuerda SI (5.ª): SI al aire, DO con el dedo 1 en el traste 1 y RE con el dedo 3 en el traste 3. Tócalas y escucha el semitono y el tono.' },
+  'mastil-j11': { id: 'ml-fb-j11', bajo: true, F: 3, oct: false, only: ['5,1', '5,3', '4,0', '4,1', '4,3', '3,0', '3,2', '3,3'],
+    dedo: {}, dedoP: { '5,1': '1', '5,3': '3', '4,1': '1', '4,3': '3', '3,2': '2', '3,3': '3' }, encuentra: true, st: 'mlj11',
+    encTxt: 'Te diré una nota de la escala de Do y tú la tocas en el mástil. Sin nombres, colores ni dedos: ¡a demostrar!',
+    seq: [[5, 1], [5, 3], [4, 0], [4, 1], [4, 3], [3, 0], [3, 2], [3, 3], [3, 2], [3, 0], [4, 3], [4, 1], [4, 0], [5, 3], [5, 1, 2]],
+    seqFin: 'Sonó la escala de Do, subiendo y bajando. Si tu bajo es de 4 cuerdas, omite la cuerda SI. Empieza en DO de la cuerda LA, traste 3.',
+    titulo: '🎸 La escala de Do en el bajo', txt: 'DO y RE en la cuerda SI, MI–FA–SOL en la cuerda MI y LA–SI–DO en la cuerda LA. Tócala nota por nota o escúchala completa.' },
+  'mastil-j14': { id: 'ml-fb-j14', bajo: true, F: 5, oct: false, only: ['3,3', '2,5', '4,3', '3,5', '4,1', '3,0', '2,2'],
+    dedo: {}, dedoP: { '3,3': '1', '2,5': '3 o 4', '4,3': '1', '3,5': '3 o 4', '4,1': '1' }, st: 'mlj14',
+    seq: [[3, 3], [2, 5], [4, 3], [3, 5], [4, 1], [3, 3], [3, 0], [2, 2]], seqFin: 'Raíz y quinta de C, G, F y Am. Quinta arriba: una cuerda más aguda y dos trastes más. En F, DO (cuerda LA, traste 3) es la quinta.',
+    titulo: '🎸 Raíz y quinta', txt: 'C: DO (cuerda LA, traste 3) y SOL (cuerda RE, traste 5) · G: SOL (cuerda MI, traste 3) y RE (cuerda LA, traste 5) · F: FA (cuerda MI, traste 1) y DO (cuerda LA, traste 3) · Am: LA (cuerda LA al aire) y MI (cuerda RE, traste 2). Dedo 1 en la raíz; dedo 3 o 4 en la quinta.' },
+  'mastil-j16': { id: 'ml-fb-j16', bajo: true, F: 5, oct: false, only: ['4,3', '4,5', '3,2', '3,3', '3,5', '2,2', '2,4', '2,5'],
+    dedo: {}, dedoP: { '4,3': '2', '4,5': '4', '3,2': '1', '3,3': '2', '3,5': '4', '2,2': '1', '2,4': '3', '2,5': '4' }, encuentra: true, st: 'mlj16',
+    encTxt: 'Te diré una nota de la escala de SOL mayor y tú la tocas en la forma. Sin nombres, colores ni dedos: ¡a demostrar!',
+    seq: [[4, 3], [4, 5], [3, 2], [3, 3], [3, 5], [2, 2], [2, 4], [2, 5, 2]], seqFin: 'Sonó la escala de SOL mayor: tiene FA♯. Con la misma forma desde la cuerda LA, traste 3, tocas DO mayor.',
+    titulo: '🎸 La escala mayor móvil · SOL mayor', txt: 'Desde SOL (cuerda MI, traste 3) con el dedo 2: 3 cuerdas y un dedo por traste. La misma forma se mueve a cualquier traste.' },
+  'mastil-j18': { id: 'ml-fb-j18', bajo: true, F: 5, oct: false, only: ['3,3', '2,2', '2,5', '1,5', '4,3', '3,2', '3,5'],
+    dedo: {}, dedoP: { '3,3': '2', '2,2': '1', '2,5': '4', '1,5': '4', '4,3': '2', '3,2': '1', '3,5': '4' }, st: 'mlj18',
+    seq: [[3, 3], [2, 2], [2, 5], [1, 5, 2], [4, 3], [3, 2], [3, 5], [2, 5, 2]], seqFin: 'Arpegio de C (DO–MI–SOL–DO) y de G (SOL–SI–RE–SOL): raíz con el dedo 2, el 3 un traste atrás en la cuerda siguiente con el dedo 1, el 5 y el 8 con el dedo 4.',
+    titulo: '🎸 El arpegio mayor', txt: 'C desde DO (cuerda LA, traste 3) y G desde SOL (cuerda MI, traste 3): la misma forma 1 – 3 – 5 – 8.' },
+  'mastil-j19': { id: 'ml-fb-j19', bajo: true, F: 8, oct: false, only: ['4,5', '4,8', '3,7', '2,7', '3,5', '3,8', '1,7'],
+    dedo: {}, dedoP: { '4,5': '1', '4,8': '4', '3,7': '3', '2,7': '3', '3,5': '1', '3,8': '4', '1,7': '3' }, st: 'mlj19',
+    seq: [[4, 5], [4, 8], [3, 7], [2, 7, 2], [3, 5], [3, 8], [2, 7], [1, 7, 2]], seqFin: 'Arpegio de Am (LA–DO–MI–LA) y de Dm (RE–FA–LA–RE): raíz con el dedo 1, la ♭3 tres trastes adelante con el dedo 4, el 5 y el 8 con el dedo 3.',
+    titulo: '🎸 El arpegio menor', txt: 'Am desde LA (cuerda MI, traste 5) y Dm desde RE (cuerda LA, traste 5): la forma 1 – ♭3 – 5 – 8.' },
 };
 const mlHz = m => 440 * Math.pow(2, (m - 69) / 12);
 /* Bloques G-2 y P-1 (2026-12-02): el mismo componente sirve de teclado de piano (c.piano: posiciones [0, semitonos desde DO4]).
    MLINST indica el instrumento del último componente tocado: 'g' guitarra, 'piano' piano. */
 let MLINST = 'g';
-const mlSnd = (m, t, bass, vol, tone) => MLINST === 'piano' ? viPiano(m, t || undefined) : viPluck(m, t, bass, vol, tone);
-const mlMk = (svg, L) => { if (!svg) return; if (svg.dataset.car !== 'piano') return viMark(svg, L);
+const mlSnd = (m, t, bass, vol, tone) => MLINST === 'piano' ? viPiano(m, t || undefined) : viPluck(m, t, bass || MLINST === 'b', vol, tone);
+const mlMk = (svg, L) => { if (!svg) return; if (svg.dataset.car === 'bajo') return mlB5(() => viMark(svg, L)); if (svg.dataset.car !== 'piano') return viMark(svg, L);
   svg.querySelectorAll('.pk-on').forEach(x => x.classList.remove('pk-on'));
   L.forEach(([s, f]) => { const k = svg.querySelector('[data-vf="0,' + f + '"]'); if (k) { k.classList.add('pk-on'); setTimeout(() => k.classList.remove('pk-on'), 450); } }); };
 const MLBL = [0, 2, 4, 5, 7, 9, 11, 12, 14, 16, 17, 19, 21, 23, 24], MLNEG = [1, 3, 6, 8, 10, 13, 15, 18, 20, 22];
@@ -199,33 +245,33 @@ function mlTeclado(c, v, dd) { const ws = MLBL.filter(f => f >= c.rango[0] && f 
 const mlSt = k => k === 'mastil' ? (S.ml = S.ml || {}) : (S[MLCFG[k].st] = S[MLCFG[k].st] || {});
 const mlPk = x => { const [s, f] = String(x).split(',').map(Number); return mlPos(s, f); };
 const mlNom = (p, c) => p.n.toUpperCase() + (c.oct ? p.oct : '');
-function mlPos(s, f) { const m = (s === 0 ? 60 : viOpen('guitarra')[s - 1]) + f, [n, l] = viName(m); return { s, f, m, n, l, oct: Math.floor(m / 12) - 1, hz: mlHz(m) }; }
+function mlPos(s, f) { const m = (s === 0 ? 60 : (MLINST === 'b' ? MLBJ : viOpen('guitarra'))[s - 1]) + f, [n, l] = viName(m); return { s, f, m, n, l, oct: Math.floor(m / 12) - 1, hz: mlHz(m) }; }
 function mlTxt(p, c) { if (c.piano) return 'Tecla <b>' + mlNom(p, c) + '</b> (' + p.l + ')' + (c.fing && c.fing[p.f] ? ' · dedo ' + c.fing[p.f] : '') + '<br><span class="mute">Sonido real: ' + p.n.toUpperCase() + p.oct + ' · ' + p.hz.toFixed(2).replace('.', ',') + ' Hz' + (p.m === 60 ? ' · DO central' : '') + '</span>';
-  const d = c.dedo && c.dedo[p.f];
-  return 'Cuerda ' + MLCU[p.s] + ' · ' + (p.f ? 'traste ' + p.f : 'al aire') + (d && p.f ? ' · dedo ' + d : '') + ' · <b>' + mlNom(p, c) + '</b> (' + p.l + ')'
+  const d = mlDd(c, p.s, p.f);
+  return 'Cuerda ' + mlCU(c)[p.s] + ' · ' + (p.f ? 'traste ' + p.f : 'al aire') + (d && p.f ? ' · dedo ' + d : '') + ' · <b>' + mlNom(p, c) + '</b> (' + p.l + ')'
     + '<br><span class="mute">' + (c.octR ? 'Sonido real: ' + p.n.toUpperCase() + p.oct + ' · ' : c.oct ? 'Octava ' + p.oct + ' · ' : '') + p.hz.toFixed(2).replace('.', ',') + ' Hz' + (c.oct || c.octR ? '' : ' (sonido real)') + ' · sonido sintético de cuerda</span>'; }
 let MLT = [];
 function mlCalla() { MLT.forEach(clearTimeout); MLT = []; document.querySelectorAll('.ml-info[aria-live="off"]').forEach(i => i.setAttribute('aria-live', 'polite')); }
 function mlVer(k) { const st = mlSt(k); return st.ver || 'nat'; }
 const mlG = c => ({ F: c.F, sy: 44, x0: 62, ow: 48, a11y: true, pal: 'std', only: c.only });
 /* Números de dedo sobre cada posición activa (ayuda «Dedos») */
-function mlDedos(svgTxt, c) { if (!c.dedo) return svgTxt; const x0 = 62, fw = 58, sy = 44, y0 = 26;
-  const g = c.only.map(k => { const [s, f] = k.split(',').map(Number), d = c.dedo[f]; if (!d || !f) return '';
-    const x = x0 + (f - .5) * fw, y = y0 + (s - 1) * sy + 21; return '<g pointer-events="none"><circle cx="' + x + '" cy="' + y + '" r="9" fill="#fbf7ef"/><text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#000">' + d + '</text></g>'; }).join('');
+function mlDedos(svgTxt, c) { if (!c.dedo && !c.dedoP) return svgTxt; const x0 = 62, fw = 58, sy = 44, y0 = 26;
+  const g = c.only.map(k => { const [s, f] = k.split(',').map(Number), d = String(mlDd(c, s, f)).replace(' o ', '/'); if (!d || !f) return '';
+    const x = x0 + (f - .5) * fw, y = y0 + (s - 1) * sy + 21; return '<g pointer-events="none"><circle cx="' + x + '" cy="' + y + '" r="9" fill="#fbf7ef"/><text x="' + x + '" y="' + (y + 4) + '" text-anchor="middle" font-size="' + (d.length > 1 ? 9 : 12) + '" font-weight="700" fill="#000">' + d + '</text></g>'; }).join('');
   return svgTxt.replace('<g class="vi-mk">', g + '<g class="vi-mk">'); }
 const MLMOD = c => c.modos || [['exp', 'Explorar']].concat(c.encuentra ? [['enc', 'Encuentra la nota']] : [], c.escucha ? [['esc', 'Escucha y encuentra']] : [], c.lee ? [['lee', 'Lee y toca']] : []);
 const mlRet = (st, m) => ['enc', 'esc', 'lee'].includes(m) && m;
-function mlMastil(k) { k = k || 'mastil'; const c = MLCFG[k], st = mlSt(k), md = (c.encuentra || c.modos) ? (st.modo || c.modo0 || 'exp') : 'exp', q = mlRet(st, md), v = q ? 'none' : mlVer(k), dd = !q && c.dedo && st.dedos !== false;
-  let h = '<div class="card ml" data-nn id="' + c.id + '" data-mlk="' + k + '" data-inst="' + (c.piano ? 'piano' : 'g') + '"><h3>' + c.titulo + '</h3><p class="mute" style="font-size:15px;margin:4px 0 10px">' + c.txt + '</p>';
+function mlMastil(k) { k = k || 'mastil'; const c = MLCFG[k]; MLINST = c.piano ? 'piano' : c.bajo ? 'b' : 'g'; const st = mlSt(k), md = (c.encuentra || c.modos) ? (st.modo || c.modo0 || 'exp') : 'exp', q = mlRet(st, md), v = q ? 'none' : mlVer(k), dd = !q && c.dedo && st.dedos !== false;
+  let h = '<div class="card ml" data-nn id="' + c.id + '" data-mlk="' + k + '" data-inst="' + (c.piano ? 'piano' : c.bajo ? 'b' : 'g') + '"><h3>' + c.titulo + '</h3><p class="mute" style="font-size:15px;margin:4px 0 10px">' + c.txt + '</p>';
   if (c.encuentra || c.modos) h +='<div class="pl-op" role="group" aria-label="Modalidad">' + MLMOD(c).map(([m, t]) => '<button class="chip" data-mlm="' + m + '" aria-pressed="' + (m === md) + '">' + t + '</button>').join('') + '</div>';
   if (!q) h += '<div class="pl-op" role="group" aria-label="Ayudas visuales">' + (c.dedo
       ? [['nat', 'Nombres de las notas', v !== 'none', 'data-mlv="' + (v === 'none' ? 'nat' : 'none') + '"'], ['d', 'Números de dedo', dd, 'data-mld="1"']].map(([, t, on, a]) => '<button class="chip" ' + a + ' aria-pressed="' + on + '">' + t + '</button>').join('')
       : [['none', 'Sin nombres'], ['nat', 'Notas naturales'], ['all', 'Todas las notas']].map(([x, t]) => '<button class="chip" data-mlv="' + x + '" aria-pressed="' + (x === v) + '">' + t + '</button>').join('')) + '</div>';
-  let svg = c.piano ? mlTeclado(c, v, dd) : viFB('guitarra', Object.assign({ show: v }, mlG(c))); if (dd && !c.piano) svg = mlDedos(svg, c);
+  let svg = c.piano ? mlTeclado(c, v, dd) : c.bajo ? mlB5(() => viFB('bajo', Object.assign({ show: v }, mlG(c)))) : viFB('guitarra', Object.assign({ show: v }, mlG(c))); if (dd && !c.piano) svg = mlDedos(svg, c);
   h += '<div class="vi-scroll ml-sc">' + svg + '</div>';
   if (q === 'enc' || q === 'esc') { const e = st.e || {};
-    h += '<p class="ml-q" aria-live="polite">' + (e.obj != null ? mlPreg(c, e, q) : q === 'enc' ? 'Te diré una nota y tú la tocas en la ' + c.cu + ' cuerda. Sin nombres, colores ni dedos: ¡a demostrar!'
-        : 'Primero suena la nota de referencia, <b>' + mlNom(mlPos(c.ref[0], c.ref[1]), c) + '</b> (' + MLCU[c.ref[0]].split(',')[0] + ' cuerda al aire), y después una nota misteriosa. Compáralas y tócala en el mástil.') + '</p>'
+    h += '<p class="ml-q" aria-live="polite">' + (e.obj != null ? mlPreg(c, e, q) : q === 'enc' ? c.encTxt || 'Te diré una nota y tú la tocas en la ' + c.cu + ' cuerda. Sin nombres, colores ni dedos: ¡a demostrar!'
+        : 'Primero suena la nota de referencia, <b>' + mlNom(mlPos(c.ref[0], c.ref[1]), c) + '</b> (' + mlCU(c)[c.ref[0]].split(',')[0] + ' cuerda al aire), y después una nota misteriosa. Compáralas y tócala en el mástil.') + '</p>'
       + '<div class="pl-op"><button class="btn" data-mlq="go">' + (e.obj != null ? '↺ Empezar de nuevo' : '▶ Empezar (10 notas)') + '</button>'
       + (q === 'esc' && e.obj != null ? '<button class="btn ghost" data-mlx="oir">▶ Escuchar otra vez</button><button class="btn ghost" data-mlx="ref">▶ Solo la referencia</button>' : '') + '</div>'
       + '<p class="ml-r mute">' + mlMeta(st, q) + '</p>'; }
@@ -238,7 +284,7 @@ function mlMastil(k) { k = k || 'mastil'; const c = MLCFG[k], st = mlSt(k), md =
   if (md === 'obs' && c.cmp) h += mlObsHtml(c, st);
   if (md === 'int' && c.cmp) h += mlIntHtml(c, st);
   h += '<p class="ml-info" aria-live="polite">' + (q ? '' : md === 'int' ? 'Toca ▶ Empezar: suenan 4 clics y entras con la primera nota.' : 'Toca una posición para escucharla.') + '</p>';
-  if (c.aire) h += '<div class="pl-op"><button class="btn ghost" data-mlx="aire">▶ Las 6 cuerdas al aire</button></div>';
+  if (c.aire) h += '<div class="pl-op"><button class="btn ghost" data-mlx="aire">▶ Las ' + (c.bajo ? 5 : 6) + ' cuerdas al aire</button></div>';
   if (c.seq && !q && !c.lee) h += '<div class="pl-op"><button class="btn ghost" data-mlx="seq">▶ ' + c.seq.map(([s, f]) => mlNom(mlPos(s, f), c)).join('–') + '</button></div>';
   return h + '</div>'; }
 function mlToca(svg, s, f) { const root = svg.closest('.ml'), k = root.dataset.mlk, c = MLCFG[k], p = mlPos(s, f); mlSnd(p.m, 0, false); mlMk(svg, [[s, f]]);
@@ -258,7 +304,7 @@ function mlResp(root, k, p, i) { const st = mlSt(k), e = st.e, c = MLCFG[k], q =
   const ok = p.s + ',' + p.f === e.obj;
   if (!ok) { e.primero = false; i.innerHTML = '✗ Esa es <b>' + mlNom(p, c) + '</b>. ' + (q === 'esc' ? 'Escucha otra vez y compara con la referencia.' : 'Busca <b>' + mlNom(mlPk(e.obj), c) + '</b> otra vez.'); return; }
   if (e.primero) e.ok++; e.n++;
-  const fin = e.n >= 10; let msg = '✓ <b>¡Bien! ' + mlNom(p, c) + '</b> · ' + (p.f ? 'traste ' + p.f + ', dedo ' + c.dedo[p.f] : 'cuerda al aire') + '.';
+  const fin = e.n >= 10; let msg = '✓ <b>¡Bien! ' + mlNom(p, c) + '</b> · ' + (p.f ? 'traste ' + p.f + (mlDd(c, p.s, p.f) ? ', dedo ' + mlDd(c, p.s, p.f) : '') : 'cuerda al aire') + '.';
   if (fin) { const kb = q === 'esc' ? 'bestEsc' : 'best'; st[kb] = Math.max(st[kb] || 0, e.ok); msg += ' Ronda terminada: <b>' + e.ok + ' de 10</b> al primer intento.' + (e.ok >= 8 ? ' 🏅 ¡Logrado!' : ' La meta es 8: ¡otra ronda!'); st.e = null; }
   else { mlNueva(k); if (q === 'esc') MLT.push(setTimeout(() => root.isConnected && mlOir(root), 900)); }
   try { save(); } catch (x) {}
@@ -287,7 +333,8 @@ function mlSeq(root, list, ini, finTxt, b) { mlCalla(); const svg = root.querySe
   MLT.push(setTimeout(() => { if (!i.isConnected) return; i.setAttribute('aria-live', 'polite'); i.innerHTML = finTxt; }, (t * b + .4) * 1000)); }
 function mlLectura(root) { const c = MLCFG[root.dataset.mlk], nom = c.lee.map(([s, f]) => mlNom(mlPos(s, f), c));
   mlSeq(root, c.lee, 'Suena la lectura de la lámina: ' + c.lee.length + ' notas.', c.leeFin || 'Sonó la lectura.<br><span class="mute">Negras de 1 tiempo, el MI blanca (2) y el DO final redonda (4). Ahora tócala tú: aquí se evalúa que leas y toques las notas en orden, no el ritmo.</span>', c.leeB || .7); }
-function mlAire(root) { const L = [6, 5, 4, 3, 2, 1].map(s => [s, 0]);
+function mlAire(root) { const bj = MLCFG[root.dataset.mlk].bajo, L = (bj ? [5, 4, 3, 2, 1] : [6, 5, 4, 3, 2, 1]).map(s => [s, 0]);
+  if (bj) return mlSeq(root, L, 'Suenan las 5 cuerdas al aire, de la 5.ª (SI) a la 1.ª (SOL).', 'Sonó: SI – MI – LA – RE – SOL, de la más grave a la más aguda.<br><span class="mute">' + MLB4 + '</span>', .9);
   mlSeq(root, L, 'Suenan las 6 cuerdas al aire, de la 6.ª a la 1.ª.', 'Sonó: ' + L.map(([s]) => { const p = mlPos(s, 0); return p.n.toUpperCase() + p.oct; }).join(', ') + '.<br><span class="mute">La 6.ª (MI2) y la 1.ª (MI4) se llaman igual: están a dos octavas.</span>', .75); }
 function mlSecuencia(root) { const c = MLCFG[root.dataset.mlk], nom = c.seq.map(([s, f]) => mlNom(mlPos(s, f), c)).join('–');
   mlSeq(root, c.seq, 'Suena la secuencia ' + nom + '.', 'Sonó: ' + nom + '.<br><span class="mute">' + (c.seqFin || 'Ahora tócala tú en la guitarra: aire, dedo 1, dedo 3, dedo 1, aire.') + '</span>', .8); }
@@ -300,7 +347,7 @@ function mlSecuencia(root) { const c = MLCFG[root.dataset.mlk], nom = c.seq.map(
      tiempo (tolerancia: el menor entre 0,3 s y 0,35 de tiempo). Logro: 27 de 30 (90 %). Se guarda el mejor tempo logrado (S.ml8.intBest). */
 let MLP = null, MLI = null, MLPT = [];
 const mlFig = d => d >= 4 ? 'redonda (4 tiempos)' : d >= 2 ? 'blanca (2 tiempos)' : 'negra (1 tiempo)';
-const mlDonde = (p, c, j) => c.piano ? 'mano derecha, dedo ' + (j != null && c.lee[j][3] ? c.lee[j][3] : (c.fing || {})[p.f] || '-') : 'cuerda ' + MLCU[p.s].split(',')[0] + (p.f ? ', traste ' + p.f + ', dedo ' + c.dedo[p.f] : ', al aire');
+const mlDonde = (p, c, j) => c.piano ? 'mano derecha, dedo ' + (j != null && c.lee[j][3] ? c.lee[j][3] : (c.fing || {})[p.f] || '-') : 'cuerda ' + mlCU(c)[p.s].split(',')[0] + (p.f ? ', traste ' + p.f + (mlDd(c, p.s, p.f) ? ', dedo ' + mlDd(c, p.s, p.f) : '') : ', al aire');
 const mlCmpDe = (c, j) => { let n = 0; c.cmp.forEach((a, i) => { if (j >= a) n = i; }); return n; };
 const mlBpmMax = (st, modo) => modo === 'int' ? Math.max(60, (st.intBest || 55) + 5) : 100;
 const mlBpm = (st, modo) => Math.min(Math.max(st.bpm || 60, 40), mlBpmMax(st, modo));
@@ -321,8 +368,8 @@ function mlTs(root, j) { mlPara(); const c = MLCFG[root.dataset.mlk], [s1, f1] =
   const svg = root.querySelector('.vi-fb'); mlMk(svg, [[s1, f1]]); MLT.push(setTimeout(() => svg.isConnected && mlMk(svg, [[s2, f2]]), 700));
   const i = root.querySelector('.ml-info'); i.setAttribute('aria-live', 'polite');
   i.innerHTML = '<b>' + mlNom(p, c) + ' → ' + mlNom(q, c) + '</b>: ' + (d === 1 ? '<b>semitono (S)</b>, la distancia más pequeña' : '<b>tono (T)</b> = 2 semitonos')
-    + (c.piano ? '. En el teclado, contando también las teclas negras: ' + d + ' tecla' + (d > 1 ? 's' : '') + ' de distancia.' : s1 === s2 ? '. En la ' + MLCU[s1].split(',')[0] + ' cuerda: del ' + (f1 ? 'traste ' + f1 : 'aire') + ' al traste ' + f2 + ', ' + Math.abs(f2 - f1) + ' traste' + (Math.abs(f2 - f1) > 1 ? 's' : '') + '.'
-      : '. Aquí la nota siguiente está en otra cuerda (' + MLCU[s2].split(',')[0] + (f2 ? ', traste ' + f2 : ' al aire') + '): la distancia se escucha igual.'); }
+    + (c.piano ? '. En el teclado, contando también las teclas negras: ' + d + ' tecla' + (d > 1 ? 's' : '') + ' de distancia.' : s1 === s2 ? '. En la ' + mlCU(c)[s1].split(',')[0] + ' cuerda: del ' + (f1 ? 'traste ' + f1 : 'aire') + ' al traste ' + f2 + ', ' + Math.abs(f2 - f1) + ' traste' + (Math.abs(f2 - f1) > 1 ? 's' : '') + '.'
+      : '. Aquí la nota siguiente está en otra cuerda (' + mlCU(c)[s2].split(',')[0] + (f2 ? ', traste ' + f2 : ' al aire') + '): la distancia se escucha igual.'); }
 function mlTempoHtml(st, modo) { const b = mlBpm(st, modo), mx = mlBpmMax(st, modo);
   return '<div class="pl-op ml-tempo" role="group" aria-label="Tempo"><button class="btn ghost" data-mlt="-"' + (b <= 40 ? ' disabled' : '') + ' aria-label="Más lento: bajar 5">🐢 −5</button>'
     + '<span class="ml-bpm"><b>' + b + '</b> BPM</span><button class="btn ghost" data-mlt="+"' + (b >= mx ? ' disabled' : '') + ' aria-label="Más rápido: subir 5">🐇 +5</button></div>'
@@ -398,7 +445,7 @@ function mlIntFin(root) { if (!MLI) return; const k = MLI.k, c = MLCFG[k], st = 
     + (malos.length ? '<br>Repasa ' + (malos.length > 1 ? 'los compases ' + malos.slice(0, -1).join(', ') + ' y ' + malos.slice(-1) : 'el compás ' + malos[0]) + ' en «Escucha y observa».' : '')
     + (logro ? '<br>🏅 ¡Logrado a ' + bpm + ' BPM! ' + (bpm < 100 ? 'Ya puedes subir a ' + (bpm + 5) + '.' : '') : '<br>La meta es ' + meta + ' de ' + n + '. ¡Otra vez, con calma!'); }
 
-{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:7i|4i|[4678]|11n?|15|19|25[ab]|32|33m?))?|teclado-(?:c(?:4|5|8|11)|p19))\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
+{ const _mdR = mdR; mdR = function (t) { return _mdR(t).replace(/<p style="margin-top:8px">\[\[(mastil(?:-c(?:7i|4i|[4678]|11n?|15|19|25[ab]|32|33m?))?|teclado-(?:c(?:4|5|8|11)|p19)|mastil-j(?:3|4|6|7|1[0146]|18|19))\]\]<\/p>/g, (_, k) => { try { return mlMastil(k); } catch (e) { return ''; } }); }; }
 const mlRe = (root, sel) => { const k = root.dataset.mlk; mlCalla(); mlPara(); root.outerHTML = mlMastil(k); const n = document.querySelector('#' + MLCFG[k].id + ' ' + sel); if (n) n.focus(); };
 document.addEventListener('pointerdown', e => { const r = e.target.closest && e.target.closest('.ml [data-vf]'); if (!r) return; MLINST = r.closest('.ml').dataset.inst || 'g'; mlCalla(); const [s, f] = r.dataset.vf.split(',').map(Number); mlToca(r.closest('svg'), s, f); });
 document.addEventListener('click', e => { const t = e.target; if (!t.closest) return; let b; { const rr = t.closest('.ml'); if (rr) MLINST = rr.dataset.inst || 'g'; }

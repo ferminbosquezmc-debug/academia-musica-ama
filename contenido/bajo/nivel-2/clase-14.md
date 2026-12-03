@@ -25,6 +25,9 @@ Raíz y quinta suenan **firmes y estables**: por eso es el acompañamiento más 
 ### 👀 Observo · La forma de raíz y quinta
 ![Raíz y quinta en el bajo](bajo/img/J2_quinta.svg)
 
+[[mastil-j14]]
+
+
 - **Quinta arriba:** una cuerda **más aguda** y **dos trastes más** (dedo 1 en la raíz, dedo 3 o 4 en la quinta).
 - **Quinta abajo:** una cuerda **más grave**, en el **mismo traste**.
 - La forma es **la misma** en cualquier lugar del mástil: si sabes la raíz, ya sabes dónde está la quinta.
@@ -46,6 +49,9 @@ Raíz y quinta suenan **firmes y estables**: por eso es el acompañamiento más 
 - ☐ **Con la batería:** el patrón R – R – 5 – 5 junto al reproductor.
 
 [[ritmos:b2,disco]]
+
+### 🎵 Interpreto · Raíz y quinta con la banda
+Con el **ritmo básico #2** a 60 BPM toco **C – G – Am – F**, un compás por acorde, con **R – 5 – R – 5** en negras. Dos vueltas sin parar; después, con el ritmo **disco**.
 
 ### ✏️ Escribe
 - Quinta de C: ______ · Quinta de G: ______ · Quinta de D: ______

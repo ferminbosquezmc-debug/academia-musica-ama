@@ -39,6 +39,11 @@
 | Banda (clase 34) | toco con el bombo, con click y sigo las señales del director |
 | Escenario (clases 35 y 36) | preparo mi equipo, controlo los nervios y sigo si me equivoco |
 
+### ✏️ Escribe
+- Antes del concierto reviso ______, ______ y afinación.
+- En la banda me conecto sobre todo con el ______, en especial con el bombo.
+- El groove de funk usa el slap: ______, pop y notas muertas.
+
 ### 🏠 Mi tarea
 - ☐ Toco el programa completo cada día hasta el concierto.
 - ☐ Escribo qué fue lo que más disfruté del Nivel 3 y qué quiero aprender después.

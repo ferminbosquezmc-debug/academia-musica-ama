@@ -32,6 +32,14 @@ Una **cadencia** es el final de una frase. Cuando la dominante vuelve a la tóni
 
 [[ritmos:funk]]
 
+### 🎵 Interpreto · Funk con la batería
+Con el **funk** del reproductor de esta clase toco el groove completo, 8 compases sin parar, y termino en la raíz. El golpe del pulgar cae con el bombo.
+
+### ✏️ Escribe
+- En DO mayor, la tónica es el acorde ____ y G7 tiene función ______.
+- Una cadencia es el ______ de una frase.
+- En el groove de funk, el golpe del pulgar cae con el ______.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: el groove de funk, subiendo el tempo de 5 en 5.
 

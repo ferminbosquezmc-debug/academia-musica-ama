@@ -31,6 +31,8 @@ La cuerda SI es la que hace especial al bajo de 5 cuerdas: llega a notas muy gra
 
 > Con la cuerda SI, apagar las cuerdas es más importante que nunca: el pulgar derecho descansa sobre ella cuando tocas las otras.
 
+[[mastil-j10]]
+
 ### 🎸 Practico
 - ☐ **Semitonos:** en la cuerda MI toco traste 0 – 1 – 2 – 3 – 4, una nota por pulso, y digo «semitono» en cada paso.
 - ☐ **Tono o semitono:** en el Laboratorio de oído escucho dos notas seguidas y digo si es tono (2.ª mayor) o semitono (2.ª menor).
@@ -40,6 +42,13 @@ La cuerda SI es la que hace especial al bajo de 5 cuerdas: llega a notas muy gra
 - ☐ **SI – DO – RE** en negras, subiendo y bajando, a 60 BPM.
 - ☐ **DO grave y DO agudo:** DO en la cuerda SI (traste 1) y DO en la cuerda LA (traste 3). Escucho la octava.
 - ☐ **Raíces graves:** C – G – Am – F con DO en la cuerda SI.
+
+### 🎵 Interpreto · Raíces graves
+Con el **ritmo básico #1** a 60 BPM toco **C – G – Am – F**, 4 negras en la raíz de cada acorde, con DO en la cuerda SI (traste 1). Dos vueltas sin parar.
+
+[[ritmos:b1]]
+
+> Si tu bajo es de 4 cuerdas, toca DO en la cuerda LA, traste 3.
 
 ### ✏️ Escribe
 - ¿Cuántos trastes hay en un tono? ______

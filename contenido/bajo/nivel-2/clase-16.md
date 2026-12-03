@@ -26,6 +26,9 @@ En el Nivel 1 tocaste la escala de Do con cuerdas al aire. Ahora aprendes una **
 
 ![La escala mayor de una octava, forma móvil](bajo/img/J2_escala.svg)
 
+[[mastil-j16]]
+
+
 | Escala | Empiezo en | Nota alterada |
 |---|---|---|
 | SOL mayor | cuerda MI, traste 3 | FA♯ |
@@ -47,6 +50,11 @@ Me grabo en video (o audio) y lo envío a mi docente con la entrega:
 2. Raíz y quinta en C – G – Am – F con la batería.
 3. Raíz – quinta – octava en 12/8.
 4. La escala mayor móvil en SOL y en DO, subiendo y bajando.
+
+### ✏️ Escribe
+- En el bajo, un sostenido sube la nota ____ traste.
+- La escala mayor móvil empieza con el dedo ____ en la raíz.
+- La escala de SOL mayor tiene una nota alterada: ______.
 
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: la escala móvil en tres tonalidades.

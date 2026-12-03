@@ -34,6 +34,9 @@ El silencio tiene que ser **exacto**: la nota se apaga justo cuando empieza el s
 ### 👀 Observo · Cuerda LA: LA, SI y DO
 ![Las notas LA, SI y DO en la cuerda LA](bajo/img/J1_cuerdaLA.svg)
 
+[[mastil-j6]]
+
+
 | Nota | Traste | Dedo | En clave de fa |
 |---|---|---|---|
 | **LA** | al aire | — | 1.er espacio |
@@ -51,6 +54,9 @@ El silencio tiene que ser **exacto**: la nota se apaga justo cuando empieza el s
 - ☐ **Repaso:** MI – FA – SOL en la cuerda MI y LA – SI – DO en la cuerda LA, seguidas.
 
 [[ritmos:vals,marcha]]
+
+### 🎵 Interpreto · Vals y marcha
+Con el reproductor de esta clase, sin parar: **vals** a 60 BPM, 4 compases con LA en el 1 y 4 compases con DO en el 1 (silencio en el 2 y el 3). Después **marcha**: una nota en el 1 y otra en el 2, alternando LA y DO. Apago cada nota a tiempo.
 
 ### ✏️ Escribe
 - ¿Cuánto dura el silencio de blanca? ____________
