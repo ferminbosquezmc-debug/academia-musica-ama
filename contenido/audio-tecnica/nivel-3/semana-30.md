@@ -140,7 +140,27 @@ Unir fuentes en estéreo a mono o usar un mezclador pequeño auxiliar, avisando 
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: arma la lista de canales
+
+Ordena las fuentes como en la lista de canales de ejemplo y decide cuáles necesitan +48 V.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+#### 📝 Ordena la lista de canales
+
+Toca las fuentes en el orden de la lista: batería, bajo, guitarras, teclados, voces, pastor y reproducciones.
+
+#### ⚡ ¿Necesita +48 V?
+
+Con la lista de canales de ejemplo, indica qué fuentes necesitan alimentación fantasma.
+
+Bombo · dinámico de bombo EligeSíNoSegún la caja directa Bajo · caja directa EligeSíNoSegún la caja directa Voz principal · dinámico de mano EligeSíNoSegún la caja directa Coro 1 · condensador EligeSíNoSegún la caja directa Pastor · diadema inalámbrica EligeSíNoSegún la caja directa Teclado L · caja directa EligeSíNoSegún la caja directa
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

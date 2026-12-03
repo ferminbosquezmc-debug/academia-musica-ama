@@ -54,6 +54,14 @@ Revisa las explicaciones, repasa esa semana y vuelve a intentarlo.
 
 - Sin demostración interactiva en el paso «Ver».
 
+## Ejercicios y actividades
+
+### Práctica interactiva (paso «Practicar»)
+
+#### 🧪 Reto práctico del nivel (opcional)
+
+Demuestra lo aprendido con las manos, además de las preguntas. No cambia tu nota de la evaluación.
+
 ## Evaluación · 34 preguntas
 
 (Orden original; la plataforma cambia el lugar de la respuesta correcta.)

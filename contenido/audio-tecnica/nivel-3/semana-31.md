@@ -119,7 +119,36 @@ Las normas cambian según el país y la plataforma.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: el limitador de la transmisión
+
+Protege la mezcla de la transmisión de los picos, sin aplastarla.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+Limitador: un techo para los picos
+
+Entrada
+−∞ dBFS · bajo
+
+Salida
+−∞ dBFS · bajo
+
+Umbral del limitador −12,0 dB**
+Reducción de ganancia
+−∞ dBFS · bajo
+
+> 🖼️ Esquema: Curva del limitador
+
+Un **limitador** es un compresor con una proporción muy alta: casi nada pasa del umbral. Protege la salida (por ejemplo, la transmisión o la grabación) de los picos inesperados. Úsalo como red de seguridad, no para subir el volumen: si trabaja todo el tiempo, el sonido se aplasta. Este limitador es una simulación aproximada.
+
+**🎯 Reto**
+Haz que los picos de salida no pasen de −6 dBFS con el limitador trabajando solo en los golpes más fuertes (reducción menor de 8 dB).
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

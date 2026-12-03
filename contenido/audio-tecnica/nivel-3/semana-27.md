@@ -119,7 +119,33 @@ Apuntarlos al público para que llegue más sonido directo.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: la reverberación de la sala
+
+Cambia el tiempo de reverberación y escucha cómo cambia la claridad de las palabras.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+Reverberación: el sonido en una sala
+
+Entrada
+−∞ dBFS · bajo
+
+Salida
+−∞ dBFS · bajo
+
+Tiempo de reverberación 1,6 s** Cantidad de efecto 35 %**
+> 🖼️ Esquema: Cómo se apaga el sonido en la sala
+
+Después del sonido directo llegan las **reflexiones** de paredes, techo y piso. El **tiempo de reverberación** es lo que tarda el sonido en apagarse (60 dB). Una sala con mucha reverberación suena grande, pero las palabras se mezclan y se entienden menos. La curva es una simulación.
+
+**🎯 Reto**
+Compara una sala de 3 segundos con una de 0,8 segundos (cantidad de efecto en 60 % o más) y responde: ¿en cuál se entienden mejor las palabras?
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

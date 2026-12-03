@@ -115,7 +115,53 @@ Usa grabaciones que tu iglesia tenga derecho a reproducir.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: mezcla en vivo
+
+Una consola de 4 canales con batería, bajo, teclado y voz simulados.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+**🥁 Batería** Canal 1
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Filtro pasa altos apagado** Paneo izq. 20** Fader −6,0 dB** Envío al monitor −12,0 dB🎸 Bajo** Canal 2
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Filtro pasa altos apagado** Paneo centro** Fader −6,0 dB** Envío al monitor −12,0 dB🎹 Teclado** Canal 3
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Filtro pasa altos apagado** Paneo der. 25** Fader −6,0 dB** Envío al monitor −12,0 dB🎤 Voz** Canal 4
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Filtro pasa altos apagado** Paneo centro** Fader −6,0 dB** Envío al monitor −12,0 dB🎚️ Salida principal**
+
+Principal (máster)
+−∞ dBFS · bajo
+
+Fader máster 0,0 dB**
+Margen (headroom): —
+
+Mezcla de monitor
+−∞ dBFS · bajo
+
+Cada canal se lee de arriba hacia abajo: **ganancia** (con el medidor de entrada en amarillo, nunca en rojo), filtro, **paneo**, **fader** y **envío al monitor**. El envío al monitor sale antes del fader (pre-fader): si bajas un fader, la mezcla del músico no cambia. Las fuentes son simuladas.
+
+**🎯 Reto**
+Haz una mezcla con la voz por encima de los instrumentos y la salida principal sin saturar (picos entre −12 y −3 dBFS).
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

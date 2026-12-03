@@ -119,7 +119,19 @@ Para cada tema, ponte una nota: 😀 lo domino, 🙂 casi, 🤔 debo repasar.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: entrena el oído técnico
+
+Repaso del Nivel 2 con el oído: bandas del ecualizador, saturación, compresión, efectos y fase.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+Elige un ejercicio. Cada ronda tiene 5 preguntas; escucha las veces que necesites. Cada sonido dura unos segundos y se detiene solo.
+
+Más herramientas en el .
 
 ## Ejemplos en la música
 

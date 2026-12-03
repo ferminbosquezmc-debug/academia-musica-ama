@@ -116,7 +116,32 @@ Para cada tema, ponte una nota: 😀 lo domino, 🙂 casi, 🤔 debo repasar.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: repasa el sonido
+
+Repaso del Nivel 1: frecuencia, amplitud, longitud de onda y armónicos, con sonido real.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+Frecuencia 440 Hz**
+
+Amplitud (nivel digital) −18,0 dBFS** Osciloscopio: la onda en el tiempo Espectro: cada barra es una frecuencia (la fundamental a la izquierda)
+Periodo: **2,27 ms** · Longitud de onda en el aire: **78 cm** (343 ÷ 440)
+
+**Armónicos:** Un solo componente: la frecuencia fundamental. Es el sonido más «puro».
+
+La **frecuencia** decide si el sonido es grave o agudo (Hz); la **amplitud**, si es suave o fuerte. Aquí la amplitud está en **dBFS**: es el nivel digital de la señal, no el volumen real de la sala.
+
+**🎯 Reto**
+Crea el LA una octava más grave que el de afinación (440 Hz), con onda senoidal. Escúchalo.
+
+**🎯 Reto**
+Busca una forma de onda que tenga solo armónicos impares y escúchala.
+
+Más herramientas en el .
 
 ## Ejemplos en la música
 

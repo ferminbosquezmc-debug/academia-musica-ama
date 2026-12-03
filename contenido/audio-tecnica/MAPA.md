@@ -24,9 +24,9 @@ Los principios básicos del sonido: cómo se produce y se transmite, los tipos d
 | 7 | `0-5-b3` | Altavoces y amplificadores | 6 | 6 | 10 | Sí | — | Sí |
 | 8 | `0-5-4` | Conociendo la consola de sonido | 7 | 7 | 10 | Sí | — | Sí |
 | 9 | `0-5-b4` | Consola digital: primeros pasos | 6 | 6 | 10 | Sí | — | Sí |
-| 10 | `0-5-b5` | Montar un sistema pequeño | 6 | 6 | 10 | No | Sí | Sí |
-| 11 | `0-5-b6` | Práctica integradora del Nivel 1 | 6 | 6 | 10 | No | — | Sí |
-| 12 | `0-5-ev` | Evaluación del Nivel 1 (evaluación) | — | 1 | 40 | No | — | — |
+| 10 | `0-5-b5` | Montar un sistema pequeño | 6 | 6 | 10 | Sí | Sí | Sí |
+| 11 | `0-5-b6` | Práctica integradora del Nivel 1 | 6 | 6 | 10 | Sí | — | Sí |
+| 12 | `0-5-ev` | Evaluación del Nivel 1 (evaluación) | — | 1 | 40 | No | — | Sí |
 
 ## Nivel 2 · Control y procesamiento del audio
 
@@ -44,12 +44,12 @@ Cómo se mueve la señal de audio dentro de un sistema, cómo controlar sus nive
 | 16 | `1-6-b1` | Compresor y compuerta | 6 | 6 | 10 | Sí | — | Sí |
 | 17 | `1-6-4` | Efectos básicos del sonido | 7 | 7 | 10 | Sí | — | Sí |
 | 18 | `1-6-3` | Monitoreo personal y mezcla de escenario | 7 | 7 | 10 | Sí | — | Sí |
-| 19 | `1-6-b2` | In-ear a fondo | 6 | 6 | 10 | No | Sí | Sí |
-| 20 | `1-6-b3` | Microfonía de batería y coro | 6 | 6 | 10 | No | Sí | Sí |
-| 21 | `1-6-b4` | Mezcla en vivo | 6 | 6 | 10 | No | Sí | Sí |
-| 22 | `1-6-b5` | Grabar el evento | 6 | 6 | 10 | No | Sí | Sí |
-| 23 | `1-6-b6` | Práctica integradora del Nivel 2 | 6 | 6 | 10 | No | — | Sí |
-| 24 | `1-6-ev` | Evaluación del Nivel 2 (evaluación) | — | 1 | 40 | No | — | — |
+| 19 | `1-6-b2` | In-ear a fondo | 6 | 6 | 10 | Sí | Sí | Sí |
+| 20 | `1-6-b3` | Microfonía de batería y coro | 6 | 6 | 10 | Sí | Sí | Sí |
+| 21 | `1-6-b4` | Mezcla en vivo | 6 | 6 | 10 | Sí | Sí | Sí |
+| 22 | `1-6-b5` | Grabar el evento | 6 | 6 | 10 | Sí | Sí | Sí |
+| 23 | `1-6-b6` | Práctica integradora del Nivel 2 | 6 | 6 | 10 | Sí | — | Sí |
+| 24 | `1-6-ev` | Evaluación del Nivel 2 (evaluación) | — | 1 | 40 | No | — | Sí |
 
 ## Nivel 3 · Aplicación profesional y trabajo en equipo
 
@@ -64,13 +64,13 @@ Aplicar lo aprendido en situaciones reales de ensayo y presentación: identifica
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 25 | `2-6-0` | Acoples, problemas y soluciones | 7 | 7 | 10 | Sí | — | Sí |
 | 26 | `2-6-b1` | Sistemas de sala | 6 | 6 | 10 | Sí | Sí | Sí |
-| 27 | `2-6-b2` | Acústica de iglesias y salones | 6 | 6 | 10 | No | Sí | Sí |
+| 27 | `2-6-b2` | Acústica de iglesias y salones | 6 | 6 | 10 | Sí | Sí | Sí |
 | 28 | `2-6-1` | Comunicación, empatía y trabajo en equipo | 6 | 6 | 10 | Sí | — | Sí |
 | 29 | `2-6-2` | Preparación y prueba de sonido (Soundcheck) | 8 | 8 | 10 | Sí | — | Sí |
-| 30 | `2-6-b3` | Lista de canales y rider | 6 | 6 | 10 | No | Sí | Sí |
-| 31 | `2-6-b4` | Transmisión en vivo | 6 | 6 | 10 | No | Sí | Sí |
-| 32 | `2-6-b5` | Fallas y mantenimiento | 6 | 6 | 10 | No | Sí | Sí |
-| 33 | `2-6-b6` | Dirigir un equipo de sonido | 6 | 6 | 10 | No | Sí | Sí |
-| 34 | `2-6-b7` | Eventos especiales | 6 | 6 | 10 | No | Sí | Sí |
+| 30 | `2-6-b3` | Lista de canales y rider | 6 | 6 | 10 | Sí | Sí | Sí |
+| 31 | `2-6-b4` | Transmisión en vivo | 6 | 6 | 10 | Sí | Sí | Sí |
+| 32 | `2-6-b5` | Fallas y mantenimiento | 6 | 6 | 10 | Sí | Sí | Sí |
+| 33 | `2-6-b6` | Dirigir un equipo de sonido | 6 | 6 | 10 | Sí | Sí | Sí |
+| 34 | `2-6-b7` | Eventos especiales | 6 | 6 | 10 | Sí | Sí | Sí |
 | 35 | `2-6-3` | Evaluación y práctica final | 7 | 7 | 10 | Sí | — | Sí |
-| 36 | `2-6-ev` | Proyecto práctico y evaluación final (evaluación) | — | 1 | 34 | No | — | — |
+| 36 | `2-6-ev` | Proyecto práctico y evaluación final (evaluación) | — | 1 | 34 | No | — | Sí |

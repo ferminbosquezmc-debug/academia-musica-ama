@@ -142,7 +142,23 @@ Destornilladores pequeños y un probador de cables, si tienen.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: síntoma y causa
+
+Practica el diagnóstico con la tabla de fallas comunes de esta semana.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+#### 🧰 Diagnóstico: síntoma y causa probable
+
+Para cada síntoma, elige la causa más probable (tabla de la Semana 32).
+
+Cortes o crujidos al mover el cable EligeCable o conector dañadoFalta +48 V o el cable está dañadoLazo de tierra o cable de instrumento dañadoPilas bajas, antenas o interferenciaGanancia muy alta o altavoz dañadoCable, salida o paneo Condensador sin señal EligeCable o conector dañadoFalta +48 V o el cable está dañadoLazo de tierra o cable de instrumento dañadoPilas bajas, antenas o interferenciaGanancia muy alta o altavoz dañadoCable, salida o paneo Zumbido constante EligeCable o conector dañadoFalta +48 V o el cable está dañadoLazo de tierra o cable de instrumento dañadoPilas bajas, antenas o interferenciaGanancia muy alta o altavoz dañadoCable, salida o paneo Inalámbrico con cortes EligeCable o conector dañadoFalta +48 V o el cable está dañadoLazo de tierra o cable de instrumento dañadoPilas bajas, antenas o interferenciaGanancia muy alta o altavoz dañadoCable, salida o paneo Sonido distorsionado EligeCable o conector dañadoFalta +48 V o el cable está dañadoLazo de tierra o cable de instrumento dañadoPilas bajas, antenas o interferenciaGanancia muy alta o altavoz dañadoCable, salida o paneo Un lado del sistema no suena EligeCable o conector dañadoFalta +48 V o el cable está dañadoLazo de tierra o cable de instrumento dañadoPilas bajas, antenas o interferenciaGanancia muy alta o altavoz dañadoCable, salida o paneo
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

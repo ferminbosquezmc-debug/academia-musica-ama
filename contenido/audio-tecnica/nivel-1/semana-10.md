@@ -153,7 +153,29 @@ Marcarlo con cinta de color y separarlo para repararlo.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: encuentra la falla de señal
+
+Practica la Lección 5: un canal no suena y lo revisas punto por punto, de la fuente hacia la consola.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+Un canal de voz no suena. No cambies todo a la vez: sigue el camino de la señal, un punto a la vez.
+
+> 🖼️ Esquema: Camino de la señal: micrófono, cable, caja de escenario, canal de la consola, salida y altavoz
+
+- ¿El micrófono o el instrumento funciona? (encendido, pilas, volumen)
+- ¿El cable funciona? Pruébalo con otro
+- ¿Está en el canal correcto de la caja de escenario?
+- ¿Llega al canal correcto de la consola? Mira el medidor
+- ¿La ganancia y el +48 V están bien?
+- ¿El canal está en mute o con el fader abajo?
+- ¿El envío al monitor o al principal está abierto?
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

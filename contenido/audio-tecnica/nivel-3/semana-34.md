@@ -113,7 +113,23 @@ Acordar una prueba breve con cada grupo o, al menos, una revisión de líneas.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: la lista de revisión
+
+Clasifica cada punto en su parte de la lista de revisión para un evento especial.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+#### 📋 Arma la lista de revisión
+
+Clasifica cada punto en su parte de la lista de revisión para un evento especial.
+
+Conocer el tamaño del lugar, el acceso y el clima EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad Rider de invitados y horario de montaje EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad Circuitos disponibles o generador EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad Kit de emergencia EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad Turnos, transporte y comida EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad Protección contra lluvia y plan para emergencias EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad Lista de canales y plano EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad Inventario de lo que se lleva EligeVisita previaDocumentosEnergíaEquipo y repuestosEquipo humanoSeguridad
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

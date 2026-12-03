@@ -117,7 +117,28 @@ Las normas cambian según el país. Consulta con el liderazgo de tu iglesia.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: el nivel de grabación
+
+Deja los picos cerca de −6 dBFS y escucha qué pasa cuando la señal pasa 0 dBFS.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+Nivel de grabación +6,0 dB**
+Nivel de la grabación (pico)
+−∞ dBFS · bajo
+
+—
+
+En digital, el máximo es **0 dBFS**: lo que pasa de ahí se recorta y suena distorsionado, y no se puede arreglar después. Para grabar, deja los picos cerca de **−6 dBFS**: es el margen (headroom) para los momentos fuertes. Este medidor muestra niveles digitales, no el volumen de la sala.
+
+**🎯 Reto**
+Ajusta el nivel para que los picos queden entre −9 y −3 dBFS durante 5 segundos, sin saturar.
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

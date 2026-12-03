@@ -115,7 +115,30 @@ Rangos de frecuencia **aproximados**: escucha cada instrumento antes de ecualiza
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: dos micrófonos y la fase
+
+Varios micrófonos captan la misma fuente: escucha cómo la distancia y la polaridad cambian el sonido.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+Nivel de la suma
+−∞ dBFS · bajo
+
+Desfase entre las dos señales 0°**
+> 🖼️ Esquema: Onda A, onda B y su suma
+
+Suma: **+6,0 dB** respecto de una sola señal
+
+Dos ondas iguales **en fase** se suman: el nivel sube unos 6 dB. Con 180° de desfase, o con la **polaridad invertida**, una cancela a la otra. Por eso un cable con los pines 2 y 3 cruzados, o dos micrófonos mal ubicados, pueden «adelgazar» el sonido.
+
+**🎯 Reto**
+Logra la cancelación total con dos señales iguales.
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

@@ -125,7 +125,53 @@ Con in-ear, el técnico no ve ni escucha lo que el músico necesita. La comunica
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: arma una mezcla de monitor
+
+Escucha lo que oye el músico y arma su mezcla con los envíos, sin cambiar la sala.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+**🥁 Batería** Canal 1
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Fader −6,0 dB** Envío al monitor −12,0 dB🎸 Bajo** Canal 2
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Fader −6,0 dB** Envío al monitor −12,0 dB🎹 Teclado** Canal 3
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Fader −6,0 dB** Envío al monitor −12,0 dB🎤 Voz** Canal 4
+
+Entrada (antes del fader)
+−∞ dBFS · bajo
+
+Ganancia 0,0 dB** Fader −6,0 dB** Envío al monitor −12,0 dB🎚️ Salida principal**
+
+Principal (máster)
+−∞ dBFS · bajo
+
+Fader máster 0,0 dB**
+Margen (headroom): —
+
+Mezcla de monitor
+−∞ dBFS · bajo
+
+Escuchas el **monitor**, como el músico en el escenario (in-ear o cuña). Cada envío arma su mezcla sin cambiar la sala. Esta es una mezcla **en mono**: en un in-ear estéreo, el paneo de cada envío también se ajusta. Empieza con un volumen bajo y súbelo de a poco: el in-ear queda muy cerca del oído (regla de los 3 dB).
+
+**🎯 Reto**
+El músico pide «más voz y menos batería» en su in-ear: deja el envío de la voz por lo menos 6 dB por encima del de la batería, sin tocar los faders principales.
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

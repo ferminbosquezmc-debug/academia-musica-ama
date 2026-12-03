@@ -255,3 +255,7 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-03 | SMI-12 | v187 candidata | 13 semanas con demostración nueva y 3 retos de evaluación | 16/16 | Probada |
 | 2026-12-03 | SMI-12 | v187 candidata | Modo de Revisión: 39 puntos navegan, panel, aprobar, observación e informe | 39/39 | Probada |
 | 2026-12-03 | SMI-12 | v187 candidata | Escucha real en teléfono con audífonos | Pendiente del director | Pendiente |
+| 2026-12-03 | SMI-12 | v187 | Reconstrucción dos veces (`subir_piano_eval.js` → `subir_audiolab.js`) | Idéntica (sha256 `af2017db…`) e igual a la candidata probada | Probada |
+| 2026-12-03 | SMI-12 | v187 | Versión viva antes de publicar = `publicada/plataforma.html` (v186) | Igual, sin el envoltorio del artifact | Probada |
+| 2026-12-03 | SMI-12 | v187 | Publicación oficial `1796302529-f4ea` sin `capabilities` | 20 reglas conservadas; la viva es igual a la v187; sin Modo de Revisión | Aprobada (director, SMI-12) |
+| 2026-12-03 | SMI-12 | v187 | Copia `contenido/audio-tecnica/` = plataforma | Coincide (36 módulos, 207 temas, 211 lecciones) | Probada |

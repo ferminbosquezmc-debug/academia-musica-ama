@@ -131,7 +131,23 @@ Documentar y enseñar para que el equipo no dependa de una persona.
 
 ## Demostraciones y recursos visuales
 
-- Sin demostración interactiva en el paso «Ver».
+### Demostración interactiva (paso «Ver»)
+
+#### 🎛️ Demostración: los roles del equipo
+
+Relaciona cada tarea con su rol, según el ejemplo de esta semana.
+
+🔉 Volumen de escucha 40 %**
+
+Empieza con el volumen bajo. Todo sonido empieza solo cuando tocas ▶ y se detiene solo. Los niveles en **dBFS** son digitales, de la señal simulada; no miden el volumen real de la sala (**dB SPL**). Para medir una sala se usa un sonómetro: las aplicaciones del teléfono solo dan una guía aproximada.
+
+#### 👥 ¿Quién lo hace?
+
+Relaciona cada tarea con el rol del equipo de sonido (ejemplo de esta semana). En un equipo pequeño, una persona puede tener varios roles.
+
+Mezcla para el público y coordina al equipo durante el culto EligeTécnico de salaTécnico de monitoresTécnico de transmisiónAsistente de escenarioAprendiz Atiende las mezclas de los músicos (en equipos grandes) EligeTécnico de salaTécnico de monitoresTécnico de transmisiónAsistente de escenarioAprendiz Cuida la mezcla y el audio de la transmisión o la grabación EligeTécnico de salaTécnico de monitoresTécnico de transmisiónAsistente de escenarioAprendiz Monta, conecta, cambia micrófonos y resuelve fallas en el escenario EligeTécnico de salaTécnico de monitoresTécnico de transmisiónAsistente de escenarioAprendiz Observa, ayuda y practica con supervisión EligeTécnico de salaTécnico de monitoresTécnico de transmisiónAsistente de escenarioAprendiz
+
+Más herramientas en el .
 
 ### Esquema (paso «Leer»)
 

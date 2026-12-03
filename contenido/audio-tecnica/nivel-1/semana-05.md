@@ -170,7 +170,7 @@ balanceado
 **Consola**
 entrada de micrófono
 
-**⏚** Ground lift: corta la tierra para quitar el zumbido **−20** Pad: baja el nivel de fuentes fuertes **↪** Thru o link: sale también hacia el amplificador
+**⏚** Ground lift: separa la tierra del audio (no la eléctrica) para quitar el zumbido **−20** Pad: baja el nivel de fuentes fuertes **↪** Thru o link: sale también hacia el amplificador
 
 #### Pasiva o activa
 
@@ -179,7 +179,7 @@ entrada de micrófono
 
 #### Sus botones
 
-- **Ground lift:** si oyes un zumbido grave constante, esta llave corta la conexión de tierra que lo provoca.
+- **Ground lift:** si oyes un zumbido grave constante, esta llave corta la conexión de tierra del audio que lo provoca. La tierra eléctrica del enchufe sigue conectada.
 - **Pad (−20 dB):** baja el nivel cuando la fuente es muy fuerte y distorsiona.
 - **Thru o link:** deja salir la señal también hacia el amplificador del músico.
 
@@ -337,7 +337,7 @@ Elige la mejor opción para cada caso. Recibes la respuesta al instante; este ej
 - **Nivel de línea:** Señal más fuerte de teclados, reproductores y salidas de consola.
 - **Alta impedancia (Hi-Z):** Tipo de señal de guitarras y bajos pasivos; necesita una entrada adecuada o una caja directa.
 - **Caja directa (DI):** Convierte una señal no balanceada en balanceada de nivel de micrófono.
-- **Ground lift:** Llave de la caja directa que corta la tierra para quitar zumbidos.
+- **Ground lift:** Llave de la caja directa que separa la tierra del audio para quitar zumbidos. La tierra eléctrica sigue conectada.
 - **Pad:** Botón que baja el nivel de una señal muy fuerte.
 - **Zumbido (lazo de tierra):** Ruido grave constante causado por diferencias entre las tierras de los equipos.
 - **Snake:** Caja con muchas entradas en el escenario y un cable grueso hasta la consola.
