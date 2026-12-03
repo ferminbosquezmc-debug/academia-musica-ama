@@ -327,6 +327,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-03 | Prueba | SMI-11 · `subir_diseno_n1.js` corregido y probado en una copia aislada (8 pruebas). Sobre la v186: 0 líneas, 0 `.md` y 0 láminas cambiadas, y salida idéntica byte a byte. Escribir sin autorización o en `publicada/`: bloqueado. Las evaluaciones faltantes de piano caen en piano (ninguna en otra carrera), con segunda pasada idéntica. Las protecciones detienen la escritura ante una lámina duplicada o un módulo ajeno. Original en `contenido/respaldo/2026-12-03_subir_diseno_n1-original/`. Sigue bloqueado. |
+| 2026-12-03 | Prueba | SMI-11 · Auditoría preliminar de Audio Técnica (solo lectura): 36 módulos abiertos en el navegador a 375 px, sin errores. Música e IA: solo títulos, oculta. Detalle en `AMA_AUDIT_MATRIX_V2.md` §6. |
 | 2026-12-03 | Modificación | **Plataforma v186 publicada** (SMI-10): versión `1796278599-2aae` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = `publicada/plataforma.html` (v185, `1796272032-1f35`). Reconstrucción `subir_mastil.js` → `subir_smi10.js` idéntica dos veces (sha256 `49fcad45…`) e igual a la candidata probada; sin Modo de Revisión. Respaldo de la v185 en `contenido/respaldo/2026-12-03_v185-antes-de-v186/`. |
 | 2026-12-03 | Decisión | SMI-11: el director aprobó formalmente la v186 (nueve pruebas desde su teléfono) y autorizó publicarla, corregir `subir_diseno_n1.js` con condiciones, revisar pendientes, auditar Audio Técnica en solo lectura (preparación de SMI-12) y registrar las etapas SMI-12 a SMI-16. El video de la clase 1 pasa a SMI-14. |
 | 2026-12-03 | Prueba | SMI-10 · auditoría final: 180 clases renderizadas sin errores (todas con video, oído, sonido o interactivo, ≥3 preguntas, evidencia en Entregar y «¿Lo logré?»; 0 imágenes sin texto alternativo); Laboratorio (6 herramientas); micrófono (permiso negado, retirado y cambio de vista); progresión y guardado en las 5 carreras; 13 láminas publicadas comparadas con el repo: mismo contenido (solo cambia el final de línea CRLF); `ama-production-system` sin cambios (`e0bc8cc`). No se pudo probar: registro e ingreso reales, recuperación de acceso y permisos con cuentas reales (identidad de claude.ai; no se crean estudiantes de prueba). |
@@ -470,12 +472,16 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 ## 5. Pendientes de decisión del director
 
-- N4-01: los textos RVR1960 de 49 referencias bíblicas (lista en `contenido/nivel-4/N4-01_referencias_pendientes.md`).
-- Autorizar la corrección segura de `subir_diseno_n1.js` (estrategia en el informe SMI-10).
-- ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
-- La aprobación formal de la v171 (G1-C01-PILOTO): sus pruebas en el teléfono fueron satisfactorias el 2026-11-30 y la v172 que la perfecciona está aprobada, pero falta la palabra del director sobre la v171.
-- La orden para G1-07 (G1-RITMO), propuesta en SMI-04.
-- La validación operativa de SMI-06 en una sesión nueva (SMI-06.1) y, después, su aprobación.
-- Las dependencias del sistema de producción: un documento de storyboard y un control de calidad visual de videos.
-- Cuándo producir el video de la clase 1 (G1-15, dentro de A4).
-- El alojamiento definitivo con cuentas de estudiante (A2).
+Depurado en SMI-11 (2026-12-03). Cerrados por estar resueltos: G1-07 (publicado en v180), SMI-06.1 (aprobada el 2026-12-02) y la corrección de `subir_diseno_n1.js` (hecha; sigue bloqueado).
+
+- **v171:** cerrarla como aprobada por inclusión. Sus pruebas fueron satisfactorias (2026-11-30) y todo su contenido sigue en las versiones aprobadas v172 a v186.
+- **Bloqueo de `subir_diseno_n1.js`:** levantarlo o mantenerlo. Ya está corregido y probado; mientras siga bloqueado, solo se usa en simulación.
+- **Evaluaciones de piano:** los títulos y las secciones de evaluación en el texto de las clases 8, 12, 16, 24, 32 y 36. «Entregar» ya muestra la evaluación; esto solo iguala el texto con el `.md` y con las otras carreras. Se aplica en una candidata con `subir_diseno_n1.js --evaluaciones-faltantes`.
+- **¿Existe otra Matriz Maestra de Correcciones** además de la auditoría del 2026-11-28?
+- **Comentario de Música e IA en `index.html`:** la tarjeta está oculta en un comentario que se ve al abrir el código fuente. ¿Quitarla del archivo (moverla a `contenido/respaldo/`) hasta que se dicte la materia?
+- **Etapas registradas (§2):**
+  - SMI-12: Audio Técnica;
+  - SMI-13: Nivel 4, incluida la N4-01 (textos RVR1960 de 49 referencias, lista en `contenido/nivel-4/N4-01_referencias_pendientes.md`);
+  - SMI-14: audiovisual, incluidos el video de la clase 1 (G1-15) y las dependencias de storyboard y control visual (INST-09);
+  - SMI-15: cuentas, alojamiento (A2) y seguridad;
+  - SMI-16: cierre.

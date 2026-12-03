@@ -155,3 +155,64 @@ Recorrido automático de las 180 clases de instrumento en la candidata v180 (cop
 | C-1 | Canto | Complementaria | **Publicado en v185** (aprobado por el director): solfeo que se ve (cada nota con nombre y color, iluminada al sonar); «🎤 Canto y compruebo» y afinador del Laboratorio con micrófono analizado en el teléfono (no se graba ni se envía); ✏️ en c13–36. **Pendiente:** «más explicación en N2 y N3» necesita el texto o la aprobación del director (no se inventa contenido) |
 | N4-1 | Nivel 4 | Sin impacto | N4-01 opción A aprobada como procedimiento (SMI-10): lista de 49 referencias sin texto en `contenido/nivel-4/N4-01_referencias_pendientes.md`; se espera el texto RVR1960 del director |
 | SMI-10 | Canto N2/N3 y Laboratorio | Complementaria | **Publicado en v186** (aprobado por el director): 7 ejemplos sonoros en canto c13, c18, c22, c29 y c31; afinador de bajo con 5 cuerdas; micrófono que se apaga al retirar el permiso o cambiar de vista |
+
+## 6. Auditoría preliminar de Audio Técnica y Música e IA · SMI-11 (2026-12-03, solo lectura)
+
+Preparación de SMI-12. No se cambió nada.
+
+**Dónde está.** La carrera vive solo en la plataforma, no en el repositorio: el plan en `const AT=[…]` y los módulos en `ATC['N-s-k']`, dentro de `publicada/plataforma.html`. Tiene su vista propia, la «cabina» (`atView`).
+
+**Cantidad.** 3 niveles × (11 semanas + 1 evaluación) = **36 módulos** con 213 temas:
+
+| Nivel | Nombre | Evaluación |
+| --- | --- | --- |
+| 1 | Fundamentos del sonido | Evaluación del Nivel 1 |
+| 2 | Control y procesamiento del audio | Evaluación del Nivel 2 |
+| 3 | Aplicación profesional y trabajo en equipo | Proyecto práctico final |
+
+**Qué tiene cada semana:**
+- presentación, objetivos y de 6 a 8 temas;
+- ejemplos, actividades y un ejercicio «¿qué harías?»;
+- glosario, 10 preguntas y una entrega;
+- de 1.000 a 3.000 palabras.
+
+Las evaluaciones tienen 40, 40 y 34 preguntas, y el Nivel 3 cierra con un proyecto práctico.
+
+**Pruebas hechas.** Los 36 módulos, en sus 4 pasos y a 375 px: 0 errores, sin desplazamiento horizontal y 0 botones de menos de 44 px. El avance semana a semana se bloquea bien.
+
+**Datos técnicos revisados (por muestreo): correctos.**
+- 343 m/s y λ = v/f.
+- −6 dB al duplicar la distancia al aire libre.
+- 85 dB durante 8 h, con la regla de 3 dB (NIOSH).
+- Sensibilidad del oído entre 2 y 5 kHz.
+- La seguridad eléctrica es correcta: nunca se quita la tierra, se usa el *ground lift* de la caja directa y las reparaciones las hace un electricista.
+
+| Momento | Estado | Evidencia |
+| --- | --- | --- |
+| MOSTRAR | **Parcial** | 0 láminas y 0 fotos en los 36 módulos. 22 semanas tienen una demostración visual (esquemas SVG o HTML: generador, dosis de ruido, patrones polares, consola, EQ…). 11 semanas no tienen ninguna: N1 b5–b6, N2 b2–b6 y N3 b2–b7 |
+| ESCUCHAR | **Débil** | Solo 3 demostraciones suenan: generador de tonos (N1 s1), ecualizador con ruido rosa (N2) y efectos reverb/delay/chorus (N2). No suenan el compresor, la compuerta, el acople, la fase, los patrones polares, la acústica de la sala ni el in-ear |
+| COMPRENDER | **Cumple** | Explicaciones claras, ejemplos de culto y evento, glosario |
+| PRACTICAR | **Parcial** | Ejercicio en las 33 semanas, pero casi siempre es elegir una opción. No hay simulación práctica de consola, ganancia ni prueba de sonido |
+
+**Videos:** ninguno. El paso «Ver» muestra la presentación y la demostración. Crear videos corresponde a SMI-14.
+
+**Riesgos:**
+- No hay copia en `.md`: el contenido solo se puede cambiar dentro del HTML, con scripts.
+- El micrófono del teléfono no sirve para medir dB SPL reales. No se debe presentar como sonómetro.
+
+**Componentes reutilizables de AMA Music Lab:**
+- contexto de audio `AC()`;
+- generador (`sg*`) y ecualizador con ruido (`eq*`);
+- efectos (`fx*`);
+- ejercicios `chBox`;
+- metrónomo y pulso;
+- afinador con micrófono (`voz.js`, solo para medir altura relativa);
+- «Alto o bajo» e intervalos;
+- el esquema de bandas de frecuencia (`oiBands`), que sirve de base para entrenar el oído por bandas.
+
+**Música e Inteligencia Artificial:**
+- en la plataforma solo existen los títulos de las 3 materias, con 4 temas cada una (`LEV`, `IAD`);
+- no hay clases ni contenido, y no se muestra en «Clases» ni en «Inicio»;
+- en `index.html` está oculta en un comentario (A5).
+
+Estado: **en preparación**. No tiene plan aprobado (`CLAUDE.md` §5.7).
