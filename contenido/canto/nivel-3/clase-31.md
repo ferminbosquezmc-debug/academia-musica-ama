@@ -23,6 +23,10 @@
 - El cantante **escucha el acorde de paso** y canta la primera nota nueva con seguridad.
 
 ### 🎤 Practico
+[[escuchar:«Estrellita» en DO y en RE|DO4 DO4 SOL4 SOL4 LA4 LA4 SOL4:2 - RE4 RE4 LA4 LA4 SI4 SI4 LA4:2]]
+
+> 👂 **Escucha:** es la misma melodía. En RE empieza un tono más arriba y todas las notas suben lo mismo: eso es transportar. Elige la versión que te quede más cómoda.
+
 - ☐ **Transporto «Estrellita»:** la canto empezando en DO, en RE y en SI♭ (más grave).
 - ☐ **Mi tonalidad:** con el afinador, busco la mejor tonalidad para «Mi voz» y se la cuento a mi docente en la entrega.
 - ☐ **Pedirla en voz alta:** practico la frase «¿la podemos hacer un tono más abajo?».

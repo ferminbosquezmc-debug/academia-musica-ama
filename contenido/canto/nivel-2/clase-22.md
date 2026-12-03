@@ -25,6 +25,14 @@ En un coro, **cada voz canta una nota del acorde**. La clave es moverse **lo men
 - Respiramos **juntos** y terminamos las notas **juntos**.
 
 ### 🎤 Practico
+[[escuchar:Voz alta de la progresión C – F – G – C|MI4 FA4 RE4 MI4:2]]
+
+> 👂 **Escucha:** cada nota pertenece a su acorde: MI en C, FA en F, RE en G y MI de nuevo en C. La voz casi no se mueve: así se canta en coro.
+
+[[escuchar:Voz baja de la progresión C – F – G – C|DO4 DO4 SI3 DO4:2]]
+
+> 👂 **Escucha:** DO se queda quieto en C y en F, baja a SI en G y vuelve a DO. Cuando las dos voces suenen juntas, escucha que formen un solo sonido (empaste).
+
 - ☐ **Unísono en grupo:** «Estrellita» todos juntos, escuchándonos.
 - ☐ **Voz alta y voz baja** de la progresión, cada una sola con el piano.
 - ☐ **Las dos voces juntas**, en «la» y luego en «u».

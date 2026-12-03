@@ -30,6 +30,10 @@ Melodía de **dominio público**. Compás de 3/4. La cantamos con solfeo, con «
 > «SOL.» = negra con puntillo. RE y DO de los compases 5 a 8 son **agudos** (los de arriba).
 
 ### 🎤 Practico
+[[escuchar:Blanca con puntillo · negra con puntillo y corchea|DO4:3 RE4 - MI4:1.5 RE4:0.5 DO4:2]]
+
+> 👂 **Escucha:** el primer DO dura 3 tiempos (blanca con puntillo) y RE, 1. En el segundo compás, MI dura 1½ (negra con puntillo) y RE solo ½ (corchea): el puntillo alarga la primera nota y la corchea llega rápido a la siguiente. Cuenta en voz alta mientras suena.
+
 - ☐ Cuento en voz alta un compás con blanca con puntillo y otro con negra con puntillo y corchea.
 - ☐ **Legato con «lu»:** DO – RE – MI – FA – SOL sin cortar el aire entre las notas.
 - ☐ **«Noche de paz»** con solfeo, lento.

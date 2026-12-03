@@ -22,6 +22,14 @@
 > Un final seguro hace que todo el canto suene seguro.
 
 ### 🎤 Practico
+[[escuchar:Frase abierta y frase cerrada|MI4 FA4 RE4:2 - MI4 FA4 RE4 DO4:2]]
+
+> 👂 **Escucha:** la primera frase termina en RE, nota del acorde V: queda abierta, como una pregunta. La segunda termina en DO, la nota de casa (acorde I): se cierra. Canta la segunda y sostén el DO final con aire parejo.
+
+[[escuchar:La séptima resuelve: FA → MI y SI → DO|FA4 MI4:2 - SI3 DO4:2]]
+
+> 👂 **Escucha:** en G7 → C, la séptima (FA) baja a MI y SI sube a DO. Son las dos notas que «quieren» volver a casa.
+
 - ☐ Canto la voz baja de la progresión C – F – G7 – C y digo «casa – lejos – tensión – casa».
 - ☐ **Cadencias en coro:** las tres voces de la clase 28, cuidando el último acorde.
 - ☐ **¿Terminó o no?** Escucho una canción que me guste y en cada frase digo si cerró (termina en I) o quedó abierta (termina en V).

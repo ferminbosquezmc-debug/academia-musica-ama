@@ -31,6 +31,10 @@ Un **paso cromático** es subir o bajar **de semitono en semitono**: DO – DO�
 - Las consonantes del final de una palabra (la «n» de «canción», la «s» de «más») se dicen **juntas**, todo el grupo a la vez.
 
 ### 🎤 Practico
+[[escuchar:Pasos cromáticos, subiendo y bajando|DO4 DO#4 RE4 DO#4 DO4:2 - MI4 MIb4 RE4 MIb4 MI4:2]]
+
+> 👂 **Escucha:** DO♯ suena justo entre DO y RE, y MI♭ justo entre MI y RE. Son los pasos más pequeños de la música: un semitono. Escúchalos primero y cántalos después, pensando cada paso.
+
 - ☐ **Con el piano:** DO – DO♯ – RE – DO♯ – DO, escuchando primero.
 - ☐ **Bajando:** MI – MI♭ – RE – MI♭ – MI.
 - ☐ **Con el afinador:** reviso que DO♯ quede justo entre DO y RE.
