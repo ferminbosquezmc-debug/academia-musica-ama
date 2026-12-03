@@ -74,6 +74,11 @@ Además del rock, el baterista toca ritmos de muchos estilos. Los dos primeros s
 - ☐ **Vals en 3/4:** bombo en el 1 y hi-hat en el 2 y el 3, 8 compases.
 - ☐ Toco el vals mientras canto o escucho «Sublime gracia».
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo la **marcha** y el **vals** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - ¿Cuánto dura el silencio de blanca? ____ tiempos
 - ¿Cuántos tiempos tiene el compás de 3/4? ____

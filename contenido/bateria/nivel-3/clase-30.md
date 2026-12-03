@@ -30,6 +30,11 @@ El **funk** es un ritmo bailable que mezcla **acentos fuertes** con **golpes muy
 - ☐ **Contraste:** grabo 4 compases y escucho: ¿se oye la diferencia entre acentos y fantasmas?
 - ☐ **Escucho finales:** escucho una canción que me guste y levanto la mano cada vez que siento que una frase termina (cadencia).
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **funk** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - ¿Qué función tiene el acorde que crea tensión? ______
 - ¿Dónde va el bombo en el funk de esta clase? ______________________

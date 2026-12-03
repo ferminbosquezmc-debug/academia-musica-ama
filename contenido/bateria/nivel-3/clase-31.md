@@ -27,6 +27,9 @@ Las bandas los usan para **cambiar la energía** sin cambiar el tempo: por ejemp
 - ☐ **Fill de transición:** un fill de 1 tiempo antes de cada cambio.
 - ☐ **Con una canción:** estrofa en mitad de tiempo y coro en tiempo normal, con la pista de la plataforma.
 
+### 🎵 Interpreto · Mitad, normal y doble
+Con el metrónomo a 80 BPM: 4 compases en mitad de tiempo, 4 normal, 4 en doble y 4 normal, con un fill de 1 tiempo antes de cada cambio. Cuento «1, 2, 3, 4» en voz alta: el tempo no cambia.
+
 ### ✏️ Escribe
 - En mitad de tiempo, ¿dónde va el redoblante? ______
 - ¿Cambia el tempo del metrónomo al pasar a doble tiempo? ______

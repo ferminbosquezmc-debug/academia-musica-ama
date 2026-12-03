@@ -35,6 +35,11 @@ Los **rudimentos** son los ejercicios básicos del baterista, como las escalas p
 - ☐ Golpes alternos empezando con la I: **I D I D…**
 - ☐ Mi tempo limpio en los golpes alternos: ______ BPM
 
+### 🎵 Interpreto · Corcheas en el hi-hat
+El **ritmo básico #2** lleva corcheas en el hi-hat. En el reproductor elijo **«🎯 Interpreta» › Platillo** y toco las corcheas yo, a 60 BPM, diciendo «ti-ti».
+
+[[ritmos:b2]]
+
 ### ✏️ Escribe
 Escribe el conteo debajo de las 8 corcheas de un compás:
 ____ ____ ____ ____ ____ ____ ____ ____

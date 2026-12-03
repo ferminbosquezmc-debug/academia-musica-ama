@@ -34,6 +34,11 @@ Un **chart** es la hoja de la canción para la batería: no escribe cada golpe, 
 
 [[ritmos:b5,balada]]
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **ritmo básico #5** o la **balada** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el chart completo en mi batería junto al reproductor, sin parar.
+
 ### ✏️ Escribe
 - ¿Qué significa **%**? ______
 - En las casillas, ¿qué toco la segunda vez? ______

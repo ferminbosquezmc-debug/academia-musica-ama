@@ -34,6 +34,9 @@ El acento va en el primer golpe de cada grupo. Cada grupo empieza con una mano d
 
 [[bateria-digital]]
 
+### 🎵 Interpreto · Independencia
+Con el metrónomo a 60 BPM mantengo el **ostinato** (ride, bombo y pie) 4 compases; sin parar agrego con la I negras, después corcheas en el 2 y el 4, 4 compases cada uno.
+
 ### ✏️ Escribe
 - Escribe el paradiddle con manos: ____ ____ ____ ____ · ____ ____ ____ ____
 - ¿Qué es un ostinato? ______________________

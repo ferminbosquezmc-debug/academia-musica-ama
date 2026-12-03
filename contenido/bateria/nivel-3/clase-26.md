@@ -34,6 +34,11 @@ Para un sonido de «madera», apoya la baqueta de la I **acostada sobre el parch
 - ☐ **Bossa nova** a 110 BPM, 8 compases, muy suave.
 - ☐ **Escucho** una cumbia y una bossa nova y digo cuál es cuál.
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo la **cumbia** o la **bossa nova** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - ¿Cuántos compases dura la clave? ______
 - En la clave 3-2, ¿cuántos golpes hay en el primer compás? ______

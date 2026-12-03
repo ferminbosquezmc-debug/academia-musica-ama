@@ -85,6 +85,11 @@ La batería tiene sonidos **graves**, **medios** y **agudos**, igual que las not
 [[que-suena]]
 
 
+### 🎵 Interpreto · Mi primer bombo
+La banda toca el **ritmo básico #1** y yo toco **el bombo**: en el reproductor elijo **«🎯 Interpreta» › Bombo** y lo toco en el botón grande. Empiezo a 60 BPM.
+
+[[ritmos:b1]]
+
 ### ✏️ Completa la tabla
 | Grado | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 (octava) |
 |---|---|---|---|---|---|---|---|---|

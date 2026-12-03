@@ -32,6 +32,11 @@ Un baterista de rock casi nunca cambia el hi-hat ni el redoblante: lo que da var
 - ☐ **Los cuatro patrones ([[nn:A, B, C y D]])**, 4 compases de cada uno, sin parar: [[nn:A → B → C → D]].
 - ☐ **Lectura con ligadura:** escribo yo 4 compases con ligaduras; digo el ritmo callando las notas ligadas y después lo toco.
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **ritmo básico #7** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - ¿Cuántas semicorcheas toca el hi-hat en un compás de 4/4? ______
 - En una ligadura, ¿se toca la segunda nota? ______

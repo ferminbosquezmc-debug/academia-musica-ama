@@ -65,6 +65,11 @@ Para avanzar rápido, practico un poco **todos los días** con estos elementos:
 - ☐ **Golpe completo:** 8 golpes con la D y 8 con la I en el redoblante (o en el pad), dejando rebotar.
 - ☐ **Tres volúmenes:** 4 golpes **p**, 4 **mf** y 4 **f**, con cada mano.
 
+### 🎵 Interpreto · El redoblante en el 2 y el 4
+En el **ritmo básico #1** el redoblante suena en el 2 y en el 4. En el reproductor elijo **«🎯 Interpreta» › Redoblante** y lo toco yo, a 60 BPM.
+
+[[ritmos:b1]]
+
 ### ✏️ Escribe
 - Pieza más aguda: ____________ · Pieza más grave: ____________
 - ¿Qué cualidad cambio cuando subo la baqueta? ____________

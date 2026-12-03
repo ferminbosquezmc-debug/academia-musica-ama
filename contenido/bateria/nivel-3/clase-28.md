@@ -40,6 +40,11 @@ Se usa para **terminar una frase** con fuerza o como fill corto.
 | Rellenos (clase 28) | toco fills en tresillos y semicorcheas y el redoble de 5 golpes |
 
 
+### ✏️ Escribe
+- El redoble de 5 golpes se toca ______.
+- Un fill en tresillos tiene ____ golpes por pulso.
+- El final de un fill suena con ______ y ______ juntos en el 1.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: redoble de 5 golpes y fills.
 - ☐ Preparo las cuatro pruebas de la evaluación.

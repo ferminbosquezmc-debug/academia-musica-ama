@@ -37,6 +37,11 @@ El director (o quien guía la banda) avisa con las manos: **corte**, **repetir**
 
 [[ritmos:balada,b5]]
 
+### ✏️ Escribe
+- El bombo debe coincidir sobre todo con el ______.
+- Si me separo del click, vuelvo ______, sin correr ni frenar de golpe.
+- Cuando alguien canta, acompaño más ______ y con menos notas.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día con click o pista.
 - ☐ Escucho una canción y me fijo solo en el bajo y el bombo: ¿dónde tocan juntos?

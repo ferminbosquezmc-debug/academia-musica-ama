@@ -95,6 +95,11 @@ Cuantas más **banderas** (o más rayitas en el silencio), más corta es la figu
 - ☐ **El pulso:** marco con el pie derecho el pulso de una canción y cuento 1-2-3-4.
 - ☐ **Las sílabas:** con el pie en el pulso, digo una redonda, dos blancas, cuatro negras y ocho corcheas.
 
+### 🎵 Interpreto · El pulso en el platillo
+El **ritmo básico #1** lleva el hi-hat en cada pulso. En el reproductor elijo **«🎯 Interpreta» › Platillo** y marco el pulso yo, a 60 BPM, contando 1-2-3-4.
+
+[[ritmos:b1]]
+
 ### ✏️ Une con una línea
 | Parte | | Qué hace |
 |---|---|---|

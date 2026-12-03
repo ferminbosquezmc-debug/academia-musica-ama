@@ -33,6 +33,11 @@ Los bateristas también usan **sonidos de la batería**: «**bum**» para el bom
 - ☐ **Ejercicio 4:** bombo en la «a» del 1 y del 3: el bombo «empuja» hacia el pulso siguiente.
 - ☐ **Pie solo:** 1 minuto de golpes de bombo en negras y en corcheas, sin las manos, para fortalecer el pie.
 
+### 🎵 Interpreto · El bombo con la banda
+En el reproductor elijo el **ritmo básico #7** y toco **«🎯 Interpreta» › Bombo**: la plataforma toca las manos y yo el pie. Empiezo a 60 BPM; cuando me sale limpio tres veces seguidas, subo 5 BPM.
+
+[[ritmos:b7]]
+
 ### ✏️ Escribe
 - Escribe con sílabas: negra, dos corcheas, tresillo, cuatro semicorcheas: ________________________
 - ¿Con qué técnica tengo más fuerza en el bombo: talón abajo o talón arriba? ______

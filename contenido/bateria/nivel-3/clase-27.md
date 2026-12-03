@@ -33,6 +33,11 @@ Las **notas fantasma** («ghost notes») son golpes **muy suaves** en el redobla
 - ☐ **Drag:** 8 drags lentos, cuidando que las dos notas de adorno sean suaves.
 - ☐ **Me grabo** y escucho: ¿se nota la diferencia entre acentos y fantasmas?
 
+### 🎵 Interpreto · Rock con fantasmas
+Con el **ritmo básico #2** del reproductor a 60 BPM: 4 compases del ritmo normal y 4 con notas fantasma en la «a» del 2 y en la «e» del 3, sin parar. Los acentos, fuertes; los fantasmas, muy suaves.
+
+[[ritmos:b2]]
+
 ### ✏️ Escribe
 - ¿Cómo se escribe una nota fantasma? ______
 - ¿Cuántas notas de adorno tiene un flam? ______ ¿Y un drag? ______

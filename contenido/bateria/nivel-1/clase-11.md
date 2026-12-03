@@ -63,6 +63,11 @@ Es el **Ritmo básico #3** con un solo cambio: el bombo agrega otro golpe en la 
 
 - ☐ **Ritmo básico #4:** 8 compases a 70 BPM; después 3 compases de #4 + relleno + crash.
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **ritmo básico #4** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - La fórmula de la escala mayor: ____ – ____ – ____ – ____ – ____ – ____ – ____
 - Ordena del más agudo al más grave: tom de piso, tom 1, redoblante, tom 2: ______________________

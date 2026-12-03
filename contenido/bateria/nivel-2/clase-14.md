@@ -33,6 +33,9 @@ El **primer golpe** de cada tresillo lleva un **acento**: así se siente dónde 
 - ☐ **Con el bombo:** bombo en cada pulso, tresillos en el redoblante.
 - ☐ Mi tempo limpio en tresillos: ______ BPM.
 
+### 🎵 Interpreto · Tresillos con el pulso
+Con el metrónomo a 60 BPM, sin parar: 4 compases de corcheas («ti-ti») y 4 de tresillos («tri-o-la») en el redoblante, con el **bombo en cada pulso** y el acento en el primero de cada grupo.
+
 ### ✏️ Escribe
 - ¿Cuántas notas tiene un tresillo? ______ ¿Cuánto dura un tresillo de corcheas? ______
 - Escribe las manos de dos compases de tresillos: ________________________________

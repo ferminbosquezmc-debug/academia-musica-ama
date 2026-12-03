@@ -26,6 +26,11 @@
 - ☐ **Dembow** a 90 BPM: primero solo el bombo en los 4 pulsos; luego agrego el redoblante.
 - ☐ **Cambio de estilo:** 4 compases de rock, 4 de ska y 4 de one drop, sin detenerme.
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **reggae (one drop)** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - ¿Qué diferencia hay entre contratiempo y síncopa? ______________________
 - En el one drop, ¿en qué pulso caen juntos el bombo y el aro? ______

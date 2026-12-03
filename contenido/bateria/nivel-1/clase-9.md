@@ -59,6 +59,11 @@ Es el **Ritmo básico #2** con un solo cambio: el bombo agrega un golpe en la **
 [[oido:acor]]
 
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **ritmo básico #3** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 Marca con ● dónde va el bombo en el Ritmo básico #3:
 

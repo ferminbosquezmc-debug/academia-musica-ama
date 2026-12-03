@@ -35,6 +35,11 @@ Monto siempre **en el mismo orden**, así no olvido nada:
 
 [[ritmos:funk,reggae,bossa,cumbia]]
 
+### ✏️ Escribe
+- Conviene montar el kit siempre en el mismo ______ para no olvidar nada.
+- Si me equivoco en el concierto, ______.
+- Una canción se memoriza por ______: intro, estrofa, coro y final.
+
 ### 🏠 Mi tarea
 - ☐ Toco el programa completo una vez al día.
 - ☐ Preparo mi equipo: baquetas de repuesto, llave de afinar y tapones.

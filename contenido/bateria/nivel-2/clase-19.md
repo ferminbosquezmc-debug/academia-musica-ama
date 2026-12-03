@@ -38,6 +38,11 @@ Pruebo los fills también en la batería digital, tocando las piezas en la panta
 
 [[bateria-digital]]
 
+### 🎵 Interpreto · Ritmo y fill
+Con el **ritmo básico #2** del reproductor a 60 BPM toco 3 compases de ritmo y 1 compás con fill (de 1, 2 o 4 tiempos), y vuelvo a empezar con **crash y bombo juntos en el 1**. Cuatro vueltas sin parar.
+
+[[ritmos:b2]]
+
 ### ✏️ Escribe
 - ¿Dónde termina un fill? ______________________
 - Escribe las manos de un fill de 1 tiempo en semicorcheas: ____ ____ ____ ____

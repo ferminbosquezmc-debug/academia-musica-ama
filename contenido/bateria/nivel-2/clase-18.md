@@ -33,6 +33,11 @@ El secreto: el pie o el redoblante **mantienen el pulso** y la mano derecha **es
 - ☐ **Del rock al desplazamiento:** 4 compases del ritmo #2 y 4 del ejercicio [[nn:B]], sin parar.
 - ☐ **Leo signos:** escribo yo 4 compases con barras de repetición y un símil; los toco completos.
 
+### 🎵 Interpreto · Del rock al desplazamiento
+En el reproductor elijo el **ritmo básico #2** y toco **«🎯 Interpreta» › Bombo** a 60 BPM. Después, en mi batería: 4 compases del ritmo #2 y 4 del ejercicio B, sin parar.
+
+[[ritmos:b2]]
+
 ### ✏️ Escribe
 - Escribe el otro nombre: DO♯ = ______ · SI♭ = ______
 - ¿Qué indica el signo **%** dentro de un compás? ______

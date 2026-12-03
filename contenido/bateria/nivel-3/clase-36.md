@@ -37,6 +37,11 @@
 | Solo (clase 32) | toco 8 compases con plan y termino con crash y bombo |
 | Escenario (clases 35 y 36) | monto el kit, controlo los nervios y sigo si me equivoco |
 
+### ✏️ Escribe
+- En la presentación final toco ____ estilos.
+- Mi solo termina con ______ y ______ en el 1.
+- Cuando la banda acompaña una voz, toco más ______, sin tapar la voz.
+
 ### 🏠 Mi tarea
 - ☐ Toco el programa completo cada día hasta el concierto.
 - ☐ Escribo qué fue lo que más disfruté del Nivel 3 y qué quiero aprender después.

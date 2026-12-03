@@ -42,6 +42,11 @@ Empieza con la **americana**. El punto de apoyo sigue en el **primer tercio** de
 
 [[ritmos:b5,disco]]
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **ritmo básico #5** o el **disco** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - En un compás de 3/4, ¿cuántos pulsos hay? ______ ¿Qué figura vale un pulso? ______
 - ¿Qué signo indica el hi-hat abierto? ______ ¿Y el cerrado? ______

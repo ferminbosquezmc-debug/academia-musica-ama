@@ -120,5 +120,5 @@ document.addEventListener('keydown',e=>{const t=e.target;
   if(t&&t.closest&&t.closest('[data-kp]')&&(e.key==='Enter'||e.key===' ')){e.preventDefault();hit(t.closest('[data-kp]').dataset.kp);flash(t.closest('[data-kp]').dataset.kp);return}
   if(e.repeat||e.ctrlKey||e.metaKey||e.altKey)return;if(t&&(/^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(t.tagName)||t.isContentEditable))return;
   const vis=[...document.querySelectorAll('.drk')].some(k=>k.offsetParent!==null);if(!vis)return;const p=KEYS[e.key.toLowerCase()];if(p){e.preventDefault();hit(p);flash(p)}});
-return {player,kit,mount,stop,hit,RY};
+return {player,kit,mount,stop,hit,RY,ctx};
 })();

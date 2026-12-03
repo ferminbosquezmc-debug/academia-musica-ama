@@ -38,6 +38,11 @@ Toco **4 compases de ritmo** y luego **4 de solo**, una y otra vez. Mientras tan
 | Tiempos (clase 31) | paso de mitad a normal y a doble tiempo sin perder el pulso |
 | Solo (clase 32) | toco un solo de 8 compases con idea, repetición, subida y final |
 
+### ✏️ Escribe
+- «Cuatro y cuatro» es alternar ____ compases de solo con otro músico.
+- En el plan del solo, en los compases 5 y 6 sube la ______, por los toms.
+- Un solo termina con un final claro: ______ y ______ en el 1.
+
 ### 🏠 Mi tarea
 - ☐ 10 minutos al día: mi solo de 8 compases.
 - ☐ Preparo las cuatro pruebas de la evaluación.

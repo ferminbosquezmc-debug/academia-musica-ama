@@ -31,6 +31,11 @@ El **shuffle** tiene un balanceo «largo-corto». Sale del **tresillo**: de las 
 - ☐ **Del tresillo al shuffle:** 2 compases de tresillos completos en el hi-hat y 2 compases quitando la nota del medio.
 - ☐ **Shuffle** completo a 80 BPM, 8 compases.
 
+### 🎵 Interpreto · Toco con la banda
+En el reproductor de esta clase elijo el **shuffle** y toco **«🎯 Interpreta»**: elijo mi parte (bombo, redoblante o platillo), la toco en el botón grande y la plataforma toca el resto. Empiezo a **60 BPM**; cuando me sale limpio **tres veces seguidas**, subo **5 BPM**.
+
+Después toco el ritmo completo en mi batería junto al reproductor, 4 compases sin parar.
+
 ### ✏️ Escribe
 - Una negra con puntillo dura ______ pulsos. Una corchea con puntillo dura ______ de pulso.
 - ¿Qué nota del tresillo **no** se toca en el shuffle? ______
