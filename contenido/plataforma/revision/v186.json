@@ -1,0 +1,24 @@
+{
+ "version": "v186 (candidata · SMI-10)",
+ "orden": "SMI-10: G1-30 (opción B), canto N2 y N3 con ejemplos sonoros, Laboratorio y micrófono",
+ "puntos": [
+  {"grupo": "Guitarra · Nivel 1", "id": "g-c10", "titulo": "Clase 10: preparo la clase 11 (seis notas nuevas)", "ruta": "Guitarra · Nivel 1 · Clase 10 · Practicar", "clase": "0-0guitarra-c10", "paso": 2, "vertodo": true, "sel": "#ml-fb-c10p",
+   "revisar": ["Mástil con DO, RE, MI, FA, SOL y LA (5.ª, 4.ª y 3.ª cuerda)", "▶ suena de la más grave a la más aguda; de MI a FA hay 1 traste (semitono)", "«Encuentra la nota» funciona", "No exige memorizar: es preparación"]},
+  {"grupo": "Guitarra · Nivel 1", "id": "g-c10t", "titulo": "Clase 10: línea nueva en «Mi tarea»", "ruta": "Guitarra · Nivel 1 · Clase 10 · Entregar", "clase": "0-0guitarra-c10", "paso": 4, "entrega": true,
+   "revisar": ["«5 minutos: exploro las seis notas nuevas… para la clase 11»", "La clase 11 y su video siguen iguales"]},
+  {"grupo": "Canto · Nivel 2", "id": "c-c13", "titulo": "Clase 13: pasos cromáticos que suenan", "ruta": "Canto · Nivel 2 · Clase 13 · Practicar", "clase": "1-0canto-0", "paso": 2, "vertodo": true, "sel": ".vz",
+   "revisar": ["DO–DO♯–RE y MI–MI♭–RE: cada nota con nombre y color", "▶ ilumina la nota que suena", "«👂 Escucha» explica el semitono"]},
+  {"grupo": "Canto · Nivel 2", "id": "c-c18", "titulo": "Clase 18: puntillo y corchea", "ruta": "Canto · Nivel 2 · Clase 18 · Practicar", "clase": "1-0canto-5", "paso": 2, "vertodo": true, "sel": ".vz",
+   "revisar": ["DO dura 3 tiempos; MI 1½ y RE ½", "La explicación coincide con lo que suena"]},
+  {"grupo": "Canto · Nivel 2", "id": "c-c22", "titulo": "Clase 22: voz alta y voz baja de C–F–G–C", "ruta": "Canto · Nivel 2 · Clase 22 · Practicar", "clase": "1-0canto-9", "paso": 2, "vertodo": true, "sel": ".vz",
+   "revisar": ["Voz alta MI–FA–RE–MI y voz baja DO–DO–SI–DO", "Cada nota pertenece a su acorde"]},
+  {"grupo": "Canto · Nivel 3", "id": "c-c29", "titulo": "Clase 29: frase abierta, frase cerrada y la séptima que resuelve", "ruta": "Canto · Nivel 3 · Clase 29 · Practicar", "clase": "2-0canto-4", "paso": 2, "vertodo": true, "sel": ".vz",
+   "revisar": ["Termina en RE (abierta) y en DO (cerrada)", "FA → MI y SI → DO en G7 → C"]},
+  {"grupo": "Canto · Nivel 3", "id": "c-c31", "titulo": "Clase 31: «Estrellita» en DO y en RE", "ruta": "Canto · Nivel 3 · Clase 31 · Practicar", "clase": "2-0canto-6", "paso": 2, "vertodo": true, "sel": ".vz",
+   "revisar": ["La misma melodía un tono más arriba", "Explica qué es transportar"]},
+  {"grupo": "Laboratorio", "id": "lab-bajo", "titulo": "Afinador: bajo de 5 cuerdas", "ruta": "Laboratorio · Afinador · Bajo", "vista": "lab", "modo": "[data-li=\"bajo\"]", "sel": ".vz-af",
+   "revisar": ["Sonidos de referencia: SI (5.ª), MI, LA, RE y SOL", "Aviso «Si tu bajo es de 4 cuerdas, omite la cuerda SI»", "El texto invita al afinador con micrófono y mantiene el enlace a VibraVoice", "Si retiras el permiso del micrófono o sales con «Volver», se apaga y avisa"]},
+  {"grupo": "Accesibilidad", "id": "a-fz", "titulo": "Letra A++ en la clase 10 de guitarra", "ruta": "Guitarra · Nivel 1 · Clase 10 · Practicar (A++)", "clase": "0-0guitarra-c10", "paso": 2, "vertodo": true, "fz": 2, "sel": "#ml-fb-c10p",
+   "revisar": ["Nada se corta ni se sale de la pantalla", "Los botones se tocan con facilidad"]}
+ ]
+}

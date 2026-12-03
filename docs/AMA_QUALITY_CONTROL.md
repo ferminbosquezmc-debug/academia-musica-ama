@@ -239,3 +239,11 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-03 | Bloques J-1, B-1 y C-1 | candidata v185 | Regresión de 360 pasos frente a v184 (solo cambian bajo, batería y canto, más el número de oído aleatorio de cada clase 1); A, A+ y A++ a 375 px en las 108 clases; botones de 44 px; consola; láminas y producción; script repetible; 108 `.md` iguales a la plataforma; revisión directa 21/21 | 0 desbordes, 0 errores | Probada |
 | 2026-12-03 | Bloques J-1, B-1 y C-1 | copia de prueba v185 | Revisión del director: diez pruebas desde su teléfono, incluido el reconocimiento de afinación con voz humana real | Satisfactorias; aprobó y autorizó publicar | **Aprobada** (director) |
 | 2026-12-03 | Bloques J-1, B-1 y C-1 | v185 publicada | Viva antes = v184 local; v185 regenerada = probada (byte a byte); viva después contiene la v185; sin rastros del Modo de Revisión; 20 reglas conservadas | Correcto | Aprobada (director) |
+| 2026-12-03 | SMI-10 | v186 | Clase 10 de guitarra: `[[mastil-c10p]]` en el paso 2, suena DO-RE-MI-FA-SOL-LA (48-57), «Encuentra la nota» 10/10 con estado propio; clase 11 sin cambios | Correcto | Probada |
+| 2026-12-03 | SMI-10 | v186 | Canto c13, c18, c22, c29 y c31: 7 tarjetas con notas visibles, «Escucha» y ▶ que ilumina la nota | Correcto | Probada |
+| 2026-12-03 | SMI-10 | v186 | Regresión de 360 pasos contra v185 | Solo cambian las clases previstas; 0 errores | Probada |
+| 2026-12-03 | SMI-10 | v186 | 375 px con A y A++; botones ≥ 44 px | 0 desbordes | Probada |
+| 2026-12-03 | SMI-10 | v186 | Bajo, batería y canto (prueba funcional de v185) sobre v186 | Todo correcto | Probada |
+| 2026-12-03 | SMI-10 | v186 | Laboratorio: afinador de bajo con SI (5.ª), texto del afinador; micrófono negado, retirado a mitad y al cambiar de vista | Correcto, se apaga y avisa | Probada |
+| 2026-12-03 | SMI-10 | v186 | Auditoría de las 180 clases (video, oído, sonido, interactivo, preguntas, evidencia, texto alternativo) | 180/180 | Probada |
+| 2026-12-03 | SMI-10 | v186 | Registro, ingreso, recuperación de acceso y permisos con cuentas reales | No ejecutable sin cuentas reales | Pendiente |
