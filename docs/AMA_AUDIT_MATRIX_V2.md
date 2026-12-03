@@ -189,7 +189,7 @@ Las evaluaciones tienen 40, 40 y 34 preguntas, y el Nivel 3 cierra con un proyec
 
 | Momento | Estado | Evidencia |
 | --- | --- | --- |
-| MOSTRAR | **Parcial** | 0 láminas y 0 fotos en los 36 módulos. 22 semanas tienen una demostración visual (esquemas SVG o HTML: generador, dosis de ruido, patrones polares, consola, EQ…). 11 semanas no tienen ninguna: N1 b5–b6, N2 b2–b6 y N3 b2–b7 |
+| MOSTRAR | **Parcial** | 0 láminas y 0 fotos en los 36 módulos. 20 de las 33 semanas tienen una demostración visual (esquemas SVG o HTML: generador, dosis de ruido, patrones polares, consola, EQ…). **13** no tienen ninguna: N1 b5–b6, N2 b2–b6 y N3 b2–b7 (corregido en SMI-12: el informe de SMI-11 decía 11) |
 | ESCUCHAR | **Débil** | Solo 3 demostraciones suenan: generador de tonos (N1 s1), ecualizador con ruido rosa (N2) y efectos reverb/delay/chorus (N2). No suenan el compresor, la compuerta, el acople, la fase, los patrones polares, la acústica de la sala ni el in-ear |
 | COMPRENDER | **Cumple** | Explicaciones claras, ejemplos de culto y evento, glosario |
 | PRACTICAR | **Parcial** | Ejercicio en las 33 semanas, pero casi siempre es elegir una opción. No hay simulación práctica de consola, ganancia ni prueba de sonido |

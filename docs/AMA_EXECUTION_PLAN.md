@@ -327,6 +327,11 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-03 | Decisión | SMI-12 autorizado (Audio Técnica). Cierres: v171 aprobada por inclusión; `subir_diseno_n1.js` sigue bloqueado; Música e IA sigue como proyecto pendiente |
+| 2026-12-03 | Modificación | SMI-12 F1: `subir_piano_eval.js` (commit bb19afe) agrega título y sección ⭐ de evaluación a piano c8, 12, 16, 24, 32 y 36; solo cambia la línea PNC; idempotente |
+| 2026-12-03 | Prueba | SMI-12 F1: comparación con v186 en el navegador: solo cambian `t` y `fin` de esas 6 clases; la sección aparece una vez en Entregar, como en guitarra y batería; bajo y canto sin cambios; 0 errores |
+| 2026-12-03 | Modificación | SMI-12 F1: tarjeta oculta de Música e IA quitada de `index.html` y respaldada en `contenido/respaldo/2026-12-03_ia-tarjeta-oculta/` |
+| 2026-12-03 | Incidencia | El informe de SMI-11 dijo «11 semanas» de Audio Técnica sin demostración visual; son **13** (N1 b5–b6, N2 b2–b6, N3 b2–b7). Corregido en `AMA_AUDIT_MATRIX_V2.md` §6 |
 | 2026-12-03 | Prueba | SMI-11 · `subir_diseno_n1.js` corregido y probado en una copia aislada (8 pruebas). Sobre la v186: 0 líneas, 0 `.md` y 0 láminas cambiadas, y salida idéntica byte a byte. Escribir sin autorización o en `publicada/`: bloqueado. Las evaluaciones faltantes de piano caen en piano (ninguna en otra carrera), con segunda pasada idéntica. Las protecciones detienen la escritura ante una lámina duplicada o un módulo ajeno. Original en `contenido/respaldo/2026-12-03_subir_diseno_n1-original/`. Sigue bloqueado. |
 | 2026-12-03 | Prueba | SMI-11 · Auditoría preliminar de Audio Técnica (solo lectura): 36 módulos abiertos en el navegador a 375 px, sin errores. Música e IA: solo títulos, oculta. Detalle en `AMA_AUDIT_MATRIX_V2.md` §6. |
 | 2026-12-03 | Modificación | **Plataforma v186 publicada** (SMI-10): versión `1796278599-2aae` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = `publicada/plataforma.html` (v185, `1796272032-1f35`). Reconstrucción `subir_mastil.js` → `subir_smi10.js` idéntica dos veces (sha256 `49fcad45…`) e igual a la candidata probada; sin Modo de Revisión. Respaldo de la v185 en `contenido/respaldo/2026-12-03_v185-antes-de-v186/`. |
@@ -472,13 +477,16 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 ## 5. Pendientes de decisión del director
 
-Depurado en SMI-11 (2026-12-03). Cerrados por estar resueltos: G1-07 (publicado en v180), SMI-06.1 (aprobada el 2026-12-02) y la corrección de `subir_diseno_n1.js` (hecha; sigue bloqueado).
+Depurado en SMI-11 y en SMI-12 (2026-12-03). Cerrados en SMI-12 por orden del director:
 
-- **v171:** cerrarla como aprobada por inclusión. Sus pruebas fueron satisfactorias (2026-11-30) y todo su contenido sigue en las versiones aprobadas v172 a v186.
-- **Bloqueo de `subir_diseno_n1.js`:** levantarlo o mantenerlo. Ya está corregido y probado; mientras siga bloqueado, solo se usa en simulación.
-- **Evaluaciones de piano:** los títulos y las secciones de evaluación en el texto de las clases 8, 12, 16, 24, 32 y 36. «Entregar» ya muestra la evaluación; esto solo iguala el texto con el `.md` y con las otras carreras. Se aplica en una candidata con `subir_diseno_n1.js --evaluaciones-faltantes`.
-- **¿Existe otra Matriz Maestra de Correcciones** además de la auditoría del 2026-11-28?
-- **Comentario de Música e IA en `index.html`:** la tarjeta está oculta en un comentario que se ve al abrir el código fuente. ¿Quitarla del archivo (moverla a `contenido/respaldo/`) hasta que se dicte la materia?
+- **v171:** cerrada como aprobada por inclusión. Sus pruebas fueron satisfactorias (2026-11-30) y todo su contenido sigue en las versiones aprobadas v172 a v186.
+- **Evaluaciones de piano** (clases 8, 12, 16, 24, 32 y 36): hechas con `subir_piano_eval.js`, un cambio específico que solo toca esas 6 clases. Entran en la candidata v187.
+- **Matriz Maestra de Correcciones:** verificado que existe una sola, `AMA_AUDIT_MATRIX_V2.md`. Se completa ahí; no se crea otra.
+- **Tarjeta oculta de Música e IA:** quitada de `index.html` (solo en la rama de trabajo; la página pública sale de `main`). Respaldo completo en `contenido/respaldo/2026-12-03_ia-tarjeta-oculta/index.html`. La materia sigue como proyecto institucional pendiente (§5.7 de CLAUDE.md).
+
+Siguen pendientes:
+
+- **Bloqueo de `subir_diseno_n1.js`:** se mantiene por orden del director. Ya está corregido y probado; solo se usa en simulación.
 - **Etapas registradas (§2):**
   - SMI-12: Audio Técnica;
   - SMI-13: Nivel 4, incluida la N4-01 (textos RVR1960 de 49 referencias, lista en `contenido/nivel-4/N4-01_referencias_pendientes.md`);
