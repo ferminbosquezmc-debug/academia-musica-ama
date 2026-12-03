@@ -58,6 +58,16 @@ Cuando el director autoriza un **bloque** de intervenciones:
 6. **Siempre requieren autorización expresa:** publicar una versión oficial, integrar en `main`, modificar recursos audiovisuales, eliminar originales, cambiar el currículo aprobado, tocar otras carreras fuera del alcance, cambiar reglas de cuentas, seguridad o bases de datos, ejecutar `subir_diseno_n1.js` y hacer cambios estructurales importantes.
 7. Se entrega **un único informe consolidado** al final del bloque.
 
+### 1.2 Etapas institucionales pendientes (registradas en SMI-11, 2026-12-03)
+
+No se quitan de la planificación ni se pierden al resumir conversaciones; cada una empieza solo con autorización expresa del director. Detalle y estado en `AMA_EXECUTION_PLAN.md` §2.
+
+- **SMI-12:** Audio Técnica.
+- **SMI-13:** enriquecimiento académico, bíblico y espiritual del Nivel 4.
+- **SMI-14:** actualización de videos, láminas, guiones y recursos audiovisuales (incluye el video de la clase 1).
+- **SMI-15:** pruebas reales de cuentas estudiantiles, alojamiento y seguridad.
+- **SMI-16:** auditoría de cierre y aprobación institucional definitiva.
+
 ## 2. Principios educativos (en toda clase, carrera y edad)
 
 Cada procedimiento debe hacer la educación:

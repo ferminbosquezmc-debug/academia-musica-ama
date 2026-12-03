@@ -17,6 +17,18 @@ En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4),
 
 ## 2. Órdenes
 
+### Etapas institucionales pendientes (registradas por orden del director, SMI-11, 2026-12-03)
+
+**Permanentes en la planificación:** no se quitan de este plan ni se pierden al resumir conversaciones. Cada etapa empieza solo con la autorización expresa del director.
+
+| Etapa | Contenido | Estado |
+| --- | --- | --- |
+| **SMI-12** | Audio Técnica: intervención pedagógica de la carrera, a partir de la auditoría preliminar de SMI-11 | Preparada (auditoría de solo lectura hecha); espera autorización |
+| **SMI-13** | Enriquecimiento académico, bíblico y espiritual del Nivel 4 (incluye N4-01: textos RVR1960 que entrega el director) | Pendiente |
+| **SMI-14** | Actualización de videos, láminas, guiones y recursos audiovisuales (incluye el video de la clase 1, G1-15). Hasta su autorización, §3.1 de `CLAUDE.md` sigue vigente y `ama-production-system` es de solo lectura | Pendiente |
+| **SMI-15** | Pruebas reales de cuentas estudiantiles, alojamiento (A2) y seguridad: registro, ingreso, recuperación de acceso, permisos de la base | Pendiente |
+| **SMI-16** | Auditoría de cierre y aprobación institucional definitiva | Pendiente |
+
 ### Bloques J-1 (Bajo), B-1 (Batería) y C-1 (Canto), niveles 1 a 3 (Aprobados por el director y publicados en v185)
 
 - **Autorizados** por el director el 2026-12-03 en ejecución semiautónoma (§1.1), junto con el cierre documental de la digitación de Sol.
