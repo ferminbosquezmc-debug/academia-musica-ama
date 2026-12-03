@@ -4,12 +4,17 @@
       ([[mastil-c10p]], copia de [[mastil-c11n]] con estado propio) y una línea en «🏠 Mi tarea». La clase 11 y su video no cambian.
    2) Canto N2 y N3: ejemplos sonoros con notas visibles ([[escuchar:…]]) y una explicación breve de qué escuchar, en clases que no tenían
       demostración sonora (13, 18, 22, 29 y 31). Solo amplían lo que la clase ya enseña: no cambian el currículo ni contradicen los videos.
+   3) Laboratorio › Afinador (smi10.js): el bajo agrega la 5.ª cuerda (SI) y el texto ya no dice que falta el afinador con micrófono.
    Con --repo también actualiza los .md. No toca láminas, videos ni la base. */
 const fs = require('fs'), path = require('path');
 const [IN, OUT] = process.argv.slice(2), R = path.join(__dirname, '..'), REPO = process.argv.includes('--repo');
 if (!IN || !OUT) { console.error('Uso: node subir_smi10.js IN OUT [--repo]'); process.exit(1); }
 let t = fs.readFileSync(IN, 'utf8');
 if (!t.includes("'mastil-c10p'")) throw new Error('Falta [[mastil-c10p]] en el mástil: corre antes subir_mastil.js');
+const lee = f => fs.readFileSync(path.join(__dirname, f), 'utf8').replace(/\r\n/g, '\n');
+{ const INI = '/* ===== SMI-10 (2026-12-03): módulos ===== */', FIN = '/* ===== /SMI-10 ===== */', ANC = '/* ===== /J-1 B-1 C-1 ===== */', MOD = INI + '\n' + lee('smi10.js');
+  const a = t.indexOf(INI); if (a >= 0) { const b = t.indexOf(FIN, a); t = t.slice(0, a) + MOD + FIN + t.slice(b + FIN.length); }
+  else { if (t.split(ANC).length !== 2) throw new Error('Esperaba un solo final de J-1 B-1 C-1'); t = t.replace(ANC, ANC + '\n' + MOD + FIN); } }
 function clase(arr, n) { const g0 = t.indexOf('const ' + arr + '=['); if (g0 < 0) throw new Error('No encuentro ' + arr);
   const re = new RegExp('\\{"n": ?' + n + ',', 'g'); re.lastIndex = g0; const m = re.exec(t); if (!m) throw new Error('No encuentro la clase ' + n + ' en ' + arr);
   const re2 = new RegExp('\\{"n": ?' + (n + 1) + ',', 'g'); re2.lastIndex = m.index + 5; const m2 = re2.exec(t), lim = t.indexOf('}]', m.index);
