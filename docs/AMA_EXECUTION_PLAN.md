@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-02 · plataforma v184 (bloques G-3 y P-2) · `main` al día con la rama de trabajo
+Actualizado: 2026-12-03 · plataforma v184 publicada; candidata v185 (bloques J-1, B-1 y C-1) en revisión
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -16,6 +16,20 @@ Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y ni
 En paralelo, si el director lo pide: los guiones y videos del paso «Ver» (A4), por carrera y nivel. Avance: el video de Guitarra N1 clase 3 está aprobado (2026-12-02); la clase 1 espera la decisión del director (G1-15).
 
 ## 2. Órdenes
+
+### Bloques J-1 (Bajo), B-1 (Batería) y C-1 (Canto), niveles 1 a 3 (Desarrollados y probados; candidata v185, espera la aprobación del director)
+
+- **Autorizados** por el director el 2026-12-03 en ejecución semiautónoma (§1.1), junto con el cierre documental de la digitación de Sol.
+- **J-1 · Bajo:**
+  - `mastil.js` admite el bajo de 5 cuerdas (`bajo: true`): cuerdas SOL–RE–LA–MI–SI (1.ª a 5.ª), sonido real, nombres «4.ª (MI)», dedos por posición (`dedoP`) y aviso «Si tu bajo es de 4 cuerdas, omite la cuerda SI»;
+  - mástiles con notas y dedos de cada lámina: c3 (cuerdas al aire), c4 (MI–FA–SOL), c6 (LA–SI–DO), c7 (RE–MI–FA), c10 (SI–DO–RE), c11 (escala de Do), c14 (raíz y quinta), c16 (SOL mayor móvil), c18 (arpegios C y G), c19 (Am y Dm);
+  - 🎵 y ✏️ que faltaban, hechos con la práctica y las preguntas de repaso de cada clase;
+  - **defecto heredado corregido:** las clases 8 y 12 traían, además de las suyas, secciones de evaluación de piano y de batería (`evaluaciones.js` las unía por título). Se cargan desde sus `.md`, que estaban bien. No se tocó `subir_diseno_n1.js`.
+- **B-1 · Batería:** `interpreta.js` agrega «🎯 Interpreta» a cada reproductor: un compás de clics, la plataforma toca el ritmo sin la parte elegida y el estudiante la toca en un botón grande (o Espacio/Enter); resultado con golpes a tiempo, golpes de más y si va adelantado o atrasado; regla AMA de 3 veces limpio para subir 5 BPM. 🎵 que faltaban (las clases con taller, evaluación o ensayo ya lo cubren); ✏️ que faltaban en N3; c12 recupera su evaluación final.
+- **C-1 · Canto:** `voz.js`: el solfeo `[[escuchar:…]]` muestra cada nota con su color y nombre y la ilumina al sonar; «🎤 Canto y compruebo» (afinada ✓, alta ↑, baja ↓, cualquier octava) y afinador en vivo en Laboratorio › Afinador. El micrófono se usa con permiso, se analiza en el teléfono, no se graba ni se envía y se apaga al terminar o salir. ✏️ en las clases 13 a 36.
+- **Sin hacer, con motivo:** «más explicación en N2 y N3» de canto (contenido nuevo: requiere texto o aprobación del director); 🎵 de bajo c35–c36 y batería c16, c20, c23, c24, c28, c32, c34–c36 (ya tienen taller, evaluación, ensayo o presentación).
+- **Impacto audiovisual:** COMPLEMENTARIA. Ninguna lámina, video ni sistema de producción cambia (carpetas de láminas sin cambios en git; huella de guitarra `09fb45363311`; producción `e0bc8cc`, 0 cambios).
+- **Candidata v185:** cadena de la v184 y después `subir_jbc.js` (repetible). Revisión directa: 21 puntos en 10 grupos por carrera y nivel (`revision/v185.json`), copia de prueba versión `1796258403-eed1`.
 
 ### Bloques G-3 (Guitarra: consolidación) y P-2 (Piano: consolidación integral) (Aprobados por el director y publicados en v184)
 
@@ -300,6 +314,9 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-03 | Modificación | Bloques J-1, B-1 y C-1: candidata v185 en la copia de prueba privada con 21 puntos de revisión directa (versión `1796258403-eed1`). No se publicó la oficial ni se tocó `main` |
+| 2026-12-03 | Incidencia | Bajo c8 y c12 mostraban secciones de evaluación de piano («Himno de la alegría» con la mano derecha) y de batería, y batería c12 no mostraba la suya: venía de `evaluaciones.js` (unión por título) desde la v163. Corregido en `subir_jbc.js` cargando las tres clases desde sus `.md` |
+| 2026-12-03 | Decisión | El director aprobó el cierre documental de la digitación de Sol y autorizó los bloques de Bajo, Batería y Canto (N1 a N3). Pidió un informe sin ejecutar sobre G1-30, N4-01 y la sección 🎵 de piano c26 y c35 |
 | 2026-12-02 | Decisión | Digitación de la escala de Sol (guitarra, c15): el director decidió conservar la de la lámina `G2_escala_sol` (dedo 1 en el traste 2, 2 en el 3, 4 en el 4). La plataforma ya la usa: sin cambios en la lámina, el mástil ni la v184 |
 | 2026-12-02 | Decisión | El director autorizó integrar la v184 en `main` («integra en main»): avance rápido desde la rama de trabajo, sin force |
 | 2026-12-02 | Modificación | **Plataforma v184 publicada** (bloques G-3 y P-2): versión `1796255764-fd8c` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = v183 local; v184 regenerada desde `publicada/` = la candidata probada (`ed00f66f5a6478ba…`); respaldo de la v183 en `contenido/respaldo/2026-12-02_v183-antes-de-v184/`. Después: viva = `publicada/plataforma.html`; sin rastros del Modo de Revisión. Láminas y producción sin cambios |
@@ -433,6 +450,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 ## 5. Pendientes de decisión del director
 
+- G1-30 (carga de la clase 11 de guitarra), N4-01 (versión RVR1960 y texto de los versículos de los módulos 1 y 3) y 🎵 de piano c26 y c35: informe entregado el 2026-12-03, sin ejecutar.
+- Canto: «más explicación en N2 y N3» (contenido nuevo).
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación formal de la v171 (G1-C01-PILOTO): sus pruebas en el teléfono fueron satisfactorias el 2026-11-30 y la v172 que la perfecciona está aprobada, pero falta la palabra del director sobre la v171.
 - La orden para G1-07 (G1-RITMO), propuesta en SMI-04.

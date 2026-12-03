@@ -1,0 +1,293 @@
+{
+ "version": "v185 (candidata · bloques J-1, B-1 y C-1)",
+ "orden": "Bloques J-1 (bajo), B-1 (batería) y C-1 (canto), niveles 1 a 3",
+ "puntos": [
+  {
+   "grupo": "Bajo · Nivel 1",
+   "id": "j-c3",
+   "titulo": "Clase 3: las 5 cuerdas al aire",
+   "ruta": "Bajo · Nivel 1 · Clase 3 · Leer",
+   "clase": "0-0bajo-2",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j3",
+   "revisar": [
+    "Mástil de 5 cuerdas: SI–MI–LA–RE–SOL",
+    "«Las 5 cuerdas al aire» suena de la más grave a la más aguda",
+    "«Encuentra la nota» y aviso del bajo de 4 cuerdas"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 1",
+   "id": "j-c4",
+   "titulo": "Clase 4: MI, FA y SOL en la cuerda MI",
+   "ruta": "Bajo · Nivel 1 · Clase 4 · Leer",
+   "clase": "0-0bajo-3",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j4",
+   "revisar": [
+    "FA dedo 1 (traste 1) y SOL dedo 3 (traste 3)",
+    "Coincide con la lámina de la clave de fa"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 1",
+   "id": "j-c6",
+   "titulo": "Clases 6, 7 y 10: cuerdas LA, RE y SI",
+   "ruta": "Bajo · Nivel 1 · Clase 6 · Leer",
+   "clase": "0-0bajo-5",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j6",
+   "revisar": [
+    "Cuerda LA: SI dedo 2, DO dedo 3 (igual en la clase 7 con RE, MI, FA)",
+    "Clase 10: SI, DO dedo 1, RE dedo 3; semitono y tono"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 1",
+   "id": "j-c11",
+   "titulo": "Clase 11: la escala de Do",
+   "ruta": "Bajo · Nivel 1 · Clase 11 · Leer",
+   "clase": "0-0bajo-10",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j11",
+   "revisar": [
+    "DO y RE en la cuerda SI, MI–FA–SOL en MI, LA–SI–DO en LA",
+    "La escala suena subiendo y bajando",
+    "Coincide con la lámina"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 1",
+   "id": "j-musica",
+   "titulo": "«🎵 Interpreto» nuevos (clases 1, 2, 3, 5, 6, 7, 9, 10 y 11)",
+   "ruta": "Bajo · Nivel 1 · Clase 2 · Practicar",
+   "clase": "0-0bajo-1",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "Tocar con el reproductor de ritmos a 60 BPM",
+    "Tienen sentido para cada clase"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 1",
+   "id": "j-eval",
+   "titulo": "Clases 8 y 12: sin evaluaciones de piano ni de batería",
+   "ruta": "Bajo · Nivel 1 · Clase 12 · Entregar",
+   "clase": "0-0bajo-11",
+   "paso": 4,
+   "vertodo": true,
+   "sel": "#ent",
+   "revisar": [
+    "Solo aparece la evaluación propia del bajo",
+    "«✏️ Escribe» nuevo en las clases 2, 8 y 12"
+   ],
+   "entrega": true
+  },
+  {
+   "grupo": "Bajo · Nivel 2",
+   "id": "j-c14",
+   "titulo": "Clase 14: raíz y quinta",
+   "ruta": "Bajo · Nivel 2 · Clase 14 · Leer",
+   "clase": "1-0bajo-1",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j14",
+   "revisar": [
+    "C, G, F y Am con su quinta",
+    "Dedo 1 en la raíz; dedo «3/4» en la quinta"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 2",
+   "id": "j-c16",
+   "titulo": "Clase 16: escala mayor móvil (SOL mayor)",
+   "ruta": "Bajo · Nivel 2 · Clase 16 · Leer",
+   "clase": "1-0bajo-3",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j16",
+   "revisar": [
+    "Raíz con el dedo 2, un dedo por traste",
+    "FA♯ en la cuerda RE, traste 4"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 2",
+   "id": "j-c18",
+   "titulo": "Clases 18 y 19: arpegios mayor y menor",
+   "ruta": "Bajo · Nivel 2 · Clase 18 · Leer",
+   "clase": "1-0bajo-5",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j18",
+   "revisar": [
+    "C y G: 1–3–5–8 con dedos 2, 1, 4, 4",
+    "Clase 19: Am y Dm con dedos 1, 4, 3, 3"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 2",
+   "id": "j-n2",
+   "titulo": "«🎵» y «✏️» nuevos del Nivel 2",
+   "ruta": "Bajo · Nivel 2 · Clase 22 · Practicar",
+   "clase": "1-0bajo-9",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "🎵 en las clases 13, 14, 17 y 22",
+    "✏️ en las clases 15, 16 y 18 a 24"
+   ]
+  },
+  {
+   "grupo": "Bajo · Nivel 3",
+   "id": "j-n3",
+   "titulo": "«🎵» y «✏️» nuevos del Nivel 3",
+   "ruta": "Bajo · Nivel 3 · Clase 29 · Practicar",
+   "clase": "2-0bajo-4",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "🎵 en las clases 25, 26, 27, 29, 30, 31, 33 y 34",
+    "✏️ en las clases 26 a 36"
+   ]
+  },
+  {
+   "grupo": "Batería · Nivel 1",
+   "id": "b-int",
+   "titulo": "«🎯 Interpreta» en el reproductor de ritmos",
+   "ruta": "Batería · Nivel 1 · Clase 5 · Leer",
+   "clase": "0-0bateria-4",
+   "paso": 1,
+   "vertodo": true,
+   "sel": ".drp .dri",
+   "revisar": [
+    "Elijo bombo, redoblante o platillo y lo toco en el botón grande",
+    "Un compás de clics de entrada; la plataforma toca el resto",
+    "Resultado: golpes a tiempo, de más, adelantado o atrasado; racha de 3 para subir 5 BPM"
+   ]
+  },
+  {
+   "grupo": "Batería · Nivel 1",
+   "id": "b-n1",
+   "titulo": "«🎵 Interpreto» nuevos (clases 1, 2, 3, 5, 6, 7, 9 y 11)",
+   "ruta": "Batería · Nivel 1 · Clase 1 · Practicar",
+   "clase": "0-0bateria-0",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "Clase 1: «Mi primer bombo»",
+    "Clases 2 y 3: el pulso en el platillo y el redoblante en el 2 y el 4"
+   ]
+  },
+  {
+   "grupo": "Batería · Nivel 1",
+   "id": "b-eval",
+   "titulo": "Clase 12: su evaluación final",
+   "ruta": "Batería · Nivel 1 · Clase 12 · Entregar",
+   "clase": "0-0bateria-11",
+   "paso": 4,
+   "vertodo": true,
+   "sel": "#ent",
+   "revisar": [
+    "Aparece «Evaluación final del Nivel 1» de batería"
+   ],
+   "entrega": true
+  },
+  {
+   "grupo": "Batería · Nivel 2",
+   "id": "b-n2",
+   "titulo": "«🎵 Interpreto» nuevos del Nivel 2",
+   "ruta": "Batería · Nivel 2 · Clase 22 · Practicar",
+   "clase": "1-0bateria-9",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "Clases 13, 14, 17, 18, 19, 21 y 22",
+    "Clase 22: tocar el bombo del ritmo #7 con «Interpreta»"
+   ]
+  },
+  {
+   "grupo": "Batería · Nivel 3",
+   "id": "b-n3",
+   "titulo": "«🎵» y «✏️» nuevos del Nivel 3",
+   "ruta": "Batería · Nivel 3 · Clase 30 · Practicar",
+   "clase": "2-0bateria-5",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "🎵 en las clases 25, 26, 27, 29, 30, 31 y 33",
+    "✏️ en las clases 28, 32, 34, 35 y 36"
+   ]
+  },
+  {
+   "grupo": "Canto · Nivel 1",
+   "id": "c-solfeo",
+   "titulo": "Solfeo que se ve y «🎤 Canto y compruebo»",
+   "ruta": "Canto · Nivel 1 · Clase 4 · Practicar",
+   "clase": "0-0canto-3",
+   "paso": 2,
+   "vertodo": true,
+   "sel": ".vz",
+   "revisar": [
+    "Cada nota con su nombre y color; se ilumina mientras suena",
+    "«Canto y compruebo»: afinada ✓, alta ↑ o baja ↓ (cualquier octava)",
+    "Aviso: el sonido no se graba ni se envía"
+   ]
+  },
+  {
+   "grupo": "Canto · Nivel 1",
+   "id": "c-afinador",
+   "titulo": "Afinador con micrófono (Laboratorio)",
+   "ruta": "Laboratorio · Afinador",
+   "sel": ".vz-af",
+   "revisar": [
+    "Nota, octava, Hz y cents, con flecha y texto",
+    "Se apaga con «Apagar» o al salir"
+   ],
+   "vista": "lab"
+  },
+  {
+   "grupo": "Canto · Nivel 2",
+   "id": "c-n2",
+   "titulo": "«✏️ Escribe» nuevos del Nivel 2 (clases 13 a 24)",
+   "ruta": "Canto · Nivel 2 · Clase 21 · Practicar",
+   "clase": "1-0canto-8",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "Tres preguntas por clase, tomadas de lo que enseña la clase"
+   ]
+  },
+  {
+   "grupo": "Canto · Nivel 3",
+   "id": "c-n3",
+   "titulo": "«✏️ Escribe» nuevos del Nivel 3 (clases 25 a 36)",
+   "ruta": "Canto · Nivel 3 · Clase 35 · Practicar",
+   "clase": "2-0canto-10",
+   "paso": 2,
+   "vertodo": true,
+   "revisar": [
+    "Clase 35: la regla de salud vocal (parar y consultar a un especialista)"
+   ]
+  },
+  {
+   "grupo": "A++ · nada se sale",
+   "id": "a-j19",
+   "titulo": "Bajo clase 19 con A++",
+   "ruta": "Bajo · Nivel 2 · Clase 19 · Leer · A++",
+   "clase": "1-0bajo-6",
+   "paso": 1,
+   "vertodo": true,
+   "sel": "#ml-fb-j19",
+   "revisar": [
+    "El mástil (trastes 5 a 8) se desplaza sin salirse"
+   ],
+   "fz": 2
+  }
+ ]
+}
