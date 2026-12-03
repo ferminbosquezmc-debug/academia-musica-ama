@@ -260,3 +260,5 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-03 | SMI-12 | v187 | Publicación oficial `1796302529-f4ea` sin `capabilities` | 20 reglas conservadas; la viva es igual a la v187; sin Modo de Revisión | Aprobada (director, SMI-12) |
 | 2026-12-03 | SMI-12 | v187 | Copia `contenido/audio-tecnica/` = plataforma | Coincide (36 módulos, 207 temas, 211 lecciones) | Probada |
 | 2026-12-03 | SMI-13 | v187 | Diez pruebas representativas del director desde su teléfono, incluida la validación sonora del AMA Audio Lab | Satisfactorias | Aprobada (director, SMI-13) |
+| 2026-12-03 | SMI-13 | v187 | Nivel 4: plataforma (`n4plan`) = repositorio en las 24 clases | 24/24 idénticas | Probada |
+| 2026-12-03 | SMI-13 | — | Referencias bíblicas: 82 (33 citadas literalmente, 49 pendientes = lista N4-01) | Coinciden | Probada |
