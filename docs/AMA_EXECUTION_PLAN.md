@@ -1,6 +1,6 @@
 # Plan de ejecución AMA
 
-Actualizado: 2026-12-03 · plataforma v185 publicada (bloques J-1, B-1 y C-1); candidata v186 (SMI-10) en la copia de prueba, sin publicar
+Actualizado: 2026-12-03 · plataforma v186 publicada (SMI-10, aprobada); SMI-11 en curso
 
 Base: Prompt Maestro §13 y §16. Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las órdenes se preparan y se ejecutan con las Skills `/ama-auditar`, `/ama-crear`, `/ama-actualizar` y `/ama-validar` (ver `CLAUDE.md` §0). Se trabaja con órdenes por curso, nivel y clase. Antes de cada orden se presenta un plan breve, y no se ejecuta nada sin la autorización del director. No se avanza solo a otra clase.
 
@@ -315,6 +315,8 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 
 | Fecha | Tipo | Detalle |
 | --- | --- | --- |
+| 2026-12-03 | Modificación | **Plataforma v186 publicada** (SMI-10): versión `1796278599-2aae` del artifact oficial, sin pasar `capabilities` (20 reglas conservadas). Antes: viva = `publicada/plataforma.html` (v185, `1796272032-1f35`). Reconstrucción `subir_mastil.js` → `subir_smi10.js` idéntica dos veces (sha256 `49fcad45…`) e igual a la candidata probada; sin Modo de Revisión. Respaldo de la v185 en `contenido/respaldo/2026-12-03_v185-antes-de-v186/`. |
+| 2026-12-03 | Decisión | SMI-11: el director aprobó formalmente la v186 (nueve pruebas desde su teléfono) y autorizó publicarla, corregir `subir_diseno_n1.js` con condiciones, revisar pendientes, auditar Audio Técnica en solo lectura (preparación de SMI-12) y registrar las etapas SMI-12 a SMI-16. El video de la clase 1 pasa a SMI-14. |
 | 2026-12-03 | Prueba | SMI-10 · auditoría final: 180 clases renderizadas sin errores (todas con video, oído, sonido o interactivo, ≥3 preguntas, evidencia en Entregar y «¿Lo logré?»; 0 imágenes sin texto alternativo); Laboratorio (6 herramientas); micrófono (permiso negado, retirado y cambio de vista); progresión y guardado en las 5 carreras; 13 láminas publicadas comparadas con el repo: mismo contenido (solo cambia el final de línea CRLF); `ama-production-system` sin cambios (`e0bc8cc`). No se pudo probar: registro e ingreso reales, recuperación de acceso y permisos con cuentas reales (identidad de claude.ai; no se crean estudiantes de prueba). |
 | 2026-12-03 | Incidencia | `subir_diseno_n1.js` (bloqueado) auditado en una copia aislada: sobre la v185 cambiaría 5 líneas (quita `[[acordes-c10]]` y `[[kbac-p10]]`, duplica «Cinco formas de tocar FA», vuelve a poner la evaluación de piano en bajo/batería c8 y c12) y sobrescribiría 114 láminas (31 de guitarra, 39 de bajo, 40 de piano, 4 de canto) con copias de `diseno/muestra/`. Sigue bloqueado; estrategia propuesta en el informe SMI-10. |
 | 2026-12-03 | Modificación | SMI-10 · candidata v186 en la copia de prueba privada (versión `1796273490-23ae`, 9 puntos de revisión directa; la oficial sigue en v185): G1-30 opción B (clase 10 de guitarra con `[[mastil-c10p]]` y una línea en la tarea; clase 11 y su video sin cambios); canto c13, c18, c22, c29 y c31 con 7 ejemplos sonoros y «👂 Escucha»; Laboratorio: afinador de bajo con la 5.ª cuerda (SI) y texto al día; el micrófono se apaga si se retira el permiso o al cambiar de vista. Lista N4-01 en `contenido/nivel-4/N4-01_referencias_pendientes.md` (49 referencias sin texto). Commits `91836fa`, `e6ec812`, `7d0e5f4`. |
@@ -457,7 +459,6 @@ Registro de modificaciones, decisiones, incidencias y pruebas. Lo más nuevo va 
 ## 5. Pendientes de decisión del director
 
 - N4-01: los textos RVR1960 de 49 referencias bíblicas (lista en `contenido/nivel-4/N4-01_referencias_pendientes.md`).
-- Aprobar la candidata v186 (SMI-10) para publicarla e integrarla en `main`.
 - Autorizar la corrección segura de `subir_diseno_n1.js` (estrategia en el informe SMI-10).
 - ¿Existe otra Matriz Maestra de Correcciones además de la auditoría del 2026-11-28?
 - La aprobación formal de la v171 (G1-C01-PILOTO): sus pruebas en el teléfono fueron satisfactorias el 2026-11-30 y la v172 que la perfecciona está aprobada, pero falta la palabra del director sobre la v171.

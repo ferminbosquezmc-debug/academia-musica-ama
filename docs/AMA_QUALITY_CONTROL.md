@@ -247,3 +247,6 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-03 | SMI-10 | v186 | Laboratorio: afinador de bajo con SI (5.ª), texto del afinador; micrófono negado, retirado a mitad y al cambiar de vista | Correcto, se apaga y avisa | Probada |
 | 2026-12-03 | SMI-10 | v186 | Auditoría de las 180 clases (video, oído, sonido, interactivo, preguntas, evidencia, texto alternativo) | 180/180 | Probada |
 | 2026-12-03 | SMI-10 | v186 | Registro, ingreso, recuperación de acceso y permisos con cuentas reales | No ejecutable sin cuentas reales | Pendiente |
+| 2026-12-03 | SMI-11 | v186 | Reconstrucción dos veces (`subir_mastil.js` → `subir_smi10.js`) | Idéntica (sha256 `49fcad45…`) e igual a la candidata probada | Probada |
+| 2026-12-03 | SMI-11 | v186 | Versión viva antes de publicar = `publicada/plataforma.html` (v185) | Igual, sin el envoltorio del artifact | Probada |
+| 2026-12-03 | SMI-11 | v186 | Publicación oficial `1796278599-2aae` sin `capabilities` | 20 reglas conservadas; la viva es igual a la v186; sin Modo de Revisión | Aprobada (director, SMI-11) |
