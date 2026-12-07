@@ -1,0 +1,71 @@
+{
+ "version": "v188 (candidata · SMI-13 Control B)",
+ "orden": "SMI-13 Control B: Centro de Desarrollo Integral AMA en el Nivel 4 (H01–H08 y práctica H05 con 150 casos). Aditivo, sin guardar datos, sin nota y sin el banco de evaluación",
+ "puntos": [
+  {
+   "grupo": "Nivel 4 · Centro de Desarrollo Integral",
+   "id": "cdi-portada",
+   "titulo": "Tarjeta del Centro en la portada del Nivel 4",
+   "ruta": "Formación Ministerial · antes de «Plan de estudios»",
+   "vista": "n4",
+   "sel": "[data-cdi=\"\"]",
+   "revisar": [
+    "Aparece la tarjeta «🧭 Centro de Desarrollo Integral AMA» con el botón «Abrir el Centro de Desarrollo Integral»",
+    "Dice que es práctica libre, sin nota y que no se guarda nada",
+    "El resto de la portada del Nivel 4 no cambió"
+   ]
+  },
+  {
+   "grupo": "Nivel 4 · Centro de Desarrollo Integral",
+   "id": "cdi-menu",
+   "titulo": "Menú de las ocho herramientas",
+   "ruta": "Formación Ministerial · Abrir el Centro de Desarrollo Integral",
+   "vista": "cdi",
+   "revisar": [
+    "Se ven H01 a H08 con sus nombres aprobados y una línea de explicación",
+    "El aviso dice que lo escrito no se guarda ni se envía y se borra al salir",
+    "«Volver a Formación Ministerial» siempre visible"
+   ]
+  },
+  {
+   "grupo": "Nivel 4 · Centro de Desarrollo Integral",
+   "id": "cdi-h05",
+   "titulo": "H05 · Laboratorio de Situaciones (150 casos)",
+   "ruta": "Centro de Desarrollo Integral · H05",
+   "vista": "cdi",
+   "revisar": [
+    "Toca H05: elige clase y ámbito (empresarial, comercial, ministerial, educativo, familiar o comunitario)",
+    "Al elegir una opción aparece su explicación y si es la recomendada; «Intentar de nuevo» limpia sin penalización",
+    "«Ver la explicación de todas las opciones» muestra las cuatro, con la recomendada señalada en texto",
+    "«🔊 Escuchar el caso» lo lee con la voz del teléfono",
+    "No hay nota ni puntaje"
+   ]
+  },
+  {
+   "grupo": "Nivel 4 · Centro de Desarrollo Integral",
+   "id": "cdi-h01-h08",
+   "titulo": "H01–H04 y H06–H08",
+   "ruta": "Centro de Desarrollo Integral · cada herramienta",
+   "vista": "cdi",
+   "revisar": [
+    "H02: el radar aparece solo con los ocho ejes respondidos del 1 al 4; N/A no cuenta como cero",
+    "H03: si se marca «Sí» en maltrato o represalias, aparece primero la orientación de protección",
+    "H04: «Métodos de tus clases» muestra PAUSA, ESCUCHAR y los cuatro pasos tal como están en las clases 5, 7 y 8",
+    "H08: el TFI se llama «Proyecto de Investigación Aplicada, Desarrollo Integral y Legado» y dice que no es la entrega oficial",
+    "«Descargar los campos elegidos» solo baja lo marcado; «Limpiar» pide confirmación"
+   ]
+  },
+  {
+   "grupo": "Nivel 4 · Centro de Desarrollo Integral",
+   "id": "cdi-clases",
+   "titulo": "«Practica esta clase» dentro de cada clase",
+   "ruta": "Nivel 4 · cualquier clase · antes de «Marcar clase como completada»",
+   "vista": "n4",
+   "revisar": [
+    "Abre por ejemplo la clase 5: aparecen H04 y H05",
+    "Al entrar desde la clase, H05 ya tiene elegida esa clase y el botón dice «Volver a la clase 5»",
+    "El texto de la clase y tus respuestas guardadas no cambiaron"
+   ]
+  }
+ ]
+}
