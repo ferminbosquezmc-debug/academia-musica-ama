@@ -1,0 +1,14 @@
+# AMA · SMI-13.12.04 — Guía de integración H05
+Estado: banco complementario y demostrador independiente, sujeto a aprobación. Diseño .03 aprobado por el director. No autoriza implementación, push, merge, publicación, modificaciones DB ni audiovisuales.
+
+## Alcance
+150 guiones ficticios: 24 competencias × 6 variantes de contexto = 144, más 6 casos avanzados (uno por módulo y uno por contexto). Las opciones y retroalimentaciones se comparten entre variantes equivalentes; no son competencias independientes. Cada guion: ID estable, clase, competencia, ámbito, dificultad, enunciado, 4 alternativas, clave recomendada, explicación de las 4 opciones, transferencia, protección, versión y trazabilidad. El JSON es fuente de datos complementaria; Markdown es lectura humana, HTML es demostración local. Mantener los casos de fichas y repositorio como inventario separado; cotejar y reconciliar por ID y objetivo antes de integrar. No sustituir ni borrar por similitud. La clase 21 utiliza el título aprobado v1.1.
+
+## Uso
+Virtual: seleccionar clase y ámbito, leer, elegir, recibir retroalimentación, reintentar libremente; reflexión de transferencia opcional sin captura de texto en demo. Presencial: facilitador usa el mismo guion y criterios, discusión individual o grupal ficticia; no solicitar relatos personales. Escuchar: narración y transcripción pendientes SMI-14, sin producir audios. Mostrar: enunciado y alternativas; comprender: retroalimentación por opción; practicar: decisión y transferencia.
+
+## Integración lógica
+Leer JSON, validar caseId/version y relación con la clase; no depender de orden de opciones. Distinguir practice de evaluación .05: no calificación ni certificación por selección en H05. Respuestas alternativas razonadas y seguras pueden evaluarse por humanos bajo rúbrica común. No almacenar historias, nombres ni datos privados; no transmitir respuestas ni crear telemetría. Prototipo no tiene backend, cuentas, temporizador, datos reales ni persistencia. Los casos de protección son formativos, no servicios de denuncia; si hay riesgo priorizar seguridad y ayuda competente, no forzar mediación. No calificar creencias, personalidad o estado emocional. Revisión pedagógica, jurídica y salvaguarda pendiente antes de publicación.
+
+## Criterios para integración futura
+Preservar fuentes y métodos literales PAUSA, ESCUCHAR, C.L.A.R.O., P.A.C.E., T.R.A.N.S.M.I.T.I.R.; no inventar siglas. Confirmar 24 clases y seis contextos; clave única recomendada y devolución de todas las opciones; practicar de nuevo sin penalización; filtros sin resultados con mensaje; lectura a 375px y texto ampliado; teclado/foco; equivalencia de dificultad y competencia por ámbito; casos de abuso con ruta separada. Evaluar con usuarios ficticios y pruebas humanas antes de publicar. Integración del banco formal de evaluaciones queda para .05, auditoría bibliográfica y académica para .06 y paquete definitivo para .07.

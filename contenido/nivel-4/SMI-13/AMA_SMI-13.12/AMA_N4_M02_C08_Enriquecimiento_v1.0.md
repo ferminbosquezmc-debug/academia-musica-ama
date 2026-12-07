@@ -1,0 +1,82 @@
+# AMA · SMI-13.12.02 · M02-C08
+## Resiliencia y madurez emocional
+Diplomado en Formación Integral y Cultura de Servicio AMA | v1.0 | 4 de diciembre de 2026
+
+Estado: desarrollo complementario para aprobación, incluye cierre del módulo 2. No sustituye `contenido/nivel-4/modulo-2/clase-8.md`. Base cotejada: Documento Maestro y Matriz de Enriquecimiento del paquete original, C08; inventario bíblico original; Documento Maestro v1.1. C01–C07 aprobadas. Preservar texto completo, seis objetivos, pregunta detonante y siete opciones, herramienta de cuatro pasos, tres actividades, cinco preguntas de reflexión, evidencia Plan de acción, lector y PDF. Cotejo literal con repositorio pendiente.
+
+## 1. Propósito y objetivos originales
+Fortalecer la capacidad del participante para enfrentar cambios, pérdidas, dificultades, errores y temporadas de presión, desarrollando resiliencia, flexibilidad emocional y una actitud responsable frente a los desafíos de la vida y del servicio.
+- Comprender el concepto de resiliencia y su relación con la madurez emocional.
+- Identificar factores personales y relacionales que ayudan a enfrentar las dificultades.
+- Reconocer respuestas poco saludables ante los cambios y las frustraciones.
+- Desarrollar estrategias para recuperarse después de una experiencia difícil.
+- Identificar cuándo necesita apoyo y cómo solicitarlo.
+- Elaborar un plan personal de respuesta ante situaciones emocionalmente desafiantes.
+
+Pregunta detonante original: ¿Qué haces cuando una situación difícil cambia tus planes, afecta tus emociones o te obliga a comenzar de nuevo? Opciones originales (selección múltiple): me adapto y busco alternativas; necesito tiempo para procesar lo sucedido; me cuesta aceptar los cambios; me desanimo y pierdo motivación; busco apoyo en personas de confianza; intento resolverlo todo sin ayuda; aprendo de la experiencia y continúo. Reflexión original: describir una situación en la que tuvo que recuperarse emocionalmente. Ofrecer caso ficticio y derecho a omitir información privada; no interpretar opciones como prueba clínica.
+
+## 2. Enseñanza complementaria: núcleo
+### 2.1 Resiliencia y flexibilidad
+Para esta clase, entender la resiliencia como un proceso de adaptación frente a dificultades, apoyado por recursos personales, sociales y del entorno. No equivale a no sufrir, volver a la situación anterior inmediatamente, soportarlo todo o resolverlo sin ayuda. Una pérdida puede requerir duelo y tiempo; no todas las experiencias producen crecimiento ni es obligatorio extraer una enseñanza positiva de ellas. Adaptarse también puede significar cambiar de objetivo, descansar, renegociar una responsabilidad o abandonar un entorno dañino. No presentar un plazo universal de recuperación.
+Ejemplo: una actividad se cancela. El estudiante distingue la pérdida de oportunidad de su valor personal (C01), reconoce frustración (C05), examina sus interpretaciones (C04) y decide qué puede reorganizar (C07).
+### 2.2 Perdón, reconciliación y límites
+En el marco cristiano, el perdón puede ser una convicción y un proceso personal. No equivale a negar el daño, renunciar a la justicia, retirar una denuncia, restaurar automáticamente la confianza ni continuar una relación insegura. La reconciliación exige condiciones de seguridad, voluntad y cambios verificables; no debe imponerse. En otros contextos, se puede trabajar reparación, límites y convivencia sin exigir creencias ni perdón. Distinguir conflicto ordinario de abuso. Ante amenazas o acoso priorizar seguridad, apoyo y canales adecuados; no exigir confrontación directa ni mediación. Una persona puede expresar con respeto: «No puedo asumir esa tarea adicional; puedo colaborar en esta otra fecha». La responsabilidad sobre el daño corresponde a quien lo causa.
+### 2.3 Redes de apoyo y madurez
+Conservar el principio original: «Buscar ayuda también es una expresión de madurez». Diferenciar apoyo afectivo (escuchar), práctico (compartir tareas), informativo (orientar) y profesional (atención dentro de competencias). Pedir ayuda de forma concreta, con un plazo y respetando la disponibilidad de la otra persona. No convertir al líder, mentor o compañero en terapeuta. Si el malestar es intenso, persistente o interfiere significativamente con la vida diaria, sugerir atención de un profesional cualificado. Si hay peligro inmediato, acudir a los servicios de emergencia locales. La oración y el acompañamiento espiritual pueden ser recursos voluntarios de quienes los valoran, nunca sustitutos de atención profesional ni requisito académico.
+### 2.4 Prevención de la sobrecarga y equilibrio
+En esta clase introducir la sostenibilidad; profundizar en C23. Observar compromisos, recursos, descanso, familia, trabajo, salud y tiempo personal. La sobrecarga no depende únicamente de la actitud del individuo: revisar distribución de tareas, claridad de roles, apoyo y condiciones organizacionales. No utilizar cansancio o irritabilidad como diagnóstico de agotamiento. Proponer un ajuste viable: acordar rotaciones, reservar descansos, renegociar plazos o pedir refuerzo. El objetivo del servicio no justifica sacrificar indefinidamente el bienestar de las personas. La generosidad responsable integra contribuir y permitir que otros contribuyan.
+
+## 3. Herramienta original: los cuatro pasos para recuperarme
+El paquete confirma el nombre, pero no contiene las definiciones literales de los cuatro pasos. Recuperarlas de la clase original y conservar su orden y significado. No sustituirlas por otro método. Como apoyo independiente al ejercicio, proponer estas preguntas: ¿qué cambió y qué necesito atender ahora?, ¿qué alternativas son viables?, ¿qué apoyo o límite necesito?, ¿qué acción revisaré y cuándo? No presentarlas como definición original de los cuatro pasos. Conectar PAUSA y ESCUCHAR de C05 y C07, sin redefinirlos. Si hay riesgo o daño, priorizar protección y ayuda.
+
+## 4. Aplicaciones universales
+- Ministerial: una pausa obligada impide participar en un ensayo; acordar relevo, respetar la recuperación y mantener contacto si se desea.
+- Profesional: se cancela un proyecto; revisar recursos, aclarar expectativas y distribuir la nueva carga sin culpar automáticamente al equipo.
+- Educativa: un estudiante no alcanza un objetivo; solicita retroalimentación, identifica una estrategia de estudio y acuerda un plazo razonable.
+- Comunitaria: se retiran voluntarios de una actividad; reducir alcance, reorganizar funciones y solicitar apoyo sin presionar a quienes necesitan descansar.
+- Familiar (complemento): ante un cambio de horarios, conversar sobre necesidades y acordar responsabilidades realistas. No evaluar la intimidad familiar.
+
+## 5. Actividades originales ampliadas
+### A. Mi experiencia de resiliencia · H04
+Registro voluntario: situación (real elegida o ficticia); cambio o pérdida; emoción (opcional); recursos disponibles; alternativas; apoyo o límite necesario; siguiente acción. Ejemplo ficticio: una actividad se cancela por falta de recursos; reconozco decepción; consulto al equipo; propongo una versión reducida; revisamos en una semana. No exigir experiencias traumáticas. No recopilar ni calificar el diario. Prototipo sin persistencia por defecto, controles de copiar y limpiar por decisión del participante.
+### B. Cuando las circunstancias cambian · H05
+Usar C08-01 de sección 6. Pedir que identifique qué cambió, qué no puede controlar, qué recursos necesita y qué alternativa protege a las personas. Evaluar razonamiento, no emociones declaradas.
+### C. Mi red de apoyo · H04/H08
+Campos privados u opcionales: tipo de apoyo (afectivo, práctico, orientación, profesional); recurso o rol disponible (sin nombres ni contactos obligatorios); solicitud concreta; alternativa si no está disponible. Ejemplo: pedir a un coordinador que redistribuya dos tareas esta semana, consultar a un profesional si se requiere. No enviar información a terceros ni exigir contacto con alguien inseguro.
+### D. Plan personal de crecimiento · H08
+Consolidar actividades previas C05–C07: situación objetivo; conducta observable; ajuste de carga o límite; recurso de apoyo; fecha de revisión; criterio de logro. Ejemplo: durante dos semanas revisar la agenda antes de aceptar otra tarea, acordar una rotación con el equipo y verificar que el acuerdo se cumple. Si no resulta viable, adaptar el plan sin convertir el incumplimiento en juicio sobre el valor personal. Conectar al proyecto final en C24.
+### E. Radar del Servidor AMA · H02
+Reutilizar el instrumento introducido en C04, mismo conjunto de ítems y escala de frecuencia 1–4 más N/A. Ofrecer registro intermedio voluntario y comparación solo entre respuestas válidas de la misma dimensión; N/A no es cero. No obtener una nota global, interpretar como diagnóstico o mostrar a terceros. Mantener la comparación en sesión o exportación manual hasta autorización de persistencia. No exigir mejora numérica.
+
+## 6. Laboratorio de Situaciones AMA
+### C08-01 — Cuando los planes cambian
+Una persona tiene tres tareas y un compañero se ausenta. El coordinador le solicita asumir dos tareas adicionales, aunque ya dispone de poco tiempo para descansar. Variantes: congregación, proyecto empresarial, feria educativa, jornada comunitaria. No hay emergencia inmediata.
+A. Aceptar todo para demostrar compromiso: puede incrementar la sobrecarga y ocultar la necesidad real de recursos.
+B. Culpar públicamente al compañero: no resuelve el problema y presupone sus motivos.
+C. Revisar prioridades y recursos, explicar la disponibilidad, solicitar apoyo y acordar una alternativa: respuesta constructiva; integra flexibilidad, límites y cooperación.
+D. Abandonar sin comunicar nada cuando es posible avisar: dificulta reorganizar; una retirada segura puede ser necesaria en otros contextos, pero aquí se puede acordar una transición.
+Retroalimentación por opción; permitir reintento. Pregunta complementaria: ¿qué cambios de organización reducirían la sobrecarga del equipo?
+### C08-02 — Reparación sin exposición al daño
+Una persona ha recibido insultos reiterados de un responsable y se le pide volver a trabajar a solas con él para demostrar que ha perdonado. Opciones: aceptar por obligación; buscar venganza; establecer límites, buscar apoyo independiente y utilizar canales seguros sin obligación de reconciliarse (constructiva); responsabilizarse por haber sufrido los insultos. Explicar que la protección y la rendición de cuentas no contradicen la madurez y que no se debe exigir una conversación directa en condiciones inseguras. Variantes por contexto sin detalles gráficos. No pedir revelar casos reales.
+
+## 7. Fundamentación bíblica y bibliográfica
+Originales: Romanos 5:3–4 (perseverancia y esperanza en el contexto de la fe); Filipenses 4:12–13 (Pablo habla de aprender a vivir en abundancia y necesidad, no promesa de éxito ilimitado); 2 Corintios 4:8–9 (dificultades del ministerio apostólico y esperanza, no obligación de soportar abuso). Los tres figuran como texto pendiente en el inventario. Complemento aprobado Gálatas 6:2–5 (apoyo mutuo y responsabilidad personal, sin contradicción); Romanos 5:3–4 ya existe, no duplicar. Notas pedagógicas, no citas literales RVR1960. Cotejar contexto y permisos antes de reproducir.
+Biblioteca consultada, páginas físicas del PDF: Adam Grant, Dar y recibir, p. 169: ejemplo de apoyo entre docentes y significado de su contribución durante una etapa de agotamiento; no presentar mentoría como tratamiento. Stephen R. Covey, Los 7 hábitos de la gente altamente efectiva, p. 185: renovación equilibrada en dimensiones física, espiritual, mental y social/emocional; adaptación formativa no clínica. Kain Ramsay y David Bejarano, Libro para la creación de metas, p. 10: reflexión sobre equilibrio entre trabajo y vida personal; no adoptar una clasificación rígida ni atribuir todo estrés a desequilibrios personales. Ejercicios AMA originales. Fuentes complementarias aprobadas OMS (salud mental en el trabajo), SAMHSA (seguridad, elección y apoyo) y Gross (regulación emocional): revisar textos y referencias precisas en SMI-13.12.06; no atribuirles resultados no comprobados. APA 7 definitiva pendiente.
+
+## 8. MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR
+MOSTRAR: láminas candidatas «Reacción y respuesta», «Red de apoyo» y «Equilibrio y recursos», más «Cuatro pasos para recuperarme» únicamente después de cotejar su contenido original. ESCUCHAR: texto candidato para narración complementaria (no guion final ni producción): «Recuperarnos no significa que tengamos que hacerlo todo solos. Podemos necesitar tiempo, descanso y apoyo. Ante un cambio, reconocer lo que ocurrió y elegir una acción viable también es una expresión de madurez». COMPRENDER: resiliencia, adaptación, límites, apoyo y sostenibilidad. PRACTICAR: caso, red de apoyo, plan de acción y radar voluntario. Mantener recursos originales lector y PDF. SMI-14 reserva guiones finales, locuciones, láminas, sincronización y renders.
+
+## 9. Evidencia de aprendizaje y rúbrica C08
+Conservar las cinco preguntas originales y la evidencia Plan de acción. Complemento: caso ficticio de cambio de horario y sobrecarga; elaborar un plan de respuesta. Preguntas complementarias: ¿qué cambió?, ¿qué recursos y alternativas existen?, ¿qué límite o apoyo sería pertinente?, ¿qué acción y plazo propones?, ¿cómo revisarás el resultado? Rúbrica 100: comprensión de resiliencia y adaptación 25; análisis de circunstancias y alternativas 25; límites y apoyos adecuados 25; plan observable y revisable 25. Cada criterio: 25 completo y argumentado, 18 suficiente con omisiones menores, 10 parcial, 0 sin evidencia; retroalimentación y reintento. No calificar experiencias íntimas, perdón, creencias, radar ni diario. Cotejar literalidad de preguntas antes de integrar.
+
+## 10. Evaluación integradora y cierre Módulo 2
+Conservar evaluación original que valora reconocimiento de patrones, análisis de reacciones, aplicación de herramientas y avances en las relaciones. Operacionalizar mediante evidencia académica sin exigir revelaciones personales ni calificar salud emocional.
+Título propuesto: «Mi plan de crecimiento emocional: comprender, responder y recuperarme».
+Caso común ficticio: se modifica una actividad de equipo, otra persona recibe la responsabilidad que esperaba el participante, alguien señala un error y el equipo necesita reorganizar tareas. El estudiante presenta cuatro apartados: (C05) distinguir situación, emoción posible, pensamiento, impulso y conducta y proponer autorregulación; (C06) diferenciar comparación y envidia de conductas perjudiciales, sin etiquetar, y plantear cooperación; (C07) distinguir hechos, opinión y descalificación y proponer una respuesta respetuosa y segura; (C08) formular alternativas, red de apoyo, límites y plan revisable. Puede elegir contexto ministerial, profesional, educativo o comunitario. Rúbrica: 25 puntos por apartado, con anclajes 25/18/10/0 como en C08. Ofrecer corrección y nueva entrega. No duplicar esta evidencia en el proyecto final ni contarla dos veces. Forma parte del 30% de evaluaciones integradoras de los seis módulos; no fijar subponderaciones no aprobadas. Mantener evaluación global 20/30/30/20 y mínimo 80/100. El radar intermedio y el diario son voluntarios y no evaluables. La aprobación de esta propuesta cierra el desarrollo complementario de M02, no la validación tecnológica ni la certificación.
+
+## 11. Principios formativos
+Original: «Buscar ayuda también es una expresión de madurez».
+Complementos propuestos: «Ser resiliente no significa soportarlo todo; también significa reconocer cuándo necesitamos cambiar, descansar o pedir ayuda». «Recuperarse no es regresar obligatoriamente al mismo lugar, sino encontrar una manera segura y responsable de continuar». «La cultura de servicio debe cuidar también a quienes sirven».
+
+## 12. Trazabilidad y controles
+C08: SMI-13.3 (perdón, límites, agotamiento, equilibrio, espiritualidad y salud emocional, resiliencia y apoyo), SMI-13.7 C08, SMI-13.9 H02/H04/H05/H08; conexión C23 para sostenibilidad. Conservar estructura y recursos originales. Pendiente: definiciones exactas de cuatro pasos, cinco preguntas originales, cotejo del contenido completo, revisión bíblica y científica, APA 7, accesibilidad y pruebas técnicas. Los nuevos casos, rúbricas y actividades son complementos sujetos a aprobación. No se modificó repositorio, plataforma, datos, audiovisuales ni AMA_PRODUCTION_SYSTEM; no se utilizó Claude. Siguiente: módulo 3, C09 — La vida espiritual de quien sirve.

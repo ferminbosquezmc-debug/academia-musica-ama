@@ -231,19 +231,23 @@ Norma obligatoria del director (SMI-07.1, 2026-12-02). Este es el texto único; 
 - **Contenido:** solo con un plan aprobado por el director. Las herramientas se nombran de forma genérica; las marcas solo como ejemplo.
 
 ### 5.8 Nivel 4 · ARPA | Formación Ministerial
-- **Qué es:** el Diplomado en Formación Integral del Músico y Líder Ministerial. Tiene 6 módulos y 24 clases (`c1` a `c24`, numeración corrida) y dos vías de ingreso: académica y ministerial. Es formación de liderazgo y de servicio, no de técnica musical, y no lleva revisión musical.
+- **Qué es:** el **Diplomado en Formación Integral y Cultura de Servicio AMA** (nombre adoptado por el director el 2026-12-07, SMI-13.12.07; nombre anterior: «Diplomado en Formación Integral del Músico y Líder Ministerial»). Tiene 6 módulos y 24 clases (`c1` a `c24`, numeración corrida) y dos vías de ingreso: académica y ministerial. Es formación de liderazgo y de servicio para seis ámbitos (empresarial, comercial, ministerial, educativo, familiar y comunitario), no de técnica musical, y no lleva revisión musical.
+- **Clase 21:** se titula «Historia, raíces y cultura del servicio» (título anterior: «Historia de la música cristiana y nuestras raíces»). Conserva su contenido histórico y musical original.
 - **Solo contenido del director:**
-  - se usa **exclusivamente** lo que el director entrega;
+  - se usa **exclusivamente** lo que el director entrega o declara autorizado. El 2026-12-07 declaró contenido institucional autorizado lo aprobado en SMI-13.12: fichas curriculares, ampliaciones, las ocho herramientas H01–H08 del Centro de Desarrollo Integral AMA, las 150 simulaciones H05, rúbricas y documentos (`contenido/nivel-4/SMI-13/`). Esta autorización no sustituye los permisos de propiedad intelectual de terceros;
   - no se inventan objetivos, textos, preguntas, actividades, evaluaciones ni citas;
   - lo que falta queda como espacio vacío hasta que él lo entregue.
 - **Fundamento bíblico:**
   - versión **Reina-Valera 1960 (RVR1960)**;
   - las citas se copian tal como las entrega el director, con libro, capítulo y versículo;
-  - no se parafrasean ni se cambian por otra versión.
+  - no se parafrasean ni se cambian por otra versión;
+  - las 33 citas literales ya publicadas se conservan en sus archivos de origen; no se reproducen citas literales nuevas sin permiso del titular. En las ampliaciones se usan la referencia, una explicación propia rotulada como tal y enlaces autorizados. La conciliación y los 19 rótulos por revisar están en `contenido/nivel-4/SMI-13/Conciliacion_biblica.md`.
 - **Formato:** se respeta la estructura de secciones de cada clase tal como la entrega el director (por ejemplo: propósito, objetivos, pregunta detonante, fundamento bíblico, desarrollo, aplicación, actividad, reflexión, evidencia). Cada clase se guarda como un solo campo `md` en `n4plan/aN`.
 - **Datos:** viven en la base del artifact (`n4plan`, `n4sol`, `n4mat`, `n4est`, `n4resp`), con sus reglas de acceso. La copia de texto está en `contenido/nivel-4/`. Si se edita aquí, también hay que cargarla en Administración.
 - **Identidad visual:** vino y oro, con las variables `--wine`, `--wine2` y `--wineb`, además del dorado institucional.
 - **Lector de voz:** con control de velocidad. Hay PDF por clase y por módulo.
+- **Centro de Desarrollo Integral AMA (H01–H08):** herramientas de práctica sin nota; no guardan ni envían lo que se escribe hasta que SMI-15 apruebe la persistencia. H05 es práctica libre (150 casos). El TFI vive dentro de H08; no hay novena herramienta.
+- **Evaluación formal:** el banco de preguntas con sus respuestas, las calificaciones y la certificación quedan fuera de todo recurso accesible al estudiante hasta SMI-15.
 
 ## 6. Carreras, asignaturas y niveles nuevos
 

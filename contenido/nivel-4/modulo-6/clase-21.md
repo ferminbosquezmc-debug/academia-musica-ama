@@ -1,4 +1,4 @@
-# ARPA – Nivel 4 · Módulo 6 · Clase 21: Historia de la música cristiana y nuestras raíces
+# ARPA – Nivel 4 · Módulo 6 · Clase 21: Historia, raíces y cultura del servicio
 
 Copia del contenido publicado en la plataforma del estudiante (`n4plan/a6`, clase `c21`). En la plataforma, cada línea de «____» es un espacio donde el estudiante escribe su respuesta (también dentro de las tablas), cada «☐» es una casilla y las tablas con «☐» se marcan por fila; las respuestas se guardan en su cuenta.
 

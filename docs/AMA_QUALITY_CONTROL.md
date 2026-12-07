@@ -260,3 +260,4 @@ El modo no cambia la progresión, las evaluaciones, el guardado de los estudiant
 | 2026-12-03 | SMI-12 | v187 | Publicación oficial `1796302529-f4ea` sin `capabilities` | 20 reglas conservadas; la viva es igual a la v187; sin Modo de Revisión | Aprobada (director, SMI-12) |
 | 2026-12-03 | SMI-12 | v187 | Copia `contenido/audio-tecnica/` = plataforma | Coincide (36 módulos, 207 temas, 211 lecciones) | Probada |
 | 2026-12-03 | SMI-13 | v187 | Diez pruebas representativas del director desde su teléfono, incluida la validación sonora del AMA Audio Lab | Satisfactorias | Aprobada (director, SMI-13) |
+| 2026-12-07 | SMI-13 B | v188 cand. + copia de revisión | Red bloqueada y sin base de datos; 24 clases a 375 px; 8 herramientas; H05; capa solo en la copia; `localStorage`; consola; comparación con v187 | Sin desbordes; 19 ⚠️; nada guardado; 0 errores; solo cambia lo autorizado | Desarrollada (pendiente Control C y aprobación del director) |

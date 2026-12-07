@@ -1,0 +1,33 @@
+# AMA · Acta de consolidación y precedencia
+Fecha: 7 de diciembre de 2026. SMI-13.12.07.
+
+## Aprobaciones registradas en conversación
+- SMI-13.10: documento rector de 279 decisiones (con solapamientos; no 279 temas independientes). SMI-13.11: prompt inicial, sustituido para la intervención por el presente control maestro.
+- SMI-13.12.01: denominación vigente: **Diplomado en Formación Integral y Cultura de Servicio AMA**.
+- SMI-13.12.02: C01–C24, seis módulos y evaluaciones integradoras aprobados; C21 v1.1 y nuevo título aprobados; C24 aprobada junto con .02.A.
+- SMI-13.12.02.A: 18 lineamientos, orientación empresarial/comercial, núcleo único, virtual asincrónica a ritmo propio principal, presencial corporativa, seis meses recomendados, 150 horas reloj provisionales, TFI, sustentación y preparación para alianzas. Dos líneas institucionales: musical e integral/empresarial, sistema de calidad compartido.
+- SMI-13.12.03: ocho familias H01–H08, nombre Centro de Desarrollo Integral AMA, demostrador y privacidad aprobados como diseño.
+- SMI-13.12.04: 150 guiones, 600 alternativas con retroalimentación, seis ámbitos, práctica H05 y protección aprobados como diseño.
+- SMI-13.12.05: reglamento, evaluación, recuperación, TFI, sustentación y certificación aprobados como diseño, no autorización de emisión.
+- SMI-13.12.06: auditoría documental parcial y bloqueos aprobados; las verificaciones pendientes continúan abiertas.
+- SMI-13.12.07: mandato expreso de generar paquete y prompt. Única intervención autorizada de Claude Code: **Control A, diagnóstico de solo lectura**. No equivale a autorización de B, C o D.
+
+## Orden de autoridad y vigencia
+1. La instrucción expresa de la dirección más reciente y las restricciones de preservación prevalecen. Las aprobaciones curriculares no autorizan implementación.
+2. El repositorio completo, una vez identificado, es fuente literal de las enseñanzas originales, métodos y recursos; no reconstruir a partir de resúmenes. El ZIP original de ocho documentos sirve para cotejo estructural, no reemplaza el contenido literal completo.
+3. Documento maestro v1.1 y fichas vigentes son la base del enriquecimiento. Mantener títulos originales excepto C21: **Historia, raíces y cultura del servicio**; C21 v1.1 prevalece sobre C21 v1.0 y sobre encabezados/índices anteriores. Mantener contenido histórico y musical como parte del enfoque integral levítico y cultural para todo público, sin equiparar roles antiguos y actuales. El antiguo nombre se conserva como antecedente.
+4. .02.A complementa todas las clases: aplicación empresarial/comercial, modalidad y carga, TFI y alianzas. No multiplicar tareas obligatorias por elegir un contexto. Las modalidades presenciales y virtuales comparten resultados, rúbricas y requisitos. Seis meses es recomendación, no plazo rígido ni garantía. 150 horas = 48 enseñanza + 48 práctica + 24 integradoras + 30 TFI; pendiente de piloto, no horas de contacto ni créditos oficiales.
+5. .03 define H01–H08; .04 añade banco de práctica, sin sustituir casos originales; .05 prevalece en reglamento, cálculo y certificación. El **Trabajo Final Integrador: Proyecto de Investigación Aplicada, Desarrollo Integral y Legado** formaliza el proyecto anterior de C24 «Mi Proyecto de Desarrollo Integral y Legado». Mantener el plan de doce meses, sus apartados, y denominaciones anteriores como historial; no exigir su ejecución para graduarse. No denominar tesis universitaria. TFI en H08, no novena herramienta.
+6. .06 impone bloqueos de derechos, ciencia, protección, legalidad y privacidad. Ninguna prevalencia permite omitir, borrar, atribuir falsamente al director o corregir en silencio. Ante ambigüedad, reportar y solicitar decisión antes de tocar archivos.
+
+## Parámetros vigentes
+- Un núcleo 6 módulos/24 clases, seis ámbitos principales: empresarial, comercial, ministerial, educativo, familiar y comunitario. Aplicaciones artísticas solo donde corresponda. Libertad de conciencia, sin adhesión religiosa ni estudios musicales previos obligatorios.
+- M·E·C·P: MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR. Lecturas y transcripciones accesibles, ejemplos resueltos y retroalimentación. Los audios/láminas propuestos quedan para SMI-14.
+- H01 Mapa de Dones y Talentos; H02 Radar del Servidor; H03 Radar de Salud del Equipo; H04 Diario de Crecimiento; H05 Laboratorio de Situaciones; H06 Biblioteca de Manuales y Protocolos; H07 Gestor de Planificación y Servicio; H08 Plan de Desarrollo y Legado. No diagnósticos, determinación algorítmica de dones ni rankings privados; sin persistencia hasta revisión SMI-15.
+- 150 casos (144 variantes + 6 avanzados, 25 por módulo y ámbito), 600 alternativas. Práctica libre, sin nota. 48 ítems de conocimientos, 192 alternativas, claves restringidas a revisores. Banco inicial; formas equivalentes pendientes.
+- 6 pruebas K, 24 prácticas P, 6 integradoras I, 1 TFI T (37 evidencias). G=0.20K+0.30P+0.30I+0.20T; medias internas sin redondeo previo. G≥80 y T≥80 con defensa y revisión humana, sin incidencias pendientes. Pendiente no es cero. Dos recuperaciones iniciales, conservar mejor nota válida; sin certificado automático. TFI 20–35 páginas y mínimo 8 fuentes, sustentación 10–15 minutos: parámetros propuestos aprobados para diseño, sujetos a validación académica, accesibilidad y capacidad operativa.
+- RVR1960: inventario original 82 ocurrencias/69 referencias distintas, 33 textos/49 explicaciones, estas últimas 43 distintas. 133 filas con ampliaciones. Solo tres citas cotejadas en muestra; 19 rotulaciones problemáticas reportadas en auditoría anterior, por recuperar. No transcribir textos nuevos sin permiso por medio; enlaces autorizados y paráfrasis claramente rotuladas. 21 obras identificadas, 9 fuentes externas contrastadas en auditoría documental, no validación psicométrica ni revisión exhaustiva.
+- Protecciones de terceros, menores y vulnerables; no confrontación/reconciliación forzada, no represalias, no informes privados a empleadores, no promesas de curación ni explotación; revisión jurídica y científica pendiente.
+
+## Límites de cierre
+Etapas de preparación documental .01–.06 cerradas por aprobación; .07 entrega documental preparada. SMI-13 no se considera integrado, publicado ni auditado en producción. SMI-14 (audiovisuales), SMI-15 (cuentas, seguridad, persistencia), SMI-16 (auditoría y certificación final) requieren autorizaciones posteriores. No hay alianza, aval, acreditación, licencia comercial, certificación oficial o piloto confirmado. Mantener anteriores en su forma original; aplicar acta al resolver rótulos durante una futura intervención autorizada.
