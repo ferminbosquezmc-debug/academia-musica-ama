@@ -97,7 +97,7 @@ function H05(p) { const B = typeof CDI_H05 !== 'undefined' ? CDI_H05 : null; if 
   function lista() { return B.C.filter(c => c[1] === h.cls && c[2] === st.ctx).concat(B.C.filter(c => c[1] === h.cls && c[3] && c[2] !== st.ctx)) }
   function ver() { box.replaceChildren(); const L = lista(); if (h.i >= L.length) h.i = 0;
     if (!L.length) { box.append(el('p', 'No hay un caso para esta clase en este ámbito. Elige otro ámbito arriba.', { role: 'status' })); return }
-    if (L.length > 1) { const sel = field(box, 'Caso', L.map((c, j) => (j + 1) + '. ' + TX[c[4]] + (c[3] ? ' (avanzado · ' + CTX[c[2]].toLowerCase() + ')' : ''))); sel.selectedIndex = h.i; sel.addEventListener('change', () => { h.i = sel.selectedIndex; h.pick = -1; ver(); const q = $('#cdi-sel'); if (q) q.focus() }); sel.id = 'cdi-sel' }
+    if (L.length > 1) { const sel = field(box, 'Caso', L.map((c, j) => (j + 1) + '. ' + TX[c[4]] + (c[3] ? ' (avanzado · ' + CTX[c[2]].toLowerCase() + ')' : ''))); sel.selectedIndex = h.i; sel.addEventListener('change', () => { h.i = sel.selectedIndex; h.pick = -1; ver(); const q = $('#cdi-sel'); if (q) q.focus() }); sel.id = 'cdi-sel'; sel.previousElementSibling.htmlFor = 'cdi-sel' }
     const c = L[h.i], k = card(box, TX[c[4]]);
     k.append(el('p', (c[3] ? 'Caso avanzado · ' : '') + 'Ámbito ' + CTX[c[2]].toLowerCase() + ' · Objetivo: ' + TX[c[11]], { class: 'mute', style: 'font-size:14px;margin-top:4px' }));
     const esc_ = el('p', TX[c[5]], { style: 'margin-top:10px;font-size:17px' }), pr = el('p', TX[c[6]], { style: 'margin-top:8px;font-weight:600' }); k.append(esc_, pr);
@@ -148,7 +148,7 @@ function vista() { const v = $('#v-cdi'); if (!v) return; if (typeof acc4 === 'f
     return }
   const p = el('div', null, { class: 'card m4card' }); p._f = []; v.append(p);
   p.append(el('p', T[3]));
-  const cx = field(p, 'Ámbito de aplicación', CTX); cx.id = 'cdi-ctx'; cx.selectedIndex = st.ctx; cx.addEventListener('change', () => { st.ctx = cx.selectedIndex; if (p._ctx) p._ctx() });
+  const cx = field(p, 'Ámbito de aplicación', CTX); cx.id = 'cdi-ctx'; cx.previousElementSibling.htmlFor = 'cdi-ctx'; cx.selectedIndex = st.ctx; cx.addEventListener('change', () => { st.ctx = cx.selectedIndex; if (p._ctx) p._ctx() });
   F[T[0]](p); if (T[0] !== 'H05') acciones(p, T); }
 
 window.cdiView = vista;
