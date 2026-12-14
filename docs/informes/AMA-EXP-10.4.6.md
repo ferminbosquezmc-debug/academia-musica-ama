@@ -23,7 +23,7 @@ Candidata consolidada **v191** = núcleo F0–F2 (10.4.3) + metrónomos (10.4.4 
 | 10.4.3 núcleo (F0–F2) | ✅ aprobada · F3 opcional |
 | 10.4.4 y 10.4.4.1 metrónomos | ✅ aprobadas |
 | 10.4.5 mástil de bajo | ✅ aprobada (v8, 8d3e8fb) |
-| 10.4.6 validación y cierre | 🟡 probada; falta la aprobación del director |
+| 10.4.6 validación y cierre | ✅ aprobada técnicamente (75c4c50) · pendiente: validación sonora y táctil en teléfono real |
 
 ## Pendientes que se conservan (no se ejecutan sin autorización)
 
