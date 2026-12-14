@@ -1,9 +1,9 @@
 {
- "version": "v191 (candidata de prueba · núcleo musical F0 + F1)",
- "orden": "AMA-EXP-10.4.3-F1: los nombres de notas, frecuencias y colores del Laboratorio, el instrumento virtual, el mástil y la partitura se toman ahora del núcleo AMA.mus. Nada debe verse ni sonar distinto que en la v190",
+ "version": "v191 (candidata de prueba · núcleo musical F0 + F1 + F2)",
+ "orden": "AMA-EXP-10.4.3-F2: el motor de sonido general (tonos, Laboratorio, instrumento virtual, pistas, Audio Lab) usa el contexto de sonido del núcleo. Nada debe verse ni sonar distinto que en la v190",
  "puntos": [
   {
-   "grupo": "Núcleo musical F0 + F1 (sin cambios visibles)",
+   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
    "id": "f0-lab",
    "titulo": "Laboratorio: se ve y suena igual que antes",
    "ruta": "Laboratorio",
@@ -16,7 +16,7 @@
    ]
   },
   {
-   "grupo": "Núcleo musical F0 + F1 (sin cambios visibles)",
+   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
    "id": "f0-vinst",
    "titulo": "Instrumento virtual: mismas notas, colores y sonido",
    "ruta": "Instrumento virtual",
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "grupo": "Núcleo musical F0 + F1 (sin cambios visibles)",
+   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
    "id": "f1-mastil",
    "titulo": "Mástil de guitarra y de bajo: mismas notas y colores",
    "ruta": "Clases",
@@ -40,7 +40,20 @@
    ]
   },
   {
-   "grupo": "Núcleo musical F0 + F1 (sin cambios visibles)",
+   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
+   "id": "f2-sonido",
+   "titulo": "Pistas y Audio Lab: suenan igual",
+   "ruta": "Pistas",
+   "vista": "pistas",
+   "sel": "#v-pistas",
+   "revisar": [
+    "Las pistas de acompañamiento suenan como antes",
+    "El Audio Lab funciona como antes",
+    "La batería, el oído y el cifrado no cambiaron"
+   ]
+  },
+  {
+   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
    "id": "f0-inicio",
    "titulo": "Inicio y clases sin cambios",
    "ruta": "Inicio",

@@ -74,5 +74,14 @@ let creados = 0; win.AudioContext = function () { creados++; this.state = 'runni
 win.navigator.userActivation.hasBeenActive = true;
 const o = win.AMA.son.tono(69); win.AMA.son.tono(60);
 t(creados === 1 && o.frequency.value === 440 && win.AMA.son.creado(), 'con gesto: un contexto y La4 = 440');
+// F2: el modo compatible devuelve siempre el mismo contexto, sin crear otro
+t(win.AMA.son.contexto({ compatible: true }) === win.AMA.son.contexto() && creados === 1, 'F2: un solo contexto compartido');
+win.navigator.userActivation.hasBeenActive = false;
+t(win.AMA.son.tono(60) === null && win.AMA.son.contexto({ compatible: true }) === win.AMA.son.contexto() && creados === 1, 'F2: con el contexto ya creado, sin gesto tampoco suena');
+// Modo compatible sin gesto en una carga nueva: crea uno solo y siempre el mismo
+{ let n = 0; const w = { navigator: { userActivation: { hasBeenActive: false } }, AudioContext: function () { n++; } }; w.window = w;
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname, 'nucleo.js'), 'utf8'), w); const S2 = w.AMA.son;
+  t(S2.contexto() === null && n === 0, 'sin gesto y sin modo compatible: nada');
+  const a = S2.contexto({ compatible: true }); t(a && a === S2.contexto({ compatible: true }) && a === S2.contexto() && n === 1 && S2.tono(60) === null, 'compatible: uno solo, y sin gesto no suena'); }
 console.log(mal ? 'RESULTADO: ' + mal + ' fallas, ' + ok + ' correctas' : 'RESULTADO: ' + ok + ' comprobaciones correctas, 0 fallas');
 process.exit(mal ? 1 : 0);

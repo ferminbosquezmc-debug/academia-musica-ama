@@ -1,4 +1,4 @@
-/* ===== AMA Núcleo musical institucional · AMA-EXP-10.4.3-F0 (2026-12-14) =====
+/* ===== AMA Núcleo musical institucional · AMA-EXP-10.4.3-F0/F2 (2026-12-14) =====
    Espacio de nombres único: AMA.mus (teoría) y AMA.son (sonido).
    F0: ninguna herramienta lo usa todavía. Cargarlo no crea audio, no suena,
    no escribe datos y no toca la pantalla. Valores copiados tal cual de la v190
@@ -112,7 +112,7 @@
   registrar('piano', { nombre: 'Piano', rango: [21, 108], transposicion: 0, clave: 'sol y fa' });
 
   A.mus = fz({
-    version: 'F0', LA4: LA, LATINO: LAT, INTERNACIONAL: INT, GRAFIAS: GRAFIAS,
+    version: 'F2', LA4: LA, LATINO: LAT, INTERNACIONAL: INT, GRAFIAS: GRAFIAS,
     clase: clase, octava: octava, nombre: nombre, leer: leer, enarmonicos: enarmonicos, equivalentes: equivalentes,
     frec: frec, midiExacto: midiExacto, aNota: aNota,
     COLOR: COLOR, TEXTO: TEXTO, color: color, BATERIA: BATERIA,
@@ -122,14 +122,16 @@
   /* ---------- Sonido común: nada se crea ni suena hasta que una herramienta lo pida ---------- */
   var ctx = null;
   function gesto() { var u = g.navigator && g.navigator.userActivation; return !u || u.hasBeenActive; }
-  function contexto() {
+  // o.compatible (F2): lo usa el AC() existente, que siempre creó su contexto al pedirlo; crear un contexto no produce sonido.
+  function contexto(o) {
     if (ctx) return ctx;
-    if (!gesto()) return null;                          // sin reproducción automática
+    if (!(o && o.compatible) && !gesto()) return null;   // sin reproducción automática
     var C = g.AudioContext || g.webkitAudioContext; if (!C) return null;
     ctx = new C(); return ctx;
   }
   function reanudar() { var c = contexto(); if (c && c.state === 'suspended') c.resume(); return c; }
   function tono(m, o) {
+    if (!gesto()) return null;                          // nunca suena sin un toque del estudiante
     o = o || {}; var c = reanudar(); if (!c) return null;
     var t = o.cuando || c.currentTime, d = o.dur || 0.6, v = o.vol || 0.25;
     var os = c.createOscillator(), ga = c.createGain();
