@@ -1,7 +1,7 @@
 /* ===== Laboratorio de oído (Prioridad 2 de la auditoría) =====
    Afinador (micrófono si el navegador lo permite; si no, sonidos de referencia), alto o bajo,
    intervalos, acordes mayores y menores, y evaluador de pulso. Los resultados van a S.oido y al seguimiento. */
-const LBN=['Do','Do♯','Re','Mi♭','Mi','Fa','Fa♯','Sol','Sol♯','La','Si♭','Si'];
+const LBN=AMA.mus.GRAFIAS.laboratorio;
 const lbF=m=>AMA.mus.frec(m);
 const lbNm=m=>LBN[((m%12)+12)%12];
 const LBI=[[1,'Segunda menor',2],[2,'Segunda mayor',0],[3,'Tercera menor',1],[4,'Tercera mayor',0],[5,'Cuarta justa',1],[6,'Tritono',2],[7,'Quinta justa',0],[8,'Sexta menor',2],[9,'Sexta mayor',1],[10,'Séptima menor',2],[11,'Séptima mayor',2],[12,'Octava',0]];
