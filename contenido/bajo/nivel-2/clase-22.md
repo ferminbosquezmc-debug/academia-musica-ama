@@ -26,6 +26,8 @@ Los bajistas también **cantan la línea** con los nombres de las notas («DO �
 - Los **marcadores** del mástil ayudan: traste 5 (la nota de la cuerda de arriba), traste 7 y traste 12.
 - **Traste 5 de una cuerda = cuerda siguiente al aire** (salvo que no hay cuerda siguiente a la SOL): por eso se afina así.
 
+[[mastil-j22]]
+
 ### 📖 Técnica de las dos manos
 **Mano derecha:**
 - Al bajar de cuerda, el dedo **descansa en la cuerda de abajo** (apoyo).

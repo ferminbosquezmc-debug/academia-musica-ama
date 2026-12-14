@@ -22,10 +22,14 @@ Del traste 0 al 11 de cada cuerda están **las 12 notas**. En el **traste 12** (
 - Todo lo que sabes tocar desde el traste 0 lo puedes tocar **desde el traste 12**, igual, solo que más agudo.
 - Por eso los marcadores se repiten: 3, 5, 7, 9 y 12 → 15, 17, 19, 21 y 24.
 
+[[mastil-j25a]]
+
 ### 📖 Patrón 2 de la escala mayor
 - Caja de 4 trastes, un dedo por traste. En SOL mayor: **trastes 4 a 7**.
 - La raíz (SOL) está en la **cuerda RE, traste 5, con el dedo 2**.
 - Va justo después del patrón 1: los dos patrones **comparten** las notas de los trastes 4 y 5.
+
+[[mastil-j25]]
 
 ### 🎸 Practico
 - ☐ **Escala de LA menor** en la cuerda MI desde el traste 5, con la forma de la clase 19 más las notas de paso.

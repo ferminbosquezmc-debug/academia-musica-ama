@@ -29,6 +29,8 @@ Cada acorde tiene una **raíz**: la nota que le da su nombre. La raíz de CM es 
 
 > **Truco:** FA y SOL (cuerda MI) y DO (cuerda LA) forman una «cajita» en los trastes 1 a 3. Casi no muevo la mano.
 
+[[mastil-j9]]
+
 ### 🎸 Practico
 - ☐ **¿Cuál es la raíz?** Escribo acordes en papelitos («Am», «GM», «FM»), saco uno y toco su raíz.
 - ☐ **CM – GM – Am – FM** en blancas (una raíz cada 2 tiempos) a 60 BPM.

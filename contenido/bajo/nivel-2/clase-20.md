@@ -29,6 +29,10 @@ Un **patrón** es una **caja de 4 trastes** que usa **todas las cuerdas**. Dentr
 
 > **Para tocar en otra tonalidad:** busco la raíz en la cuerda MI (patrón 1) o en la cuerda LA (patrón 4) y pongo ahí el dedo 2.
 
+[[mastil-j20]]
+
+[[mastil-j20b]]
+
 ### 🎸 Practico
 - ☐ **Patrón 1 en SOL:** desde la nota más grave de la caja hasta la más aguda, y de vuelta.
 - ☐ **Patrón 4 en SOL:** igual, en los trastes 9 a 12.

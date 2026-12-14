@@ -28,6 +28,8 @@ Si a la tríada mayor le agrego la **séptima menor (♭7)**, tengo un acorde de
 |---|---|---|---|---|---|---|---|
 | Acorde | A7 | D7 | A7 | E7 | D7 | A7 | E7 |
 
+[[mastil-j23]]
+
 ### 📖 Técnica · Notas cortas y largas
 - **Nota larga (legato):** dejo sonar hasta el siguiente pulso.
 - **Nota corta (staccato):** aflojo el dedo de la mano izquierda justo después de tocar.

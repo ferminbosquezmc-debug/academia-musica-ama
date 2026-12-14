@@ -1,6 +1,6 @@
 {
- "version": "v191 (candidata de prueba · núcleo F0–F2 + metrónomos 10.4.4 + ajuste 10.4.4.1)",
- "orden": "AMA-EXP-10.4.4: metrónomos con funciones comunes (AMA.metro). Suenan igual; ahora suena uno solo a la vez y se detienen al salir de la pantalla",
+ "version": "v191 (candidata de prueba · núcleo F0–F2 + metrónomos 10.4.4 y 10.4.4.1 + mástil de bajo 10.4.5)",
+ "orden": "AMA-EXP-10.4.5: mástil de bajo de 5 cuerdas en las clases que dan posiciones exactas (N1–N3). Los 10 mástiles anteriores siguen iguales",
  "puntos": [
   {
    "grupo": "Metrónomos AMA-EXP-10.4.4",
@@ -77,6 +77,150 @@
     "Las pistas de acompañamiento suenan como antes",
     "El Audio Lab funciona como antes",
     "La batería, el oído y el cifrado no cambiaron"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j9",
+   "titulo": "Clase 9 (N1) · Las raíces de los acordes",
+   "ruta": "Clases de bajo › Clase 9 (N1)",
+   "clase": "0-0bajo-8",
+   "paso": 1,
+   "sel": "#ml-fb-j9",
+   "revisar": [
+    "Las 6 raíces de la tabla en su lugar: DO (LA 3), RE y MI al aire, FA (MI 1), SOL (MI 3), LA al aire",
+    "▶ toca CM – FM – GM – CM",
+    "«Encuentra la nota»: pide una raíz y la marca bien o mal",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j17",
+   "titulo": "Clase 17 (N2) · La forma se mueve a LA mayor",
+   "ruta": "Clases de bajo › Clase 17 (N2)",
+   "clase": "1-0bajo-4",
+   "paso": 1,
+   "sel": "#ml-fb-j17",
+   "revisar": [
+    "Se abre en los trastes 4 a 7; raíz LA en la cuerda MI, traste 5, dedo 2",
+    "«Nombres de las notas» muestra también DO♯, FA♯ y SOL♯",
+    "Al tocar: «Se escribe … · suena …» (el bajo suena una octava más grave)",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j20",
+   "titulo": "Clase 20 (N2) · Patrones 1 y 4 de SOL mayor",
+   "ruta": "Clases de bajo › Clase 20 (N2)",
+   "clase": "1-0bajo-7",
+   "paso": 1,
+   "sel": "#ml-fb-j20",
+   "revisar": [
+    "Patrón 1: trastes 2 a 5, igual que la lámina",
+    "Patrón 4: se abre en los trastes 9 a 12, con el marcador doble del 12",
+    "▶ suena cada patrón de la nota más grave a la más aguda",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j22",
+   "titulo": "Clase 22 (N2) · El mapa del mástil",
+   "ruta": "Clases de bajo › Clase 22 (N2)",
+   "clase": "1-0bajo-9",
+   "paso": 1,
+   "sel": "#ml-fb-j22",
+   "revisar": [
+    "Las notas naturales en las 5 cuerdas, trastes 0 a 12",
+    "«Encuentra la nota» acepta la nota en cualquier cuerda (ejercicio «Busca la nota» y «Todas las DO»)",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j23",
+   "titulo": "Clase 23 (N2) · Séptima dominante G7",
+   "ruta": "Clases de bajo › Clase 23 (N2)",
+   "clase": "1-0bajo-10",
+   "paso": 1,
+   "sel": "#ml-fb-j23",
+   "revisar": [
+    "SOL–SI–RE–FA en su lugar; FA dos cuerdas arriba en el mismo traste de SOL",
+    "Las raíces del blues (LA, RE y MI) al aire",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j25",
+   "titulo": "Clase 25 (N3) · El bajo es doble y el patrón 2",
+   "ruta": "Clases de bajo › Clase 25 (N3)",
+   "clase": "2-0bajo-0",
+   "paso": 1,
+   "sel": "#ml-fb-j25",
+   "revisar": [
+    "Empieza sin nombres ni colores (Nivel 3); el botón los muestra",
+    "Cuerda MI: MI al aire y MI en el traste 12 suenan a una octava",
+    "Patrón 2 se abre en los trastes 4 a 7",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j27",
+   "titulo": "Clase 27 (N3) · Patrón 3",
+   "ruta": "Clases de bajo › Clase 27 (N3)",
+   "clase": "2-0bajo-2",
+   "paso": 1,
+   "sel": "#ml-fb-j27",
+   "revisar": [
+    "Se abre en los trastes 7 a 10, sin nombres",
+    "Raíces SOL en la cuerda SI (8) y LA (10)",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j28",
+   "titulo": "Clase 28 (N3) · Octavas y escala en una cuerda",
+   "ruta": "Clases de bajo › Clase 28 (N3)",
+   "clase": "2-0bajo-3",
+   "paso": 1,
+   "sel": "#ml-fb-j28",
+   "revisar": [
+    "Octava arriba y abajo como en la lámina",
+    "Escala de DO en la cuerda LA, trastes 3 a 15, con el marcador del 15",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j32",
+   "titulo": "Clase 32 (N3) · Patrón 5 y pentatónica de LA menor",
+   "ruta": "Clases de bajo › Clase 32 (N3)",
+   "clase": "2-0bajo-7",
+   "paso": 1,
+   "sel": "#ml-fb-j32",
+   "revisar": [
+    "Patrón 5 se abre en los trastes 12 a 15",
+    "Pentatónica: dos notas por cuerda, trastes 5 a 8",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
+   ]
+  },
+  {
+   "grupo": "Mástil de bajo AMA-EXP-10.4.5",
+   "id": "b-j34",
+   "titulo": "Clase 34 (N3) · Los 5 patrones en todo el mástil",
+   "ruta": "Clases de bajo › Clase 34 (N3)",
+   "clase": "2-0bajo-9",
+   "paso": 1,
+   "sel": "#ml-fb-j34",
+   "revisar": [
+    "Todas las notas de SOL mayor del traste 2 al 15",
+    "▶ suenan los SOL de la cadena",
+    "Se ve bien en el teléfono (375 px), con A++ y con teclado (Tab y Enter)"
    ]
   }
  ]

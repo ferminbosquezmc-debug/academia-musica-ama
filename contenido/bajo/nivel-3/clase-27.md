@@ -31,6 +31,8 @@ Un **ligado técnico** hace sonar **dos notas con una sola pulsación** de la ma
 - La raíz está en la **cuerda SI, traste 8, con el dedo 2**, y en la **cuerda LA, traste 10, con el dedo 4**.
 - **Bajo de 4 cuerdas:** usa la raíz de la cuerda LA.
 
+[[mastil-j27]]
+
 ### 🎸 Practico
 - ☐ **Hammer-on:** cuerda LA, traste 5 → 7 (dedo 1 → dedo 3), 8 veces.
 - ☐ **Pull-off:** traste 7 → 5, 8 veces.

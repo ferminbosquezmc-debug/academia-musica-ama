@@ -52,7 +52,7 @@ El micrófono (afinador y canto) solo usará la conversión `midi(f)`; su permis
 
 ### 3. Integración progresiva (cada fase con autorización propia)
 
-> **Estado (2026-12-14):** propuesta aprobada por el director. F0 y F1 aprobadas (`lbF`, `LBN`, `SCN`, `viName` y `NCOL`/`NTXT` son alias del núcleo). F2 🟡 hecha en copia privada de prueba: `AC()` usa el contexto de `AMA.son` (modo `compatible`), con sonido idéntico. F3 🔒 opcional.
+> **Estado (2026-12-14):** propuesta aprobada por el director. F0, F1 y F2 aprobadas (`lbF`, `LBN`, `SCN`, `viName` y `NCOL`/`NTXT` son alias del núcleo; `AC()` usa el contexto de `AMA.son` en modo `compatible`, con sonido idéntico). F3 🔒 opcional. Desde 10.4.5 el mástil de bajo usa `AMA.mus.frec` y `AMA.mus.escritaDe`.
 
 1. **F0 · Núcleo sin consumidores:** se agrega `nucleo.js` con su batería de pruebas. Nada lo usa todavía, así que no puede cambiar nada.
 2. **F1 · Datos puros:** `lbF`, `viName`, `LBN`, `SCN` y `NCOL` pasan a ser alias del núcleo, uno por commit, con salida idéntica.

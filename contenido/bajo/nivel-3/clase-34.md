@@ -29,6 +29,8 @@
 
 **Análisis de los patrones:** dos patrones vecinos comparten notas. Por eso puedo pasar de uno a otro sin detenerme y recorrer todo el mástil.
 
+[[mastil-j34]]
+
 ### 📖 Tocar con la banda
 ![Tocar con la banda](bateria/img/B3_banda.svg)
 

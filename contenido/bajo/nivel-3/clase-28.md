@@ -18,10 +18,14 @@
 - Con el bajo de 5 cuerdas, la octava abajo de las notas de la cuerda LA cae en la **cuerda SI**.
 - Las octavas son la base de la música **disco** y del **funk**.
 
+[[mastil-j28]]
+
 ### 📖 Construyo escalas mayores con el bajo
 1. Elijo la raíz en cualquier cuerda.
 2. Subo por la **misma cuerda** con la fórmula: 2 trastes (T), 2 (T), 1 (S), 2 (T), 2 (T), 2 (T), 1 (S).
 3. Nombro las notas y las comparo con los patrones: deben ser las mismas.
+
+[[mastil-j28b]]
 
 ### 🎸 Practico
 - ☐ **Inversiones:** C – G/B – Am – F, el bajo baja DO – SI – LA – FA.

@@ -17,6 +17,10 @@
 - Después del patrón 5 viene otra vez el patrón 1, una octava arriba: **el bajo es doble**.
 - **Pentatónica de LA menor:** trastes 5 a 8, dos notas por cuerda.
 
+[[mastil-j32]]
+
+[[mastil-j32b]]
+
 ### 📖 El relleno del bajista
 Un **relleno** (*fill*) del bajo es una frase corta que **une dos partes** de la canción:
 1. Va en el **último tiempo o los dos últimos** de la frase.

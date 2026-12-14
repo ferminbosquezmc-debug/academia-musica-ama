@@ -23,6 +23,8 @@ Cada nota de la escala tiene un **número**: su **grado**. En SOL mayor: SOL = 1
 - La raíz (grado 1) cae bajo el **dedo 2**.
 - Así **no muevo la mano** para tocar toda la escala: es una **posición**.
 
+[[mastil-j17]]
+
 ### 🎸 Practico
 - ☐ Toco SOL mayor diciendo los grados en voz alta: «uno, dos, tres…».
 - ☐ **Saltos de grados:** 1 – 3 – 5 – 8 y de vuelta.
