@@ -92,3 +92,34 @@ Cada paso requiere autorización del director:
 5. **Ramas de producción:** decidir si se integran en main (`n3-c03`, `n3-c04` y `n3-c12`) o si se declaran como el archivo oficial junto a los Releases. Integrar no es requisito: basta con que la decisión quede registrada.
 
 Quedan fuera del cierre: los 13 másteres de Guitarra que faltan y los videos de las demás carreras (producción ordinaria).
+
+## 8. Seguimiento AMA-RI-09 (2026-12-14)
+- **Hecho** (commit documental `a54f9a8` en `ama-production-system`, solo documentación):
+  - nomenclatura de las 8 carreras;
+  - protocolo ampliado a todas las carreras (§8);
+  - estándar cromático armonizado;
+  - ratificación de protocolos y archivo oficial (§9);
+  - plantilla neutra `docs/PLANTILLA_AUDIOVISUAL_INSTITUCIONAL.md`.
+- **Registro único de aprobaciones:** `REGISTRO_APROBACIONES_AUDIOVISUALES.csv`, con los 23 másteres (1 aprobado, 1 aprobado por escenas con la V2 NO VERIFICADO, 21 NO VERIFICADO). Se le agrega una fila por cada máster nuevo de cualquier carrera.
+- **Archivo oficial:** las 21 ramas `*-produccion` y los 41 Releases se conservan sin integrar como respaldo técnico versionado. No equivalen a una aprobación pedagógica.
+
+### Maestros externos que requieren respaldo institucional (no respaldados todavía)
+| Recurso | Ubicación conocida | Huella conocida | Destino recomendado |
+|---|---|---|---|
+| AMA_G_N1_C01_Paquete_Maestro.zip (27 archivos) | PC del director (auditado en FASE A) | `5e58dafa…fdd3b0` | Release privada `respaldo-maestros` de `ama-production-system` + carpeta institucional de Drive |
+| AMA_Sonic_Pack-1.zip (7) y el «Master»/MP3 original de la firma | PC del director | ZIP `a3069d35…f183f`; Master sin huella | Ídem (prioridad alta: firma institucional) |
+| AMA_Studio_611.zip (15) | PC del director | `9a5c03ec…8d3151` | Ídem |
+| oficial_voces_narracion_AMA_Voice_Production_Pack_L07-L16(2).zip (10) | PC del director y Drive (4 736 432 bytes) | `64631a42…44ded7996` (falta cotejar el ZIP de Drive) | Ídem, después de cotejar |
+| `originals/` (p. ej. voz publicada v1 de C02) y `renders/` | Equipo de producción local (fuera de Git) | — | Release privada, con SHA-256 al subir |
+| MP3 de Drive C02–C07 (C05–C07 solo en Drive) y ZIP de C03/C04 | Google Drive del director | — | Carpeta institucional de Drive + huellas en este registro |
+| Guiones N1 (Claude Docs, rev. 16) | Claude Docs | — | Exportación MD/PDF en `contenido/audiovisual/` |
+| AMA Voice V4 (12 locuciones de Student Experience) | Archivos entregados al director | Verificados 12/12 (2026-12-10) | Release privada o carpeta institucional, con su huella |
+
+Ninguno se declara respaldado hasta que el archivo esté disponible y su huella se compruebe.
+
+### Pendientes estrictos para cerrar SMI-14
+1. Documento de las 8 etapas (historial de ChatGPT del director), para comprobar el cierre contra su texto.
+2. Respaldo institucional de los maestros externos de la tabla (lo hace el director o se autoriza la subida).
+3. Decisión del director sobre los 21 másteres NO VERIFICADO y la V2 de C02: confirmar o dejar pendientes en el registro (lo pendiente no impide el cierre).
+4. Aprobación del director de la nomenclatura (`BT`, `AT`, `IA`, `FM`) y del estándar cromático.
+

@@ -22,9 +22,16 @@ Vale para todas las carreras, asignaturas y niveles, incluidos los futuros. Las 
 | Tarjeta | `#13110D` | `--card` |
 | Línea | `#2B2417` | `--line` |
 | Texto secundario | `#A79F8E` | `--mute` |
-| Resaltado de guiones y video | `#E5312B` | — |
+| Señalización pedagógica y funciones musicales específicas (guiones y video) | `#E5312B` | — |
 
 Regla: usar siempre las variables CSS en código nuevo, nunca colores sueltos (hallazgo B3).
+
+**Estándar cromático armonizado (AMA-RI-09, 2026-12-14), para todas las carreras:**
+- **Dorado `#F2A31B`:** identidad institucional y énfasis visual general.
+- **Rojo `#E5312B`:** señalización pedagógica y funciones musicales específicas.
+- **Colores de nota:** se conserva el sistema oficial de §2. Donde el rojo de señalización conviva con DO, la señal lleva siempre forma o texto.
+
+Texto espejo en `ama-production-system/docs/PROTOCOLO_AMA_MOTION_SOUND.md` §1.
 
 **Nivel 4 · Formación Ministerial:** identidad propia de vino y oro, con `--wine` (`#8F2F45`), `--wine2` (`#D97A8C`) y `--wineb` (`#4A1A26`), junto al dorado institucional.
 
@@ -85,7 +92,7 @@ Herramienta pedagógica institucional, no una propiedad física de las notas.
 
 ## 7. Video · AMA Digital Music Classroom
 
-- Formato 16:9 a 1920 × 1080, fondo `#0B0907`, resaltado `#E5312B`.
+- Formato 16:9 a 1920 × 1080, fondo `#0B0907`; énfasis en dorado `#F2A31B` y señalización pedagógica en rojo `#E5312B` (§1).
 - Sin avatares ni cámara: voz de ElevenLabs, láminas, animaciones y sonido.
 - Entrada de 4 s y cierre de 5 s con el logo y la frase: «Ahora lee la clase y practica conmigo. ¡Aprende, practica, disfruta y vive la música!».
 - Subtítulos en español; pausas marcadas para practicar.
