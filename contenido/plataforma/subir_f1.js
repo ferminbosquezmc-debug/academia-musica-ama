@@ -9,6 +9,7 @@ let t = fs.readFileSync(IN, 'utf8');
 if (!t.includes('/* ===== /AMA Núcleo musical ===== */')) throw new Error('Falta el núcleo: ejecutar antes subir_nucleo.js');
 const PASOS = [
   // [nombre, definición original de la v190, alias al núcleo]
+  ["NCOL", "const NCOL={Do:'#E5312B',Re:'#F07C1B',Mi:'#F2C41B',Fa:'#3FAE4A',Sol:'#3FB6E8',La:'#4B4FC4',Si:'#9B4FD1'},NTXT={'#E5312B':'#000','#F07C1B':'#000','#F2C41B':'#000','#3FAE4A':'#000','#3FB6E8':'#000','#4B4FC4':'#fff','#9B4FD1':'#fff'}", "const NCOL=AMA.mus.COLOR,NTXT=AMA.mus.TEXTO"],
   ["viName", "const viName=m=>{const i=((m%12)+12)%12;return [SN[i],CN[i]]};", "const viName=m=>[AMA.mus.nombre(m),AMA.mus.nombre(m,{grafia:'cifrado'})];"],
   ["SCN", "const SCN=['Do','Re','Mi','Fa','Sol','La','Si'];", "const SCN=AMA.mus.LATINO;"],
   ["LBN", "const LBN=['Do','Do♯','Re','Mi♭','Mi','Fa','Fa♯','Sol','Sol♯','La','Si♭','Si'];", "const LBN=AMA.mus.GRAFIAS.laboratorio;"],
