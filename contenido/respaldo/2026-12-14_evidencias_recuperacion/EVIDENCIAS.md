@@ -13,7 +13,7 @@ Copias y referencias de lectura. Este archivo no es la bitácora: solo preserva 
 - **2026-12-07T16:32Z · cierre de SMI-13:** commit local `f191196` en la rama `smi13-control-b` (`b3cae8e`, `1566561`, `d7b7cec`, `f191196`). `c0a679f` intacto en `ccr-6a5ee8f6-jvdzga`. La plataforma pública seguía en la v187. Esa respuesta terminó con «SMI-13 CERRADO — ESPERO INSTRUCCIONES PARA SMI-14».
 - **17:00–17:40Z:** la sesión no registra mensajes en ese tramo. La aprobación de SMI-14 y de sus ocho etapas (12:32 p. m. de Panamá) **no está en esta sesión**: según el director, está en su historial de ChatGPT.
 - **2026-12-07T17:43Z · orden SMI-14.01**, del director: «Inventario audiovisual y diagnóstico de solo lectura». Adjunto: `Inventario_preliminar_v1.0.md` (de ChatGPT y Google Drive: 3 videos, 78 imágenes, 12 guiones, 12 textos de narración y 88 locuciones de Guitarra N1).
-- **17:45Z · entrega de SMI-14.01:** `SMI-14.01_Inventario_consolidado.md` (sha256 `cede4672…d936`) e `inventario_produccion.csv` (sha256 `66741dcb…6a0a55`, huellas de 128 archivos de producción). Los dos se enviaron como archivos al director; no están en ningún repositorio.
+- **17:45Z · entrega de SMI-14.01:** `SMI-14.01_Inventario_consolidado.md` (sha256 `cede4672…d936`) e `inventario_produccion.csv` (sha256 `66741dcb…6a0a55`, huellas de 127 archivos de producción más la línea de encabezado; el original dice «128», corrección AMA-RI-08). Los dos se enviaron como archivos al director; no están en ningún repositorio.
 - **Candidata v188:** copia íntegra en la rama `recuperacion-v188-candidata` (`contenido/respaldo/2026-12-14_recuperacion_v188/`).
 
 ## 3. AMA Student Experience (2026-12-09 y 2026-12-10, misma sesión)
