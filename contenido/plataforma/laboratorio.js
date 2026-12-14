@@ -102,12 +102,14 @@ function lbPulso(){const P=LBp;let h='<div class="card"><h3>Evaluador de pulso</
  if(P&&P.run)h+='<button id="lb-tap" class="btn" style="width:100%;min-height:120px;font-size:22px;margin-top:12px">'+(P.cnt?'Escucha la entrada…':'¡Toca en cada pulso!')+'</button>';
  else h+='<button class="btn" id="lb-pgo" style="margin-top:12px">▶ Empezar</button>';
  if(P&&P.res)h+=P.res;return h+'</div>'}
-function lbPStart(){AMA.metro.empieza('laboratorio',AMA.metro.silenciar);const c=AC();if(c.state==='suspended')c.resume();const spb=60/LBbpm,t0=c.currentTime+.15,B=[];
+function lbPStart(){AMA.metro.empieza('laboratorio',lbPCancel);const c=AC();if(c.state==='suspended')c.resume();const spb=60/LBbpm,t0=c.currentTime+.15,B=[];
  for(let i=0;i<4;i++)lbClick(t0+i*spb,i===0);
  for(let k=0;k<16;k++){const t=t0+(4+k)*spb;B.push(t);if(!(LBreto&&k>=8))lbClick(t,k%4===0)}
- LBp={run:true,cnt:true,B:B,T:[],spb:spb,res:''};lbView();
- setTimeout(()=>{if(LBp&&LBp.run){LBp.cnt=false;const b=document.getElementById('lb-tap');if(b)b.textContent='¡Toca en cada pulso!'}},Math.max(0,(t0+4*spb-c.currentTime-.1)*1000));
- setTimeout(lbPEnd,(t0+20*spb-c.currentTime+spb*.6)*1000)}
+ LBp={run:true,cnt:true,B:B,T:[],spb:spb,res:'',tm:[]};lbView();
+ LBp.tm.push(setTimeout(()=>{if(LBp&&LBp.run){LBp.cnt=false;const b=document.getElementById('lb-tap');if(b)b.textContent='¡Toca en cada pulso!'}},Math.max(0,(t0+4*spb-c.currentTime-.1)*1000)));
+ LBp.tm.push(setTimeout(lbPEnd,(t0+20*spb-c.currentTime+spb*.6)*1000))}
+/* AMA-EXP-10.4.4.1: abandonar una ronda activa la cancela sin registrar nada; las rondas terminadas se conservan */
+function lbPCancel(){if(!LBp||!LBp.run)return;LBp.tm.forEach(clearTimeout);AMA.metro.silenciar();LBp=null}
 function lbTap(){if(!LBp||!LBp.run)return;const c=AC();LBp.T.push(c.currentTime-(c.outputLatency||c.baseLatency||0));const b=document.getElementById('lb-tap');if(b){b.style.opacity='.6';setTimeout(()=>{b.style.opacity=''},80)}}
 function lbPEnd(){if(!LBp||!LBp.run)return;const P=LBp;P.run=false;const w=P.spb/2,E=[];let miss=0;
  P.B.forEach(t=>{let best=null;P.T.forEach(x=>{if(Math.abs(x-t)<w&&(best===null||Math.abs(x-t)<Math.abs(best)))best=x-t});if(best===null)miss++;else E.push(best*1000)});

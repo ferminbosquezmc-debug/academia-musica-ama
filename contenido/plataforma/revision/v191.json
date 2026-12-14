@@ -1,5 +1,5 @@
 {
- "version": "v191 (candidata de prueba · núcleo F0–F2 aprobado + metrónomos AMA-EXP-10.4.4)",
+ "version": "v191 (candidata de prueba · núcleo F0–F2 + metrónomos 10.4.4 + ajuste 10.4.4.1)",
  "orden": "AMA-EXP-10.4.4: metrónomos con funciones comunes (AMA.metro). Suenan igual; ahora suena uno solo a la vez y se detienen al salir de la pantalla",
  "puntos": [
   {
@@ -55,14 +55,15 @@
   {
    "grupo": "Metrónomos AMA-EXP-10.4.4",
    "id": "m-lab",
-   "titulo": "Laboratorio: evaluador de pulso",
+   "titulo": "Laboratorio: evaluador de pulso (ajuste 10.4.4.1)",
    "ruta": "Laboratorio",
    "vista": "lab",
    "sel": "#v-lab",
    "revisar": [
     "Los 4 clics de entrada y los pulsos suenan igual",
-    "Al salir del Laboratorio los clics se cortan",
-    "El resultado del pulso se calcula igual que antes"
+    "Si sales a mitad de una ronda, la ronda se cancela: no se guarda ningún resultado",
+    "Al volver puedes empezar una ronda nueva con ▶ Empezar",
+    "El resultado de una ronda completa se calcula y se guarda igual que antes"
    ]
   },
   {

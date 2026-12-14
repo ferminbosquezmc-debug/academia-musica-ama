@@ -3,7 +3,7 @@
    1) Inserta metronomo.js (AMA.metro) justo después del núcleo.
    2) Práctica y metrónomo de la clase usan AMA.metro.pulsos (mismo reloj y mismos clics).
    3) Un solo metrónomo a la vez y todo se detiene al salir de una pantalla (AMA.metro.empieza / detenerTodo),
-      usando el «Detener» propio de cada herramienta. El Laboratorio corta sus clics con AMA.metro.salida().
+      usando el «Detener» propio de cada herramienta. El Laboratorio corta sus clics con AMA.metro.salida(); al salir a mitad de una ronda, la cancela sin registrar nada (10.4.4.1).
    La batería, el mástil, el rasgueo y el ritmo conservan sus motores, sonidos y ejercicios.
    --fuentes: aplica también los pasos a laboratorio.js, mastil.js, rasgueo.js y ritmo.js. */
 const fs = require('fs'), path = require('path');
@@ -28,7 +28,8 @@ const PASOS = [
   ['Clase: iniciar', '', "function mmStart(){if(typeof mt!=='undefined'&&mt)$('#mgo').click();MM.k=S.cur;MM.beat=0;mmTick();MM.t=setInterval(mmTick,60000/MM.bpm);", "function mmStart(){AMA.metro.empieza('clase',mmStop);MM.k=S.cur;MM.beat=0;MM.t=AMA.metro.pulsos(mmTick,MM.bpm);"],
   ['Clase: tempo', '', "function mmSet(v){MM.bpm=Math.max(40,Math.min(200,v));const e=$('#mm-v');if(e)e.textContent=MM.bpm;if(MM.t){clearInterval(MM.t);MM.t=setInterval(mmTick,60000/MM.bpm)}}", "function mmSet(v){MM.bpm=AMA.metro.limitar(v);const e=$('#mm-v');if(e)e.textContent=MM.bpm;if(MM.t)MM.t.cambiar(MM.bpm)}"],
   ['Batería: uno a la vez', '', "function play(el){if(st.on&&st.el===el)return stop();stop();ctx();", "function play(el){if(st.on&&st.el===el)return stop();stop();AMA.metro.empieza('bateria',stop);ctx();"],
-  ['Laboratorio: iniciar', 'laboratorio.js', "function lbPStart(){const c=AC();", "function lbPStart(){AMA.metro.empieza('laboratorio',AMA.metro.silenciar);const c=AC();"],
+  ['Laboratorio: iniciar', 'laboratorio.js', "function lbPStart(){const c=AC();", "function lbPStart(){AMA.metro.empieza('laboratorio',lbPCancel);const c=AC();"],
+  ['Laboratorio: cancelar ronda (10.4.4.1)', 'laboratorio.js', " LBp={run:true,cnt:true,B:B,T:[],spb:spb,res:''};lbView();\n setTimeout(()=>{if(LBp&&LBp.run){LBp.cnt=false;const b=document.getElementById('lb-tap');if(b)b.textContent='¡Toca en cada pulso!'}},Math.max(0,(t0+4*spb-c.currentTime-.1)*1000));\n setTimeout(lbPEnd,(t0+20*spb-c.currentTime+spb*.6)*1000)}", " LBp={run:true,cnt:true,B:B,T:[],spb:spb,res:'',tm:[]};lbView();\n LBp.tm.push(setTimeout(()=>{if(LBp&&LBp.run){LBp.cnt=false;const b=document.getElementById('lb-tap');if(b)b.textContent='¡Toca en cada pulso!'}},Math.max(0,(t0+4*spb-c.currentTime-.1)*1000)));\n LBp.tm.push(setTimeout(lbPEnd,(t0+20*spb-c.currentTime+spb*.6)*1000))}\n/* AMA-EXP-10.4.4.1: abandonar una ronda activa la cancela sin registrar nada; las rondas terminadas se conservan */\nfunction lbPCancel(){if(!LBp||!LBp.run)return;LBp.tm.forEach(clearTimeout);AMA.metro.silenciar();LBp=null}"],
   ['Laboratorio: salida', 'laboratorio.js', "o.connect(g).connect(c.destination);o.start(t);o.stop(t+.07)}", "o.connect(g).connect(AMA.metro.salida());o.start(t);o.stop(t+.07)}"],
   ['Mástil', 'mastil.js', "function mlIntGo(root) { mlPara();", "function mlIntGo(root) { AMA.metro.empieza('mastil', () => { mlPara(); if (root.isConnected) mlMarca(root, -1, 'now'); }); mlPara();"],
   ['Rasgueo: escuchar', 'rasgueo.js', "function rgObs(root) { rgPara();", "function rgObs(root) { AMA.metro.empieza('rasgueo', () => { rgPara(); if (root.isConnected) rgVer(root, -1, -1, 'D'); }); rgPara();"],
