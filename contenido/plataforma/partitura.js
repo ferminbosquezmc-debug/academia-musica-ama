@@ -29,7 +29,7 @@ const SCP=[
  {id:'r5j',car:'j',lv:2,t:'Raíz y quinta: G – C – D – G',cl:'Clase 14',ts:[4,4],key:0,bpm:80,bj:1,v:[{clef:'F',n:'G2h D3h | C3h G3h | D3h A3h | G2h D3h | G2h D3h | C3h G3h | D3h A3h | G2w'}],tip:'La quinta está siempre en la cuerda de al lado, dos trastes más arriba.'},
  {id:'arpj',car:'j',lv:2,t:'Arpegios: C – Am – F – G',cl:'Clase 18',ts:[4,4],key:0,bpm:76,bj:1,v:[{clef:'F',n:'C3q E3q G3q E3q | A2q C3q E3q C3q | F2q A2q C3q A2q | G2q B2q D3q B2q | C3w'}],tip:'Raíz, tercera y quinta de cada acorde.'},
  {id:'bluesj',car:'j',lv:3,t:'Blues en La: la línea que camina',cl:'Clase 32',ts:[4,4],key:0,bpm:84,bj:1,v:[{clef:'F',n:'A2q C#3q E3q F#3q | A2q C#3q E3q F#3q | A2q C#3q E3q F#3q | A2q C#3q E3q F#3q | D3q F#3q A3q B3q | D3q F#3q A3q B3q | A2q C#3q E3q F#3q | A2q C#3q E3q F#3q | E3q G#3q B3q C#4q | D3q F#3q A3q B3q | A2q C#3q E3q F#3q | E3q G#3q B3q E3q'}],tip:'Raíz, tercera, quinta y sexta de cada acorde: el walking del blues.'}];
-const SCN=['Do','Re','Mi','Fa','Sol','La','Si'];
+const SCN=AMA.mus.LATINO;
 /* Claves y silencios dibujados con trazos (la clave de sol es la misma de las láminas de piano) */
 const SCGC='__CLEF__';
 function scClef(c,x,y,sp,ink){if(c==='G'){const k=0.006214*sp;return '<path d="'+SCGC+'" fill="'+ink+'" transform="translate('+(x+0.15*sp)+','+(y+4*sp-0.1585*sp)+') scale('+k+','+(-k)+')"/>'}
