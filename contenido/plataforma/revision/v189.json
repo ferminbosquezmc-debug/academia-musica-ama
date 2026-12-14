@@ -1,0 +1,89 @@
+{
+ "version": "v189 (candidata de prueba · AMA Music Start)",
+ "orden": "AMA-EXP-10.2.3: AMA Music Start, puerta opcional de 6 espacios (unos 25 min), reutilizando componentes existentes; sin notas, sin entregas y sin cambiar el avance",
+ "puntos": [
+  {
+   "grupo": "AMA Music Start",
+   "id": "ms-entrada",
+   "titulo": "Tarjeta de entrada en Inicio",
+   "ruta": "Inicio",
+   "vista": "home",
+   "sel": "#ms-card",
+   "revisar": [
+    "Debajo del logo aparece «AMA Music Start · 6 espacios cortos · unos 25 minutos · sin notas»",
+    "Al tocarla se abre la puerta con los 6 espacios",
+    "En el modo infantil no aparece"
+   ]
+  },
+  {
+   "grupo": "AMA Music Start",
+   "id": "ms-puerta",
+   "titulo": "Puerta con los 6 espacios",
+   "ruta": "Inicio › AMA Music Start",
+   "vista": "start",
+   "revisar": [
+    "Los 6 espacios se abren en cualquier orden",
+    "Cada uno muestra sus minutos (3+5+6+7+2+2 = 25)",
+    "Al volver, los visitados dicen «✓ Visitado»",
+    "Aviso: la prueba de ubicación es opcional y no cuenta en los 25 minutos"
+   ]
+  },
+  {
+   "grupo": "AMA Music Start",
+   "id": "ms-1",
+   "titulo": "Espacio 1 · Conoce tu academia",
+   "ruta": "AMA Music Start › 1",
+   "vista": "start",
+   "revisar": [
+    "Texto aprobado: 5 pasos por clase, niveles y lema",
+    "Elegir una carrera solo la marca para el espacio 4: no cambia su carrera"
+   ]
+  },
+  {
+   "grupo": "AMA Music Start",
+   "id": "ms-2-3",
+   "titulo": "Espacios 2 y 3 · Música y lenguaje musical",
+   "ruta": "AMA Music Start › 2 y 3",
+   "vista": "start",
+   "revisar": [
+    "Suenan «Antes de empezar, escucha», «Pregunta con sonido» y el explorador de notas (los mismos de la clase 1)",
+    "El diccionario existente se puede buscar",
+    "Lo que responda aquí no cuenta para la misión ni el avance"
+   ]
+  },
+  {
+   "grupo": "AMA Music Start",
+   "id": "ms-4",
+   "titulo": "Espacio 4 · Conoce tu instrumento y Canto",
+   "ruta": "AMA Music Start › 4",
+   "vista": "start",
+   "revisar": [
+    "Guitarra, piano, bajo y batería: lámina de partes y botón al instrumento virtual",
+    "Canto: voz en 4 partes, respiración, calentamiento y vocales, tipos de voz, afinador y aviso de salud",
+    "En el instrumento virtual o el afinador aparece «⬅ Volver a AMA Music Start»"
+   ]
+  },
+  {
+   "grupo": "AMA Music Start",
+   "id": "ms-5-6",
+   "titulo": "Espacios 5 y 6 · Punto de partida y aventura",
+   "ruta": "AMA Music Start › 5 y 6",
+   "vista": "start",
+   "revisar": [
+    "La prueba de ubicación es opcional y nombra a AMA Music Journey como autoridad",
+    "El espacio 6 lleva a la primera clase o a elegir instrumento"
+   ]
+  },
+  {
+   "grupo": "AMA Music Start",
+   "id": "ms-sin-efectos",
+   "titulo": "Sin notas ni cambios de avance",
+   "ruta": "Toda la sección",
+   "vista": "start",
+   "revisar": [
+    "Al salir de Music Start, su avance, pruebas y misiones quedan exactamente como estaban",
+    "No se guarda nada en la base de datos; solo un registro de visitas en el teléfono, separado por estudiante"
+   ]
+  }
+ ]
+}
