@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-12-14 (consolidación AMA-RI-05: SMI-13 cerrada, Piano P01) · plataforma oficial v187 · candidata v188 validada, sin publicar
+Actualizada: 2026-12-14 (AMA-RI-06: v188 publicada; AMA-RI-05: SMI-13 cerrada, Piano P01) · plataforma oficial v188 (respaldo de la v187 en `contenido/respaldo/2026-12-14_v187_oficial/`)
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
