@@ -1,0 +1,43 @@
+{
+ "version": "v191 (candidata de prueba · núcleo musical F0)",
+ "orden": "AMA-EXP-10.4.3-F0: núcleo musical institucional AMA.mus agregado sin conectar ninguna herramienta. Nada debe verse ni sonar distinto que en la v190",
+ "puntos": [
+  {
+   "grupo": "Núcleo musical F0 (sin cambios visibles)",
+   "id": "f0-lab",
+   "titulo": "Laboratorio: se ve y suena igual que antes",
+   "ruta": "Laboratorio",
+   "vista": "lab",
+   "sel": "#v-lab",
+   "revisar": [
+    "El Laboratorio abre como siempre",
+    "Las notas y los juegos suenan igual que en la versión oficial",
+    "Nada suena al abrir la pantalla sin tocar un botón"
+   ]
+  },
+  {
+   "grupo": "Núcleo musical F0 (sin cambios visibles)",
+   "id": "f0-vinst",
+   "titulo": "Instrumento virtual: mismas notas, colores y sonido",
+   "ruta": "Instrumento virtual",
+   "vista": "vinst",
+   "sel": "#v-vinst",
+   "revisar": [
+    "Guitarra y bajo de 4 y 5 cuerdas suenan como antes",
+    "Los nombres y colores de las notas son los mismos"
+   ]
+  },
+  {
+   "grupo": "Núcleo musical F0 (sin cambios visibles)",
+   "id": "f0-inicio",
+   "titulo": "Inicio y clases sin cambios",
+   "ruta": "Inicio",
+   "vista": "home",
+   "sel": "#v-home",
+   "revisar": [
+    "Inicio, Music Start, Music Journey y las clases se ven igual",
+    "El metrónomo funciona como antes"
+   ]
+  }
+ ]
+}

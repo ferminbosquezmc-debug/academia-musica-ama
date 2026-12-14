@@ -52,6 +52,8 @@ El micrófono (afinador y canto) solo usará la conversión `midi(f)`; su permis
 
 ### 3. Integración progresiva (cada fase con autorización propia)
 
+> **Estado (2026-12-14):** propuesta aprobada por el director. F0 🟡 hecha en copia privada de prueba (`nucleo.js`, 492 pruebas sin fallas), sin conectar; F1–F3 🔒.
+
 1. **F0 · Núcleo sin consumidores:** se agrega `nucleo.js` con su batería de pruebas. Nada lo usa todavía, así que no puede cambiar nada.
 2. **F1 · Datos puros:** `lbF`, `viName`, `LBN`, `SCN` y `NCOL` pasan a ser alias del núcleo, uno por commit, con salida idéntica.
 3. **F2 · Contexto común:** `AC()` devuelve el contexto del núcleo (el mismo objeto; nada suena distinto).
