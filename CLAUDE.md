@@ -24,7 +24,7 @@ Instrucciones de trabajo para **todas** las carreras, asignaturas y niveles de l
    | [AMA_VISUAL_STANDARD.md](docs/AMA_VISUAL_STANDARD.md) | Identidad, paleta, código cromático, láminas, anatomía, video |
    | [AMA_QUALITY_CONTROL.md](docs/AMA_QUALITY_CONTROL.md) | Estados, lista por clase, pruebas antes de publicar, registro de pruebas |
    | [AMA_EXECUTION_PLAN.md](docs/AMA_EXECUTION_PLAN.md) | Órdenes, informe de entrega y **bitácora** |
-   | AMA Music Lab v1.0: [MASTER](docs/AMA_MUSIC_LAB_MASTER.md), [ENGINE](docs/AMA_MUSIC_ENGINE.md), [FRETBOARD](docs/AMA_FRETBOARD_SPEC.md), [GAMES](docs/AMA_GAMES_SPEC.md), [PROGRESS](docs/AMA_LEARNING_PROGRESS.md), [PLAN](docs/AMA_IMPLEMENTATION_PLAN.md) | Laboratorio musical modular: **propuesta no implementada**, subordinada a este documento. Cada puerta del plan requiere autorización del director |
+   | AMA Music Lab v1.0: [MASTER](docs/AMA_MUSIC_LAB_MASTER.md), [ENGINE](docs/AMA_MUSIC_ENGINE.md), [FRETBOARD](docs/AMA_FRETBOARD_SPEC.md), [GAMES](docs/AMA_GAMES_SPEC.md), [PROGRESS](docs/AMA_LEARNING_PROGRESS.md), [PLAN](docs/AMA_IMPLEMENTATION_PLAN.md) | Laboratorio musical modular: **parcialmente implementado** en la v190 (mástil de guitarra N1–N3 y de bajo de 5 cuerdas, juegos, oído, metrónomos, Audio Lab). Estado real, ocho motores, duplicaciones y hoja de ruta 10.4.3–10.4.6 en MASTER; el texto original v1.0 queda como antecedente histórico. Subordinado a este documento; cada intervención requiere autorización del director |
 
    Si un tema ya está en un documento, se actualiza ahí; no se crea otro documento para lo mismo.
 
@@ -164,7 +164,7 @@ Norma obligatoria del director (SMI-07.1, 2026-12-02). Este es el texto único; 
   - Canción con cifrado;
   - instrumento virtual;
   - explorador de notas;
-  - mástil interactivo (propuesto).
+  - mástil interactivo (implementado en N1–N3; `mastil.js`).
 
 ### 5.2 Piano
 - **Instrumento:** teclado con las teclas blancas de las 7 notas y las negras en grupos de 2 y 3. Referencia: el DO central (DO4, 261,63 Hz). Dedos 1 a 5 en cada mano (1 = pulgar).
@@ -186,6 +186,7 @@ Norma obligatoria del director (SMI-07.1, 2026-12-02). Este es el texto único; 
 - **Mapa:** `contenido/bajo/MAPA.md`.
 - **Marcadores del diapasón:** en los trastes 3, 5, 7, 9, 12 (doble), 15, 17, 19 y 21. Las láminas de mástil se hacen sobre el mástil real.
 - **Metrónomo:** se empieza a 60 BPM.
+- **Componentes:** instrumento virtual de 4 o 5 cuerdas y mástil interactivo de 5 cuerdas (bloque J-1, `mastil.js`).
 
 ### 5.4 Batería
 - **Colores por extremidad,** no por nota:
