@@ -1,6 +1,6 @@
-# Acta de cierre técnico · SMI-14 Institucionalización audiovisual (PROPUESTA)
+# Acta de cierre técnico · SMI-14 Institucionalización audiovisual
 
-Orden: AMA-RI-10 · Fecha: 2026-12-14 · Estado: **propuesta, pendiente de firma del director**.
+Orden: AMA-RI-10 · Fecha: 2026-12-14 · Estado: **cierre técnico firmado por el director el 2026-12-14 (AMA-RI-11)**; cierre documental definitivo abierto.
 
 ## 1. Alcance del cierre
 - **Cierre técnico:** el sistema audiovisual institucional queda definido, documentado, versionado y protegido para todas las carreras. **Se propone cerrarlo con esta acta.**
@@ -34,5 +34,5 @@ Orden: AMA-RI-10 · Fecha: 2026-12-14 · Estado: **propuesta, pendiente de firma
 | Aprobación individual de 21 másteres (NO VERIFICADO) y del máster V2 de N1 C02 | Decisión del director; no son videos desaprobados | Registro de aprobaciones (no bloquea ningún cierre) |
 
 ## 5. Firma
-- Cierre técnico de SMI-14: ☐ Aprobado ☐ Con observaciones · Director de AMA · Fecha: ________
+- Cierre técnico de SMI-14: ☑ Aprobado · Director de AMA · 2026-12-14 (orden AMA-RI-11)
 - Cierre documental definitivo: se firma aparte cuando los dos primeros pendientes de §4 estén resueltos.
