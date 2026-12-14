@@ -46,7 +46,7 @@ Por carrera: **guitarra** (mástil N1–N3, acordes, rasgueo, ritmo, cifrados, d
 
 1. Cuatro contextos de sonido (general, batería, «Entreno mi oído», canción con cifrado).
 2. Seis metrónomos con su propio control de tempo.
-3. Fórmula de frecuencia repetida en varios módulos; al menos tres listas de nombres de notas y cuatro tablas de colores de nota.
+3. Fórmula de frecuencia repetida en varios módulos; al menos tres listas de nombres de notas (`SN`/`CN`, `LBN`, `SCN`), con grafías distintas (Re♯ frente a Mi♭). Corrección del 2026-12-14: la tabla oficial de colores de nota es una sola (`NCOL`/`NTXT`, igual a `AMA_VISUAL_STANDARD.md`); las «cuatro tablas `NC`» del diagnóstico eran en realidad las listas de clases `PNC`, `BNC`, `JNC` y `CNC`.
 4. Juegos de oído parecidos en «Entreno mi oído», el Laboratorio, el piloto y el mástil.
 
 No es una falla visible para el estudiante; es un riesgo de mantenimiento (una corrección debe repetirse en cada copia).
@@ -55,9 +55,9 @@ No es una falla visible para el estudiante; es un riesgo de mantenimiento (una c
 
 | Orden | Alcance propuesto | Condición |
 | --- | --- | --- |
-| AMA-EXP-10.4.3 | Núcleo musical compartido: notas, frecuencias, colores y un solo contexto de sonido, sin cambiar lo que el estudiante ve ni oye | Regresión en todas las clases que usan herramientas |
+| AMA-EXP-10.4.3 | Núcleo musical compartido: notas, frecuencias, colores y funciones sonoras comunes, sin unificar a la fuerza los motores de sonido ni cambiar lo que el estudiante ve ni oye. Propuesta en `AMA_MUSIC_ENGINE.md` §Propuesta 10.4.3 | Regresión en todas las clases que usan herramientas |
 | AMA-EXP-10.4.4 | Consolidación de los seis metrónomos en un componente | Mismo comportamiento en cada lugar |
-| AMA-EXP-10.4.5 | Mástil interactivo de bajo de cinco cuerdas | Ya existe parcialmente (bloque J-1, 10 clases de N1–N2): el alcance exacto (completar, validar o ampliar) se define con el director antes de empezar |
+| AMA-EXP-10.4.5 | Completar y validar el mástil interactivo de bajo de cinco cuerdas (redefinida por el director el 2026-12-14) | Parte del bloque J-1 (10 clases de N1–N2). Su extensión a N3 responde al contenido curricular del bajo, no a la herramienta |
 | AMA-EXP-10.4.6 | Validación y cierre | Pruebas del registro de calidad y aprobación del director |
 
 ## Protecciones

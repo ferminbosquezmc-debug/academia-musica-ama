@@ -19,7 +19,68 @@
 | Micrófono | ✅ (local) | Afinador del Laboratorio y solfeo de canto: con permiso y sin sacar el audio del teléfono. El texto original lo dejaba fuera de la fase inicial; hoy existe en esas dos herramientas |
 | Pruebas del contrato | 🟡 | Se probaron por herramienta en cada orden; no hay una batería única de pruebas del motor |
 
-Siguiente paso propuesto: AMA-EXP-10.4.3, núcleo musical compartido (🔒).
+Siguiente paso: AMA-EXP-10.4.3, núcleo musical compartido. Propuesta abajo (📝, 🔒 hasta autorización).
+
+## Propuesta AMA-EXP-10.4.3 · Núcleo musical compartido (📝 propuesta, 2026-12-14)
+
+**Objetivo:** que una nota se llame, suene y tenga el mismo color en todas las herramientas y carreras, presentes y futuras, sin cambiar nada de lo que hoy ve u oye el estudiante. Refuerza MOSTRAR (mismo color y nombre), ESCUCHAR (misma altura), COMPRENDER (mismas equivalencias) y PRACTICAR (las herramientas nuevas nacen coherentes).
+
+### 1. Arquitectura
+
+Un módulo nuevo `contenido/plataforma/nucleo.js`, con un solo nombre global congelado, `AMA.mus` (evita choques: hoy `AC` es a la vez el contexto general y una variable del lector de cifrado). Se inserta antes de los demás módulos y antes del bloque de `subir_diseno_n1.js`. Son funciones puras, sin pantalla, sin datos del estudiante y sin red.
+
+| Componente | Qué ofrece | Fuente que se copia tal cual |
+| --- | --- | --- |
+| Notas | `nombre(m, grafía)` con grafías *sostenidos* (Do♯), *bemoles* (Mi♭), *mixta del Laboratorio*, *cifrado* (C, D…) y *natural*; equivalencias enarmónicas; octava científica (DO4 = 60) | `SN`/`CN`, `LBN`, `SCN` |
+| Frecuencia | `frec(m, la = 440)` y su inversa `midi(f)` con desviación en cents (para afinador y voz) | `lbF` y las 6 copias de la fórmula |
+| Colores | `color(m)` → color, color de texto y **nombre** (nunca solo color); los sostenidos conservan el color de su natural | `NCOL`/`NTXT` = `AMA_VISUAL_STANDARD.md` |
+| Instrumentos | Descripción declarativa: afinación en MIDI y transposición escrita (guitarra 40-45-50-55-59-64; bajo de 5: 23-28-33-38-43; bajo y guitarra suenan una octava más grave de lo escrito). Una carrera nueva solo declara su ficha | Instrumento virtual y `MLCFG` |
+| Sonido común | `AMA.son.contexto()` (crea una vez y reanuda con el gesto del estudiante), envolvente corta y `tono(m, dur)` de onda simple | `AC()` y `tone()` |
+
+La batería usa colores **por extremidad** (D, I, PD, PI), no por nota: van en una tabla aparte del núcleo y no se mezclan.
+
+### 2. Los cuatro motores de sonido
+
+| Motor | Comparte con el núcleo | Conserva su independencia | Por qué |
+| --- | --- | --- | --- |
+| General `AC()` (tonos, clic, cuerda pulsada del instrumento virtual, pistas, Audio Lab) | Contexto, frecuencias y nombres. Pasa a ser el contexto común | Timbre de cuerda pulsada (Karplus-Strong) en `instrumento.js` | El timbre de guitarra y bajo es propio del instrumento; solo cambia de dónde toma la frecuencia |
+| Batería `ctx()` | Solo la función de reanudar con el gesto | **Todo su sistema**: contexto, mezcla (ganancia 0,8 y compresor) y sonidos de percusión sintetizados | Tiene cadena de mezcla y precisión rítmica propias; en batería se entrena ritmo, no altura |
+| Oído `odCtx()` | Frecuencias y nombres de notas e intervalos | Su contexto, al menos en esta etapa | Los tonos de referencia limpios son la base del ejercicio; compartirlo solo después de una prueba de escucha del director |
+| Cifrado `cfAC` | Nombres, cifrado y frecuencias | Su reproducción de acordes, hasta una fase posterior | Lee la partitura de texto y no debe cambiar su ritmo de acordes |
+
+El micrófono (afinador y canto) solo usará la conversión `midi(f)`; su permiso y su tratamiento local quedan como están.
+
+### 3. Integración progresiva (cada fase con autorización propia)
+
+1. **F0 · Núcleo sin consumidores:** se agrega `nucleo.js` con su batería de pruebas. Nada lo usa todavía, así que no puede cambiar nada.
+2. **F1 · Datos puros:** `lbF`, `viName`, `LBN`, `SCN` y `NCOL` pasan a ser alias del núcleo, uno por commit, con salida idéntica.
+3. **F2 · Contexto común:** `AC()` devuelve el contexto del núcleo (el mismo objeto; nada suena distinto).
+4. **F3 · Opcional:** oído y cifrado comparten contexto, solo si el director lo aprueba tras escucharlo. La batería queda independiente.
+
+Los metrónomos no se tocan (son AMA-EXP-10.4.4). Los originales quedan en el historial de Git.
+
+### 4. Riesgos
+
+| Riesgo | Cómo se controla |
+| --- | --- |
+| Cambiar lo que se lee: unificar Re♯ y Mi♭ | El núcleo guarda todas las grafías; cada herramienta sigue pidiendo la suya |
+| Transposición de guitarra y bajo aplicada dos veces | El núcleo no transpone por su cuenta; lo declara la ficha del instrumento |
+| Orden de carga en el HTML único | Inserción antes de todos los módulos; prueba de arranque sin errores |
+| Choque de nombres (`AC`) | Un solo espacio `AMA.mus` / `AMA.son`; no se crean globales cortos |
+| La cuerda pulsada usa ruido al azar | Las pruebas de sonido fijan el azar para comparar antes y después |
+| iOS y teléfonos sencillos: límite de contextos y arranque por gesto | Menos contextos es una mejora; se prueba en 375 px y con arranque por toque |
+| Bajo de 5 en parlantes de teléfono (SI grave, 30,87 Hz) | Comportamiento actual; el núcleo no lo cambia |
+
+### 5. Criterios de aceptación
+
+1. Para las 88 notas (MIDI 21–108): nombres en cada grafía, frecuencia y color **idénticos** a las tablas actuales (0 diferencias).
+2. DO4 = 261,63 Hz y LA4 = 440 Hz exactos.
+3. Sonido: render sin parlante (`OfflineAudioContext`) de notas de muestra de cada motor antes y después, idéntico con el azar fijado.
+4. Pantallas: las 13 vistas, el mástil y el instrumento virtual a 375 px, iguales píxel por píxel; A++ sin cortes.
+5. Consola sin errores nuevos; funciona sin conexión; el archivo crece menos de 4 KB.
+6. Sin cambios en metrónomos, Music Start, Music Journey, las 20 reglas, clases, videos, láminas ni la v190 oficial hasta que se autorice publicar.
+7. Una carrera de prueba declarada solo con su afinación obtiene nombres, frecuencias y colores correctos sin escribir código nuevo.
+8. El color siempre llega acompañado del nombre de la nota.
 
 ---
 

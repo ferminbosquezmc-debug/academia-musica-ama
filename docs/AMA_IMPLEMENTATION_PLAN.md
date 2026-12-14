@@ -18,9 +18,9 @@
 
 Cada intervención requiere autorización independiente del director (🔒):
 
-1. **AMA-EXP-10.4.3 · Núcleo musical compartido:** notas, frecuencias, colores y un contexto de sonido común, sin cambiar lo que el estudiante ve ni oye.
+1. **AMA-EXP-10.4.3 · Núcleo musical compartido:** notas, frecuencias, colores y funciones sonoras comunes, sin unificar a la fuerza los motores de sonido ni cambiar lo que el estudiante ve ni oye (propuesta en `AMA_MUSIC_ENGINE.md`).
 2. **AMA-EXP-10.4.4 · Consolidación de metrónomos:** los seis en un componente, con el mismo comportamiento en cada lugar.
-3. **AMA-EXP-10.4.5 · Mástil interactivo de bajo de cinco cuerdas:** ya existe parcialmente (J-1, 10 clases); el alcance exacto se define con el director antes de empezar.
+3. **AMA-EXP-10.4.5 · Completar y validar el mástil interactivo de bajo de cinco cuerdas** (redefinida el 2026-12-14): parte del bloque J-1 (10 clases de N1–N2); su extensión a N3 responde al contenido curricular.
 4. **AMA-EXP-10.4.6 · Validación y cierre.**
 
 ---
