@@ -1,4 +1,4 @@
-# Piano · Mapa de los tres niveles (clases 1–36) · BORRADOR
+# Piano · Mapa de los tres niveles (clases 1–36) · Aprobado por el director (2026-12-14)
 
 Método Integral AMA de Piano. **La teoría de cada clase es la misma que en guitarra** (Cuaderno de Teoría AMA). Lo que cambia es la «aplicación al piano»: cada clase añade **un solo paso nuevo** de teclado, sobre lo que el estudiante ya domina.
 

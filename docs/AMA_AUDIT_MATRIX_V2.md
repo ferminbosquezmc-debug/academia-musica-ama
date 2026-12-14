@@ -1,6 +1,6 @@
 # Matriz Maestra de Correcciones AMA · V2
 
-Actualizada: 2026-12-02 (bloque T-1 aprobado y publicado) · plataforma v182
+Actualizada: 2026-12-14 (consolidación AMA-RI-05: SMI-13 cerrada, Piano P01) · plataforma oficial v187 · candidata v188 validada, sin publicar
 
 **Origen.** No se encontró en el proyecto una «Matriz Maestra de Correcciones» anterior. Esta V2 se arma con:
 
@@ -227,3 +227,19 @@ Sin cambios de currículo. Resultado:
 - en `index.html` está oculta en un comentario (A5).
 
 Estado: **en preparación**. No tiene plan aprobado (`CLAUDE.md` §5.7).
+
+## 7. Piano Niveles 1 a 3 · auditoría previa a las locuciones · P01 (2026-12-14, solo lectura)
+
+Fuente: «Auditoría Piano N1–N3 antes de las locuciones», https://claude.ai/artifact/7ZoYUTGV5zBghm7DvUL3XU (copia en `contenido/respaldo/2026-12-14_evidencias_recuperacion/`). Las 36 clases son musicalmente correctas y la plataforma muestra el mismo texto que el repositorio. Ninguna tiene todavía guion de narración, locución ni video.
+
+| ID | Prioridad | Hallazgo | Evidencia | Estado |
+| --- | --- | --- | --- | --- |
+| P-PRE-01 | Alta | El mapa de los Niveles 2 y 3 estaba en borrador | `contenido/piano/MAPA.md` | **Resuelto:** el director aprobó el mapa de las 36 clases el 2026-12-14 (comentario `8779a6b9-1d9f` en el documento P01); `MAPA.md` actualizado |
+| P-PRE-02 | Alta | No hay guion de narración: el texto de la clase está hecho para leer (tablas, casillas, espacios) | Las 36 clases | Pendiente · orden P02 autorizada el 2026-12-14 y pausada por el director |
+| P-PRE-03 | Alta | Tres láminas de piano las usan videos de guitarra: `N1_ritmo_silencios.svg` (c6), `N1_ritmo_corcheas.svg` (c7) y `AMA_cifrado_letra.svg` (c10) | `ama-production-system`, rama `n3-c12-produccion` | Protegidas por `CLAUDE.md` §3.1 · Pendiente |
+| P-PRE-04 | Media | 11 clases sin ejemplo sonoro de lo nuevo: 13, 15, 17, 18, 21, 23, 25, 27, 30, 32 y 33 | Tabla del principio del documento P01 | Pendiente |
+| P-PRE-05 | Media | «Cascabeles» aparece con dos ritmos en la misma frase | `nivel-2/clase-22.md`, líneas 39 y 43 | Pendiente · corrección de texto sujeta a autorización |
+| P-PRE-06 | Media | El bajo simplificado del «Minueto en Sol» no se pudo cotejar con la fuente | `nivel-3/clase-33.md`, línea 37 | Pendiente |
+| P-PRE-07 | Baja | «FA justo debajo del DO central» (es el FA3) puede confundir dicho en voz | `nivel-2/clase-14.md`, línea 22 | Pendiente · corrección de texto sujeta a autorización |
+| P-PRE-08 | Baja | «Estrellita» a dos manos: la marca ¹ aparece recién en el compás 4 | `nivel-2/clase-24.md`, líneas 23 y 29 | Pendiente · corrección de texto sujeta a autorización |
+| P-PRE-09 | Baja | Las clases 12, 24 y 36 son evaluaciones: su guion sigue el formato de evaluación | Estructura de las 3 clases | Pendiente (se aplica en P02) |
