@@ -9,6 +9,7 @@ let t = fs.readFileSync(IN, 'utf8');
 if (!t.includes('/* ===== /AMA Núcleo musical ===== */')) throw new Error('Falta el núcleo: ejecutar antes subir_nucleo.js');
 const PASOS = [
   // [nombre, definición original de la v190, alias al núcleo]
+  ["viName", "const viName=m=>{const i=((m%12)+12)%12;return [SN[i],CN[i]]};", "const viName=m=>[AMA.mus.nombre(m),AMA.mus.nombre(m,{grafia:'cifrado'})];"],
   ["SCN", "const SCN=['Do','Re','Mi','Fa','Sol','La','Si'];", "const SCN=AMA.mus.LATINO;"],
   ["LBN", "const LBN=['Do','Do♯','Re','Mi♭','Mi','Fa','Fa♯','Sol','Sol♯','La','Si♭','Si'];", "const LBN=AMA.mus.GRAFIAS.laboratorio;"],
   ["lbF", "const lbF=m=>440*Math.pow(2,(m-69)/12);", "const lbF=m=>AMA.mus.frec(m);"],

@@ -17,7 +17,7 @@ function viPiano(m,t0){const c=AC();if(c.state==='suspended')c.resume();const t=
  [1,2,3,4,5].forEach((h,i)=>{const o=c.createOscillator(),a=c.createGain();o.type='sine';o.frequency.value=f*h;a.gain.value=[1,.45,.22,.12,.06][i];o.connect(a).connect(g);o.start(t);o.stop(t+dec+.05)})}
 /* Colores de nota: fuente única NCOL/NTXT (AMA_VISUAL_STANDARD.md §2, orden AMA-ML-05A). Los ♯ conservan el color de su natural. */
 const viCol=n=>{const col=nc(n)||'#f2a31b';return [col,ntx(col)]};
-const viName=m=>{const i=((m%12)+12)%12;return [SN[i],CN[i]]};
+const viName=m=>[AMA.mus.nombre(m),AMA.mus.nombre(m,{grafia:'cifrado'})];
 /* ---- Diapasón (guitarra y bajo) ---- */
 function viOpen(car){return car==='guitarra'?[64,59,55,50,45,40]:VIb5?[43,38,33,28,23]:[43,38,33,28]}
 /* viFB(car[, o]) · o (AMA Music Lab, G1-MASTIL): {F:trastes, sy:alto por cuerda, x0, ow:ancho del aire, show:'none'|'nat'|'all', a11y:true, only:['cuerda,traste',…] posiciones activas}.
