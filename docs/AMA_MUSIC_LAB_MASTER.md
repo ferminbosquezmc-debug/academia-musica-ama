@@ -55,8 +55,8 @@ No es una falla visible para el estudiante; es un riesgo de mantenimiento (una c
 
 | Orden | Alcance propuesto | Condición |
 | --- | --- | --- |
-| AMA-EXP-10.4.3 | Núcleo musical compartido: notas, frecuencias, colores y funciones sonoras comunes, sin unificar a la fuerza los motores de sonido ni cambiar lo que el estudiante ve ni oye. Propuesta en `AMA_MUSIC_ENGINE.md` §Propuesta 10.4.3 | Regresión en todas las clases que usan herramientas |
-| AMA-EXP-10.4.4 | Consolidación de los seis metrónomos en un componente | Mismo comportamiento en cada lugar |
+| AMA-EXP-10.4.3 ✅ cerrada (F0–F2; F3 opcional) | Núcleo musical compartido: notas, frecuencias, colores y funciones sonoras comunes, sin unificar a la fuerza los motores de sonido ni cambiar lo que el estudiante ve ni oye. Propuesta en `AMA_MUSIC_ENGINE.md` §Propuesta 10.4.3 | Regresión en todas las clases que usan herramientas |
+| AMA-EXP-10.4.4 🟡 en copia de prueba (`metronomo.js`) | Consolidación de los seis metrónomos en un componente | Mismo comportamiento en cada lugar |
 | AMA-EXP-10.4.5 | Completar y validar el mástil interactivo de bajo de cinco cuerdas (redefinida por el director el 2026-12-14) | Parte del bloque J-1 (10 clases de N1–N2). Su extensión a N3 responde al contenido curricular del bajo, no a la herramienta |
 | AMA-EXP-10.4.6 | Validación y cierre | Pruebas del registro de calidad y aprobación del director |
 

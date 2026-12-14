@@ -137,14 +137,14 @@ function rgVer(root, c, i, dir) { root.querySelectorAll('.rg-g span').forEach(x 
   if (p) { const P = rgPat(rgSt()), u = rgSub(P); p.textContent = c < 0 ? '' : 'Compás ' + (c + 1) + ' · ' + (i % u ? (u === 2 ? '«y»' : 'entre pulsos') : 'pulso ' + (i / u + 1)) + ' · ' + rgDesc(dir) + (P.dyn ? ' · ' + P.dyn[c] : ''); } }
 /* Programa un sonido justo antes de su hora (60 ms), para poder detenerlo */
 function rgAt(t, fn) { const a = AC(); RGT.push(setTimeout(fn, Math.max(0, (t - a.currentTime - .06) * 1000))); }
-function rgObs(root) { rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
+function rgObs(root) { AMA.metro.empieza('rasgueo', () => { rgPara(); if (root.isConnected) rgVer(root, -1, -1, 'D'); }); rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
   const N = rgN(P), beat = 60 / rgBpm(st, 'obs'), t0 = a.currentTime + .3, osc = [], G = rgGolpes(P), fin = P.ac.length * N;
   const i = root.querySelector('.rg-info'); i.setAttribute('aria-live', 'off'); i.textContent = 'Suena ' + P.nom.toLowerCase() + ' con ' + P.cif.join(' | ') + '.';
   for (let n = 0; n < fin; n++) { const t = t0 + n * beat; rgAt(t, () => mlClic(t, n % N === 0, osc)); }
   G.forEach(([c, ci, d, tp, acc]) => { const t = t0 + tp * beat; rgAt(t, () => { rgGolpe(P.ac[c], d === 'U', t, d === 'B', acc, d, P.dyn && RGDYN[P.dyn[c]]); RGT.push(setTimeout(() => root.isConnected && rgVer(root, c, ci, d), 60)); }); });
   RGT.push(setTimeout(() => { if (!i.isConnected) return; i.setAttribute('aria-live', 'polite'); rgVer(root, -1, -1, 'D');
     i.innerHTML = 'Sonó el rasgueo completo. Ahora tócalo tú en la guitarra, o pasa a «Interpreta».'; }, (t0 + fin * beat - a.currentTime + .2) * 1000)); }
-function rgInt(root) { rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
+function rgInt(root) { AMA.metro.empieza('rasgueo', () => { rgPara(); if (root.isConnected) rgVer(root, -1, -1, 'D'); }); rgPara(); rgUsa(root); const st = rgSt(), P = rgPat(st), a = AC(); if (a.state === 'suspended') a.resume();
   const N = rgN(P), bpm = rgBpm(st, 'int'), beat = 60 / bpm, G = rgGolpes(P), fin = P.ac.length * N, t0 = a.currentTime + .3 + N * beat, osc = [];
   const paso = beat * Math.min(1, ...G.slice(1).map((g, j) => g[3] - G[j][3]).filter(x => x > 0));
   RGI = { G, t0, beat, bpm, j: 0, res: [], tol: Math.min(.25, .4 * paso), P, k: RGK };

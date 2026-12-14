@@ -76,17 +76,17 @@ function rtVer(root, j, E) { root.querySelectorAll('.rt-f').forEach(x => x.class
 function rtAt(t, fn) { const a = AC(); RTT.push(setTimeout(fn, Math.max(0, (t - a.currentTime - .06) * 1000))); }
 const rtSnd = (c, t) => c.piano ? viPiano(c.m, t) : viPluck(c.m, t, c.m < 50, 1, c.m < 50 ? 3000 : 4500);
 function rtNota(c, t, d, beat) { rtSnd(c, t); }
-function rtObs(root) { rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = rtSt(k), r = rtRit(k, st), R = RTR[r], E = rtPos(R), a = AC(); if (a.state === 'suspended') a.resume();
+function rtObs(root) { AMA.metro.empieza('ritmo', () => { rtPara(); if (root.isConnected) rtVer(root, -1); }); rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = rtSt(k), r = rtRit(k, st), R = RTR[r], E = rtPos(R), a = AC(); if (a.state === 'suspended') a.resume();
   const beat = 60 / rtBpm(st, 'obs', r), t0 = a.currentTime + .3, fin = E[E.length - 1].p + E[E.length - 1].d, osc = [];
   const i = root.querySelector('.rt-info'); i.setAttribute('aria-live', 'off');
   for (let n = 0; n < fin; n++) { const t = t0 + n * beat; rtAt(t, () => mlClic(t, n % R.num === 0, osc)); }
   E.forEach((e, j) => { const t = t0 + e.p * beat; rtAt(t, () => { if (e.t === 'n') rtNota(c, t, e.d, beat); RTT.push(setTimeout(() => root.isConnected && rtVer(root, j, E), 60)); }); });
   RTT.push(setTimeout(() => { if (!i.isConnected) return; rtVer(root, -1); i.setAttribute('aria-live', 'polite'); i.innerHTML = 'Sonó «' + R.nom + '». Ahora léelo con sílabas y palmas, y después tócalo en la guitarra' + (c.modos.includes('int') ? ', o pasa a «Interpreta».' : '.'); }, (t0 + fin * beat - a.currentTime + .3) * 1000)); }
-function rtFig(root, j) { rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = rtSt(k), R = RTR[rtRit(k, st)], E = rtPos(R), e = E[j], a = AC(); if (a.state === 'suspended') a.resume();
+function rtFig(root, j) { AMA.metro.empieza('ritmo', () => { rtPara(); if (root.isConnected) rtVer(root, -1); }); rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = rtSt(k), R = RTR[rtRit(k, st)], E = rtPos(R), e = E[j], a = AC(); if (a.state === 'suspended') a.resume();
   const beat = 60 / rtBpm(st, 'obs', rtRit(k, st)), t0 = a.currentTime + .05, osc = []; for (let n = 0; n < Math.max(1, Math.ceil(e.d)); n++) mlClic(t0 + n * beat, n === 0, osc);
   if (e.t === 'n') rtNota(c, t0, e.d, beat); rtVer(root, j, E); const i = root.querySelector('.rt-info'); i.setAttribute('aria-live', 'polite');
   i.textContent = e.s + ': ' + RTFIG(e.d, e.t) + (e.t === 'r' ? '. No suena: los clics siguen contando.' : '.'); }
-function rtInt(root) { rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = rtSt(k), r = rtRit(k, st), R = RTR[r], E = rtPos(R), a = AC(); if (a.state === 'suspended') a.resume();
+function rtInt(root) { AMA.metro.empieza('ritmo', () => { rtPara(); if (root.isConnected) rtVer(root, -1); }); rtPara(); const k = root.dataset.rtk, c = RTCFG[k], st = rtSt(k), r = rtRit(k, st), R = RTR[r], E = rtPos(R), a = AC(); if (a.state === 'suspended') a.resume();
   const bpm = rtBpm(st, 'int', r), beat = 60 / bpm, fin = E[E.length - 1].p + E[E.length - 1].d, t0 = a.currentTime + .3 + R.num * beat, osc = [], dmin = Math.min(...E.map(e => e.d));
   RTI = { k, E, t0, beat, bpm, r, res: E.map(e => e.t === 'r' ? 'ok' : null), tol: Math.min(.25, .4 * dmin * beat), fin };
   for (let n = -R.num; n < fin; n++) { const t = t0 + n * beat; rtAt(t, () => mlClic(t, ((n % R.num) + R.num) % R.num === 0, osc)); }

@@ -417,7 +417,7 @@ function mlNota(root, j) { mlPara(); const c = MLCFG[root.dataset.mlk], [s, f, d
 /* Interpreta */
 function mlClic(t, fuerte, osc) { const a = AC(), o = a.createOscillator(), g = a.createGain(); o.type = 'square'; o.frequency.value = fuerte ? 1300 : 900;
   g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.12, t + .005); g.gain.exponentialRampToValueAtTime(.0001, t + .05); o.connect(g).connect(a.destination); o.start(t); o.stop(t + .06); osc.push(o); }
-function mlIntGo(root) { mlPara(); const k = root.dataset.mlk, c = MLCFG[k], st = mlSt(k), a = AC(); if (a.state === 'suspended') a.resume();
+function mlIntGo(root) { AMA.metro.empieza('mastil', () => { mlPara(); if (root.isConnected) mlMarca(root, -1, 'now'); }); mlPara(); const k = root.dataset.mlk, c = MLCFG[k], st = mlSt(k), a = AC(); if (a.state === 'suspended') a.resume();
   const bpm = mlBpm(st, 'int'), beat = 60 / bpm, T = [], osc = []; let acc = 0; c.lee.forEach(([, , d]) => { T.push(acc * beat); acc += d; });
   const N = c.num || 4, t0 = a.currentTime + .25 + N * beat; MLI = { k, t0, T, i: 0, res: [], beat, bpm, tol: Math.min(.3, .35 * beat), osc };
   for (let n = -N; n < acc; n++) mlClic(t0 + n * beat, ((n % N) + N) % N === 0, osc);

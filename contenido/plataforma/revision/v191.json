@@ -1,42 +1,68 @@
 {
- "version": "v191 (candidata de prueba · núcleo musical F0 + F1 + F2)",
- "orden": "AMA-EXP-10.4.3-F2: el motor de sonido general (tonos, Laboratorio, instrumento virtual, pistas, Audio Lab) usa el contexto de sonido del núcleo. Nada debe verse ni sonar distinto que en la v190",
+ "version": "v191 (candidata de prueba · núcleo F0–F2 aprobado + metrónomos AMA-EXP-10.4.4)",
+ "orden": "AMA-EXP-10.4.4: metrónomos con funciones comunes (AMA.metro). Suenan igual; ahora suena uno solo a la vez y se detienen al salir de la pantalla",
  "puntos": [
   {
-   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
-   "id": "f0-lab",
-   "titulo": "Laboratorio: se ve y suena igual que antes",
-   "ruta": "Laboratorio",
-   "vista": "lab",
-   "sel": "#v-lab",
+   "grupo": "Metrónomos AMA-EXP-10.4.4",
+   "id": "m-practica",
+   "titulo": "Metrónomo de Práctica: igual, y se detiene al salir",
+   "ruta": "Práctica",
+   "vista": "practica",
+   "sel": "#v-practica",
    "revisar": [
-    "El Laboratorio abre como siempre",
-    "Las notas y los juegos suenan igual que en la versión oficial",
-    "Nada suena al abrir la pantalla sin tocar un botón"
+    "Suena igual: el primer pulso más agudo y los puntos se encienden con cada pulso",
+    "−5, +5 y la barra van de 40 a 200 BPM",
+    "Al ir a otra pantalla, el metrónomo se detiene (antes seguía sonando)"
    ]
   },
   {
-   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
-   "id": "f0-vinst",
-   "titulo": "Instrumento virtual: mismas notas, colores y sonido",
-   "ruta": "Instrumento virtual",
-   "vista": "vinst",
-   "sel": "#v-vinst",
-   "revisar": [
-    "Guitarra y bajo de 4 y 5 cuerdas suenan como antes",
-    "Los nombres y colores de las notas son los mismos"
-   ]
-  },
-  {
-   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
-   "id": "f1-mastil",
-   "titulo": "Mástil de guitarra y de bajo: mismas notas y colores",
+   "grupo": "Metrónomos AMA-EXP-10.4.4",
+   "id": "m-clase",
+   "titulo": "Metrónomo dentro de la clase",
    "ruta": "Clases",
    "vista": "clases",
    "sel": "#v-clases",
    "revisar": [
-    "En una clase con mástil (guitarra o bajo), las notas tienen el mismo nombre y color de siempre",
-    "Al tocar una nota suena igual que antes"
+    "En una clase con metrónomo, suena y se ve igual que antes",
+    "Si el de Práctica estaba sonando, se detiene al iniciar este (como antes)"
+   ]
+  },
+  {
+   "grupo": "Metrónomos AMA-EXP-10.4.4",
+   "id": "m-guitarra",
+   "titulo": "Mástil, rasgueo y ritmo de guitarra",
+   "ruta": "Clases",
+   "vista": "clases",
+   "sel": "#v-clases",
+   "revisar": [
+    "Los ejercicios con tempo suenan igual y conservan sus BPM",
+    "Al salir de la clase dejan de sonar; la última nota se apaga sola",
+    "Si empiezas otro metrónomo, el anterior se detiene"
+   ]
+  },
+  {
+   "grupo": "Metrónomos AMA-EXP-10.4.4",
+   "id": "m-bateria",
+   "titulo": "Batería: reproductor de ritmos",
+   "ruta": "Clases de batería",
+   "vista": "clases",
+   "sel": "#v-clases",
+   "revisar": [
+    "Los ritmos suenan igual (mismo motor de batería)",
+    "Al salir de la pantalla se detiene (antes seguía sonando)"
+   ]
+  },
+  {
+   "grupo": "Metrónomos AMA-EXP-10.4.4",
+   "id": "m-lab",
+   "titulo": "Laboratorio: evaluador de pulso",
+   "ruta": "Laboratorio",
+   "vista": "lab",
+   "sel": "#v-lab",
+   "revisar": [
+    "Los 4 clics de entrada y los pulsos suenan igual",
+    "Al salir del Laboratorio los clics se cortan",
+    "El resultado del pulso se calcula igual que antes"
    ]
   },
   {
@@ -50,18 +76,6 @@
     "Las pistas de acompañamiento suenan como antes",
     "El Audio Lab funciona como antes",
     "La batería, el oído y el cifrado no cambiaron"
-   ]
-  },
-  {
-   "grupo": "Núcleo musical F0 + F1 + F2 (sin cambios visibles ni sonoros)",
-   "id": "f0-inicio",
-   "titulo": "Inicio y clases sin cambios",
-   "ruta": "Inicio",
-   "vista": "home",
-   "sel": "#v-home",
-   "revisar": [
-    "Inicio, Music Start, Music Journey y las clases se ven igual",
-    "El metrónomo funciona como antes"
    ]
   }
  ]

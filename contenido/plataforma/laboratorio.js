@@ -20,7 +20,7 @@ function lbNote(m,t0,dur,o){o=o||{};const c=AC(),f=lbF(m),g=c.createGain(),lp=c.
  if(o.saw)g.gain.setValueAtTime(v,t0+dur-.25);else g.gain.exponentialRampToValueAtTime(v*.45,t0+.35);
  g.gain.exponentialRampToValueAtTime(.001,t0+dur);o1.start(t0);o2.start(t0);o1.stop(t0+dur+.05);o2.stop(t0+dur+.05)}
 function lbClick(t,acc){const c=AC(),o=c.createOscillator(),g=c.createGain();o.type='square';o.frequency.value=acc?1500:1000;
- g.gain.setValueAtTime(.14,t);g.gain.exponentialRampToValueAtTime(.001,t+.06);o.connect(g).connect(c.destination);o.start(t);o.stop(t+.07)}
+ g.gain.setValueAtTime(.14,t);g.gain.exponentialRampToValueAtTime(.001,t+.06);o.connect(g).connect(AMA.metro.salida());o.start(t);o.stop(t+.07)}
 const lbNow=()=>{const c=AC();if(c.state==='suspended')c.resume();return c.currentTime+.08};
 
 /* ---- Vista ---- */
@@ -102,7 +102,7 @@ function lbPulso(){const P=LBp;let h='<div class="card"><h3>Evaluador de pulso</
  if(P&&P.run)h+='<button id="lb-tap" class="btn" style="width:100%;min-height:120px;font-size:22px;margin-top:12px">'+(P.cnt?'Escucha la entrada…':'¡Toca en cada pulso!')+'</button>';
  else h+='<button class="btn" id="lb-pgo" style="margin-top:12px">▶ Empezar</button>';
  if(P&&P.res)h+=P.res;return h+'</div>'}
-function lbPStart(){const c=AC();if(c.state==='suspended')c.resume();const spb=60/LBbpm,t0=c.currentTime+.15,B=[];
+function lbPStart(){AMA.metro.empieza('laboratorio',AMA.metro.silenciar);const c=AC();if(c.state==='suspended')c.resume();const spb=60/LBbpm,t0=c.currentTime+.15,B=[];
  for(let i=0;i<4;i++)lbClick(t0+i*spb,i===0);
  for(let k=0;k<16;k++){const t=t0+(4+k)*spb;B.push(t);if(!(LBreto&&k>=8))lbClick(t,k%4===0)}
  LBp={run:true,cnt:true,B:B,T:[],spb:spb,res:''};lbView();
