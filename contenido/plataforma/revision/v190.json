@@ -1,0 +1,20 @@
+{
+ "version": "v190 (candidata de prueba · AMA Music Journey J1)",
+ "orden": "AMA-EXP-10.3.3: AMA Music Journey J1 (perfil musical, exploración voluntaria, AMA Music Compass y recomendaciones). Solo copia privada; J2 y J3 pendientes",
+ "puntos": [
+  { "grupo": "AMA Music Journey J1", "id": "mj-entrada", "titulo": "Tarjeta de entrada en Inicio y en Mi perfil", "ruta": "Inicio", "vista": "home", "sel": "#mj-card",
+    "revisar": ["Aparece «Mi Music Journey» solo después de elegir empezar desde cero o convalidar (no durante el ingreso)", "También hay un acceso en Mi perfil", "No aparece en el modo infantil", "No hay un tercer camino de ingreso"] },
+  { "grupo": "AMA Music Journey J1", "id": "mj-bienvenida", "titulo": "Bienvenida y privacidad", "ruta": "Inicio › Mi Music Journey", "vista": "journey",
+    "revisar": ["El texto de bienvenida es exactamente el corregido por el director", "Se ven 4 opciones: perfil, exploración, brújula y recomendaciones", "«Próximamente»: plan, evolución y logros (J2) y lo que depende de SMI-15", "Nota de privacidad: se guarda solo en este teléfono"] },
+  { "grupo": "AMA Music Journey J1", "id": "mj-perfil", "titulo": "Mi perfil musical", "ruta": "Mi Music Journey › Mi perfil musical", "vista": "journey",
+    "revisar": ["Instrumento de interés, experiencia (4 opciones aprobadas), metas (varias + «Otra») y tiempo disponible", "«Guardar mi perfil» y «Borrar mis datos de este teléfono»", "Textos de tiempo disponible: propuesta nueva para aprobar"] },
+  { "grupo": "AMA Music Journey J1", "id": "mj-exploracion", "titulo": "Exploración voluntaria (unos 5 min)", "ruta": "Mi Music Journey › Exploración voluntaria", "vista": "journey",
+    "revisar": ["Oído y Notas usan los juegos del piloto; Ritmo abre el pulso del Laboratorio; Coordinación abre el instrumento virtual (o el afinador en canto)", "Después de cada una se elige, si se quiere, cómo se sintió: no hay aciertos ni puntaje guardado", "Al volver del Laboratorio aparece «⬅ Volver a Music Journey»"] },
+  { "grupo": "AMA Music Journey J1", "id": "mj-brujula", "titulo": "AMA Music Compass", "ruta": "Mi Music Journey › AMA Music Compass", "vista": "journey",
+    "revisar": ["Muestra las 4 variables: instrumento, objetivo, tiempo e historial de exploración", "Estados: Por explorar · Descubriendo · Desarrollando · Consolidando · Aplicando, con texto e ícono (no solo color)", "Lo no explorado queda «Por explorar», nunca en cero; no hay puntuación global", "«Dónde comienzas» viene de la ubicación; la brújula no la cambia", "Las competencias (Aún sin evidencia · En camino · Demostrada) se explican como cosa aparte, para J2"] },
+  { "grupo": "AMA Music Journey J1", "id": "mj-recomendaciones", "titulo": "Recomendaciones personalizadas", "ruta": "Mi Music Journey › Recomendaciones", "vista": "journey",
+    "revisar": ["Primero aparece «Tu ruta de hoy» (la misma de Inicio) con el botón para seguirla", "Después, ideas opcionales según brújula, metas y tiempo (1, 2 o 3)", "Ninguna cambia nivel, clase ni avance"] },
+  { "grupo": "AMA Music Journey J1", "id": "mj-sin-efectos", "titulo": "Sin efectos en el expediente", "ruta": "Mi Music Journey › Laboratorio › Inicio", "vista": "journey",
+    "revisar": ["Lo que se practique en el Laboratorio desde aquí no queda en el avance ni en el seguimiento", "Clases, entregas, notas y nivel siguen igual al salir"] }
+ ]
+}
