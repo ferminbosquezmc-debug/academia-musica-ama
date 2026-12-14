@@ -32,6 +32,8 @@ Las alteraciones escritas **una sola vez, al comienzo de cada pentagrama**. Afec
 
 ¡Los mismos dedos que Do y Sol mayor!
 
+[[demo-p25]]
+
 ### 🎹 Practico
 - ☐ **¿Mayor o menor?** Toco la escala de Do y luego la de La. ¿Cuál suena más oscura?
 - ☐ Escala de **La menor** con cada mano, subiendo y bajando, a 60 BPM.

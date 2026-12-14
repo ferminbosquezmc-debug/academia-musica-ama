@@ -38,6 +38,8 @@ B   Acorde: G             | C             | G               | G
     Dedos:   5   5   2    |  3   3   1    |  2   3   4   2  |  5
 ```
 
+[[demo-p23]]
+
 ### 🎹 Practico
 - ☐ **Escalera de dinámicas:** toco la escala de Do de *p* a *f* (crescendo) y de vuelta (diminuendo).
 - ☐ **Caminar con los dedos:** cinco dedos en legato, escuchando que no haya huecos ni notas encimadas.

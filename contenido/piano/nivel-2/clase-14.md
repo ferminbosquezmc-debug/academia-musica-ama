@@ -19,7 +19,7 @@
 ![Los intervalos en el teclado](piano/img/P2_intervalos.svg)
 
 ### 📖 La clave de fa
-- La **clave de fa** marca con sus **dos puntos** la **4.ª línea**: ahí vive **FA**, el que está justo debajo del DO central.
+- La **clave de fa** marca con sus **dos puntos** la **4.ª línea**: ahí vive **FA** (FA3), el primer FA a la izquierda del DO central: cuatro teclas blancas más abajo.
 - Se usa para las notas **graves**: es la clave de la **mano izquierda**.
 
 | Notas en las líneas (1.ª a 5.ª) | SOL – SI – RE – FA – LA |

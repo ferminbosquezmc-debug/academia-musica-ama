@@ -24,6 +24,8 @@ Con los acordes vecinos el dibujo es el mismo: en F/C el patrón 3 es **DO · FA
 
 ![Tres patrones de la mano izquierda](piano/img/P2_patrones_mi.svg)
 
+[[demo-p17]]
+
 ### 🎹 Practico
 - ☐ **Pie y acento:** marco el pulso con el pie y aplaudo más fuerte en el 1: **UN**-dos-tres-cuatro, y luego **UN**-dos-tres.
 - ☐ **Patrón 1** sobre C, 4 compases a 60 BPM. Luego sobre F/C y G/B.

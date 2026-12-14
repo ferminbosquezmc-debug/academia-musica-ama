@@ -40,6 +40,8 @@ MI (bajo): LA               | SOL               | RE                 | RE
 
 ![Minueto en Sol](piano/img/P3_minueto.svg)
 
+[[demo-p33]]
+
 ### 🎹 Practico
 - ☐ **Análisis por escrito** del Minueto con los 6 pasos, antes de tocar.
 - ☐ Mano derecha sola, **compás por compás**, a 60 BPM.

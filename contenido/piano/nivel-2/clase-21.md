@@ -30,6 +30,8 @@ El pedal se cambia **un instante después** de tocar el nuevo acorde. Así el so
 
 ![Los acordes menores de Do mayor](piano/img/P2_acordes_menores.svg)
 
+[[demo-p21]]
+
 ### 🎹 Practico
 - ☐ **Pie solo:** sin tocar, bajo y subo el pedal contando 1-2-3-4, con el talón en el suelo.
 - ☐ **Un acorde con pedal:** toco C, bajo el pedal, suelto las manos… ¡sigue sonando! Levanto el pedal y se apaga.

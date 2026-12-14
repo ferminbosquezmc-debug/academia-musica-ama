@@ -20,7 +20,7 @@ La canción del Nivel 1, ahora con **las dos manos**: la mano derecha toca la me
 ```
 Acorde: C           | F     C     | F     C     | G     C
 MD:     DO DO SOL SOL | LA LA SOL── | FA FA MI MI | RE RE DO──
-Dedos:  1  1  4   4   | 5  5  4     | 3  3  2  2  | 1  1  ¹
+Dedos:  ¹  ¹  4   4   | 5  5  4     | 3  3  2  2  | 1  1  ¹
 
 Acorde: C     F     | C     G     | C     F     | C     G
 MD:     SOL SOL FA FA | MI MI RE── | SOL SOL FA FA | MI MI RE──

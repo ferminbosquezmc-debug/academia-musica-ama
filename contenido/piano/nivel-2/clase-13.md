@@ -41,6 +41,8 @@ Dedo:   1  3   1  3   1  2  3   1    3   1  3   1  2
 
 Bajando, los mismos dedos en orden inverso.
 
+[[demo-p13]]
+
 ### 🎹 Practico
 - ☐ **Cazador de DO♯:** toco todos los DO♯ del teclado y digo sus dos nombres.
 - ☐ **¿Cómo se llama?** Toco una tecla negra al azar y digo su nombre con ♯ y con ♭; compruebo en la lámina.

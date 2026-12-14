@@ -31,6 +31,8 @@ La mano que termina **pasa la música** a la otra, sin cortar el sonido.
 
 ![Arpegio de DO a dos manos](piano/img/P2_arpegio_dos_manos.svg)
 
+[[demo-p18]]
+
 ### 🎹 Practico
 - ☐ **Sumas musicales:** aplaudo y digo «ta-a ti ta ta» (negra con puntillo, corchea, dos negras) con el pie en el pulso.
 - ☐ El **«Himno de la alegría» original**: ahora el compás 4 es MI (ta-a) RE (ti) RE (taa-aa), y el 8 es RE (ta-a) DO (ti) DO (taa-aa).

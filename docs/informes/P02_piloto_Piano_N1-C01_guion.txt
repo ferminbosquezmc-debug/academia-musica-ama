@@ -1,0 +1,113 @@
+AMA-PRE-PROD-P02 · GUION PILOTO · PIANO · NIVEL 1 · CLASE 1
+«¡Bienvenidos a la música!»
+Estado: PROPUESTA (desarrollada, sin aprobar). No hay locución ni video generados.
+Fuente única: contenido/piano/nivel-1/clase-1.md (nada se agrega fuera de la clase).
+Plantilla: ama-production-system/plantillas/CLASE_PLANTILLA.config.json (consultada en solo lectura).
+Reglas aplicadas: tuteo obligatorio; nombre «Academia de Música ARPA»; principio MOSTRAR · ESCUCHAR · COMPRENDER · PRACTICAR (Protocolo §6);
+demostraciones con A4 = 440 Hz. Láminas existentes sin cambios. Impacto audiovisual: video NUEVO (orden propia; no altera videos existentes).
+Formato: cada segmento tiene PANTALLA (no se lee), VOZ (se lee) y MOMENTOS.
+Clave del cifrado: «C – D – E…» se lee «ce, de, e, efe, ge, a, be».
+
+------------------------------------------------------------
+L00 · Introducción institucional
+PANTALLA: Logotipo AMA (arpa dorada). Firma sonora AMA (Intro). Plantilla logo-intro.
+VOZ: (sin voz)
+MOMENTOS: mostrar
+
+L01 · Bienvenida
+PANTALLA: Pizarrón digital. Título: «Piano · Nivel 1 · Clase 1 · ¡Bienvenidos a la música!». Arpi saluda.
+VOZ: ¡Bienvenido a la Academia de Música ARPA! Hoy empiezas el Nivel 1 de Piano, el primer paso de tu carrera en la academia. En doce clases vas a aprender a leer, escuchar y tocar el piano con seguridad, poco a poco y todos los días.
+MOMENTOS: mostrar, comprender
+
+L02 · El lema
+PANTALLA: Lema en dorado: «Aprende, practica, disfruta y vive la música».
+VOZ: Recuerda nuestro lema: aprende, practica, disfruta y vive la música.
+MOMENTOS: mostrar
+
+L03 · Qué es la música
+PANTALLA: Rótulo: «Música = sonidos + silencios + tiempo». Aparecen las tres palabras una por una.
+VOZ: ¿Qué es la música? Es la unión de sonidos, silencios y tiempo.
+MOMENTOS: mostrar, comprender
+
+L04 · Objetivo de la clase
+PANTALLA: Lista de 3 puntos: «Las 7 notas, su cifrado y sus grados» · «Melodía, armonía y ritmo» · «Tocar las 7 notas desde el DO central».
+VOZ: En esta clase vas a conocer las siete notas musicales con su cifrado, su grado y su color; vas a distinguir la melodía, la armonía y el ritmo; y vas a tocar las siete notas desde el DO central.
+MOMENTOS: comprender
+
+L05 · Las notas musicales
+PANTALLA: «DO – RE – MI – FA – SOL – LA – SI – DO», cada nota con su nombre escrito y su color AMA.
+ESCUCHAR (demo): escala de DO4 a DO5, una nota por segundo, sonido de piano sintetizado, A4 = 440 Hz.
+VOZ: Toda la música se escribe con siete sonidos principales: las notas musicales. Escucha: DO, RE, MI, FA, SOL, LA, SI… y después de SI vuelve DO, más agudo.
+MOMENTOS: mostrar, escuchar, comprender
+
+L06 · El cifrado
+PANTALLA: Debajo de cada nota aparece su letra: C – D – E – F – G – A – B – C.
+VOZ: El cifrado es un sistema sencillo que nombra las notas con letras. Se usa en todo el mundo, sobre todo para escribir acordes. DO es ce, RE es de, MI es e, FA es efe, SOL es ge, LA es a, SI es be… y otra vez DO, ce.
+MOMENTOS: mostrar, comprender
+
+L07 · Los grados
+PANTALLA: Los números 1 a 7 sobre cada nota; al final, «8 (octava)» sobre el DO agudo.
+VOZ: La escala tiene siete grados: son los números del uno al siete, que indican el lugar de cada nota. DO es el uno, RE el dos, MI el tres… y SI el siete. Al final se añade la octava, el ocho, que es otra vez DO.
+MOMENTOS: mostrar, comprender
+
+L08 · El 1 y la octava
+PANTALLA: Lámina existente piano/img/P1_grados.svg (sin cambios). Se resaltan el 1 (DO grave) y el 8 (DO agudo).
+ESCUCHAR (demo): DO4 y luego DO5.
+VOZ: El grado uno y la octava son la misma nota a diferente altura. Escucha: el uno es el DO grave… y el ocho es el DO agudo, una octava más arriba. Por eso la escala empieza y termina en la misma nota. Con los grados, los músicos dicen «del uno al cinco» en lugar de «de DO a SOL».
+MOMENTOS: mostrar, escuchar, comprender
+
+L09 · Notas, cifrado, grados y colores
+PANTALLA: Tabla de la clase (Grado · Nota · Cifrado · Color AMA · Altura). Lámina existente piano/img/P1_teclas_blancas.svg (sin cambios).
+VOZ: Mira la tabla: cada nota tiene su grado, su letra y su color. El color AMA te ayuda a reconocer la nota, pero lo importante es el nombre.
+MOMENTOS: mostrar, comprender
+
+L10 · Los elementos de la música
+PANTALLA: Lámina existente guitarra/img/AMA_elementos.svg (sin cambios). Tres tarjetas: Melodía · Armonía · Ritmo.
+VOZ: La música tiene tres elementos. La melodía son notas que suenan una después de otra: es lo que se canta. La armonía son notas que suenan al mismo tiempo, los acordes: acompaña a la melodía. Y el ritmo es la organización de sonidos largos y cortos sobre el pulso, como las palmas de una canción.
+MOMENTOS: mostrar, comprender
+
+L11 · Escucho los tres elementos
+PANTALLA: Se ilumina cada tarjeta mientras suena su ejemplo.
+ESCUCHAR (demo): Melodía: DO – RE – MI una tras otra. Armonía: DO + MI + SOL al mismo tiempo. Ritmo: palmas largas y cortas sobre el pulso.
+VOZ: Escucha. Esto es melodía… esto es armonía… y esto es ritmo.
+MOMENTOS: escuchar, comprender
+
+L12 · El DO central
+PANTALLA: Teclado. Se resaltan las dos teclas negras del centro y, a su izquierda, la tecla blanca del DO central. Mano derecha con el dedo 3 marcado.
+VOZ: Ahora busca el DO central: es la tecla blanca a la izquierda de las dos teclas negras, en el centro del piano. Coloca ahí el dedo tres de tu mano derecha.
+MOMENTOS: mostrar, practicar
+
+L13 · Practico la escala
+PANTALLA: Pausa de práctica (plantilla practice). Teclado con la escala; cada tecla se ilumina con su nombre, su letra y su número.
+ESCUCHAR (demo): escala de DO4 a DO5 y de vuelta.
+VOZ: Con el dedo tres, toca DO, RE, MI, FA, SOL, LA, SI, DO, diciendo el nombre, la letra y el número de cada nota. Después canta la escala subiendo y bajando. Detén el video y practica.
+MOMENTOS: escuchar, practicar
+
+L14 · Desafío AMA
+PANTALLA: Pregunta (plantilla quiz): «En la escala de DO, ¿qué nota es el grado 5?» · FA · SOL · LA. Tras una pausa se marca SOL.
+VOZ: Desafío AMA: en la escala de DO, ¿qué nota es el grado cinco? … ¡Muy bien! Es SOL: uno DO, dos RE, tres MI, cuatro FA, cinco SOL.
+MOMENTOS: practicar
+
+L15 · Resumen y tarea
+PANTALLA: Resumen de 4 líneas (las 4 metas de «¿Lo logré?»). Tarea: «Aprendo de memoria las 7 notas con su cifrado» · «Repito “¿Qué suena?” hasta acertar los 5 fragmentos».
+VOZ: Hoy aprendiste las siete notas, su cifrado y sus grados, y que la octava es la misma nota que el uno, más aguda. También distingues melodía, armonía y ritmo. Tu tarea: apréndete de memoria las siete notas con su cifrado y repite el ejercicio «¿Qué suena?» hasta acertar los cinco fragmentos.
+MOMENTOS: comprender, practicar
+
+L16 · Cierre institucional
+PANTALLA: Lema y logotipo. Firma sonora AMA (Outro). Plantilla closing-slide.
+VOZ: Aprende, practica, disfruta y vive la música. ¡Nos vemos en la próxima clase!
+MOMENTOS: mostrar
+
+------------------------------------------------------------
+CONTROL DEL PRINCIPIO (por escena)
+MOSTRAR: L00, L01, L02, L03, L05–L10, L12, L16
+ESCUCHAR: L05, L08, L11, L13 (cada demo con su imagen en pantalla)
+COMPRENDER: L01, L03–L11, L15
+PRACTICAR: L12, L13, L14, L15 (ninguna explicación queda sin práctica posterior)
+Resultado: los cuatro momentos cubiertos (revisión manual; pedagogia.mjs se ejecuta cuando exista la configuración del video).
+
+PENDIENTES PARA EL DIRECTOR
+1. Aprobar el texto de VOZ antes de generar cualquier locución.
+2. Confirmar la lectura del cifrado («ce, de, e, efe, ge, a, be»).
+3. L11 (ritmo con palmas): confirmar si se usa un sonido de palmas del sistema o se omite.
+4. La lámina AMA_elementos.svg es de guitarra y se usa sin cambios; verificar si algún video la usa antes de proponer una versión de piano.

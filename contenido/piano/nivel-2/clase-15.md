@@ -33,6 +33,8 @@ La mano izquierda usa las mismas notas una octava abajo, con los dedos **5 – 4
 
 ![Las posiciones de cinco dedos](piano/img/P2_posiciones_cinco.svg)
 
+[[demo-p15]]
+
 ### 🎹 Practico
 - ☐ **Constructor de escalas:** empiezo en SOL y aplico la fórmula tecla por tecla, diciendo «T» o «S».
 - ☐ Hago lo mismo empezando en RE y en LA.

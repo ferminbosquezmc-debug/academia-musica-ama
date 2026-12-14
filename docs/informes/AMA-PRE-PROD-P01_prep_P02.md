@@ -60,3 +60,82 @@ Sin cambios en el árbol de trabajo. Si P02 necesita otra versión, se haría un
 3. Autorizar la implementación de las 11 demostraciones.
 4. Decidir si fija una regla de cuatro preguntas.
 5. Reactivar P02.
+
+---
+
+# Ejecución autorizada (2026-12-14, segunda orden)
+
+Orden del director: autoriza P-PRE-07 y P-PRE-08; pide verificar P-PRE-05 con una partitura pública; documentar P-PRE-06 conservando a Christian Petzold; desarrollar las 11 demostraciones solo para Piano; reactivar P02 solo para el guion piloto N1-C01. Sin locuciones, renders, publicación ni push.
+
+## A. P-PRE-07 y P-PRE-08 · aplicados
+
+- `piano/nivel-2/clase-14.md`: «ahí vive **FA** (FA3), el primer FA a la izquierda del DO central: cuatro teclas blancas más abajo.»
+- `piano/nivel-2/clase-24.md`: compás 1, dedos `¹ ¹ 4 4`.
+- El mismo cambio se copia a la plataforma (PNC) con `subir_p01.js`. El original queda en el historial de Git.
+
+## B. P-PRE-05 · verificación con partitura pública
+
+- **Fuente:** corpus de music21 (biblioteca abierta del MIT, PyPI 10.5.2), archivo `music21/noteworthy/jingle_v175.nwc` («Jingle Bells», 4/4, en Fa mayor). Se leyó en una copia local, sin enviar datos a ningún servicio. Mutopia no tiene esta obra.
+- **Lectura** (transportada a Do mayor, como la clase):
+
+| Compás de la fuente | Fuente (Fa) | En Do | Clase 22 |
+| --- | --- | --- | --- |
+| 3 | SI♭ SI♭ SI♭. SI♭ (negra, negra, negra con puntillo, corchea) | FA FA FA. FA | L39 ✓ |
+| 4 | SI♭ LA LA LA-LA (corcheas al final) | FA MI MI MIMI | L39 y L43 ✓ |
+| 5 | LA SOL SOL LA | MI RE RE MI | L39 ✓ |
+| 6 | SOL (blanca) DO (blanca) | RE── SOL── | L39 ✓ |
+| 7 | DO DO SI♭ SOL | SOL SOL FA RE | L43 ✓ |
+| 8 | FA (blanca con puntillo) | DO──── | L43 ✓ |
+
+- **Métrica:** 4/4. «FA FA FA. FA» suma 1 + 1 + 1,5 + 0,5 = 4 tiempos ✓. «FA FA FA FA» también suma 4, así que la línea 43 no rompe el compás, pero no coincide con el ritmo de la fuente para esa misma frase.
+- **Límite:** la fuente es un arreglo breve de 8 compases que no repite la frase «FA FA FA. FA» antes del final. La línea 43 repite la misma frase y la misma letra, así que debería llevar el mismo ritmo.
+- **Recomendación:** escribir en la línea 43 «FA FA FA. FA». **No se aplicó:** espera su «sí».
+
+## C. P-PRE-06 · fuente documentada
+
+- **Obra:** Minueto en Sol mayor, BWV Anh. 114 (Cuaderno de Ana Magdalena Bach, 1725).
+- **Atribución:** Christian Petzold. Se conserva tal como está en la clase 33 («Minueto en Sol» · Christian Petzold, versión simplificada AMA). La edición fuente lo atribuye a J. S. Bach porque sigue la catalogación del siglo XIX; la atribución a Petzold es la de la musicología actual.
+- **Edición consultada:** Mutopia Project, `ftp/BachJS/BWVAnh114/anna-magdalena-04/anna-magdalena-04.ly`, preparada por Allen Garvin a partir de la Bach-Gesellschaft, licencia CC0 (dominio público). Última actualización: 2010-10-30.
+- **Cotejo:** la mano derecha de los compases 1 a 8 coincide nota por nota. El bajo es la primera nota de cada compás, en la octava de la fuente: SOL3 · SI3 · DO4 · SI3 · LA3 · SOL3 · RE4 · RE4. La demostración de la clase 33 usa esas octavas.
+
+## D. P-PRE-04 · 11 demostraciones sonoras (solo Piano)
+
+- **Archivos:** `contenido/plataforma/demos_piano.js` (módulo), `subir_p01.js` (integración: va después de `subir_j5.js`, se puede repetir) y `pruebas_p01.js`.
+- **Integración:** marcador `[[demo-pNN]]` antes de «### 🎹 Practico» en las clases 13, 15, 17, 18, 21, 23, 25, 27, 30, 32 y 33. Son 38 ejemplos en total; las notas, ritmos y dedos salen de cada clase.
+- **Funcionamiento:**
+  - nada suena sin un toque del estudiante, y «Detener» corta el sonido;
+  - cada nota muestra su nombre; en el Nivel 2 lleva el color AMA (las alteradas, en negro) y en el Nivel 3 va sin color;
+  - los botones miden al menos 44 px;
+  - funciona con el teclado;
+  - reutiliza `viPiano()` y `AC()`, y no guarda datos.
+- **Pruebas:** `pruebas_p01.js` dio **107/107**.
+  - En la regresión solo cambian 13 clases de Piano (11 marcadores, más P-PRE-07 y P-PRE-08); las demás carreras quedan idénticas.
+  - Las escalas siguen sus fórmulas (T–T–S–T–T–T–S y T–S–T–T–S–T–T).
+  - Patrones, ritmos y ejemplos:
+    - el puntillo de «Noche de paz» dura 1,5 + 0,5;
+    - el pedal sincopado se distingue del «barro»;
+    - crescendo y diminuendo;
+    - legato frente a staccato;
+    - caribeño a contratiempo y pop 3-3-2;
+    - la pentatónica y el Minueto coinciden con la fuente.
+  - A 375 px no hay desborde y la consola no muestra errores.
+- **Pendiente:** escucharlo en un teléfono real.
+- **Impacto audiovisual:** COMPLEMENTARIA. No toca videos ni láminas.
+
+## E. P02 · guion piloto Piano N1-C01
+
+- **Archivo:** `docs/informes/P02_piloto_Piano_N1-C01_guion.txt` (propuesta).
+- **Estructura:** 17 segmentos, L00–L16, cada uno con PANTALLA, VOZ y MOMENTOS. Solo usa el contenido de `piano/nivel-1/clase-1.md`.
+- **Reglas aplicadas:**
+  - tuteo y el nombre «Academia de Música ARPA» (plantilla y Protocolo §2, consultados en solo lectura);
+  - los cuatro momentos cubiertos (revisión manual);
+  - demostraciones con A4 = 440 Hz;
+  - láminas existentes sin cambios.
+- **No se generó locución ni video.**
+
+## F. Protecciones verificadas
+
+- **Las tres láminas protegidas siguen idénticas:** 5ecfa393…, 393510b6… y f5ca85ce….
+- **`ama-production-system`:** sin cambios.
+- **v190 oficial:** intacta.
+- **Sin publicación ni push.**

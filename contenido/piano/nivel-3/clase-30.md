@@ -29,6 +29,8 @@ Caribeño:     ·   X   ·   X   ·   X   ·   X      ← acordes a contratiempo
 
 ![Cuatro estilos de acompañamiento](piano/img/P3_estilos.svg)
 
+[[demo-p30]]
+
 ### 🎹 Practico
 - ☐ **Palmas:** aplaudo el patrón pop y el caribeño mientras el pie marca 1-2-3-4.
 - ☐ **Balada:** C – G – Am – F, mano izquierda en redondas y arpegio en la derecha, con pedal.

@@ -27,6 +27,8 @@ Respuesta:  DO· MI· SOL· MI· | (RE  MI  FA  RE) | DO────     ← · 
 
 Mano izquierda: C – G/B en la pregunta; C – G/B – C en la respuesta (acordes vecinos, en blanca).
 
+[[demo-p27]]
+
 ### 🎹 Practico
 - ☐ **Suspiros:** caída y elevación con los pares de dedos 3-2, 2-1, 4-3 y 5-4, con cada mano.
 - ☐ **Pelota que rebota:** cinco dedos en staccato, con la mano derecha y con la izquierda.

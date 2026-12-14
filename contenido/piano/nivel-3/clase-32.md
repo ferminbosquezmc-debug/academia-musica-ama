@@ -23,6 +23,8 @@
 
 **Acompañamiento** (mano izquierda o la pista de la plataforma), un acorde por compás: **Am – F – G – Am**, repetido.
 
+[[demo-p32]]
+
 ### 🎹 Practico
 - ☐ La pentatónica de La menor con la mano derecha, subiendo y bajando: LA (1) DO (2) RE (3) MI (4) SOL (5). ¡Cinco notas, cinco dedos!
 - ☐ **Eco:** toco 2 compases con la pentatónica, los grabo y luego los repito igual escuchando la grabación.
