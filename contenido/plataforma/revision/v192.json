@@ -1,0 +1,57 @@
+{
+ "version": "v192 (candidata de prueba · diccionario musical único AMA-EXP-10.5.2, sobre la v191 oficial)",
+ "orden": "AMA-EXP-10.5.2: diccionario.js como fuente única; mismos 40 términos; una búsqueda para Biblioteca y Music Start; filtros por categoría y carrera; Ver, Escuchar y Practicar solo con recursos ya existentes",
+ "puntos": [
+  {
+   "grupo": "Diccionario AMA-EXP-10.5.2",
+   "id": "d-biblio",
+   "titulo": "Diccionario de la Biblioteca: búsqueda y filtros",
+   "ruta": "Biblioteca",
+   "vista": "biblioteca",
+   "sel": "#gld",
+   "revisar": [
+    "Siguen las 40 palabras con las mismas definiciones",
+    "Escribe «metronomo» sin tilde en el buscador: aparece «metrónomo» y el diccionario se abre",
+    "Prueba los filtros Categoría y Carrera; el contador cambia",
+    "Los selectores y botones se tocan cómodamente con el dedo"
+   ]
+  },
+  {
+   "grupo": "Diccionario AMA-EXP-10.5.2",
+   "id": "d-recursos",
+   "titulo": "Ver, Escuchar y Practicar",
+   "ruta": "Biblioteca",
+   "vista": "biblioteca",
+   "sel": "#gld",
+   "revisar": [
+    "👀 Ver muestra la lámina ya publicada del término (por ejemplo «acorde» o «nota») y se cierra con otro toque",
+    "🔊 Escuchar suena solo cuando lo tocas; otro toque lo detiene; al tocar otro término, el anterior se corta",
+    "✋ Practicar lleva al metrónomo (pulso, tempo, metrónomo), al afinador (afinación) o al instrumento virtual (nota, octava, semitono)",
+    "Los términos sin recurso aprobado no muestran botones"
+   ]
+  },
+  {
+   "grupo": "Diccionario AMA-EXP-10.5.2",
+   "id": "d-start",
+   "titulo": "Diccionario de Music Start (espacio 3)",
+   "ruta": "Music Start",
+   "vista": "start",
+   "sel": "#v-start",
+   "revisar": [
+    "La búsqueda da los mismos resultados que en la Biblioteca",
+    "Tiene los mismos filtros y botones"
+   ]
+  },
+  {
+   "grupo": "Diccionario AMA-EXP-10.5.2",
+   "id": "d-vocab",
+   "titulo": "Vocabulario de la lección (sin cambios)",
+   "ruta": "Clases",
+   "vista": "clases",
+   "sel": "#v-clases",
+   "revisar": [
+    "En una clase, el Vocabulario de la lección muestra las mismas palabras que antes"
+   ]
+  }
+ ]
+}
