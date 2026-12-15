@@ -1,6 +1,6 @@
 # AMA-EXP-10.5.2 · Diccionario musical único · Informe
 
-**Fecha:** 2026-12-15 · **Base:** v191 oficial (main fd2d5bf) · **Estado:** desarrollada y probada en navegador; **no aprobada**.
+**Fecha:** 2026-12-15 · **Base:** v191 oficial (main fd2d5bf) · **Estado:** aprobada por el director (2026-12-15). Denominación posterior (10.5.3): AMA Music Glossary — Glosario Musical AMA.
 
 ## Qué se hizo
 - `contenido/plataforma/diccionario.js` (`AMA.dic`): fuente única. Los 40 términos con sus nombres y definiciones de la v191, en el mismo orden.

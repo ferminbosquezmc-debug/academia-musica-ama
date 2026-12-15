@@ -40,6 +40,7 @@ async function pagina(b, f, w) {
   });
   chk(E.n === 40 && E.ids === 40 && E.ids_ok, 'ids no únicos o no estables'); chk(E.campos, 'faltan campos'); chk(E.vacios, 'campo sin verificar lleno');
   chk(E.cats && E.car && E.estado && E.congelado && E.gloss, 'estructura: ' + JSON.stringify(E));
+  chk(await p.evaluate(() => AMA.dic.NOMBRE === 'AMA Music Glossary — Glosario Musical AMA' && [...document.querySelectorAll('#gld summary .grow')].map(x => x.textContent).join() === 'Glosario Musical AMA' && Object.keys(AMA.dic.CARRERAS).join() === 'guitarra,piano,bajo,bateria,canto,audio-tecnica,ia,nivel-4'), 'denominación o clasificación');
   /* 3 · Búsqueda: mismo resultado que la de v191, sin distinción de tildes ni mayúsculas */
   const Q = ['', 'metronomo', 'METRÓNOMO', 'acorde', 'Armonia', 'nota', 'voz', 'gúitarra', 'ritmica', 'pulso', 'zzz', 'la', 'consola'];
   const busq = await p.evaluate(Q => Q.map(q => { const n = nrm(q); return [GLOSS.filter(g => !n || nrm(g[0] + ' ' + g[1]).includes(n)).map(g => g[0]).join('|'), AMA.dic.buscar(q).map(x => x.termino).join('|')]; }), Q);

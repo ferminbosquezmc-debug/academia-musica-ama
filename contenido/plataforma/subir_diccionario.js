@@ -1,4 +1,4 @@
-/* AMA-EXP-10.5.2 (2026-12-15): diccionario musical institucional único. Uso: node subir_diccionario.js IN OUT   Idempotente.
+/* AMA-EXP-10.5.2 (2026-12-15) y 10.5.3: AMA Music Glossary — Glosario Musical AMA (diccionario musical institucional único). Uso: node subir_diccionario.js IN OUT   Idempotente.
    1) Inserta (o reemplaza) el bloque de diccionario.js después del bloque AMA Metrónomo.
    2) GLOSS pasa a leerse de AMA.dic.gloss(): mismos 40 términos, mismo orden; se quita el GLOSS.push de las 4 palabras.
    3) Biblioteca (biblio) y Music Start (msGl) usan la misma búsqueda y los mismos filtros (AMA.dic.pintar).
@@ -31,5 +31,9 @@ const uno = (a, b, msg) => { const i = t.indexOf(a); if (i < 0 || t.indexOf(a, i
 { const C0 = '.gl{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px}.gl b{color:var(--gold2)}';
   const C1 = '.dic-f{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.dic-f label{flex:1 1 140px;display:flex;flex-direction:column;gap:4px;font-size:14px}.dic-f select{min-height:44px;font-size:16px;border-radius:10px;padding:6px 10px;background:#000;color:var(--ivory);border:1px solid var(--line);max-width:100%}.dic-r{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.dic-b{min-height:44px;min-width:44px;width:auto;flex:0 0 auto;margin:0;padding:10px 16px}.dic-v img{display:block;max-width:100%;height:auto;margin-top:8px}';
   if (t.indexOf(C1) < 0) uno(C0, C0 + C1, 'Estilo .gl'); }
+// 5) Denominación (AMA-EXP-10.5.3): título visible del glosario en Biblioteca y Music Start
+{ const D0 = '<span class="grow">Diccionario musical</span>', D1 = '<span class="grow">Glosario Musical AMA</span>';
+  const n = t.split(D0).length - 1; if (n && n !== 2) throw new Error('Títulos del diccionario: ' + n); t = t.split(D0).join(D1);
+  if (t.split(D1).length - 1 !== 2) throw new Error('Título del glosario'); }
 fs.writeFileSync(OUT, t);
 console.log('subir_diccionario: OK', OUT, t.length);

@@ -1,11 +1,14 @@
 /* ===== AMA Diccionario musical institucional · AMA-EXP-10.5.2 (2026-12-15) =====
-   Fuente única del diccionario. La usan GLOSS (Vocabulario de la lección), la Biblioteca y Music Start.
+   Denominación (AMA-EXP-10.5.3): AMA Music Glossary — Glosario Musical AMA.
+   Fuente única del glosario. La usan GLOSS (Vocabulario de la lección), la Biblioteca y Music Start.
    · Los 40 términos y sus definiciones son los publicados hasta la v191, sin cambios y en el mismo orden.
    · Campos de cada término: id (permanente, no se reutiliza), termino, sinonimos, categoria, carreras, nivel,
      definicion, clases, visual, sonoro, interactivo, relacionados, estado, pendiente.
    · Campo vacío = sin información comprobada. No se llena con suposiciones.
    · categoria: clasificación organizativa provisional (pendiente: revisión editorial del director).
    · carreras: solo cuando la propia definición nombra el instrumento o la materia; vacío = término general.
+     Claves: las seis carreras (guitarra, piano, bajo, bateria, canto, audio-tecnica), la asignatura ia
+     y nivel-4 (Formación Integral y Cultura de Servicio AMA). Un filtro solo aparece si tiene términos.
    · visual: láminas ya publicadas (IMGTX). sonoro: demostraciones generadas con AMA.son, sin archivos nuevos.
      interactivo: vistas que ya existen en la plataforma. Nada suena sin un toque; un solo sonido a la vez.
    · Ampliación (banco de 200 términos o la que autorice el director): agregar objetos a T con un id nuevo
@@ -16,7 +19,9 @@
   if (A.dic) return;
   var CAT = ['Ritmo y tiempo', 'Alturas y melodía', 'Armonía', 'Lectura y escritura', 'Expresión e interpretación',
     'Técnica del instrumento', 'Voz', 'Sonido en vivo', 'Música e IA'];
-  var CAR = { guitarra: 'Guitarra', piano: 'Piano', bajo: 'Bajo', bateria: 'Batería', canto: 'Canto', 'audio-tecnica': 'Audio Técnica', ia: 'Música e IA' };
+  var CAR = { guitarra: 'Guitarra', piano: 'Piano', bajo: 'Bajo', bateria: 'Batería', canto: 'Canto', 'audio-tecnica': 'Audio Técnica',
+    ia: 'Música e IA', 'nivel-4': 'Nivel 4 · Formación Integral y Cultura de Servicio AMA' };
+  var NOMBRE = 'AMA Music Glossary — Glosario Musical AMA', TITULO = 'Glosario Musical AMA';
   function t(id, termino, definicion, categoria, o) {
     o = o || {};
     return { id: id, termino: termino, sinonimos: [], categoria: categoria, carreras: o.car || [], nivel: '', definicion: definicion,
@@ -152,7 +157,7 @@
       if (p === 'b' && typeof biblio === 'function') biblio(); else if (p === 'm' && typeof msGl === 'function') msGl();
     });
   }
-  A.dic = Object.freeze({ version: '10.5.2', CATEGORIAS: CAT, CARRERAS: CAR, terminos: function () { return T.slice(); },
+  A.dic = Object.freeze({ version: '10.5.3', NOMBRE: NOMBRE, TITULO: TITULO, CATEGORIAS: CAT, CARRERAS: CAR, terminos: function () { return T.slice(); },
     gloss: gloss, buscar: buscar, categorias: categorias, carreras: carreras, pintar: pintar, escuchar: escuchar, parar: parar,
     sonidos: function () { return Object.keys(SON); }, practicas: function () { return Object.keys(PRA); } });
 })(typeof window !== 'undefined' ? window : globalThis);
